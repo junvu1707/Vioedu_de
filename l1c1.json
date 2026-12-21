@@ -1,0 +1,3945 @@
+{
+  "file": "l1c1",
+  "grade": 1,
+  "round": "c1",
+  "roundName": "Vòng Sơ loại",
+  "totalQuestions": 240,
+  "summary": {
+    "bySubject": {
+      "t": 48,
+      "v": 40,
+      "tta": 32,
+      "a": 120
+    },
+    "byType": {
+      "tn": 96,
+      "chon": 36,
+      "dt": 52,
+      "noi": 28,
+      "sx": 28
+    },
+    "byLevel": {
+      "NB-TH": 112,
+      "VD": 88,
+      "VDC": 40
+    }
+  },
+  "questions": [
+    {
+      "id": "l1_c1_t_tn_001",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số liền sau của số 8 là số nào?",
+      "options": [
+        "7",
+        "9",
+        "10",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Đếm thêm 1 từ 8 ta được 9. Vậy số liền sau của 8 là 9."
+    },
+    {
+      "id": "l1_c1_t_tn_002",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trong các số: 4, 9, 2, 7, số lớn nhất là số nào?",
+      "options": [
+        "4",
+        "7",
+        "9",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "So sánh các số: 2 < 4 < 7 < 9. Vậy số lớn nhất là 9."
+    },
+    {
+      "id": "l1_c1_t_tn_003",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Kết quả của phép tính 6 + 3 là bao nhiêu?",
+      "options": [
+        "9",
+        "8",
+        "10",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "6 thêm 3 bằng 9 (6 + 3 = 9)."
+    },
+    {
+      "id": "l1_c1_t_tn_004",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Mặt đồng hồ hình tròn có kim ngắn chỉ đúng số 7, kim dài chỉ đúng số 12. Đồng hồ đang chỉ mấy giờ?",
+      "options": [
+        "12 giờ",
+        "6 giờ",
+        "8 giờ",
+        "7 giờ"
+      ],
+      "answer": 3,
+      "explanation": "Kim dài chỉ số 12 là giờ đúng; kim ngắn chỉ số 7 nên đồng hồ chỉ 7 giờ."
+    },
+    {
+      "id": "l1_c1_t_tn_005",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Hình nào có 3 cạnh và 3 góc?",
+      "options": [
+        "Hình vuông",
+        "Hình tam giác",
+        "Hình tròn",
+        "Hình chữ nhật"
+      ],
+      "answer": 1,
+      "explanation": "Hình tam giác có 3 cạnh và 3 góc."
+    },
+    {
+      "id": "l1_c1_t_tn_006",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Lan có 12 cái kẹo, Lan ăn hết 4 cái kẹo. Hỏi Lan còn lại mấy cái kẹo?",
+      "options": [
+        "16 cái kẹo",
+        "9 cái kẹo",
+        "8 cái kẹo",
+        "7 cái kẹo"
+      ],
+      "answer": 2,
+      "explanation": "Bớt đi 4 cái kẹo ta làm phép trừ: 12 - 4 = 8 (cái kẹo)."
+    },
+    {
+      "id": "l1_c1_t_tn_007",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Số nào điền vào dấu ? để phép tính đúng: ? + 5 = 14",
+      "options": [
+        "9",
+        "8",
+        "10",
+        "19"
+      ],
+      "answer": 0,
+      "explanation": "Ta nhẩm: 9 + 5 = 14 (hoặc 14 - 5 = 9). Vậy số cần điền là 9."
+    },
+    {
+      "id": "l1_c1_t_tn_008",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trên bàn có quyển sách nằm ở giữa, cục tẩy nằm bên trái quyển sách và chiếc bút nằm bên phải quyển sách. Đồ vật nào nằm bên phải quyển sách?",
+      "options": [
+        "Quyển sách",
+        "Cục tẩy",
+        "Hộp bút",
+        "Chiếc bút"
+      ],
+      "answer": 3,
+      "explanation": "Theo đề bài, chiếc bút nằm bên phải quyển sách."
+    },
+    {
+      "id": "l1_c1_t_tn_009",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Bẫy đọc nhanh: Trong các vật sau: quả bóng, mặt đồng hồ tròn, chiếc bánh chưng vuông, đồng xu tròn — vật nào KHÔNG PHẢI hình tròn?",
+      "options": [
+        "Quả bóng",
+        "Chiếc bánh chưng vuông",
+        "Mặt đồng hồ tròn",
+        "Đồng xu tròn"
+      ],
+      "answer": 1,
+      "explanation": "Câu hỏi yêu cầu tìm vật KHÔNG PHẢI hình tròn. Chiếc bánh chưng có dạng hình vuông."
+    },
+    {
+      "id": "l1_c1_t_tn_010",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Cho một hình tam giác lớn được chia đôi bởi một đường thẳng từ đỉnh xuống cạnh đáy thành 2 hình tam giác nhỏ ghép sát nhau. Hỏi trong hình có TẤT CẢ bao nhiêu hình tam giác?",
+      "options": [
+        "1 hình",
+        "2 hình",
+        "3 hình",
+        "4 hình"
+      ],
+      "answer": 2,
+      "explanation": "Có 2 hình tam giác nhỏ đứng riêng và 1 hình tam giác lớn ghép từ 2 mảnh đó ⇒ 2 + 1 = 3 hình tam giác."
+    },
+    {
+      "id": "l1_c1_t_tn_011",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số liền trước của số 10 là số nào?",
+      "options": [
+        "11",
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "Đếm bớt 1 từ 10 ta được 9. Vậy số liền trước của 10 là 9."
+    },
+    {
+      "id": "l1_c1_t_tn_012",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trong các số: 13, 6, 18, 9, số bé nhất là số nào?",
+      "options": [
+        "6",
+        "9",
+        "13",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "So sánh: 6 < 9 < 13 < 18. Vậy số bé nhất là 6."
+    },
+    {
+      "id": "l1_c1_t_tn_013",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Kết quả của phép tính 10 - 4 là bao nhiêu?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "14"
+      ],
+      "answer": 1,
+      "explanation": "10 bớt đi 4 còn 6 (10 - 4 = 6)."
+    },
+    {
+      "id": "l1_c1_t_tn_014",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Đồng hồ có kim ngắn chỉ đúng số 9, kim dài chỉ đúng số 12. Đồng hồ đang chỉ mấy giờ?",
+      "options": [
+        "12 giờ",
+        "8 giờ",
+        "10 giờ",
+        "9 giờ"
+      ],
+      "answer": 3,
+      "explanation": "Kim dài chỉ số 12 là giờ đúng; kim ngắn chỉ số 9 nên đồng hồ chỉ 9 giờ."
+    },
+    {
+      "id": "l1_c1_t_tn_015",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Hình nào có 4 cạnh bằng nhau và 4 góc vuông?",
+      "options": [
+        "Hình vuông",
+        "Hình tam giác",
+        "Hình tròn",
+        "Đoạn thẳng"
+      ],
+      "answer": 0,
+      "explanation": "Hình vuông có 4 cạnh dài bằng nhau và 4 góc vuông."
+    },
+    {
+      "id": "l1_c1_t_tn_016",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trên cành cây có 7 con chim đang đậu, sau đó có thêm 6 con chim nữa bay tới. Hỏi trên cành cây có TẤT CẢ bao nhiêu con chim?",
+      "options": [
+        "12 con chim",
+        "13 con chim",
+        "14 con chim",
+        "1 con chim"
+      ],
+      "answer": 1,
+      "explanation": "Thêm vào ta làm phép cộng: 7 + 6 = 13 (con chim)."
+    },
+    {
+      "id": "l1_c1_t_tn_017",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Số nào điền vào dấu ? để phép tính đúng: 15 - ? = 6",
+      "options": [
+        "8",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "Ta nhẩm: 15 - 9 = 6 (vì 9 + 6 = 15). Vậy số cần điền là 9."
+    },
+    {
+      "id": "l1_c1_t_tn_018",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trong hộp đồ chơi, con gấu bông xếp ở ngăn trên, xe ô tô xếp ở ngăn giữa và quả bóng xếp ở ngăn dưới. Đồ vật nào ở ngăn DƯỚI cùng?",
+      "options": [
+        "Con gấu bông",
+        "Xe ô tô",
+        "Cái hộp",
+        "Quả bóng"
+      ],
+      "answer": 3,
+      "explanation": "Theo đề bài, quả bóng xếp ở ngăn dưới cùng."
+    },
+    {
+      "id": "l1_c1_t_tn_019",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Bẫy đọc nhanh: Trong các vật sau: quyển vở, tấm bảng lớp, cánh cửa lớp học, viên bi tròn — vật nào KHÔNG PHẢI dạng hình chữ nhật?",
+      "options": [
+        "Viên bi tròn",
+        "Quyển vở",
+        "Tấm bảng lớp",
+        "Cánh cửa lớp học"
+      ],
+      "answer": 0,
+      "explanation": "Quyển vở, tấm bảng, cánh cửa đều có dạng hình chữ nhật; viên bi có dạng tròn (khối cầu), không phải hình chữ nhật."
+    },
+    {
+      "id": "l1_c1_t_tn_020",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Ghép 2 hình vuông nhỏ bằng nhau đặt sát cạnh nhau thành 1 hình chữ nhật lớn. Hỏi trong hình ghép đó có TẤT CẢ bao nhiêu hình vuông và hình chữ nhật lớn (tính cả 2 hình vuông nhỏ và hình chữ nhật ghép)?",
+      "options": [
+        "2 hình",
+        "3 hình",
+        "4 hình",
+        "5 hình"
+      ],
+      "answer": 1,
+      "explanation": "Có 2 hình vuông nhỏ đứng riêng và 1 hình chữ nhật lớn ghép từ 2 mảnh đó ⇒ 2 + 1 = 3 hình."
+    },
+    {
+      "id": "l1_c1_t_chon_001",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các phép tính có kết quả bằng 10:",
+      "options": [
+        "6 + 4",
+        "8 + 2",
+        "15 - 5",
+        "7 + 2"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "6 + 4 = 10, 8 + 2 = 10, 15 - 5 = 10; còn 7 + 2 = 9."
+    },
+    {
+      "id": "l1_c1_t_chon_002",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về số và so sánh:",
+      "options": [
+        "15 > 12",
+        "Số liền trước của 10 là 9",
+        "8 + 0 = 8",
+        "14 < 11"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "15 > 12, số liền trước 10 là 9, 8 + 0 = 8 đều đúng; 14 > 11 nên 14 < 11 sai."
+    },
+    {
+      "id": "l1_c1_t_chon_003",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về hình học và đo lường lớp 1:",
+      "options": [
+        "Một tuần lễ có 7 ngày.",
+        "Hình vuông có 4 cạnh bằng nhau.",
+        "Có thể dùng gang tay hoặc thước xăng-ti-mét để đo độ dài quyển vở.",
+        "Hình tròn có 4 góc vuông."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Hình tròn là đường cong khép kín, không có góc."
+    },
+    {
+      "id": "l1_c1_t_chon_004",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Trong rổ có 5 quả táo đỏ, 3 quả táo xanh và 2 quả lê vàng. Chọn TẤT CẢ các câu ĐÚNG (chú ý bẫy màu sắc và loại quả!):",
+      "options": [
+        "Có tất cả 8 quả táo trong rổ.",
+        "Số quả lê ít hơn số quả táo đỏ.",
+        "Trong rổ có tất cả 10 quả.",
+        "Số quả táo xanh nhiều hơn số quả táo đỏ."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Táo: 5 + 3 = 8 quả; Lê (2) < Táo đỏ (5); Tổng quả: 5 + 3 + 2 = 10 quả. Táo xanh (3) ít hơn táo đỏ (5)."
+    },
+    {
+      "id": "l1_c1_t_chon_005",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các phép tính có kết quả bằng 12:",
+      "options": [
+        "7 + 5",
+        "8 + 4",
+        "16 - 4",
+        "9 + 2"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "7 + 5 = 12, 8 + 4 = 12, 16 - 4 = 12; còn 9 + 2 = 11."
+    },
+    {
+      "id": "l1_c1_t_chon_006",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về so sánh số:",
+      "options": [
+        "18 > 14",
+        "Số liền sau của 19 là 20",
+        "9 - 0 = 9",
+        "13 < 10"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "18 > 14, số liền sau 19 là 20, 9 - 0 = 9 đều đúng; 13 > 10 nên 13 < 10 sai."
+    },
+    {
+      "id": "l1_c1_t_chon_007",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về thời gian và đo độ dài lớp 1:",
+      "options": [
+        "Hôm nay là Thứ Ba thì ngày mai là Thứ Tư.",
+        "Có thể dùng bước chân để ước lượng chiều dài phòng học.",
+        "Đoạn thẳng dài 10 cm dài hơn đoạn thẳng dài 6 cm.",
+        "Một tuần lễ chỉ có 5 ngày."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Một tuần lễ có 7 ngày, không phải 5 ngày."
+    },
+    {
+      "id": "l1_c1_t_chon_008",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Trong hộp có 4 chiếc bút chì màu vàng, 5 chiếc bút chì màu xanh và 3 cục tẩy màu trắng. Chọn TẤT CẢ các câu ĐÚNG (chú ý phân biệt bút chì và tẩy!):",
+      "options": [
+        "Có tất cả 9 chiếc bút chì trong hộp.",
+        "Số cục tẩy ít hơn số bút chì màu vàng.",
+        "Trong hộp có tất cả 12 đồ dùng.",
+        "Số bút chì màu vàng nhiều hơn số bút chì màu xanh."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Bút chì: 4 + 5 = 9 chiếc; Tẩy (3) < Bút chì vàng (4); Tổng: 4 + 5 + 3 = 12 đồ dùng. Bút chì vàng (4) ít hơn bút chì xanh (5)."
+    },
+    {
+      "id": "l1_c1_t_dt_001",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Số liền trước của số 16 là số nào? (Chỉ điền số)",
+      "answer": "15",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "Đếm bớt 1 từ 16 ta được 15."
+    },
+    {
+      "id": "l1_c1_t_dt_002",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính nhẩm: 7 + 8 = ? (Chỉ điền số)",
+      "answer": "15",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "7 + 8 = 7 + 3 + 5 = 10 + 5 = 15."
+    },
+    {
+      "id": "l1_c1_t_dt_003",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Một tuần lễ có mấy ngày? (Chỉ điền số)",
+      "answer": "7",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "explanation": "Một tuần gồm 7 ngày: Thứ Hai đến Chủ Nhật."
+    },
+    {
+      "id": "l1_c1_t_dt_004",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tìm số còn thiếu: 17 - ? = 9. (Chỉ điền số)",
+      "answer": "8",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "17 - 8 = 9 (hoặc 17 - 9 = 8)."
+    },
+    {
+      "id": "l1_c1_t_dt_005",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Nam có 9 viên bi, Minh cho Nam thêm 6 viên bi. Hỏi Nam có tất cả bao nhiêu viên bi? (Chỉ điền số)",
+      "answer": "15",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "9 + 6 = 15 (viên bi)."
+    },
+    {
+      "id": "l1_c1_t_dt_006",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền số tiếp theo vào dãy số có quy luật đếm thêm 2: 2, 4, 6, 8, 10, ___ (Chỉ điền số)",
+      "answer": "12",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "explanation": "Mỗi số đứng sau hơn số đứng trước 2 đơn vị: 10 + 2 = 12."
+    },
+    {
+      "id": "l1_c1_t_dt_007",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Số liền sau của số 18 là số nào? (Chỉ điền số)",
+      "answer": "19",
+      "acceptedAnswers": [
+        "19"
+      ],
+      "explanation": "Đếm thêm 1 từ 18 ta được 19."
+    },
+    {
+      "id": "l1_c1_t_dt_008",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính nhẩm: 9 + 5 = ? (Chỉ điền số)",
+      "answer": "14",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "explanation": "9 + 5 = 9 + 1 + 4 = 10 + 4 = 14."
+    },
+    {
+      "id": "l1_c1_t_dt_009",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Số gồm 3 chục và 5 đơn vị viết là số nào? (Chỉ điền số)",
+      "answer": "35",
+      "acceptedAnswers": [
+        "35"
+      ],
+      "explanation": "3 chục = 30, thêm 5 đơn vị được 35."
+    },
+    {
+      "id": "l1_c1_t_dt_010",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tìm số còn thiếu: ? + 7 = 16. (Chỉ điền số)",
+      "answer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "9 + 7 = 16 (hoặc 16 - 7 = 9)."
+    },
+    {
+      "id": "l1_c1_t_dt_011",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Mẹ mua 14 quả cam, mẹ biếu bà 5 quả cam. Hỏi mẹ còn lại bao nhiêu quả cam? (Chỉ điền số)",
+      "answer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "14 - 5 = 9 (quả cam)."
+    },
+    {
+      "id": "l1_c1_t_dt_012",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền số tiếp theo vào dãy số có quy luật đếm bớt 2: 20, 18, 16, 14, 12, ___ (Chỉ điền số)",
+      "answer": "10",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "explanation": "Mỗi số đứng sau kém số đứng trước 2 đơn vị: 12 - 2 = 10."
+    },
+    {
+      "id": "l1_c1_t_noi_001",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối hai phép tính ở cột trái và cột phải có CÙNG KẾT QUẢ:",
+      "pairs": [
+        {
+          "left": "4 + 5",
+          "right": "10 - 1"
+        },
+        {
+          "left": "6 + 6",
+          "right": "15 - 3"
+        },
+        {
+          "left": "8 + 7",
+          "right": "19 - 4"
+        },
+        {
+          "left": "9 + 9",
+          "right": "20 - 2"
+        }
+      ],
+      "explanation": "Các cặp kết quả lần lượt là: 9, 12, 15, 18."
+    },
+    {
+      "id": "l1_c1_t_noi_002",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi cách đọc ở cột trái với số tương ứng ở cột phải:",
+      "pairs": [
+        {
+          "left": "Mười bảy",
+          "right": "17"
+        },
+        {
+          "left": "Hai mươi lăm",
+          "right": "25"
+        },
+        {
+          "left": "Năm mươi tư",
+          "right": "54"
+        },
+        {
+          "left": "Chín mươi chín",
+          "right": "99"
+        }
+      ],
+      "explanation": "Đọc và viết số trong phạm vi 100."
+    },
+    {
+      "id": "l1_c1_t_noi_003",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối hai phép tính ở cột trái và cột phải có CÙNG KẾT QUẢ:",
+      "pairs": [
+        {
+          "left": "5 + 3",
+          "right": "10 - 2"
+        },
+        {
+          "left": "7 + 4",
+          "right": "15 - 4"
+        },
+        {
+          "left": "8 + 6",
+          "right": "18 - 4"
+        },
+        {
+          "left": "9 + 7",
+          "right": "20 - 4"
+        }
+      ],
+      "explanation": "Các cặp kết quả lần lượt là: 8, 11, 14, 16."
+    },
+    {
+      "id": "l1_c1_t_noi_004",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi cách phân tích chục và đơn vị ở cột trái với số tương ứng ở cột phải:",
+      "pairs": [
+        {
+          "left": "2 chục và 4 đơn vị",
+          "right": "24"
+        },
+        {
+          "left": "4 chục và 7 đơn vị",
+          "right": "47"
+        },
+        {
+          "left": "6 chục và 0 đơn vị",
+          "right": "60"
+        },
+        {
+          "left": "8 chục và 9 đơn vị",
+          "right": "89"
+        }
+      ],
+      "explanation": "Cấu tạo thập phân của số có hai chữ số trong phạm vi 100."
+    },
+    {
+      "id": "l1_c1_t_sx_001",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các số sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
+      "items": [
+        "14",
+        "7",
+        "19",
+        "11"
+      ],
+      "answer": "7; 11; 14; 19",
+      "explanation": "7 < 11 < 14 < 19."
+    },
+    {
+      "id": "l1_c1_t_sx_002",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các số sau theo thứ tự TỪ LỚN ĐẾN BÉ:",
+      "items": [
+        "28",
+        "53",
+        "19",
+        "41"
+      ],
+      "answer": "53; 41; 28; 19",
+      "explanation": "53 > 41 > 28 > 19."
+    },
+    {
+      "id": "l1_c1_t_sx_003",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các số sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
+      "items": [
+        "16",
+        "5",
+        "20",
+        "12"
+      ],
+      "answer": "5; 12; 16; 20",
+      "explanation": "5 < 12 < 16 < 20."
+    },
+    {
+      "id": "l1_c1_t_sx_004",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các số sau theo thứ tự TỪ LỚN ĐẾN BÉ:",
+      "items": [
+        "34",
+        "72",
+        "18",
+        "65"
+      ],
+      "answer": "72; 65; 34; 18",
+      "explanation": "72 > 65 > 34 > 18."
+    },
+    {
+      "id": "l1_c1_v_tn_001",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tiếng \"bàn\" có dấu thanh gì?",
+      "options": [
+        "Thanh sắc",
+        "Thanh huyền",
+        "Thanh hỏi",
+        "Thanh nặng"
+      ],
+      "answer": 1,
+      "explanation": "Tiếng \"bàn\" mang dấu huyền (thanh huyền)."
+    },
+    {
+      "id": "l1_c1_v_tn_002",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tiếng nào sau đây chứa vần \"an\"?",
+      "options": [
+        "bạn",
+        "mèo",
+        "cá",
+        "nhà"
+      ],
+      "answer": 0,
+      "explanation": "Tiếng \"bạn\" gồm âm đầu b, vần an và thanh nặng."
+    },
+    {
+      "id": "l1_c1_v_tn_003",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Chữ cái nào sau đây là NGUYÊN ÂM?",
+      "options": [
+        "b",
+        "m",
+        "a",
+        "t"
+      ],
+      "answer": 2,
+      "explanation": "\"a\" là nguyên âm; còn b, m, t là các phụ âm."
+    },
+    {
+      "id": "l1_c1_v_tn_004",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Khi kết thúc một câu kể bình thường (ví dụ: \"Bé đi học.\"), ta dùng dấu câu nào?",
+      "options": [
+        "Dấu phẩy (,)",
+        "Dấu gạch ngang (-)",
+        "Dấu hai chấm (:)",
+        "Dấu chấm (.)"
+      ],
+      "answer": 3,
+      "explanation": "Kết thúc câu kể dùng dấu chấm (.)."
+    },
+    {
+      "id": "l1_c1_v_tn_005",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Chọn từ viết ĐÚNG chính tả (phân biệt l / n):",
+      "options": [
+        "cái lón",
+        "cái nón",
+        "nón ná",
+        "cái núa"
+      ],
+      "answer": 1,
+      "explanation": "\"cái nón\" viết đúng chính tả (nón lá, cây lúa)."
+    },
+    {
+      "id": "l1_c1_v_tn_006",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Chọn từ viết ĐÚNG chính tả (phân biệt ch / tr):",
+      "options": [
+        "con châu",
+        "con tró",
+        "con trâu",
+        "cái trổi"
+      ],
+      "answer": 2,
+      "explanation": "\"con trâu\" viết đúng chính tả (con chó, cái chổi)."
+    },
+    {
+      "id": "l1_c1_v_tn_007",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Bẫy đọc nhanh: Trong các từ sau, từ nào KHÔNG PHẢI là tên con vật?",
+      "options": [
+        "con mèo",
+        "con gà",
+        "con cá",
+        "cái bàn"
+      ],
+      "answer": 3,
+      "explanation": "\"cái bàn\" là đồ vật, không phải con vật."
+    },
+    {
+      "id": "l1_c1_v_tn_008",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Chọn từ viết ĐÚNG chính tả (phân biệt s / x và thanh hỏi / ngã):",
+      "options": [
+        "ngôi sao",
+        "ngôi xao",
+        "quyển vở củ",
+        "bầu trời xanh thẳm ngã"
+      ],
+      "answer": 0,
+      "explanation": "\"ngôi sao\" viết đúng chính tả (còn \"quyển vở cũ\" dùng dấu ngã)."
+    },
+    {
+      "id": "l1_c1_v_tn_009",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tiếng \"mẹ\" mang dấu thanh gì?",
+      "options": [
+        "Thanh sắc",
+        "Thanh huyền",
+        "Thanh hỏi",
+        "Thanh nặng"
+      ],
+      "answer": 3,
+      "explanation": "Tiếng \"mẹ\" có dấu chấm ở dưới chữ e (thanh nặng)."
+    },
+    {
+      "id": "l1_c1_v_tn_010",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tiếng nào sau đây chứa vần \"em\"?",
+      "options": [
+        "kem",
+        "cơm",
+        "chim",
+        "tôm"
+      ],
+      "answer": 0,
+      "explanation": "Tiếng \"kem\" gồm âm đầu k và vần em."
+    },
+    {
+      "id": "l1_c1_v_tn_011",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Chữ cái nào sau đây là PHỤ ÂM đầu?",
+      "options": [
+        "a",
+        "m",
+        "o",
+        "u"
+      ],
+      "answer": 1,
+      "explanation": "\"m\" là phụ âm; còn a, o, u là các nguyên âm."
+    },
+    {
+      "id": "l1_c1_v_tn_012",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tiếng \"hoa\" có âm đầu là chữ gì?",
+      "options": [
+        "o",
+        "a",
+        "h",
+        "oa"
+      ],
+      "answer": 2,
+      "explanation": "Tiếng \"hoa\" gồm âm đầu h và vần oa."
+    },
+    {
+      "id": "l1_c1_v_tn_013",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Chọn từ viết ĐÚNG chính tả (phân biệt s / x):",
+      "options": [
+        "dòng xông",
+        "dòng sông",
+        "xe xạp",
+        "con sâu xanh xẫm"
+      ],
+      "answer": 1,
+      "explanation": "\"dòng sông\" viết đúng chính tả (xe đạp, xanh sẫm)."
+    },
+    {
+      "id": "l1_c1_v_tn_014",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Chọn từ viết ĐÚNG chính tả (phân biệt thanh hỏi / ngã):",
+      "options": [
+        "con ngựa gỗ",
+        "con ngựa gổ",
+        "cái chổi củ",
+        "đôi đũa gổ"
+      ],
+      "answer": 0,
+      "explanation": "\"con ngựa gỗ\" viết đúng chính tả (gỗ dấu ngã, cũ dấu ngã)."
+    },
+    {
+      "id": "l1_c1_v_tn_015",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Bẫy đọc nhanh: Trong các từ sau, từ nào KHÔNG PHẢI là tên các loại quả?",
+      "options": [
+        "quả cam",
+        "quả chuối",
+        "cái ghế",
+        "quả nho"
+      ],
+      "answer": 2,
+      "explanation": "\"cái ghế\" là đồ vật trong nhà, không phải loại quả."
+    },
+    {
+      "id": "l1_c1_v_tn_016",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Chọn từ viết ĐÚNG chính tả (phân biệt l / n và ch / tr):",
+      "options": [
+        "trăn trâu",
+        "chăn châu",
+        "lá lón",
+        "con chuồn chuồn"
+      ],
+      "answer": 3,
+      "explanation": "\"con chuồn chuồn\" viết đúng chính tả (chăn trâu, lá nón)."
+    },
+    {
+      "id": "l1_c1_v_chon_001",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các tiếng có mang thanh SẮC:",
+      "options": [
+        "cá",
+        "lá",
+        "bánh",
+        "bàn"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"cá\", \"lá\", \"bánh\" mang dấu sắc; \"bàn\" mang dấu huyền."
+    },
+    {
+      "id": "l1_c1_v_chon_002",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ chỉ ĐỒ DÙNG HỌC TẬP:",
+      "options": [
+        "bút chì",
+        "quyển vở",
+        "thước kẻ",
+        "con vịt"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"con vịt\" là con vật, không phải đồ dùng học tập."
+    },
+    {
+      "id": "l1_c1_v_chon_003",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả (l/n, s/x, hỏi/ngã):",
+      "options": [
+        "quả na",
+        "hoa sen",
+        "quyển vở",
+        "bông hoa xúng"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"quả na\", \"hoa sen\", \"quyển vở\" đều viết đúng; phải là \"hoa súng\" (không phải \"xúng\")."
+    },
+    {
+      "id": "l1_c1_v_chon_004",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các từ chỉ HOẠT ĐỘNG quen thuộc của học sinh lớp 1:",
+      "options": [
+        "đọc sách",
+        "viết chữ",
+        "chạy nhảy",
+        "cái cặp"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"đọc sách\", \"viết chữ\", \"chạy nhảy\" là từ chỉ hoạt động; \"cái cặp\" là đồ vật."
+    },
+    {
+      "id": "l1_c1_v_chon_005",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các tiếng có mang thanh HUYỀN:",
+      "options": [
+        "bà",
+        "cò",
+        "gà",
+        "cá"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"bà\", \"cò\", \"gà\" mang dấu huyền; \"cá\" mang dấu sắc."
+    },
+    {
+      "id": "l1_c1_v_chon_006",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ chỉ ĐỒ VẬT trong gia đình:",
+      "options": [
+        "cái bàn",
+        "cái ghế",
+        "cái cốc",
+        "con hổ"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"con hổ\" là con vật, không phải đồ vật."
+    },
+    {
+      "id": "l1_c1_v_chon_007",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả (l/n, ch/tr, s/x):",
+      "options": [
+        "con chim",
+        "cây lúa",
+        "xe đạp",
+        "con châu"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"con chim\", \"cây lúa\", \"xe đạp\" viết đúng; phải là \"con trâu\"."
+    },
+    {
+      "id": "l1_c1_v_chon_008",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các từ chỉ LOÀI HOA quen thuộc:",
+      "options": [
+        "hoa hồng",
+        "hoa cúc",
+        "hoa mai",
+        "cây bút"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"cây bút\" là đồ dùng học tập, không phải loài hoa."
+    },
+    {
+      "id": "l1_c1_v_dt_001",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Ghép âm đầu \"m\" với vần \"eo\" và thanh huyền, ta được tiếng chỉ một con vật rất quen thuộc: ___",
+      "answer": "mèo",
+      "acceptedAnswers": [
+        "mèo",
+        "Mèo"
+      ],
+      "explanation": "m + eo + huyền = mèo."
+    },
+    {
+      "id": "l1_c1_v_dt_002",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền tiếng thích hợp vào chỗ trống để hoàn chỉnh câu: \"Mặt trời mọc ở đằng ___.\" (đông / tây)",
+      "answer": "đông",
+      "acceptedAnswers": [
+        "đông",
+        "Đông"
+      ],
+      "explanation": "Mặt trời mọc ở đằng đông."
+    },
+    {
+      "id": "l1_c1_v_dt_003",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền chữ cái \"l\" hoặc \"n\" vào chỗ trống: \"quả ___a\" (tên một loại quả nhiều mắt).",
+      "answer": "n",
+      "acceptedAnswers": [
+        "n",
+        "N"
+      ],
+      "explanation": "\"quả na\" viết với chữ n."
+    },
+    {
+      "id": "l1_c1_v_dt_004",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền chữ \"ch\" hoặc \"tr\" vào chỗ trống: \"mặt ___ời\" (tỏa ánh nắng ban ngày).",
+      "answer": "tr",
+      "acceptedAnswers": [
+        "tr",
+        "Tr"
+      ],
+      "explanation": "\"mặt trời\" viết với âm đầu tr."
+    },
+    {
+      "id": "l1_c1_v_dt_005",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Ghép âm đầu \"c\" với vần \"a\" và thanh sắc, ta được tiếng chỉ con vật sống dưới nước: ___",
+      "answer": "cá",
+      "acceptedAnswers": [
+        "cá",
+        "Cá"
+      ],
+      "explanation": "c + a + sắc = cá."
+    },
+    {
+      "id": "l1_c1_v_dt_006",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền tiếng còn thiếu vào câu: \"Đàn chim hót líu lo trên ___ cây.\" (cành / bàn)",
+      "answer": "cành",
+      "acceptedAnswers": [
+        "cành",
+        "Cành"
+      ],
+      "explanation": "Chim đậu và hót trên cành cây."
+    },
+    {
+      "id": "l1_c1_v_dt_007",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền chữ \"s\" hoặc \"x\" vào chỗ trống: \"con ___óc\" (loài vật có đuôi xù thích leo cây).",
+      "answer": "s",
+      "acceptedAnswers": [
+        "s",
+        "S"
+      ],
+      "explanation": "\"con sóc\" viết với âm đầu s."
+    },
+    {
+      "id": "l1_c1_v_dt_008",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền chữ \"l\" hoặc \"n\" vào chỗ trống: \"chiếc ___á\" (màu xanh trên cành cây).",
+      "answer": "l",
+      "acceptedAnswers": [
+        "l",
+        "L"
+      ],
+      "explanation": "\"chiếc lá\" viết với chữ l."
+    },
+    {
+      "id": "l1_c1_v_noi_001",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi tiếng ở cột trái với vần có trong tiếng đó ở cột phải:",
+      "pairs": [
+        {
+          "left": "bạn",
+          "right": "vần an"
+        },
+        {
+          "left": "mèo",
+          "right": "vần eo"
+        },
+        {
+          "left": "nhà",
+          "right": "vần a"
+        },
+        {
+          "left": "cơm",
+          "right": "vần ơm"
+        }
+      ],
+      "explanation": "Phân tích vần trong từng tiếng: b-an, m-eo, nh-a, c-ơm."
+    },
+    {
+      "id": "l1_c1_v_noi_002",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi con vật ở cột trái với tiếng kêu quen thuộc của nó ở cột phải:",
+      "pairs": [
+        {
+          "left": "Con mèo",
+          "right": "Meo meo"
+        },
+        {
+          "left": "Con chó",
+          "right": "Gâu gâu"
+        },
+        {
+          "left": "Con vịt",
+          "right": "Cạp cạp"
+        },
+        {
+          "left": "Con gà trống",
+          "right": "Ò ó o"
+        }
+      ],
+      "explanation": "Từ vựng quen thuộc về thế giới động vật lớp 1."
+    },
+    {
+      "id": "l1_c1_v_noi_003",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi tiếng ở cột trái với vần có trong tiếng đó ở cột phải:",
+      "pairs": [
+        {
+          "left": "chim",
+          "right": "vần im"
+        },
+        {
+          "left": "tôm",
+          "right": "vần ôm"
+        },
+        {
+          "left": "hoa",
+          "right": "vần oa"
+        },
+        {
+          "left": "bút",
+          "right": "vần ut"
+        }
+      ],
+      "explanation": "Phân tích vần: ch-im, t-ôm, h-oa, b-ut."
+    },
+    {
+      "id": "l1_c1_v_noi_004",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi đồ vật ở cột trái với công dụng quen thuộc ở cột phải:",
+      "pairs": [
+        {
+          "left": "Bút chì",
+          "right": "Dùng để viết, vẽ"
+        },
+        {
+          "left": "Thước kẻ",
+          "right": "Dùng để kẻ thẳng và đo"
+        },
+        {
+          "left": "Cục tẩy",
+          "right": "Dùng để xóa nét bút chì"
+        },
+        {
+          "left": "Cái cặp",
+          "right": "Dùng để đựng sách vở"
+        }
+      ],
+      "explanation": "Công dụng các đồ dùng học tập lớp 1."
+    },
+    {
+      "id": "l1_c1_v_sx_001",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các tiếng sau thành một câu hoàn chỉnh:",
+      "items": [
+        "đi",
+        "Bé",
+        "học."
+      ],
+      "answer": "Bé đi học.",
+      "explanation": "Câu kể hoàn chỉnh: \"Bé đi học.\""
+    },
+    {
+      "id": "l1_c1_v_sx_002",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "sách",
+        "Em",
+        "đọc",
+        "chăm chỉ."
+      ],
+      "answer": "Em đọc sách chăm chỉ.",
+      "explanation": "Câu kể hoàn chỉnh: \"Em đọc sách chăm chỉ.\""
+    },
+    {
+      "id": "l1_c1_v_sx_003",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các tiếng sau thành một câu hoàn chỉnh:",
+      "items": [
+        "yêu",
+        "Em",
+        "mẹ."
+      ],
+      "answer": "Em yêu mẹ.",
+      "explanation": "Câu kể hoàn chỉnh: \"Em yêu mẹ.\""
+    },
+    {
+      "id": "l1_c1_v_sx_004",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "tưới",
+        "Bé",
+        "hoa",
+        "ngoài sân."
+      ],
+      "answer": "Bé tưới hoa ngoài sân.",
+      "explanation": "Câu kể hoàn chỉnh: \"Bé tưới hoa ngoài sân.\""
+    },
+    {
+      "id": "l1_c1_tta_tn_001",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What number comes right AFTER 9?",
+      "options": [
+        "8",
+        "10",
+        "7",
+        "11"
+      ],
+      "answer": 1,
+      "explanation": "Counting forward by 1 from 9 gives 10."
+    },
+    {
+      "id": "l1_c1_tta_tn_002",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is 5 + 4?",
+      "options": [
+        "8",
+        "10",
+        "9",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "5 + 4 = 9."
+    },
+    {
+      "id": "l1_c1_tta_tn_003",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which shape has 3 sides?",
+      "options": [
+        "Triangle",
+        "Square",
+        "Circle",
+        "Rectangle"
+      ],
+      "answer": 0,
+      "explanation": "A triangle has 3 sides."
+    },
+    {
+      "id": "l1_c1_tta_tn_004",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Mia has 11 apples. She eats 3 apples. How many apples are LEFT?",
+      "options": [
+        "14",
+        "9",
+        "7",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "11 - 3 = 8 apples left."
+    },
+    {
+      "id": "l1_c1_tta_tn_005",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Find the missing number: ? + 6 = 13.",
+      "options": [
+        "7",
+        "6",
+        "8",
+        "19"
+      ],
+      "answer": 0,
+      "explanation": "7 + 6 = 13."
+    },
+    {
+      "id": "l1_c1_tta_tn_006",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which number comes next in the skip-counting pattern: 2, 4, 6, 8, ___?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "Add 2 each time: 8 + 2 = 10."
+    },
+    {
+      "id": "l1_c1_tta_tn_007",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What number comes right BEFORE 10?",
+      "options": [
+        "11",
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "Counting back 1 from 10 gives 9."
+    },
+    {
+      "id": "l1_c1_tta_tn_008",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is 10 - 3?",
+      "options": [
+        "7",
+        "6",
+        "8",
+        "13"
+      ],
+      "answer": 0,
+      "explanation": "10 - 3 = 7."
+    },
+    {
+      "id": "l1_c1_tta_tn_009",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which shape is round and has NO corners?",
+      "options": [
+        "Square",
+        "Circle",
+        "Triangle",
+        "Rectangle"
+      ],
+      "answer": 1,
+      "explanation": "A circle is round with no corners."
+    },
+    {
+      "id": "l1_c1_tta_tn_010",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tom has 8 toy cars. His dad buys him 5 more cars. How many cars does Tom have IN ALL?",
+      "options": [
+        "3",
+        "12",
+        "14",
+        "13"
+      ],
+      "answer": 3,
+      "explanation": "8 + 5 = 13 cars."
+    },
+    {
+      "id": "l1_c1_tta_tn_011",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Find the missing number: 14 - ? = 5.",
+      "options": [
+        "9",
+        "8",
+        "10",
+        "19"
+      ],
+      "answer": 0,
+      "explanation": "14 - 9 = 5."
+    },
+    {
+      "id": "l1_c1_tta_tn_012",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "What comes next in the counting-back pattern: 20, 18, 16, 14, ___?",
+      "options": [
+        "13",
+        "12",
+        "11",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "Subtract 2 each time: 14 - 2 = 12."
+    },
+    {
+      "id": "l1_c1_tta_chon_001",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL sums that equal 10:",
+      "options": [
+        "5 + 5",
+        "7 + 3",
+        "8 + 2",
+        "6 + 3"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "5+5=10, 7+3=10, 8+2=10; 6+3=9."
+    },
+    {
+      "id": "l1_c1_tta_chon_002",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL TRUE statements:",
+      "options": [
+        "12 > 9",
+        "A week has 7 days",
+        "A square has 4 equal sides",
+        "10 < 6"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "10 is greater than 6, so 10 < 6 is false."
+    },
+    {
+      "id": "l1_c1_tta_chon_003",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL sums that equal 12:",
+      "options": [
+        "6 + 6",
+        "7 + 5",
+        "8 + 4",
+        "9 + 2"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "6+6=12, 7+5=12, 8+4=12; 9+2=11."
+    },
+    {
+      "id": "l1_c1_tta_chon_004",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL TRUE statements:",
+      "options": [
+        "15 > 11",
+        "A triangle has 3 sides",
+        "10 - 0 = 10",
+        "8 > 12"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "8 is less than 12, so 8 > 12 is false."
+    },
+    {
+      "id": "l1_c1_tta_dt_001",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "What number comes right BEFORE 12? (Number only)",
+      "answer": "11",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "explanation": "12 - 1 = 11."
+    },
+    {
+      "id": "l1_c1_tta_dt_002",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Calculate: 8 + 7 = ? (Number only)",
+      "answer": "15",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "8 + 7 = 15."
+    },
+    {
+      "id": "l1_c1_tta_dt_003",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Find the missing number: 16 - ? = 7. (Number only)",
+      "answer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "16 - 9 = 7."
+    },
+    {
+      "id": "l1_c1_tta_dt_004",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Two small triangles are joined side by side to form one big triangle. How many triangles are there IN ALL? (Number only)",
+      "answer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "explanation": "2 small triangles + 1 big combined triangle = 3 triangles."
+    },
+    {
+      "id": "l1_c1_tta_dt_005",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "What number comes right AFTER 14? (Number only)",
+      "answer": "15",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "14 + 1 = 15."
+    },
+    {
+      "id": "l1_c1_tta_dt_006",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Calculate: 9 + 6 = ? (Number only)",
+      "answer": "15",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "9 + 6 = 15."
+    },
+    {
+      "id": "l1_c1_tta_dt_007",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Find the missing number: ? + 8 = 17. (Number only)",
+      "answer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "9 + 8 = 17."
+    },
+    {
+      "id": "l1_c1_tta_dt_008",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "A clock's short hand points to 8 and its long hand points to 12. What o'clock is it? (Number only)",
+      "answer": "8",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "It is 8 o'clock."
+    },
+    {
+      "id": "l1_c1_tta_noi_001",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each shape name with its feature:",
+      "pairs": [
+        {
+          "left": "Triangle",
+          "right": "3 sides"
+        },
+        {
+          "left": "Circle",
+          "right": "Round, no corners"
+        },
+        {
+          "left": "Square",
+          "right": "4 equal sides"
+        },
+        {
+          "left": "Rectangle",
+          "right": "2 long and 2 short sides"
+        }
+      ],
+      "explanation": "Basic Grade 1 shapes."
+    },
+    {
+      "id": "l1_c1_tta_noi_002",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each expression with the same result:",
+      "pairs": [
+        {
+          "left": "3 + 5",
+          "right": "10 - 2"
+        },
+        {
+          "left": "6 + 4",
+          "right": "12 - 2"
+        },
+        {
+          "left": "7 + 5",
+          "right": "15 - 3"
+        },
+        {
+          "left": "9 + 6",
+          "right": "18 - 3"
+        }
+      ],
+      "explanation": "Results are 8, 10, 12, and 15."
+    },
+    {
+      "id": "l1_c1_tta_noi_003",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each tens-and-ones description with its number:",
+      "pairs": [
+        {
+          "left": "1 ten and 5 ones",
+          "right": "15"
+        },
+        {
+          "left": "2 tens and 3 ones",
+          "right": "23"
+        },
+        {
+          "left": "4 tens and 0 ones",
+          "right": "40"
+        },
+        {
+          "left": "7 tens and 8 ones",
+          "right": "78"
+        }
+      ],
+      "explanation": "Place value within 100."
+    },
+    {
+      "id": "l1_c1_tta_noi_004",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each pair of calculations with the SAME answer:",
+      "pairs": [
+        {
+          "left": "4 + 5",
+          "right": "10 - 1"
+        },
+        {
+          "left": "7 + 4",
+          "right": "15 - 4"
+        },
+        {
+          "left": "8 + 5",
+          "right": "16 - 3"
+        },
+        {
+          "left": "9 + 8",
+          "right": "20 - 3"
+        }
+      ],
+      "explanation": "Results are 9, 11, 13, and 17."
+    },
+    {
+      "id": "l1_c1_tta_sx_001",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange these numbers from SMALLEST to LARGEST:",
+      "items": [
+        "15",
+        "6",
+        "18",
+        "10"
+      ],
+      "answer": "6; 10; 15; 18",
+      "explanation": "6 < 10 < 15 < 18."
+    },
+    {
+      "id": "l1_c1_tta_sx_002",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange these numbers from LARGEST to SMALLEST:",
+      "items": [
+        "12",
+        "20",
+        "9",
+        "17"
+      ],
+      "answer": "20; 17; 12; 9",
+      "explanation": "20 > 17 > 12 > 9."
+    },
+    {
+      "id": "l1_c1_tta_sx_003",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange these numbers from SMALLEST to LARGEST:",
+      "items": [
+        "14",
+        "4",
+        "19",
+        "11"
+      ],
+      "answer": "4; 11; 14; 19",
+      "explanation": "4 < 11 < 14 < 19."
+    },
+    {
+      "id": "l1_c1_tta_sx_004",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange these numbers from LARGEST to SMALLEST:",
+      "items": [
+        "25",
+        "42",
+        "17",
+        "38"
+      ],
+      "answer": "42; 38; 25; 17",
+      "explanation": "42 > 38 > 25 > 17."
+    },
+    {
+      "id": "l1_c1_a_tn_001",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which letter starts the word '___pple'?",
+      "options": [
+        "B",
+        "A",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "explanation": "Apple starts with letter A."
+    },
+    {
+      "id": "l1_c1_a_tn_002",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What colour is a ripe banana?",
+      "options": [
+        "Blue",
+        "Green",
+        "Yellow",
+        "Black"
+      ],
+      "answer": 2,
+      "explanation": "A ripe banana is yellow."
+    },
+    {
+      "id": "l1_c1_a_tn_003",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "How do you say 'Xin chào' in English?",
+      "options": [
+        "Hello",
+        "Goodbye",
+        "Sorry",
+        "Night"
+      ],
+      "answer": 0,
+      "explanation": "Hello means 'Xin chào'."
+    },
+    {
+      "id": "l1_c1_a_tn_004",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What animal says 'Meow'?",
+      "options": [
+        "Dog",
+        "Duck",
+        "Fish",
+        "Cat"
+      ],
+      "answer": 3,
+      "explanation": "A cat says 'Meow'."
+    },
+    {
+      "id": "l1_c1_a_tn_005",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What number is 'five'?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "Five = 5."
+    },
+    {
+      "id": "l1_c1_a_tn_006",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word names a school thing?",
+      "options": [
+        "Apple",
+        "Book",
+        "Cat",
+        "Sun"
+      ],
+      "answer": 1,
+      "explanation": "A book is a school thing."
+    },
+    {
+      "id": "l1_c1_a_tn_007",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What colour is the clear daytime sky?",
+      "options": [
+        "Red",
+        "Pink",
+        "Blue",
+        "Brown"
+      ],
+      "answer": 2,
+      "explanation": "The clear sky is blue."
+    },
+    {
+      "id": "l1_c1_a_tn_008",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which animal swims in water?",
+      "options": [
+        "Bird",
+        "Dog",
+        "Cat",
+        "Fish"
+      ],
+      "answer": 3,
+      "explanation": "A fish swims in water."
+    },
+    {
+      "id": "l1_c1_a_tn_009",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Complete the greeting: 'Good ___, Mum!' (in the morning)",
+      "options": [
+        "morning",
+        "night",
+        "bye",
+        "book"
+      ],
+      "answer": 0,
+      "explanation": "Good morning!"
+    },
+    {
+      "id": "l1_c1_a_tn_010",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "How many eyes do you have?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 1,
+      "explanation": "We have two eyes."
+    },
+    {
+      "id": "l1_c1_a_tn_011",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'quả bóng'?",
+      "options": [
+        "Pen",
+        "Bag",
+        "Ball",
+        "Cup"
+      ],
+      "answer": 2,
+      "explanation": "Ball = quả bóng."
+    },
+    {
+      "id": "l1_c1_a_tn_012",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right sentence: 'This ___ my pen.'",
+      "options": [
+        "am",
+        "are",
+        "be",
+        "is"
+      ],
+      "answer": 3,
+      "explanation": "This is my pen."
+    },
+    {
+      "id": "l1_c1_a_tn_013",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'I have ___ red apple.'",
+      "options": [
+        "a",
+        "an",
+        "two",
+        "three"
+      ],
+      "answer": 0,
+      "explanation": "Before consonant sound 'red', use 'a': a red apple."
+    },
+    {
+      "id": "l1_c1_a_tn_014",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "What is the next letter in the alphabet: A, B, C, ___?",
+      "options": [
+        "E",
+        "D",
+        "F",
+        "G"
+      ],
+      "answer": 1,
+      "explanation": "A, B, C, D."
+    },
+    {
+      "id": "l1_c1_a_tn_015",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'I ___ a blue bag.'",
+      "options": [
+        "is",
+        "am",
+        "have",
+        "are"
+      ],
+      "answer": 2,
+      "explanation": "I have a blue bag."
+    },
+    {
+      "id": "l1_c1_a_tn_016",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which body part helps you HEAR music?",
+      "options": [
+        "Nose",
+        "Hand",
+        "Eye",
+        "Ear"
+      ],
+      "answer": 3,
+      "explanation": "We hear with our ears."
+    },
+    {
+      "id": "l1_c1_a_tn_017",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right reply to: 'What is your name?'",
+      "options": [
+        "My name is Nam.",
+        "I am red.",
+        "It is a dog.",
+        "Yes, please."
+      ],
+      "answer": 0,
+      "explanation": "My name is Nam."
+    },
+    {
+      "id": "l1_c1_a_tn_018",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Count: three cats and two cats make ___ cats.",
+      "options": [
+        "four",
+        "five",
+        "six",
+        "seven"
+      ],
+      "answer": 1,
+      "explanation": "3 + 2 = 5 (five)."
+    },
+    {
+      "id": "l1_c1_a_tn_019",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word starts with the /b/ sound?",
+      "options": [
+        "Cat",
+        "Dog",
+        "Ball",
+        "Sun"
+      ],
+      "answer": 2,
+      "explanation": "Ball starts with /b/."
+    },
+    {
+      "id": "l1_c1_a_tn_020",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: '___ is my mother.'",
+      "options": [
+        "He",
+        "It",
+        "We",
+        "She"
+      ],
+      "answer": 3,
+      "explanation": "She is my mother."
+    },
+    {
+      "id": "l1_c1_a_tn_021",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trick question! Which word is NOT a colour?",
+      "options": [
+        "Table",
+        "Green",
+        "Yellow",
+        "Red"
+      ],
+      "answer": 0,
+      "explanation": "Table is a piece of furniture, NOT a colour."
+    },
+    {
+      "id": "l1_c1_a_tn_022",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trick question! Which word is NOT an animal?",
+      "options": [
+        "Duck",
+        "Pencil",
+        "Bird",
+        "Monkey"
+      ],
+      "answer": 1,
+      "explanation": "Pencil is a school thing, NOT an animal."
+    },
+    {
+      "id": "l1_c1_a_tn_023",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'I has two red pens.'",
+      "options": [
+        "I",
+        "two",
+        "has",
+        "pens"
+      ],
+      "answer": 2,
+      "explanation": "With 'I', use 'have' (I have two red pens)."
+    },
+    {
+      "id": "l1_c1_a_tn_024",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Lan has 4 dolls. Her mum gives her 2 more dolls.' How many dolls does Lan have now?",
+      "options": [
+        "Two",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "answer": 3,
+      "explanation": "4 + 2 = 6 (six dolls)."
+    },
+    {
+      "id": "l1_c1_a_tn_025",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which letter starts the word '___uck' (con vịt)?",
+      "options": [
+        "C",
+        "D",
+        "B",
+        "E"
+      ],
+      "answer": 1,
+      "explanation": "Duck starts with letter D."
+    },
+    {
+      "id": "l1_c1_a_tn_026",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What colour is fresh grass?",
+      "options": [
+        "Red",
+        "Blue",
+        "Green",
+        "Pink"
+      ],
+      "answer": 2,
+      "explanation": "Fresh grass is green."
+    },
+    {
+      "id": "l1_c1_a_tn_027",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "How do you say 'Tạm biệt' in English?",
+      "options": [
+        "Goodbye",
+        "Hello",
+        "Morning",
+        "Thanks"
+      ],
+      "answer": 0,
+      "explanation": "Goodbye means 'Tạm biệt'."
+    },
+    {
+      "id": "l1_c1_a_tn_028",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What animal says 'Woof woof'?",
+      "options": [
+        "Cat",
+        "Bird",
+        "Duck",
+        "Dog"
+      ],
+      "answer": 3,
+      "explanation": "A dog says 'Woof woof'."
+    },
+    {
+      "id": "l1_c1_a_tn_029",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What number is 'eight'?",
+      "options": [
+        "8",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "Eight = 8."
+    },
+    {
+      "id": "l1_c1_a_tn_030",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word names a toy?",
+      "options": [
+        "Apple",
+        "Doll",
+        "Book",
+        "Milk"
+      ],
+      "answer": 1,
+      "explanation": "A doll is a toy."
+    },
+    {
+      "id": "l1_c1_a_tn_031",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What colour is snow?",
+      "options": [
+        "Black",
+        "Brown",
+        "White",
+        "Orange"
+      ],
+      "answer": 2,
+      "explanation": "Snow is white."
+    },
+    {
+      "id": "l1_c1_a_tn_032",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which animal can FLY in the sky?",
+      "options": [
+        "Fish",
+        "Dog",
+        "Cat",
+        "Bird"
+      ],
+      "answer": 3,
+      "explanation": "A bird can fly."
+    },
+    {
+      "id": "l1_c1_a_tn_033",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Complete the sentence before bedtime: 'Good ___, Dad!'",
+      "options": [
+        "night",
+        "morning",
+        "ball",
+        "apple"
+      ],
+      "answer": 0,
+      "explanation": "Good night!"
+    },
+    {
+      "id": "l1_c1_a_tn_034",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "How many fingers are on ONE hand?",
+      "options": [
+        "Four",
+        "Five",
+        "Six",
+        "Ten"
+      ],
+      "answer": 1,
+      "explanation": "There are five fingers on one hand."
+    },
+    {
+      "id": "l1_c1_a_tn_035",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'cái bút chì'?",
+      "options": [
+        "Ruler",
+        "Bag",
+        "Pencil",
+        "Cup"
+      ],
+      "answer": 2,
+      "explanation": "Pencil = cái bút chì."
+    },
+    {
+      "id": "l1_c1_a_tn_036",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'It ___ a yellow duck.'",
+      "options": [
+        "am",
+        "are",
+        "be",
+        "is"
+      ],
+      "answer": 3,
+      "explanation": "It is a yellow duck."
+    },
+    {
+      "id": "l1_c1_a_tn_037",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'I have ___ orange.'",
+      "options": [
+        "an",
+        "a",
+        "two",
+        "three"
+      ],
+      "answer": 0,
+      "explanation": "Before vowel sound 'orange', use 'an': an orange."
+    },
+    {
+      "id": "l1_c1_a_tn_038",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "What is the next letter in the alphabet: E, F, G, ___?",
+      "options": [
+        "I",
+        "H",
+        "J",
+        "K"
+      ],
+      "answer": 1,
+      "explanation": "E, F, G, H."
+    },
+    {
+      "id": "l1_c1_a_tn_039",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'I ___ milk and cake.'",
+      "options": [
+        "is",
+        "am",
+        "like",
+        "are"
+      ],
+      "answer": 2,
+      "explanation": "I like milk and cake."
+    },
+    {
+      "id": "l1_c1_a_tn_040",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which body part helps you SEE things?",
+      "options": [
+        "Ear",
+        "Nose",
+        "Hand",
+        "Eye"
+      ],
+      "answer": 3,
+      "explanation": "We see with our eyes."
+    },
+    {
+      "id": "l1_c1_a_tn_041",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right reply to: 'How are you?'",
+      "options": [
+        "I'm fine, thank you.",
+        "It is a pen.",
+        "My name is Mai.",
+        "It is blue."
+      ],
+      "answer": 0,
+      "explanation": "I'm fine, thank you."
+    },
+    {
+      "id": "l1_c1_a_tn_042",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Count: four birds and three birds make ___ birds.",
+      "options": [
+        "six",
+        "seven",
+        "eight",
+        "nine"
+      ],
+      "answer": 1,
+      "explanation": "4 + 3 = 7 (seven)."
+    },
+    {
+      "id": "l1_c1_a_tn_043",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word starts with the /k/ sound?",
+      "options": [
+        "Dog",
+        "Ball",
+        "Cat",
+        "Sun"
+      ],
+      "answer": 2,
+      "explanation": "Cat starts with /k/."
+    },
+    {
+      "id": "l1_c1_a_tn_044",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: '___ is my father.'",
+      "options": [
+        "She",
+        "It",
+        "We",
+        "He"
+      ],
+      "answer": 3,
+      "explanation": "He is my father."
+    },
+    {
+      "id": "l1_c1_a_tn_045",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trick question! Which word is NOT a fruit?",
+      "options": [
+        "Ruler",
+        "Apple",
+        "Banana",
+        "Orange"
+      ],
+      "answer": 0,
+      "explanation": "Ruler is a school thing, NOT a fruit."
+    },
+    {
+      "id": "l1_c1_a_tn_046",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trick question! Which word is NOT a school thing?",
+      "options": [
+        "Book",
+        "Monkey",
+        "Ruler",
+        "Bag"
+      ],
+      "answer": 1,
+      "explanation": "Monkey is an animal, NOT a school thing."
+    },
+    {
+      "id": "l1_c1_a_tn_047",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'This are my new bag.'",
+      "options": [
+        "This",
+        "my",
+        "are",
+        "bag"
+      ],
+      "answer": 2,
+      "explanation": "With singular 'This', use 'is' (This is my new bag)."
+    },
+    {
+      "id": "l1_c1_a_tn_048",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Minh has 5 toy cars. His sister gives him 4 more cars.' How many cars does Minh have now?",
+      "options": [
+        "Six",
+        "Seven",
+        "Eight",
+        "Nine"
+      ],
+      "answer": 3,
+      "explanation": "5 + 4 = 9 (nine cars)."
+    },
+    {
+      "id": "l1_c1_a_chon_001",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words that are COLOURS:",
+      "options": [
+        "Red",
+        "Blue",
+        "Green",
+        "Book"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Book is a school thing."
+    },
+    {
+      "id": "l1_c1_a_chon_002",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words that are ANIMALS:",
+      "options": [
+        "Cat",
+        "Dog",
+        "Duck",
+        "Pen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Pen is a school thing."
+    },
+    {
+      "id": "l1_c1_a_chon_003",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words that are NUMBERS:",
+      "options": [
+        "One",
+        "Three",
+        "Seven",
+        "Sun"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Sun is not a number."
+    },
+    {
+      "id": "l1_c1_a_chon_004",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL SCHOOL THINGS:",
+      "options": [
+        "Bag",
+        "Ruler",
+        "Pencil",
+        "Apple"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Apple is a fruit."
+    },
+    {
+      "id": "l1_c1_a_chon_005",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL FAMILY MEMBERS:",
+      "options": [
+        "Mother",
+        "Father",
+        "Sister",
+        "Ball"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Ball is a toy."
+    },
+    {
+      "id": "l1_c1_a_chon_006",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL BODY PARTS:",
+      "options": [
+        "Hand",
+        "Nose",
+        "Eye",
+        "Cake"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Cake is food."
+    },
+    {
+      "id": "l1_c1_a_chon_007",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL CORRECT sentences:",
+      "options": [
+        "It is a cat.",
+        "I have a pen.",
+        "This is my mum.",
+        "I is a boy."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "With 'I', use 'am' (I am a boy)."
+    },
+    {
+      "id": "l1_c1_a_chon_008",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL words that start with letter 'B':",
+      "options": [
+        "Book",
+        "Ball",
+        "Bag",
+        "Cat"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Cat starts with C."
+    },
+    {
+      "id": "l1_c1_a_chon_009",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words that are FOOD or DRINKS:",
+      "options": [
+        "Cake",
+        "Milk",
+        "Apple",
+        "Ruler"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Ruler is a school thing."
+    },
+    {
+      "id": "l1_c1_a_chon_010",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words that are TOYS:",
+      "options": [
+        "Ball",
+        "Doll",
+        "Kite",
+        "Nose"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Nose is a body part."
+    },
+    {
+      "id": "l1_c1_a_chon_011",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words that are NUMBERS:",
+      "options": [
+        "Two",
+        "Five",
+        "Nine",
+        "Hat"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Hat is clothing."
+    },
+    {
+      "id": "l1_c1_a_chon_012",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL COLOURS:",
+      "options": [
+        "Yellow",
+        "Pink",
+        "White",
+        "Duck"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Duck is an animal."
+    },
+    {
+      "id": "l1_c1_a_chon_013",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL ANIMALS:",
+      "options": [
+        "Bird",
+        "Fish",
+        "Monkey",
+        "Desk"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Desk is furniture."
+    },
+    {
+      "id": "l1_c1_a_chon_014",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL BODY PARTS:",
+      "options": [
+        "Mouth",
+        "Ear",
+        "Foot",
+        "Pen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Pen is a school thing."
+    },
+    {
+      "id": "l1_c1_a_chon_015",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL CORRECT sentences:",
+      "options": [
+        "I am Mai.",
+        "This is my dad.",
+        "She has a doll.",
+        "It are a dog."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "With 'It', use 'is' (It is a dog)."
+    },
+    {
+      "id": "l1_c1_a_chon_016",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL words that start with letter 'C':",
+      "options": [
+        "Cat",
+        "Cake",
+        "Cup",
+        "Dog"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Dog starts with D."
+    },
+    {
+      "id": "l1_c1_a_dt_001",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the missing letter for 'quả táo': ___pple",
+      "answer": "a",
+      "acceptedAnswers": [
+        "a",
+        "A"
+      ],
+      "explanation": "Apple."
+    },
+    {
+      "id": "l1_c1_a_dt_002",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for number 3:",
+      "answer": "three",
+      "acceptedAnswers": [
+        "three",
+        "Three"
+      ],
+      "explanation": "3 = three."
+    },
+    {
+      "id": "l1_c1_a_dt_003",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'con mèo':",
+      "answer": "cat",
+      "acceptedAnswers": [
+        "cat",
+        "Cat"
+      ],
+      "explanation": "Con mèo = cat."
+    },
+    {
+      "id": "l1_c1_a_dt_004",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'màu đỏ':",
+      "answer": "red",
+      "acceptedAnswers": [
+        "red",
+        "Red"
+      ],
+      "explanation": "Màu đỏ = red."
+    },
+    {
+      "id": "l1_c1_a_dt_005",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'quyển sách':",
+      "answer": "book",
+      "acceptedAnswers": [
+        "book",
+        "Book"
+      ],
+      "explanation": "Quyển sách = book."
+    },
+    {
+      "id": "l1_c1_a_dt_006",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (is / am / are): This ___ my bag.",
+      "answer": "is",
+      "acceptedAnswers": [
+        "is"
+      ],
+      "explanation": "This is my bag."
+    },
+    {
+      "id": "l1_c1_a_dt_007",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (is / am / are): I ___ Lan.",
+      "answer": "am",
+      "acceptedAnswers": [
+        "am"
+      ],
+      "explanation": "I am Lan."
+    },
+    {
+      "id": "l1_c1_a_dt_008",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (a / an): It is ___ apple.",
+      "answer": "an",
+      "acceptedAnswers": [
+        "an"
+      ],
+      "explanation": "An apple (starts with vowel sound)."
+    },
+    {
+      "id": "l1_c1_a_dt_009",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the next number in English: six, seven, ___",
+      "answer": "eight",
+      "acceptedAnswers": [
+        "eight",
+        "Eight"
+      ],
+      "explanation": "6, 7, 8 (eight)."
+    },
+    {
+      "id": "l1_c1_a_dt_010",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (have / has): I ___ two pens.",
+      "answer": "have",
+      "acceptedAnswers": [
+        "have"
+      ],
+      "explanation": "I have two pens."
+    },
+    {
+      "id": "l1_c1_a_dt_011",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the English word for the sum of 4 + 5:",
+      "answer": "nine",
+      "acceptedAnswers": [
+        "nine",
+        "Nine"
+      ],
+      "explanation": "4 + 5 = 9 (nine)."
+    },
+    {
+      "id": "l1_c1_a_dt_012",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the missing letter in the alphabet sequence: E, F, G, ___",
+      "answer": "H",
+      "acceptedAnswers": [
+        "H",
+        "h"
+      ],
+      "explanation": "E, F, G, H."
+    },
+    {
+      "id": "l1_c1_a_dt_013",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the missing letter for 'quả bóng': ___all",
+      "answer": "b",
+      "acceptedAnswers": [
+        "b",
+        "B"
+      ],
+      "explanation": "Ball."
+    },
+    {
+      "id": "l1_c1_a_dt_014",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for number 4:",
+      "answer": "four",
+      "acceptedAnswers": [
+        "four",
+        "Four"
+      ],
+      "explanation": "4 = four."
+    },
+    {
+      "id": "l1_c1_a_dt_015",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'con chó':",
+      "answer": "dog",
+      "acceptedAnswers": [
+        "dog",
+        "Dog"
+      ],
+      "explanation": "Con chó = dog."
+    },
+    {
+      "id": "l1_c1_a_dt_016",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'màu xanh dương':",
+      "answer": "blue",
+      "acceptedAnswers": [
+        "blue",
+        "Blue"
+      ],
+      "explanation": "Màu xanh dương = blue."
+    },
+    {
+      "id": "l1_c1_a_dt_017",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'cái bút mực':",
+      "answer": "pen",
+      "acceptedAnswers": [
+        "pen",
+        "Pen"
+      ],
+      "explanation": "Cái bút mực = pen."
+    },
+    {
+      "id": "l1_c1_a_dt_018",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (is / am / are): It ___ a red ball.",
+      "answer": "is",
+      "acceptedAnswers": [
+        "is"
+      ],
+      "explanation": "It is a red ball."
+    },
+    {
+      "id": "l1_c1_a_dt_019",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (is / am / are): I ___ fine, thank you.",
+      "answer": "am",
+      "acceptedAnswers": [
+        "am"
+      ],
+      "explanation": "I am fine."
+    },
+    {
+      "id": "l1_c1_a_dt_020",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (a / an): This is ___ egg.",
+      "answer": "an",
+      "acceptedAnswers": [
+        "an"
+      ],
+      "explanation": "An egg (vowel sound)."
+    },
+    {
+      "id": "l1_c1_a_dt_021",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the next number in English: eight, nine, ___",
+      "answer": "ten",
+      "acceptedAnswers": [
+        "ten",
+        "Ten"
+      ],
+      "explanation": "8, 9, 10 (ten)."
+    },
+    {
+      "id": "l1_c1_a_dt_022",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (have / has): I ___ a green kite.",
+      "answer": "have",
+      "acceptedAnswers": [
+        "have"
+      ],
+      "explanation": "I have a green kite."
+    },
+    {
+      "id": "l1_c1_a_dt_023",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the English word for the sum of 3 + 4:",
+      "answer": "seven",
+      "acceptedAnswers": [
+        "seven",
+        "Seven"
+      ],
+      "explanation": "3 + 4 = 7 (seven)."
+    },
+    {
+      "id": "l1_c1_a_dt_024",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the missing letter in the alphabet sequence: I, J, K, ___",
+      "answer": "L",
+      "acceptedAnswers": [
+        "L",
+        "l"
+      ],
+      "explanation": "I, J, K, L."
+    },
+    {
+      "id": "l1_c1_a_noi_001",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match English numbers with digits:",
+      "pairs": [
+        {
+          "left": "One",
+          "right": "1"
+        },
+        {
+          "left": "Four",
+          "right": "4"
+        },
+        {
+          "left": "Six",
+          "right": "6"
+        },
+        {
+          "left": "Ten",
+          "right": "10"
+        }
+      ],
+      "explanation": "Basic numbers 1-10."
+    },
+    {
+      "id": "l1_c1_a_noi_002",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match English colours with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Red",
+          "right": "Màu đỏ"
+        },
+        {
+          "left": "Blue",
+          "right": "Màu xanh dương"
+        },
+        {
+          "left": "Yellow",
+          "right": "Màu vàng"
+        },
+        {
+          "left": "Green",
+          "right": "Màu xanh lá"
+        }
+      ],
+      "explanation": "Basic colours."
+    },
+    {
+      "id": "l1_c1_a_noi_003",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match animals with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Cat",
+          "right": "Con mèo"
+        },
+        {
+          "left": "Dog",
+          "right": "Con chó"
+        },
+        {
+          "left": "Duck",
+          "right": "Con vịt"
+        },
+        {
+          "left": "Bird",
+          "right": "Con chim"
+        }
+      ],
+      "explanation": "Basic animals."
+    },
+    {
+      "id": "l1_c1_a_noi_004",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match school things with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Book",
+          "right": "Quyển sách"
+        },
+        {
+          "left": "Pen",
+          "right": "Cái bút mực"
+        },
+        {
+          "left": "Bag",
+          "right": "Cái cặp"
+        },
+        {
+          "left": "Ruler",
+          "right": "Cái thước kẻ"
+        }
+      ],
+      "explanation": "School things."
+    },
+    {
+      "id": "l1_c1_a_noi_005",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match family words with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Mother",
+          "right": "Mẹ"
+        },
+        {
+          "left": "Father",
+          "right": "Bố"
+        },
+        {
+          "left": "Brother",
+          "right": "Anh/em trai"
+        },
+        {
+          "left": "Sister",
+          "right": "Chị/em gái"
+        }
+      ],
+      "explanation": "Family members."
+    },
+    {
+      "id": "l1_c1_a_noi_006",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match body parts with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Eye",
+          "right": "Mắt"
+        },
+        {
+          "left": "Ear",
+          "right": "Tai"
+        },
+        {
+          "left": "Nose",
+          "right": "Mũi"
+        },
+        {
+          "left": "Hand",
+          "right": "Bàn tay"
+        }
+      ],
+      "explanation": "Body parts."
+    },
+    {
+      "id": "l1_c1_a_noi_007",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match greetings with right responses:",
+      "pairs": [
+        {
+          "left": "Hello!",
+          "right": "Hi!"
+        },
+        {
+          "left": "Goodbye!",
+          "right": "Bye!"
+        },
+        {
+          "left": "Thank you!",
+          "right": "You're welcome!"
+        },
+        {
+          "left": "Good morning!",
+          "right": "Good morning!"
+        }
+      ],
+      "explanation": "Simple greetings."
+    },
+    {
+      "id": "l1_c1_a_noi_008",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match starting letters with words:",
+      "pairs": [
+        {
+          "left": "A",
+          "right": "Apple"
+        },
+        {
+          "left": "B",
+          "right": "Ball"
+        },
+        {
+          "left": "C",
+          "right": "Cat"
+        },
+        {
+          "left": "D",
+          "right": "Dog"
+        }
+      ],
+      "explanation": "Alphabet A-D."
+    },
+    {
+      "id": "l1_c1_a_noi_009",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match English numbers with digits:",
+      "pairs": [
+        {
+          "left": "Two",
+          "right": "2"
+        },
+        {
+          "left": "Five",
+          "right": "5"
+        },
+        {
+          "left": "Seven",
+          "right": "7"
+        },
+        {
+          "left": "Nine",
+          "right": "9"
+        }
+      ],
+      "explanation": "Numbers 2, 5, 7, 9."
+    },
+    {
+      "id": "l1_c1_a_noi_010",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match toys with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Ball",
+          "right": "Quả bóng"
+        },
+        {
+          "left": "Doll",
+          "right": "Búp bê"
+        },
+        {
+          "left": "Kite",
+          "right": "Con diều"
+        },
+        {
+          "left": "Car",
+          "right": "Xe ô tô đồ chơi"
+        }
+      ],
+      "explanation": "Basic toys."
+    },
+    {
+      "id": "l1_c1_a_noi_011",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match food & drinks with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Apple",
+          "right": "Quả táo"
+        },
+        {
+          "left": "Banana",
+          "right": "Quả chuối"
+        },
+        {
+          "left": "Cake",
+          "right": "Bánh ngọt"
+        },
+        {
+          "left": "Milk",
+          "right": "Sữa"
+        }
+      ],
+      "explanation": "Food and drinks."
+    },
+    {
+      "id": "l1_c1_a_noi_012",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match colours with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "White",
+          "right": "Màu trắng"
+        },
+        {
+          "left": "Black",
+          "right": "Màu đen"
+        },
+        {
+          "left": "Pink",
+          "right": "Màu hồng"
+        },
+        {
+          "left": "Orange",
+          "right": "Màu cam"
+        }
+      ],
+      "explanation": "More colours."
+    },
+    {
+      "id": "l1_c1_a_noi_013",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match classroom words with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Desk",
+          "right": "Cái bàn học"
+        },
+        {
+          "left": "Chair",
+          "right": "Cái ghế"
+        },
+        {
+          "left": "Pencil",
+          "right": "Bút chì"
+        },
+        {
+          "left": "Board",
+          "right": "Cái bảng"
+        }
+      ],
+      "explanation": "Classroom items."
+    },
+    {
+      "id": "l1_c1_a_noi_014",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match nature words with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Sun",
+          "right": "Mặt trời"
+        },
+        {
+          "left": "Moon",
+          "right": "Mặt trăng"
+        },
+        {
+          "left": "Star",
+          "right": "Ngôi sao"
+        },
+        {
+          "left": "Tree",
+          "right": "Cái cây"
+        }
+      ],
+      "explanation": "Nature vocabulary."
+    },
+    {
+      "id": "l1_c1_a_noi_015",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match starting letters with words:",
+      "pairs": [
+        {
+          "left": "E",
+          "right": "Egg"
+        },
+        {
+          "left": "F",
+          "right": "Fish"
+        },
+        {
+          "left": "G",
+          "right": "Goat"
+        },
+        {
+          "left": "H",
+          "right": "Hat"
+        }
+      ],
+      "explanation": "Alphabet E-H."
+    },
+    {
+      "id": "l1_c1_a_noi_016",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match questions with matching answers:",
+      "pairs": [
+        {
+          "left": "What is your name?",
+          "right": "I am Hoa."
+        },
+        {
+          "left": "How are you?",
+          "right": "I'm fine, thanks."
+        },
+        {
+          "left": "What colour is it?",
+          "right": "It is yellow."
+        },
+        {
+          "left": "How many pens?",
+          "right": "Three pens."
+        }
+      ],
+      "explanation": "Basic Q&A."
+    },
+    {
+      "id": "l1_c1_a_sx_001",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "It",
+        "cat.",
+        "a"
+      ],
+      "answer": "It is a cat.",
+      "explanation": "Simple sentence."
+    },
+    {
+      "id": "l1_c1_a_sx_002",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "am",
+        "I",
+        "Nam."
+      ],
+      "answer": "I am Nam.",
+      "explanation": "Introducing name."
+    },
+    {
+      "id": "l1_c1_a_sx_003",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "This",
+        "book.",
+        "my"
+      ],
+      "answer": "This is my book.",
+      "explanation": "Pointing to object."
+    },
+    {
+      "id": "l1_c1_a_sx_004",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "have",
+        "I",
+        "red",
+        "pen.",
+        "a"
+      ],
+      "answer": "I have a red pen.",
+      "explanation": "Have + adjective + noun."
+    },
+    {
+      "id": "l1_c1_a_sx_005",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "My",
+        "name",
+        "Lan."
+      ],
+      "answer": "My name is Lan.",
+      "explanation": "Name sentence."
+    },
+    {
+      "id": "l1_c1_a_sx_006",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "like",
+        "I",
+        "apples."
+      ],
+      "answer": "I like apples.",
+      "explanation": "Expressing likes."
+    },
+    {
+      "id": "l1_c1_a_sx_007",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "The",
+        "ball",
+        "blue."
+      ],
+      "answer": "The ball is blue.",
+      "explanation": "Colour description."
+    },
+    {
+      "id": "l1_c1_a_sx_008",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "two",
+        "I",
+        "have",
+        "dogs."
+      ],
+      "answer": "I have two dogs.",
+      "explanation": "Counting pets."
+    },
+    {
+      "id": "l1_c1_a_sx_009",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "It",
+        "dog.",
+        "a"
+      ],
+      "answer": "It is a dog.",
+      "explanation": "Simple sentence."
+    },
+    {
+      "id": "l1_c1_a_sx_010",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "am",
+        "I",
+        "Mai."
+      ],
+      "answer": "I am Mai.",
+      "explanation": "Introducing name."
+    },
+    {
+      "id": "l1_c1_a_sx_011",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "This",
+        "bag.",
+        "my"
+      ],
+      "answer": "This is my bag.",
+      "explanation": "Pointing to object."
+    },
+    {
+      "id": "l1_c1_a_sx_012",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "have",
+        "I",
+        "green",
+        "kite.",
+        "a"
+      ],
+      "answer": "I have a green kite.",
+      "explanation": "Have + adjective + noun."
+    },
+    {
+      "id": "l1_c1_a_sx_013",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "She",
+        "my",
+        "sister."
+      ],
+      "answer": "She is my sister.",
+      "explanation": "Family sentence."
+    },
+    {
+      "id": "l1_c1_a_sx_014",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "like",
+        "I",
+        "milk."
+      ],
+      "answer": "I like milk.",
+      "explanation": "Expressing likes."
+    },
+    {
+      "id": "l1_c1_a_sx_015",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "The",
+        "sun",
+        "yellow."
+      ],
+      "answer": "The sun is yellow.",
+      "explanation": "Colour description."
+    },
+    {
+      "id": "l1_c1_a_sx_016",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "three",
+        "I",
+        "have",
+        "books."
+      ],
+      "answer": "I have three books.",
+      "explanation": "Counting objects."
+    }
+  ]
+}

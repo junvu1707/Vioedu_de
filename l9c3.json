@@ -1,0 +1,5884 @@
+{
+  "file": "l9c3",
+  "grade": 9,
+  "round": "c3",
+  "roundName": "Vòng cấp Xã/Phường",
+  "totalQuestions": 360,
+  "summary": {
+    "bySubject": {
+      "t": 72,
+      "v": 60,
+      "tta": 48,
+      "a": 180
+    },
+    "byType": {
+      "tn": 144,
+      "chon": 54,
+      "dt": 78,
+      "noi": 42,
+      "sx": 42
+    },
+    "byLevel": {
+      "NB-TH": 114,
+      "VD": 156,
+      "VDC": 90
+    }
+  },
+  "questions": [
+    {
+      "id": "l9_c3_t_tn_001",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tìm số giá trị nguyên x ≥ 0 để biểu thức P = (√x + 3) / (√x + 1) nhận giá trị nguyên.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Tách phần nguyên: P = 1 + 2 / (√x + 1). Vì √x + 1 ≥ 1 nên P nguyên khi √x + 1 ∈ Ư(2) = {1; 2} ⇒ √x ∈ {0; 1} ⇒ x ∈ {0; 1} (có đúng 2 giá trị nguyên)."
+    },
+    {
+      "id": "l9_c3_t_tn_002",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Họ đường thẳng y = (m - 1)x + 2m + 1 (với m là tham số) luôn đi qua điểm cố định nào sau đây?",
+      "options": [
+        "(-2; 3)",
+        "(2; 3)",
+        "(-2; -3)",
+        "(1; 4)"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm theo m: m(x + 2) + (-x + 1 - y) = 0. Hệ điều kiện { x + 2 = 0 ; -x + 1 - y = 0 } ⇒ x = -2, y = 3. Vậy điểm cố định là (-2; 3)."
+    },
+    {
+      "id": "l9_c3_t_tn_003",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Với mọi x ≥ 0, giá trị lớn nhất (GTLN) của biểu thức A = 4 / (x + 2√x + 2) bằng:",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "1/2"
+      ],
+      "answer": 2,
+      "explanation": "Vì x ≥ 0 và 2√x ≥ 0 nên mẫu số x + 2√x + 2 ≥ 2. Do đó A ≤ 4/2 = 2. Dấu '=' xảy ra khi x = 0."
+    },
+    {
+      "id": "l9_c3_t_tn_004",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Với x > 0, áp dụng bất đẳng thức AM–GM (Cô-si), giá trị nhỏ nhất (GTNN) của B = √x + 4 / √x là:",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "Vì √x > 0 và 4/√x > 0, theo bất đẳng thức AM–GM: √x + 4/√x ≥ 2√(√x · 4/√x) = 2 · 2 = 4. Dấu '=' xảy ra khi x = 4."
+    },
+    {
+      "id": "l9_c3_t_tn_005",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm tham số m để ba đường thẳng y = x + 1, y = 2x - 1 và y = mx - 1 đồng quy tại một điểm.",
+      "options": [
+        "m = 1",
+        "m = 3",
+        "m = -2",
+        "m = 2"
+      ],
+      "answer": 3,
+      "explanation": "Giao điểm của y = x + 1 và y = 2x - 1 là (2; 3). Để y = mx - 1 đi qua (2; 3) thì 2m - 1 = 3 ⇒ m = 2."
+    },
+    {
+      "id": "l9_c3_t_tn_006",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Hệ phương trình { mx + y = 2 ; x + my = 2 } (m là tham số) VÔ NGHIỆM khi:",
+      "options": [
+        "m = -1",
+        "m = 1",
+        "m = 0",
+        "m = 2"
+      ],
+      "answer": 0,
+      "explanation": "Điều kiện vô nghiệm: m/1 = 1/m ≠ 2/2 ⇒ m² = 1 và m ≠ 1 ⇒ m = -1."
+    },
+    {
+      "id": "l9_c3_t_tn_007",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ điểm M ngoài đường tròn (O; 6 cm) với OM = 10 cm, kẻ hai tiếp tuyến MA, MB (A, B là tiếp điểm). Chu vi tứ giác OAMB bằng:",
+      "options": [
+        "24 cm",
+        "26 cm",
+        "28 cm",
+        "32 cm"
+      ],
+      "answer": 2,
+      "explanation": "MA = MB = √(10² - 6²) = 8 cm; OA = OB = 6 cm. Chu vi tứ giác OAMB = 6 + 6 + 8 + 8 = 28 cm."
+    },
+    {
+      "id": "l9_c3_t_tn_008",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Giải hệ phương trình { 2√x + |y - 1| = 5 ; √x - |y - 1| = 1 } (x ≥ 0). Tổng các giá trị tìm được của y là:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Cộng hai phương trình: 3√x = 6 ⇒ √x = 2 (x = 4). Thay vào (2): |y - 1| = 1 ⇒ y = 2 hoặc y = 0. Tổng các giá trị của y là 2 + 0 = 2."
+    },
+    {
+      "id": "l9_c3_t_tn_009",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Khoảng cách từ gốc tọa độ O(0; 0) đến đường thẳng y = 2x + 4 là:",
+      "options": [
+        "2 cm",
+        "√5",
+        "2√5",
+        "4√5 / 5"
+      ],
+      "answer": 3,
+      "explanation": "Đường thẳng viết lại dạng 2x - y + 4 = 0. Khoảng cách từ O(0; 0) là |4| / √(2² + (-1)²) = 4/√5 = 4√5 / 5."
+    },
+    {
+      "id": "l9_c3_t_tn_010",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Cho hai số thực x, y thỏa mãn x + y = 6. Áp dụng bất đẳng thức Bunyakovsky (hoặc biến đổi tương đương), giá trị nhỏ nhất của M = x² + y² là:",
+      "options": [
+        "18",
+        "12",
+        "24",
+        "36"
+      ],
+      "answer": 0,
+      "explanation": "Theo BĐT Bunyakovsky: (x + y)² ≤ 2(x² + y²) ⇒ 36 ≤ 2M ⇒ M ≥ 18. Dấu '=' xảy ra khi x = y = 3."
+    },
+    {
+      "id": "l9_c3_t_tn_011",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tìm số giá trị nguyên x ≥ 0 để biểu thức P = (√x + 5) / (√x + 2) nhận giá trị nguyên.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "P = 1 + 3 / (√x + 2). Vì √x + 2 ≥ 2 nên √x + 2 ∈ Ư(3) ∩ [2; +∞) = {3} ⇒ √x = 1 ⇒ x = 1 (duy nhất 1 giá trị)."
+    },
+    {
+      "id": "l9_c3_t_tn_012",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Họ đường thẳng y = (m + 2)x - m + 3 luôn đi qua điểm cố định nào sau đây?",
+      "options": [
+        "(-1; 5)",
+        "(1; 5)",
+        "(1; -5)",
+        "(2; 5)"
+      ],
+      "answer": 1,
+      "explanation": "Nhóm theo m: m(x - 1) + (2x + 3 - y) = 0 ⇒ x = 1, y = 5. Điểm cố định là (1; 5)."
+    },
+    {
+      "id": "l9_c3_t_tn_013",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Với mọi x ≥ 0, giá trị lớn nhất (GTLN) của biểu thức A = 6 / (x + 2√x + 3) là:",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Mẫu số x + 2√x + 3 ≥ 3 với mọi x ≥ 0 ⇒ A ≤ 6/3 = 2. Dấu '=' xảy ra khi x = 0."
+    },
+    {
+      "id": "l9_c3_t_tn_014",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Với x > 0, áp dụng AM–GM (Cô-si), giá trị nhỏ nhất (GTNN) của B = √x + 16 / √x là:",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "answer": 1,
+      "explanation": "√x + 16/√x ≥ 2√(√x · 16/√x) = 2 · 4 = 8. Dấu '=' xảy ra khi x = 16."
+    },
+    {
+      "id": "l9_c3_t_tn_015",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm m để ba đường thẳng y = 2x - 1, y = -x + 5 và y = mx - 3 đồng quy.",
+      "options": [
+        "m = 1",
+        "m = 2",
+        "m = 4",
+        "m = 3"
+      ],
+      "answer": 3,
+      "explanation": "Giao điểm hai đường đầu là (2; 3). Thay vào đường thứ ba: 2m - 3 = 3 ⇒ m = 3."
+    },
+    {
+      "id": "l9_c3_t_tn_016",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Hệ phương trình { mx + 2y = 4 ; 2x + my = 4 } vô nghiệm khi tham số m nhận giá trị:",
+      "options": [
+        "m = -2",
+        "m = 2",
+        "m = 0",
+        "m = 4"
+      ],
+      "answer": 0,
+      "explanation": "m/2 = 2/m ≠ 4/4 ⇒ m² = 4 và m ≠ 2 ⇒ m = -2."
+    },
+    {
+      "id": "l9_c3_t_tn_017",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ điểm M ngoài đường tròn (O; 9 cm) với OM = 15 cm, kẻ hai tiếp tuyến MA, MB. Chu vi tứ giác OAMB bằng:",
+      "options": [
+        "36 cm",
+        "38 cm",
+        "42 cm",
+        "48 cm"
+      ],
+      "answer": 2,
+      "explanation": "MA = MB = √(15² - 9²) = 12 cm ⇒ Chu vi OAMB = 2(9 + 12) = 42 cm."
+    },
+    {
+      "id": "l9_c3_t_tn_018",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Giải hệ { 3√x + |y + 2| = 10 ; √x - |y + 2| = 2 } (x ≥ 0). Tổng các giá trị tìm được của y là:",
+      "options": [
+        "-2",
+        "-4",
+        "4",
+        "0"
+      ],
+      "answer": 1,
+      "explanation": "Cộng hai vế: 4√x = 12 ⇒ √x = 3 (x = 9). Suy ra |y + 2| = 1 ⇒ y = -1 hoặc y = -3. Tổng = -4."
+    },
+    {
+      "id": "l9_c3_t_tn_019",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Khoảng cách từ gốc tọa độ O(0; 0) đến đường thẳng y = 3x - 5 bằng:",
+      "options": [
+        "5",
+        "√10",
+        "5√10",
+        "√10 / 2"
+      ],
+      "answer": 3,
+      "explanation": "Viết lại: 3x - y - 5 = 0 ⇒ d = |-5| / √(3² + (-1)²) = 5/√10 = √10 / 2."
+    },
+    {
+      "id": "l9_c3_t_tn_020",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Cho x, y là hai số thực thỏa mãn x + y = 10. Giá trị nhỏ nhất của x² + y² là:",
+      "options": [
+        "50",
+        "25",
+        "100",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "Theo Bunyakovsky: (x + y)² ≤ 2(x² + y²) ⇒ 100 ≤ 2(x² + y²) ⇒ x² + y² ≥ 50."
+    },
+    {
+      "id": "l9_c3_t_tn_021",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tìm số giá trị nguyên x ≥ 0 để biểu thức P = (√x + 7) / (√x + 2) nhận giá trị nguyên.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "P = 1 + 5 / (√x + 2). Vì √x + 2 ≥ 2 nên √x + 2 ∈ Ư(5) ∩ [2; +∞) = {5} ⇒ √x = 3 ⇒ x = 9 (duy nhất 1 giá trị)."
+    },
+    {
+      "id": "l9_c3_t_tn_022",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Họ đường thẳng y = (m - 3)x + 2m - 1 luôn đi qua điểm cố định nào sau đây?",
+      "options": [
+        "(2; 5)",
+        "(-2; 5)",
+        "(-2; -5)",
+        "(3; 5)"
+      ],
+      "answer": 1,
+      "explanation": "Nhóm theo m: m(x + 2) + (-3x - 1 - y) = 0 ⇒ x = -2, y = 5. Điểm cố định là (-2; 5)."
+    },
+    {
+      "id": "l9_c3_t_tn_023",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Với mọi x ≥ 0, giá trị lớn nhất (GTLN) của biểu thức A = 10 / (x + 4√x + 5) là:",
+      "options": [
+        "1",
+        "5",
+        "2",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "Mẫu số x + 4√x + 5 ≥ 5 với mọi x ≥ 0 ⇒ A ≤ 10/5 = 2. Dấu '=' xảy ra khi x = 0."
+    },
+    {
+      "id": "l9_c3_t_tn_024",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Với x > 0, áp dụng AM–GM (Cô-si), giá trị nhỏ nhất (GTNN) của B = √x + 36 / √x là:",
+      "options": [
+        "6",
+        "12",
+        "18",
+        "36"
+      ],
+      "answer": 1,
+      "explanation": "√x + 36/√x ≥ 2√(√x · 36/√x) = 2 · 6 = 12. Dấu '=' xảy ra khi x = 36."
+    },
+    {
+      "id": "l9_c3_t_tn_025",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm m để ba đường thẳng y = 3x - 2, y = -x + 6 và y = mx - 2 đồng quy.",
+      "options": [
+        "m = 1",
+        "m = 2",
+        "m = 4",
+        "m = 3"
+      ],
+      "answer": 3,
+      "explanation": "Giao điểm hai đường đầu là (2; 4). Thay vào đường thứ ba: 2m - 2 = 4 ⇒ m = 3."
+    },
+    {
+      "id": "l9_c3_t_tn_026",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Hệ phương trình { mx + 3y = 6 ; 3x + my = 6 } vô nghiệm khi tham số m nhận giá trị:",
+      "options": [
+        "m = -3",
+        "m = 3",
+        "m = 0",
+        "m = 6"
+      ],
+      "answer": 0,
+      "explanation": "m/3 = 3/m ≠ 6/6 ⇒ m² = 9 và m ≠ 3 ⇒ m = -3."
+    },
+    {
+      "id": "l9_c3_t_tn_027",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ điểm M ngoài đường tròn (O; 8 cm) với OM = 17 cm, kẻ hai tiếp tuyến MA, MB. Chu vi tứ giác OAMB bằng:",
+      "options": [
+        "40 cm",
+        "42 cm",
+        "46 cm",
+        "50 cm"
+      ],
+      "answer": 2,
+      "explanation": "MA = MB = √(17² - 8²) = 15 cm ⇒ Chu vi OAMB = 2(8 + 15) = 46 cm."
+    },
+    {
+      "id": "l9_c3_t_tn_028",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Giải hệ { 4√x + |y - 3| = 10 ; √x - |y - 3| = 0 } (x ≥ 0). Tổng các giá trị tìm được của y là:",
+      "options": [
+        "3",
+        "6",
+        "5",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Cộng hai vế: 5√x = 10 ⇒ √x = 2 (x = 4). Suy ra |y - 3| = 2 ⇒ y = 5 hoặc y = 1. Tổng = 6."
+    },
+    {
+      "id": "l9_c3_t_tn_029",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Khoảng cách từ gốc tọa độ O(0; 0) đến đường thẳng 4x - 3y + 12 = 0 bằng:",
+      "options": [
+        "3",
+        "4",
+        "1,2",
+        "2,4"
+      ],
+      "answer": 3,
+      "explanation": "d = |12| / √(4² + (-3)²) = 12 / 5 = 2,4."
+    },
+    {
+      "id": "l9_c3_t_tn_030",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Cho x, y là hai số thực thỏa mãn x + y = 16. Giá trị nhỏ nhất của x² + y² là:",
+      "options": [
+        "128",
+        "64",
+        "256",
+        "32"
+      ],
+      "answer": 0,
+      "explanation": "Theo Bunyakovsky: (x + y)² ≤ 2(x² + y²) ⇒ 256 ≤ 2(x² + y²) ⇒ x² + y² ≥ 128."
+    },
+    {
+      "id": "l9_c3_t_chon_001",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn tất cả các khẳng định ĐÚNG về rút gọn biểu thức chứa căn và bẫy hay gặp:",
+      "options": [
+        "Khi khai phương √(A²) luôn phải viết là |A|.",
+        "Điều kiện xác định của 1 / (√x - 2) là x ≥ 0 và x ≠ 4.",
+        "√(x² - 2x + 1) luôn bằng x - 1 với mọi số thực x.",
+        "Khi phá ngoặc trước dấu trừ phải đổi dấu tất cả các hạng tử bên trong."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "√(x² - 2x + 1) = |x - 1|, chỉ bằng x - 1 khi x ≥ 1."
+    },
+    {
+      "id": "l9_c3_t_chon_002",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn tất cả các khẳng định ĐÚNG về phương trình có tham số và hệ phương trình:",
+      "options": [
+        "Phương trình ax + b = 0 có vô số nghiệm khi a = 0 và b = 0.",
+        "Phương trình ax + b = 0 vô nghiệm khi a = 0 và b ≠ 0.",
+        "Hệ { ax + by = c ; a'x + b'y = c' } có nghiệm duy nhất khi a/a' ≠ b/b' (a', b' ≠ 0).",
+        "Phương trình bậc nhất một ẩn ax + b = 0 luôn có đúng 1 nghiệm với mọi a, b ∈ ℝ."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Khẳng định 4 sai vì khi a = 0 phương trình có thể vô nghiệm hoặc vô số nghiệm."
+    },
+    {
+      "id": "l9_c3_t_chon_003",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn tất cả các khẳng định ĐÚNG về đường tròn, tiếp tuyến và tính chất lớp 8:",
+      "options": [
+        "Trong tam giác, đường phân giác trong chia cạnh đối diện thành hai đoạn tỉ lệ với hai cạnh kề.",
+        "Nếu hai tiếp tuyến tại A và B cắt nhau tại M thì MO là đường trung trực của đoạn AB.",
+        "Hai tam giác đồng dạng theo tỉ số k có tỉ số diện tích bằng k².",
+        "Góc tạo bởi hai tiếp tuyến cắt nhau luôn bằng góc ở tâm."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Góc tạo bởi hai tiếp tuyến cắt nhau bù với góc ở tâm (tổng bằng 180°)."
+    },
+    {
+      "id": "l9_c3_t_chon_004",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn tất cả các khẳng định ĐÚNG về thống kê, xác suất và chiến thuật thi 20 phút:",
+      "options": [
+        "Mốt của mẫu số liệu là giá trị có tần số xuất hiện lớn nhất.",
+        "Khi gieo 2 con xúc xắc cân đối, có tất cả 36 kết quả đồng khả năng.",
+        "Xác suất của một biến cố luôn nằm trong đoạn [0; 1].",
+        "Trong vòng thi 20 phút nên dành 15 phút đầu làm câu cực trị khó nhất."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Chiến thuật hợp lí là khóa chắc 18–20 câu nền ở 10 phút đầu rồi mới làm câu khó."
+    },
+    {
+      "id": "l9_c3_t_chon_005",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn tất cả các khẳng định ĐÚNG về bất đẳng thức và căn thức bậc hai:",
+      "options": [
+        "√(x²) = |x| với mọi x ∈ ℝ.",
+        "Điều kiện xác định của 1 / (√x - 3) là x ≥ 0 và x ≠ 9.",
+        "√(x² + 4x + 4) = x + 2 với mọi số thực x.",
+        "Nếu a > b thì -2a < -2b."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "√(x² + 4x + 4) = |x + 2|, chỉ bằng x + 2 khi x ≥ -2."
+    },
+    {
+      "id": "l9_c3_t_chon_006",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn tất cả các khẳng định ĐÚNG về hệ hai phương trình bậc nhất hai ẩn:",
+      "options": [
+        "Hệ { x + y = 2 ; 2x + 2y = 4 } có vô số nghiệm.",
+        "Hệ { x + y = 2 ; x + y = 5 } vô nghiệm.",
+        "Hệ { x + y = 2 ; x - y = 0 } có nghiệm duy nhất (1; 1).",
+        "Mọi hệ hai phương trình bậc nhất hai ẩn đều có ít nhất 1 nghiệm."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Hệ có thể vô nghiệm (hai đường thẳng song song)."
+    },
+    {
+      "id": "l9_c3_t_chon_007",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn tất cả các khẳng định ĐÚNG về đường tròn và tam giác:",
+      "options": [
+        "Góc nội tiếp chắn nửa đường tròn bằng 90°.",
+        "Tỉ số diện tích hai tam giác đồng dạng tỉ số k là k².",
+        "Đường kính vuông góc dây cung không qua tâm thì chia đôi dây đó.",
+        "Hai tiếp tuyến cắt nhau luôn vuông góc với nhau."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Góc tạo bởi hai tiếp tuyến cắt nhau phụ thuộc khoảng cách OM."
+    },
+    {
+      "id": "l9_c3_t_chon_008",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn tất cả các khẳng định ĐÚNG về thống kê, xác suất và làm tròn:",
+      "options": [
+        "Tần số tương đối tính theo phần trăm luôn có tổng bằng 100%.",
+        "Gieo 2 xúc xắc cân đối có 36 cặp kết quả đồng khả năng.",
+        "Xác suất biến cố chắc chắn bằng 1.",
+        "12,46 làm tròn đến chữ số thập phân thứ nhất là 12,4."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "12,46 làm tròn đến chữ số thập phân thứ nhất là 12,5."
+    },
+    {
+      "id": "l9_c3_t_chon_009",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn tất cả các khẳng định ĐÚNG về căn bậc hai và bất đẳng thức:",
+      "options": [
+        "√(A²) = |A| với mọi số thực A.",
+        "Điều kiện xác định của 1 / (√x - 4) là x ≥ 0 và x ≠ 16.",
+        "√(x² - 6x + 9) = x - 3 với mọi x ∈ ℝ.",
+        "Nếu a < b thì -4a > -4b."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "√(x² - 6x + 9) = |x - 3|, chỉ bằng x - 3 khi x ≥ 3."
+    },
+    {
+      "id": "l9_c3_t_chon_010",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn tất cả các khẳng định ĐÚNG về hệ hai phương trình bậc nhất hai ẩn:",
+      "options": [
+        "Hệ { 2x + y = 3 ; 4x + 2y = 6 } có vô số nghiệm.",
+        "Hệ { x - y = 1 ; x - y = 4 } vô nghiệm.",
+        "Hệ { x + y = 4 ; x - y = 2 } có nghiệm duy nhất (3; 1).",
+        "Hai đường thẳng cắt nhau tương ứng hệ vô nghiệm."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Hai đường thẳng cắt nhau tương ứng hệ có nghiệm duy nhất."
+    },
+    {
+      "id": "l9_c3_t_chon_011",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn tất cả các khẳng định ĐÚNG về đường tròn và tam giác đồng dạng:",
+      "options": [
+        "Đường kính vuông góc dây cung không qua tâm đi qua trung điểm dây đó.",
+        "Tỉ số diện tích hai tam giác đồng dạng tỉ số k là k².",
+        "Góc nội tiếp chắn cung 120° có số đo 60°.",
+        "Góc tạo bởi hai tiếp tuyến cắt nhau luôn bằng 90°."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Góc giữa hai tiếp tuyến phụ thuộc vị trí điểm M."
+    },
+    {
+      "id": "l9_c3_t_chon_012",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn tất cả các khẳng định ĐÚNG về thống kê, xác suất và làm tròn:",
+      "options": [
+        "Xác suất của biến cố không thể bằng 0.",
+        "Mốt (Mo) là giá trị có tần số lớn nhất.",
+        "Gieo 2 xúc xắc cân đối có 36 kết quả đồng khả năng.",
+        "15,74 làm tròn đến chữ số thập phân thứ nhất là 15,8."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "15,74 làm tròn đến chữ số thập phân thứ nhất là 15,7."
+    },
+    {
+      "id": "l9_c3_t_dt_001",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Khoảng cách từ gốc tọa độ O(0; 0) đến đường thẳng y = (3/4)x + 3 bằng bao nhiêu? (Nhập số thập phân)",
+      "answer": "2.4",
+      "acceptedAnswers": [
+        "2.4",
+        "2,4"
+      ],
+      "explanation": "Đường thẳng viết lại: 3x - 4y + 12 = 0. Khoảng cách d = |12| / √(3² + (-4)²) = 12/5 = 2,4."
+    },
+    {
+      "id": "l9_c3_t_dt_002",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Cho ΔABC có đường phân giác trong AD (D ∈ BC). Biết AB = 6 cm, AC = 9 cm và BC = 10 cm. Tính độ dài BD theo cm. (Chỉ điền số)",
+      "answer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "explanation": "Theo tính chất đường phân giác: BD / DC = AB / AC = 6/9 = 2/3. Vì BD + DC = 10 nên BD = 4 cm."
+    },
+    {
+      "id": "l9_c3_t_dt_003",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Có bao nhiêu số nguyên x thỏa mãn bất phương trình kép: -2 < (x + 1)/2 ≤ 3? (Chỉ điền số)",
+      "answer": "10",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "explanation": "-4 < x + 1 ≤ 6 ⇔ -5 < x ≤ 5 ⇒ x ∈ {-4; -3; -2; -1; 0; 1; 2; 3; 4; 5} (10 số nguyên)."
+    },
+    {
+      "id": "l9_c3_t_dt_004",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Gieo đồng thời hai con xúc xắc cân đối. Có bao nhiêu cặp kết quả (a; b) mà tổng a + b chia hết cho 3? (Chỉ điền số)",
+      "answer": "12",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "explanation": "Trong 36 kết quả đồng khả năng, số cặp có tổng ∈ {3; 6; 9; 12} lần lượt là 2 + 5 + 4 + 1 = 12 cặp."
+    },
+    {
+      "id": "l9_c3_t_dt_005",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tìm chữ số tận cùng của tổng: 2²⁰²⁶ + 3²⁰²⁶. (Chỉ điền số)",
+      "answer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "explanation": "2²⁰²⁶ tận cùng 4; 3²⁰²⁶ tận cùng 9 ⇒ 4 + 9 = 13 ⇒ chữ số tận cùng là 3."
+    },
+    {
+      "id": "l9_c3_t_dt_006",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Một chiếc cây thẳng đứng tạo bóng dài 12 m khi góc nâng tia nắng mặt trời là 45°. Chiều cao cây theo đơn vị XĂNG-TI-MÉT (bẫy đơn vị!) là: (Chỉ điền số)",
+      "answer": "1200",
+      "acceptedAnswers": [
+        "1200"
+      ],
+      "explanation": "Chiều cao cây = 12 · tan 45° = 12 m = 1200 cm."
+    },
+    {
+      "id": "l9_c3_t_dt_007",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Khoảng cách từ gốc tọa độ O(0; 0) đến đường thẳng 3x - 4y + 15 = 0 bằng bao nhiêu? (Chỉ điền số)",
+      "answer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "explanation": "d = |15| / √(3² + (-4)²) = 15 / 5 = 3."
+    },
+    {
+      "id": "l9_c3_t_dt_008",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Cho ΔABC có đường phân giác trong AD (D ∈ BC). Biết AB = 8 cm, AC = 12 cm và BC = 15 cm. Tính BD (cm). (Chỉ điền số)",
+      "answer": "6",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "explanation": "BD / DC = 8/12 = 2/3, BD + DC = 15 ⇒ BD = 6 cm."
+    },
+    {
+      "id": "l9_c3_t_dt_009",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Có bao nhiêu số nguyên x thỏa mãn bất phương trình kép: -3 ≤ (x - 1)/2 < 2? (Chỉ điền số)",
+      "answer": "10",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "explanation": "-6 ≤ x - 1 < 4 ⇔ -5 ≤ x < 5 ⇒ x ∈ {-5, ..., 4} (10 số nguyên)."
+    },
+    {
+      "id": "l9_c3_t_dt_010",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Gieo đồng thời hai con xúc xắc cân đối. Có bao nhiêu cặp kết quả (a; b) mà tổng a + b chia hết cho 4? (Chỉ điền số)",
+      "answer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "Tổng 4 (3 cặp) + tổng 8 (5 cặp) + tổng 12 (1 cặp) = 9 cặp."
+    },
+    {
+      "id": "l9_c3_t_dt_011",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tìm chữ số tận cùng của tổng: 4²⁰²⁶ + 9²⁰²⁶. (Chỉ điền số)",
+      "answer": "7",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "explanation": "4 mũ chẵn tận cùng 6; 9 mũ chẵn tận cùng 1 ⇒ 6 + 1 = 7."
+    },
+    {
+      "id": "l9_c3_t_dt_012",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Một cột đèn tạo bóng dài 8 m khi góc nâng tia nắng là 45°. Chiều cao cột đèn theo đơn vị XĂNG-TI-MÉT là: (Chỉ điền số)",
+      "answer": "800",
+      "acceptedAnswers": [
+        "800"
+      ],
+      "explanation": "8 m = 800 cm."
+    },
+    {
+      "id": "l9_c3_t_dt_013",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Khoảng cách từ gốc tọa độ O(0; 0) đến đường thẳng 3x + 4y - 20 = 0 bằng bao nhiêu? (Chỉ điền số)",
+      "answer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "explanation": "d = |-20| / √(3² + 4²) = 20 / 5 = 4."
+    },
+    {
+      "id": "l9_c3_t_dt_014",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Cho ΔABC có phân giác trong AD (D ∈ BC). Biết AB = 10 cm, AC = 15 cm và BC = 20 cm. Tính BD (cm). (Chỉ điền số)",
+      "answer": "8",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "BD / DC = 10/15 = 2/3, BD + DC = 20 ⇒ BD = 8 cm."
+    },
+    {
+      "id": "l9_c3_t_dt_015",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Có bao nhiêu số nguyên x thỏa mãn bất phương trình kép: -2 ≤ (x - 1)/3 < 2? (Chỉ điền số)",
+      "answer": "12",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "explanation": "-6 ≤ x - 1 < 6 ⇔ -5 ≤ x < 7 ⇒ x ∈ {-5, ..., 6} (12 số nguyên)."
+    },
+    {
+      "id": "l9_c3_t_dt_016",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Gieo đồng thời hai con xúc xắc cân đối. Có bao nhiêu cặp kết quả (a; b) mà tổng a + b chia hết cho 5? (Chỉ điền số)",
+      "answer": "7",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "explanation": "Tổng 5 (4 cặp) + tổng 10 (3 cặp) = 7 cặp."
+    },
+    {
+      "id": "l9_c3_t_dt_017",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tìm chữ số tận cùng của tổng: 3²⁰²⁶ + 7²⁰²⁶. (Chỉ điền số)",
+      "answer": "8",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "3²⁰²⁶ tận cùng 9; 7²⁰²⁶ tận cùng 9 ⇒ 9 + 9 = 18 ⇒ chữ số tận cùng là 8."
+    },
+    {
+      "id": "l9_c3_t_dt_018",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Một tòa nhà tạo bóng dài 15 m khi góc nâng tia nắng là 45°. Chiều cao tòa nhà theo đơn vị XĂNG-TI-MÉT là: (Chỉ điền số)",
+      "answer": "1500",
+      "acceptedAnswers": [
+        "1500"
+      ],
+      "explanation": "15 m = 1500 cm."
+    },
+    {
+      "id": "l9_c3_t_noi_001",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi đại lượng thống kê/xác suất ở cột trái với định nghĩa đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "Mốt (Mo)",
+          "right": "Giá trị có tần số xuất hiện lớn nhất"
+        },
+        {
+          "left": "Tần số tương đối",
+          "right": "Tỉ số giữa tần số giá trị đó và tổng số liệu"
+        },
+        {
+          "left": "Số trung bình cộng",
+          "right": "Tổng các giá trị chia cho số lượng số liệu"
+        },
+        {
+          "left": "Không gian mẫu",
+          "right": "Tập hợp tất cả các kết quả có thể xảy ra"
+        }
+      ],
+      "explanation": "Kiến thức nền tảng Thống kê và Xác suất."
+    },
+    {
+      "id": "l9_c3_t_noi_002",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi bất đẳng thức / định lý ở cột trái với biểu thức đặc trưng ở cột phải:",
+      "pairs": [
+        {
+          "left": "AM–GM (Cô-si) 2 số dương",
+          "right": "a + b ≥ 2√(ab)"
+        },
+        {
+          "left": "Bunyakovsky 2 cặp số",
+          "right": "(ax + by)² ≤ (a² + b²)(x² + y²)"
+        },
+        {
+          "left": "Độ dài cung tròn n°",
+          "right": "l = πRn / 180"
+        },
+        {
+          "left": "Diện tích hình quạt tròn n°",
+          "right": "S = πR²n / 360"
+        }
+      ],
+      "explanation": "Tổng hợp các công thức chốt điểm vòng cấp Xã/Phường."
+    },
+    {
+      "id": "l9_c3_t_noi_003",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi dạng hệ phương trình ở cột trái với số nghiệm tương ứng ở cột phải:",
+      "pairs": [
+        {
+          "left": "a/a' ≠ b/b'",
+          "right": "Nghiệm duy nhất"
+        },
+        {
+          "left": "a/a' = b/b' ≠ c/c'",
+          "right": "Vô nghiệm"
+        },
+        {
+          "left": "a/a' = b/b' = c/c'",
+          "right": "Vô số nghiệm"
+        },
+        {
+          "left": "a = 0, b ≠ 0 (1 ẩn)",
+          "right": "Vô nghiệm (PT 1 ẩn)"
+        }
+      ],
+      "explanation": "Điều kiện biện luận số nghiệm."
+    },
+    {
+      "id": "l9_c3_t_noi_004",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi biểu thức cực trị ở cột trái với giá trị tối ưu đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "min(√x + 4/√x), x > 0",
+          "right": "4"
+        },
+        {
+          "left": "min(√x + 9/√x), x > 0",
+          "right": "6"
+        },
+        {
+          "left": "min(√x + 16/√x), x > 0",
+          "right": "8"
+        },
+        {
+          "left": "max(6/(x + 2√x + 3)), x ≥ 0",
+          "right": "2"
+        }
+      ],
+      "explanation": "Áp dụng AM–GM và đánh giá mẫu số."
+    },
+    {
+      "id": "l9_c3_t_noi_005",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi dạng biểu thức cực trị ở cột trái với giá trị tối ưu đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "min(√x + 25/√x), x > 0",
+          "right": "10"
+        },
+        {
+          "left": "min(√x + 36/√x), x > 0",
+          "right": "12"
+        },
+        {
+          "left": "min(√x + 49/√x), x > 0",
+          "right": "14"
+        },
+        {
+          "left": "max(10/(x + 4√x + 5)), x ≥ 0",
+          "right": "2"
+        }
+      ],
+      "explanation": "Áp dụng AM–GM và đánh giá mẫu số."
+    },
+    {
+      "id": "l9_c3_t_noi_006",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi khái niệm hình học ở cột trái với tính chất đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "Góc nội tiếp chắn nửa đường tròn",
+          "right": "Bằng 90°"
+        },
+        {
+          "left": "Tỉ số diện tích 2 tam giác đồng dạng",
+          "right": "Bằng k²"
+        },
+        {
+          "left": "Chu vi tứ giác OAMB (2 tiếp tuyến)",
+          "right": "2(R + MA)"
+        },
+        {
+          "left": "Hai góc nội tiếp cùng chắn 1 cung",
+          "right": "Bằng nhau"
+        }
+      ],
+      "explanation": "Tổng hợp hình học vòng Phường."
+    },
+    {
+      "id": "l9_c3_t_sx_001",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các bước giải hệ phương trình bằng phương pháp đặt ẩn phụ theo thứ tự hợp lí:",
+      "items": [
+        "Giải hệ mới tìm ẩn phụ",
+        "Đặt điều kiện và đặt ẩn phụ",
+        "Thay lại tìm nghiệm (x; y) và đối chiếu ĐK",
+        "Viết lại hệ theo ẩn phụ"
+      ],
+      "answer": "Đặt điều kiện và đặt ẩn phụ; Viết lại hệ theo ẩn phụ; Giải hệ mới tìm ẩn phụ; Thay lại tìm nghiệm (x; y) và đối chiếu ĐK",
+      "explanation": "Quy trình chuẩn khi đặt ẩn phụ."
+    },
+    {
+      "id": "l9_c3_t_sx_002",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các số thực sau theo thứ tự TĂNG DẦN (không bấm máy):",
+      "items": [
+        "√2 + √3",
+        "3",
+        "2√2",
+        "√15"
+      ],
+      "answer": "2√2; 3; √2 + √3; √15",
+      "explanation": "2√2 ≈ 2,83 < 3 < √2 + √3 ≈ 3,15 < √15 ≈ 3,87."
+    },
+    {
+      "id": "l9_c3_t_sx_003",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các bước tìm điểm cố định của họ đường thẳng y = ax + b theo tham số m:",
+      "items": [
+        "Giải hệ tìm (x₀; y₀)",
+        "Đưa PT về dạng m·A + B = 0",
+        "Cho A = 0 và B = 0",
+        "Kết luận điểm cố định"
+      ],
+      "answer": "Đưa PT về dạng m·A + B = 0; Cho A = 0 và B = 0; Giải hệ tìm (x₀; y₀); Kết luận điểm cố định",
+      "explanation": "Quy trình chuẩn tìm điểm cố định."
+    },
+    {
+      "id": "l9_c3_t_sx_004",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các số thực sau theo thứ tự GIẢM DẦN (không bấm máy):",
+      "items": [
+        "3√2",
+        "√20",
+        "4",
+        "√15"
+      ],
+      "answer": "√20; 3√2; 4; √15",
+      "explanation": "√20 > √18 > √16 > √15."
+    },
+    {
+      "id": "l9_c3_t_sx_005",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các bước tìm m để 3 đường thẳng đồng quy:",
+      "items": [
+        "Thay tọa độ giao điểm vào đường thẳng thứ 3",
+        "Tìm giao điểm 2 đường thẳng không chứa m",
+        "Giải phương trình tìm m",
+        "Kết luận giá trị m"
+      ],
+      "answer": "Tìm giao điểm 2 đường thẳng không chứa m; Thay tọa độ giao điểm vào đường thẳng thứ 3; Giải phương trình tìm m; Kết luận giá trị m",
+      "explanation": "Quy trình chuẩn."
+    },
+    {
+      "id": "l9_c3_t_sx_006",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các số thực sau theo thứ tự TĂNG DẦN (không bấm máy):",
+      "items": [
+        "4√2",
+        "√35",
+        "5",
+        "2√7"
+      ],
+      "answer": "5; 2√7; 4√2; √35",
+      "explanation": "√25 < √28 < √32 < √35."
+    },
+    {
+      "id": "l9_c3_v_tn_001",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trong Truyện Kiều, tác giả nào đã sáng tạo nên kiệt tác bằng chữ Nôm này?",
+      "options": [
+        "Nguyễn Du",
+        "Nguyễn Dữ",
+        "Nguyễn Trãi",
+        "Hồ Xuân Hương"
+      ],
+      "answer": 0,
+      "explanation": "Đại thi hào Nguyễn Du."
+    },
+    {
+      "id": "l9_c3_v_tn_002",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Đoạn trích \"Nỗi niềm chinh phụ\" thuộc thể thơ nào?",
+      "options": [
+        "Song thất lục bát",
+        "Lục bát",
+        "Thất ngôn bát cú",
+        "Tự do"
+      ],
+      "answer": 0,
+      "explanation": "Song thất lục bát."
+    },
+    {
+      "id": "l9_c3_v_tn_003",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Ý nghĩa chính của điển tích \"ngọc Mị Nương, cỏ Ngu mĩ\" trong lời thề Vũ Nương là:",
+      "options": [
+        "Khẳng định lòng thủy chung, trong sạch",
+        "Kể chuyện du lịch",
+        "Gây cười",
+        "Tả cảnh thiên nhiên"
+      ],
+      "answer": 0,
+      "explanation": "Điển tích trung đại."
+    },
+    {
+      "id": "l9_c3_v_tn_004",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Biện pháp lặp vần giống nhau trong thơ nhằm tăng nhạc tính gọi là:",
+      "options": [
+        "Điệp vần",
+        "Điệp thanh",
+        "So sánh",
+        "Ẩn dụ"
+      ],
+      "answer": 0,
+      "explanation": "Điệp vần."
+    },
+    {
+      "id": "l9_c3_v_tn_005",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trong cách dẫn gián tiếp, điều nào KHÔNG bắt buộc?",
+      "options": [
+        "Đặt lời nói trong dấu ngoặc kép",
+        "Điều chỉnh đại từ",
+        "Dùng từ 'rằng'",
+        "Giữ đúng ý nghĩa"
+      ],
+      "answer": 0,
+      "explanation": "Gián tiếp không dùng dấu ngoặc kép."
+    },
+    {
+      "id": "l9_c3_v_tn_006",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Xung đột trung tâm trong vở bi kịch \"Lơ Xít\" (Coóc-nây) là:",
+      "options": [
+        "Tình yêu sâu đậm đối lập bổn phận danh dự gia đình",
+        "Giàu và nghèo",
+        "Thành thị và nông thôn",
+        "Quá khứ và tương lai"
+      ],
+      "answer": 0,
+      "explanation": "Bi kịch cổ điển Pháp."
+    },
+    {
+      "id": "l9_c3_v_tn_007",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Cột mốc năm 1945 có ý nghĩa gì với chữ Quốc ngữ?",
+      "options": [
+        "Trở thành chữ viết chính thức của nước Việt Nam độc lập",
+        "Mới bắt đầu hình thành",
+        "Bị thay thế bằng chữ Nôm",
+        "Chỉ dùng ở miền Nam"
+      ],
+      "answer": 0,
+      "explanation": "Sau Cách mạng tháng Tám 1945."
+    },
+    {
+      "id": "l9_c3_v_tn_008",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Chức năng nổi bật của câu đặc biệt là:",
+      "options": [
+        "Bộc lộ cảm xúc, gọi đáp, xác định thời gian/nơi chốn",
+        "Thay thế đoạn văn nghị luận",
+        "Luôn giải thích khoa học",
+        "Luôn liệt kê số liệu"
+      ],
+      "answer": 0,
+      "explanation": "Câu đặc biệt không cấu tạo theo CN–VN."
+    },
+    {
+      "id": "l9_c3_v_tn_009",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tác phẩm \"Truyện Lục Vân Tiên\" do nhà thơ yêu nước nào sáng tác?",
+      "options": [
+        "Nguyễn Đình Chiểu",
+        "Nguyễn Du",
+        "Nguyễn Dữ",
+        "Nguyễn Nhược Pháp"
+      ],
+      "answer": 0,
+      "explanation": "Nguyễn Đình Chiểu."
+    },
+    {
+      "id": "l9_c3_v_tn_010",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Bài thơ \"Tự tình (bài 2)\" được viết theo thể thơ nào?",
+      "options": [
+        "Thất ngôn bát cú Đường luật",
+        "Lục bát",
+        "Song thất lục bát",
+        "Bảy chữ tự do"
+      ],
+      "answer": 0,
+      "explanation": "Thất ngôn bát cú Đường luật."
+    },
+    {
+      "id": "l9_c3_v_tn_011",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Điển tích \"núi Vọng Phu\" tượng trưng cho phẩm chất nào?",
+      "options": [
+        "Lòng thủy chung, son sắt chờ đợi",
+        "Sự giàu có",
+        "Tính hài hước",
+        "Lòng dũng cảm nơi chiến trường"
+      ],
+      "answer": 0,
+      "explanation": "Biểu tượng thủy chung."
+    },
+    {
+      "id": "l9_c3_v_tn_012",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trong \"Chuyện người con gái Nam Xương\", chi tiết kì ảo cuối truyện giúp điều gì?",
+      "options": [
+        "Minh oan cho Vũ Nương và tô đậm bi kịch",
+        "Xóa bỏ hoàn toàn nỗi đau",
+        "Chuyển sang thể hài kịch",
+        "Tả cảnh sinh hoạt đô thị"
+      ],
+      "answer": 0,
+      "explanation": "Vũ Nương được giải oan nhưng không thể trở về trần gian."
+    },
+    {
+      "id": "l9_c3_v_tn_013",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Khi chuyển lời dẫn trực tiếp sang gián tiếp, dấu nào được lược bỏ?",
+      "options": [
+        "Dấu ngoặc kép",
+        "Dấu phẩy",
+        "Dấu chấm cuối câu",
+        "Dấu chấm hỏi"
+      ],
+      "answer": 0,
+      "explanation": "Bỏ dấu ngoặc kép và điều chỉnh đại từ."
+    },
+    {
+      "id": "l9_c3_v_tn_014",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Bút pháp \"tả cảnh ngụ tình\" trong 8 câu cuối \"Kiều ở lầu Ngưng Bích\" thể hiện qua điệp ngữ nào?",
+      "options": [
+        "Buồn trông",
+        "Nhớ ai",
+        "Cửa bể",
+        "Hoa trôi"
+      ],
+      "answer": 0,
+      "explanation": "Điệp ngữ liên hoàn 'Buồn trông'."
+    },
+    {
+      "id": "l9_c3_v_tn_015",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Chữ Nôm được ông cha ta sáng tạo dựa trên cơ sở hệ thống chữ viết nào?",
+      "options": [
+        "Chữ Hán",
+        "Chữ Latinh",
+        "Chữ Phạn",
+        "Chữ Ả Rập"
+      ],
+      "answer": 0,
+      "explanation": "Dựa trên chữ Hán để ghi âm tiếng Việt."
+    },
+    {
+      "id": "l9_c3_v_tn_016",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Yếu tố nào KHÔNG phải là đặc trưng của văn bản nghị luận xã hội?",
+      "options": [
+        "Cốt truyện kì ảo",
+        "Luận điểm rõ ràng",
+        "Lí lẽ chặt chẽ",
+        "Bằng chứng xác đáng"
+      ],
+      "answer": 0,
+      "explanation": "Cốt truyện kì ảo thuộc truyện truyền kì."
+    },
+    {
+      "id": "l9_c3_v_tn_017",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trong Ngữ văn 9 Tập 1, đoạn trích \"Kim – Kiều gặp gỡ\" thuộc tác phẩm nào?",
+      "options": [
+        "Truyện Kiều",
+        "Truyện Lục Vân Tiên",
+        "Chinh phụ ngâm",
+        "Truyền kì mạn lục"
+      ],
+      "answer": 0,
+      "explanation": "Truyện Kiều của Nguyễn Du."
+    },
+    {
+      "id": "l9_c3_v_tn_018",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tác giả của bài thơ bảy chữ \"Sơn Tinh – Thủy Tinh\" là ai?",
+      "options": [
+        "Nguyễn Nhược Pháp",
+        "Bích Khê",
+        "Hồ Xuân Hương",
+        "Nguyễn Đình Chiểu"
+      ],
+      "answer": 0,
+      "explanation": "Nguyễn Nhược Pháp."
+    },
+    {
+      "id": "l9_c3_v_tn_019",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Câu \"Trời ơi!\" thuộc kiểu câu nào sau đây?",
+      "options": [
+        "Câu đặc biệt",
+        "Câu rút gọn",
+        "Câu ghép",
+        "Câu nghi vấn"
+      ],
+      "answer": 0,
+      "explanation": "Không có cấu tạo CN–VN."
+    },
+    {
+      "id": "l9_c3_v_tn_020",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trong \"Chuyện người con gái Nam Xương\", Vũ Nương chọn cách nào để tự minh oan?",
+      "options": [
+        "Trầm mình xuống bến Hoàng Giang",
+        "Bỏ đi sang nước khác",
+        "Kiến nghị lên nhà vua",
+        "Trở về nhà mẹ đẻ"
+      ],
+      "answer": 0,
+      "explanation": "Trầm mình xuống sông Hoàng Giang."
+    },
+    {
+      "id": "l9_c3_v_tn_021",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Yếu tố Hán Việt \"gia\" trong \"tân gia\" mang nghĩa là:",
+      "options": [
+        "Nhà",
+        "Người",
+        "Khách",
+        "Nước"
+      ],
+      "answer": 0,
+      "explanation": "Tân gia = nhà mới."
+    },
+    {
+      "id": "l9_c3_v_tn_022",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Nghệ thuật đặc sắc nhất của Hồ Xuân Hương trong \"Tự tình (bài 2)\" là:",
+      "options": [
+        "Dùng từ ngữ dân dã, đảo ngữ mạnh mẽ bộc lộ cá tính",
+        "Thuần túy kể chuyện chiến tranh",
+        "Hoàn toàn dùng điển cố Hán học",
+        "Lối viết hài kịch phương Tây"
+      ],
+      "answer": 0,
+      "explanation": "Đảo ngữ và ngôn từ sắc sảo."
+    },
+    {
+      "id": "l9_c3_v_tn_023",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trong vở \"Rô-mê-ô và Giu-li-ét\", rào cản lớn nhất ngăn cách đôi tình nhân là:",
+      "options": [
+        "Mối thù truyền kiếp giữa hai dòng họ",
+        "Khoảng cách địa lí",
+        "Sự khác biệt tuổi tác",
+        "Khó khăn tài chính"
+      ],
+      "answer": 0,
+      "explanation": "Hận thù giữa hai dòng tộc."
+    },
+    {
+      "id": "l9_c3_v_tn_024",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Điểm mạnh nổi bật của chữ Quốc ngữ so với chữ Nôm là:",
+      "options": [
+        "Ghi âm Latinh, dễ học, dễ phổ cập",
+        "Dùng nhiều nét tượng hình phức tạp",
+        "Chỉ giới hạn cho tầng lớp nho sĩ",
+        "Không biểu đạt được thanh điệu"
+      ],
+      "answer": 0,
+      "explanation": "Tính ưu việt của hệ chữ Latinh."
+    },
+    {
+      "id": "l9_c3_v_chon_001",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn các tác phẩm văn học trung đại Việt Nam:",
+      "options": [
+        "Truyện Kiều",
+        "Chuyện người con gái Nam Xương",
+        "Tự tình (bài 2)",
+        "Bí ẩn của làn nước"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Bí ẩn của làn nước là truyện hiện đại."
+    },
+    {
+      "id": "l9_c3_v_chon_002",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn các đặc điểm của thể thơ lục bát:",
+      "options": [
+        "Câu 6 đi trước, câu 8 đi sau",
+        "Hiệp vần ở tiếng thứ 6 câu 8",
+        "Giàu nhạc tính",
+        "Mỗi khổ cố định 4 câu 7 chữ"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Lục bát gồm cặp 6–8."
+    },
+    {
+      "id": "l9_c3_v_chon_003",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn các yếu tố cốt lõi của văn nghị luận xã hội:",
+      "options": [
+        "Luận điểm",
+        "Lí lẽ",
+        "Dẫn chứng",
+        "Yếu tố kì ảo"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Nghị luận không dùng yếu tố kì ảo."
+    },
+    {
+      "id": "l9_c3_v_chon_004",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn các nhận định đúng về \"Dế chọi\" (Bồ Tùng Linh):",
+      "options": [
+        "Thuộc thể loại truyền kì",
+        "Trích Liêu Trai chí dị",
+        "Phê phán quan lại phong kiến",
+        "Viết bằng chữ Quốc ngữ"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Nguyên tác chữ Hán."
+    },
+    {
+      "id": "l9_c3_v_chon_005",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn các tác giả có tác phẩm trong Ngữ văn 9 Tập 1:",
+      "options": [
+        "Nguyễn Du",
+        "Hồ Xuân Hương",
+        "Bảo Ninh",
+        "Xuân Diệu"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Ba tác giả đầu có văn bản trong Tập 1 KNTT."
+    },
+    {
+      "id": "l9_c3_v_chon_006",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn các câu là câu đặc biệt:",
+      "options": [
+        "Trời ơi!",
+        "Mùa xuân!",
+        "Gió bấc.",
+        "Em đang học bài."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Câu 4 đầy đủ CN–VN."
+    },
+    {
+      "id": "l9_c3_v_chon_007",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn các biện pháp tu từ ngữ âm:",
+      "options": [
+        "Điệp thanh",
+        "Điệp vần",
+        "Điệp âm đầu",
+        "So sánh"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "So sánh thuộc tu từ ngữ nghĩa."
+    },
+    {
+      "id": "l9_c3_v_chon_008",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn các nhận định đúng về \"Sơn Tinh – Thủy Tinh\" (Nguyễn Nhược Pháp):",
+      "options": [
+        "Thể thơ bảy chữ",
+        "Giọng điệu sinh động",
+        "Giàu trí tưởng tượng",
+        "Truyện văn xuôi dân gian"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Là bài thơ bảy chữ."
+    },
+    {
+      "id": "l9_c3_v_chon_009",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn các thể thơ truyền thống dân tộc Việt Nam:",
+      "options": [
+        "Lục bát",
+        "Song thất lục bát",
+        "Thất ngôn tứ tuyệt",
+        "Sonnet"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Lục bát và song thất lục bát."
+    },
+    {
+      "id": "l9_c3_v_chon_010",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn các câu chứa biện pháp chơi chữ đồng âm:",
+      "options": [
+        "Con ngựa đá con ngựa đá",
+        "Bà già đi chợ Cầu Đông / Xem một quẻ bói lấy chồng lợi chăng",
+        "Trời ơi!",
+        "Mưa rơi tí tách."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Lợi (ích lợi / nướu răng), đá (động từ / danh từ)."
+    },
+    {
+      "id": "l9_c3_v_chon_011",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn các nhận định đúng về nhân vật Kiều Nguyệt Nga:",
+      "options": [
+        "Thùy mị, nết na",
+        "Trọng ân nghĩa",
+        "Xưng hô khiêm nhường",
+        "Thích giao tranh võ thuật"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Phẩm chất Kiều Nguyệt Nga."
+    },
+    {
+      "id": "l9_c3_v_chon_012",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn các yêu cầu khi viết bài nghị luận xã hội:",
+      "options": [
+        "Lập luận chặt chẽ",
+        "Dẫn chứng xác thực",
+        "Giải pháp khả thi",
+        "Bịa đặt câu chuyện kì ảo"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Tránh hư cấu vô căn cứ."
+    },
+    {
+      "id": "l9_c3_v_dt_001",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tác giả \"Chuyện người con gái Nam Xương\" là ___ (2 tiếng). ___",
+      "answer": "Nguyễn Dữ",
+      "acceptedAnswers": [
+        "Nguyễn Dữ"
+      ],
+      "explanation": "Nguyễn Dữ."
+    },
+    {
+      "id": "l9_c3_v_dt_002",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điệp ___ là biện pháp lặp thanh điệu bằng/trắc (1 tiếng). ___",
+      "answer": "thanh",
+      "acceptedAnswers": [
+        "thanh"
+      ],
+      "explanation": "Điệp thanh."
+    },
+    {
+      "id": "l9_c3_v_dt_003",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Thể thơ của Truyện Kiều là ___ (2 tiếng). ___",
+      "answer": "lục bát",
+      "acceptedAnswers": [
+        "lục bát"
+      ],
+      "explanation": "Lục bát."
+    },
+    {
+      "id": "l9_c3_v_dt_004",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tác giả \"Lơ Xít\" là Coóc-___ (1 tiếng). ___",
+      "answer": "nây",
+      "acceptedAnswers": [
+        "nây"
+      ],
+      "explanation": "Pierre Corneille (Coóc-nây)."
+    },
+    {
+      "id": "l9_c3_v_dt_005",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tên thật của Vũ Nương là Vũ Thị ___ (1 tiếng). ___",
+      "answer": "Thiết",
+      "acceptedAnswers": [
+        "Thiết"
+      ],
+      "explanation": "Vũ Thị Thiết."
+    },
+    {
+      "id": "l9_c3_v_dt_006",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điệp ___ là biện pháp lặp lại vần giống nhau (1 tiếng). ___",
+      "answer": "vần",
+      "acceptedAnswers": [
+        "vần"
+      ],
+      "explanation": "Điệp vần."
+    },
+    {
+      "id": "l9_c3_v_dt_007",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Nguyên tác chữ Hán \"Chinh phụ ngâm\" của Đặng Trần ___ (1 tiếng). ___",
+      "answer": "Côn",
+      "acceptedAnswers": [
+        "Côn"
+      ],
+      "explanation": "Đặng Trần Côn."
+    },
+    {
+      "id": "l9_c3_v_dt_008",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tập truyện chứa \"Dế chọi\" là Liêu Trai chí ___ (1 tiếng). ___",
+      "answer": "dị",
+      "acceptedAnswers": [
+        "dị"
+      ],
+      "explanation": "Liêu Trai chí dị."
+    },
+    {
+      "id": "l9_c3_v_dt_009",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tác giả của \"Truyện Lục Vân Tiên\" là Nguyễn Đình ___ (1 tiếng). ___",
+      "answer": "Chiểu",
+      "acceptedAnswers": [
+        "Chiểu"
+      ],
+      "explanation": "Nguyễn Đình Chiểu."
+    },
+    {
+      "id": "l9_c3_v_dt_010",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Cách dẫn nhắc lại nguyên văn lời nói đặt trong ngoặc kép gọi là dẫn ___ (2 tiếng). ___",
+      "answer": "trực tiếp",
+      "acceptedAnswers": [
+        "trực tiếp"
+      ],
+      "explanation": "Cách dẫn trực tiếp."
+    },
+    {
+      "id": "l9_c3_v_dt_011",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Trong Truyện Kiều, Thúy Kiều nhớ nhà khi nhìn thấy cánh ___ (1 tiếng) xa xa. ___",
+      "answer": "buồm",
+      "acceptedAnswers": [
+        "buồm"
+      ],
+      "explanation": "Thuyền ai thấp thoáng cánh buồm xa xa."
+    },
+    {
+      "id": "l9_c3_v_dt_012",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tác giả truyện ngắn \"Bí ẩn của làn nước\" là Bảo ___ (1 tiếng). ___",
+      "answer": "Ninh",
+      "acceptedAnswers": [
+        "Ninh"
+      ],
+      "explanation": "Nhà văn Bảo Ninh."
+    },
+    {
+      "id": "l9_c3_v_noi_001",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối tác phẩm với nhân vật:",
+      "pairs": [
+        {
+          "left": "Truyện Kiều",
+          "right": "Thúy Kiều"
+        },
+        {
+          "left": "Lơ Xít",
+          "right": "Rô-đri-gơ"
+        },
+        {
+          "left": "Nam Xương",
+          "right": "Vũ Nương"
+        },
+        {
+          "left": "Lục Vân Tiên",
+          "right": "Kiều Nguyệt Nga"
+        }
+      ],
+      "explanation": "Nhân vật tiêu biểu."
+    },
+    {
+      "id": "l9_c3_v_noi_002",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối hệ thống chữ viết với đặc điểm:",
+      "pairs": [
+        {
+          "left": "Chữ Hán",
+          "right": "Tượng hình cổ"
+        },
+        {
+          "left": "Chữ Nôm",
+          "right": "Ghi âm Việt từ Hán"
+        },
+        {
+          "left": "Chữ Quốc ngữ",
+          "right": "Hệ Latinh"
+        },
+        {
+          "left": "Từ Hán Việt",
+          "right": "Từ gốc Hán đọc kiểu Việt"
+        }
+      ],
+      "explanation": "Ngôn ngữ lớp 9."
+    },
+    {
+      "id": "l9_c3_v_noi_003",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối tác phẩm với thể loại:",
+      "pairs": [
+        {
+          "left": "Sơn Tinh – Thủy Tinh",
+          "right": "Thơ bảy chữ"
+        },
+        {
+          "left": "Tự tình (bài 2)",
+          "right": "Thất ngôn bát cú"
+        },
+        {
+          "left": "Lơ Xít",
+          "right": "Bi kịch cổ điển"
+        },
+        {
+          "left": "Bí ẩn của làn nước",
+          "right": "Truyện ngắn hiện đại"
+        }
+      ],
+      "explanation": "Thể loại."
+    },
+    {
+      "id": "l9_c3_v_noi_004",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối từ Hán Việt với nghĩa yếu tố \"tân\":",
+      "pairs": [
+        {
+          "left": "tân gia",
+          "right": "mới (nhà mới)"
+        },
+        {
+          "left": "lễ tân",
+          "right": "khách (đón khách)"
+        },
+        {
+          "left": "tân khách",
+          "right": "khách quý"
+        },
+        {
+          "left": "tân niên",
+          "right": "năm mới"
+        }
+      ],
+      "explanation": "Từ Hán Việt đồng âm."
+    },
+    {
+      "id": "l9_c3_v_noi_005",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối tác phẩm với thời kì sáng tác:",
+      "pairs": [
+        {
+          "left": "Truyện Kiều",
+          "right": "Trung đại"
+        },
+        {
+          "left": "Nam Xương",
+          "right": "Trung đại"
+        },
+        {
+          "left": "Bí ẩn của làn nước",
+          "right": "Hiện đại"
+        },
+        {
+          "left": "Từ Thằng quỷ nhỏ...",
+          "right": "Hiện đại"
+        }
+      ],
+      "explanation": "Phân kì văn học."
+    },
+    {
+      "id": "l9_c3_v_noi_006",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối khái niệm tiếng Việt với định nghĩa:",
+      "pairs": [
+        {
+          "left": "Điển tích",
+          "right": "Câu chuyện xưa gợi hàm súc"
+        },
+        {
+          "left": "Chơi chữ",
+          "right": "Tạo bất ngờ nhờ đồng/gần âm"
+        },
+        {
+          "left": "Câu rút gọn",
+          "right": "Lược bỏ thành phần khôi phục được"
+        },
+        {
+          "left": "Câu đặc biệt",
+          "right": "Không theo mô hình CN–VN"
+        }
+      ],
+      "explanation": "Thực hành tiếng Việt."
+    },
+    {
+      "id": "l9_c3_v_sx_001",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp thành câu hoàn chỉnh:",
+      "items": [
+        "tình yêu",
+        "Văn học",
+        "nuôi dưỡng",
+        "con người"
+      ],
+      "answer": "Văn học nuôi dưỡng tình yêu con người",
+      "explanation": "Câu văn."
+    },
+    {
+      "id": "l9_c3_v_sx_002",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp thành câu hoàn chỉnh:",
+      "items": [
+        "giàu giá trị",
+        "Truyện truyền kì",
+        "kết hợp",
+        "kì ảo và hiện thực"
+      ],
+      "answer": "Truyện truyền kì kết hợp giàu giá trị kì ảo và hiện thực",
+      "explanation": "Câu văn."
+    },
+    {
+      "id": "l9_c3_v_sx_003",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp thành câu hoàn chỉnh:",
+      "items": [
+        "tôn vinh",
+        "Truyện Lục Vân Tiên",
+        "tinh thần",
+        "nghĩa hiệp"
+      ],
+      "answer": "Truyện Lục Vân Tiên tôn vinh tinh thần nghĩa hiệp",
+      "explanation": "Câu văn."
+    },
+    {
+      "id": "l9_c3_v_sx_004",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp thành câu hoàn chỉnh:",
+      "items": [
+        "giúp bài thơ",
+        "Điệp thanh và điệp vần",
+        "giàu nhạc tính",
+        "hơn"
+      ],
+      "answer": "Điệp thanh và điệp vần giúp bài thơ giàu nhạc tính hơn",
+      "explanation": "Câu văn."
+    },
+    {
+      "id": "l9_c3_v_sx_005",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp thành câu hoàn chỉnh:",
+      "items": [
+        "đẹp đẽ",
+        "Tình yêu thương",
+        "là giá trị",
+        "nhân văn"
+      ],
+      "answer": "Tình yêu thương là giá trị nhân văn đẹp đẽ",
+      "explanation": "Câu văn."
+    },
+    {
+      "id": "l9_c3_v_sx_006",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp thành câu hoàn chỉnh:",
+      "items": [
+        "thêm sâu sắc",
+        "Bằng chứng thực tế",
+        "giúp luận điểm",
+        "và thuyết phục"
+      ],
+      "answer": "Bằng chứng thực tế giúp luận điểm thêm sâu sắc và thuyết phục",
+      "explanation": "Câu văn."
+    },
+    {
+      "id": "l9_c3_tta_tn_001",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "For x > 0, using the AM–GM inequality, what is the MINIMUM value of √x + 9 / √x?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "√x + 9/√x ≥ 2√9 = 6 (equality at x = 9)."
+    },
+    {
+      "id": "l9_c3_tta_tn_002",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "The family of lines y = (m + 1)x + m + 4 always passes through which fixed point?",
+      "options": [
+        "(1; 3)",
+        "(-1; -3)",
+        "(-1; 3)",
+        "(1; -3)"
+      ],
+      "answer": 2,
+      "explanation": "m(x + 1) + (x + 4 - y) = 0 -> x = -1, y = 3."
+    },
+    {
+      "id": "l9_c3_tta_tn_003",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "From point M outside circle (O; 5 cm) with OM = 13 cm, tangents MA, MB are drawn. Find the perimeter of quadrilateral OAMB.",
+      "options": [
+        "34 cm",
+        "30 cm",
+        "26 cm",
+        "36 cm"
+      ],
+      "answer": 0,
+      "explanation": "MA = MB = 12 cm; OA = OB = 5 cm -> Perimeter = 2(5 + 12) = 34 cm."
+    },
+    {
+      "id": "l9_c3_tta_tn_004",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "How many integer values of x satisfy the double inequality -1 ≤ 2x - 1 < 7?",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "0 ≤ 2x < 8 -> 0 ≤ x < 4 -> x ∈ {0, 1, 2, 3} (4 integers)."
+    },
+    {
+      "id": "l9_c3_tta_tn_005",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Two fair dice are rolled simultaneously. What is the probability that the PRODUCT of the two numbers is EVEN?",
+      "options": [
+        "1/2",
+        "2/3",
+        "5/6",
+        "3/4"
+      ],
+      "answer": 3,
+      "explanation": "Odd product requires both dice odd: 3 × 3 = 9 cases. Even product = 36 - 9 = 27 cases -> 27/36 = 3/4."
+    },
+    {
+      "id": "l9_c3_tta_tn_006",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Given real numbers x, y with x + y = 8, find the MINIMUM value of x² + y².",
+      "options": [
+        "16",
+        "32",
+        "24",
+        "64"
+      ],
+      "answer": 1,
+      "explanation": "By Cauchy–Schwarz: 2(x² + y²) ≥ (x + y)² = 64 -> x² + y² ≥ 32."
+    },
+    {
+      "id": "l9_c3_tta_tn_007",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "For x > 0, using AM–GM, what is the MINIMUM value of √x + 25 / √x?",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "25"
+      ],
+      "answer": 1,
+      "explanation": "√x + 25/√x ≥ 2√25 = 10 (equality at x = 25)."
+    },
+    {
+      "id": "l9_c3_tta_tn_008",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "The family of lines y = (m - 2)x + m - 1 always passes through which fixed point?",
+      "options": [
+        "(1; 1)",
+        "(-1; -1)",
+        "(-1; 1)",
+        "(2; 1)"
+      ],
+      "answer": 2,
+      "explanation": "m(x + 1) + (-2x - 1 - y) = 0 -> x = -1, y = 1."
+    },
+    {
+      "id": "l9_c3_tta_tn_009",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "From point M outside circle (O; 7 cm) with OM = 25 cm, tangents MA, MB are drawn. Find the perimeter of quadrilateral OAMB.",
+      "options": [
+        "62 cm",
+        "56 cm",
+        "48 cm",
+        "64 cm"
+      ],
+      "answer": 0,
+      "explanation": "MA = MB = √(25² - 7²) = 24 cm -> Perimeter = 2(7 + 24) = 62 cm."
+    },
+    {
+      "id": "l9_c3_tta_tn_010",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "How many integer values of x satisfy -3 ≤ 2x + 1 < 9?",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "-4 ≤ 2x < 8 -> -2 ≤ x < 4 -> x ∈ {-2, -1, 0, 1, 2, 3} (6 integers)."
+    },
+    {
+      "id": "l9_c3_tta_tn_011",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Two fair dice are rolled. What is the probability that the SUM of the two numbers is at least 10?",
+      "options": [
+        "1/12",
+        "1/9",
+        "1/4",
+        "1/6"
+      ],
+      "answer": 3,
+      "explanation": "Sums ≥ 10: 10(3), 11(2), 12(1) = 6 cases -> 6/36 = 1/6."
+    },
+    {
+      "id": "l9_c3_tta_tn_012",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Given real numbers x, y with x + y = 12, find the MINIMUM value of x² + y².",
+      "options": [
+        "36",
+        "72",
+        "48",
+        "144"
+      ],
+      "answer": 1,
+      "explanation": "Cauchy–Schwarz: 2(x² + y²) ≥ 12² = 144 -> x² + y² ≥ 72."
+    },
+    {
+      "id": "l9_c3_tta_tn_013",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "For x > 0, using AM–GM, what is the MINIMUM value of √x + 49 / √x?",
+      "options": [
+        "7",
+        "14",
+        "21",
+        "49"
+      ],
+      "answer": 1,
+      "explanation": "√x + 49/√x ≥ 2√49 = 14 (equality at x = 49)."
+    },
+    {
+      "id": "l9_c3_tta_tn_014",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "The family of lines y = (m + 3)x + m + 5 always passes through which fixed point?",
+      "options": [
+        "(1; 2)",
+        "(-1; -2)",
+        "(-1; 2)",
+        "(3; 5)"
+      ],
+      "answer": 2,
+      "explanation": "m(x + 1) + (3x + 5 - y) = 0 -> x = -1, y = 2."
+    },
+    {
+      "id": "l9_c3_tta_tn_015",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "From point M outside circle (O; 20 cm) with OM = 29 cm, tangents MA, MB are drawn. Find the perimeter of quadrilateral OAMB.",
+      "options": [
+        "82 cm",
+        "78 cm",
+        "74 cm",
+        "86 cm"
+      ],
+      "answer": 0,
+      "explanation": "MA = MB = √(29² - 20²) = 21 cm -> Perimeter = 2(20 + 21) = 82 cm."
+    },
+    {
+      "id": "l9_c3_tta_tn_016",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "How many integer values of x satisfy -5 ≤ 2x - 1 < 7?",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "-4 ≤ 2x < 8 -> -2 ≤ x < 4 -> x ∈ {-2, -1, 0, 1, 2, 3} (6 integers)."
+    },
+    {
+      "id": "l9_c3_tta_tn_017",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Two fair dice are rolled. What is the probability that the SUM of the two numbers is at most 4?",
+      "options": [
+        "1/12",
+        "1/9",
+        "1/4",
+        "1/6"
+      ],
+      "answer": 3,
+      "explanation": "Sums ≤ 4: 2(1), 3(2), 4(3) = 6 cases -> 6/36 = 1/6."
+    },
+    {
+      "id": "l9_c3_tta_tn_018",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Given real numbers x, y with x + y = 18, find the MINIMUM value of x² + y².",
+      "options": [
+        "81",
+        "162",
+        "108",
+        "324"
+      ],
+      "answer": 1,
+      "explanation": "Cauchy–Schwarz: 2(x² + y²) ≥ 18² = 324 -> x² + y² ≥ 162."
+    },
+    {
+      "id": "l9_c3_tta_chon_001",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL true statements about radicals and domain traps:",
+      "options": [
+        "√(A²) = |A| for every real A.",
+        "Domain of 1/(√x - 3) is x ≥ 0 and x ≠ 9.",
+        "√(x² - 4x + 4) = x - 2 for ALL real x.",
+        "Always check original domain conditions before solving."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "√(x² - 4x + 4) = |x - 2|."
+    },
+    {
+      "id": "l9_c3_tta_chon_002",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL true statements about tangents, similarity, and statistics:",
+      "options": [
+        "Two tangents from external M satisfy MA = MB.",
+        "Area ratio of similar triangles is k².",
+        "Mode is the value with highest frequency.",
+        "Angle between two tangents equals the central angle."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Angle between tangents + central angle = 180°."
+    },
+    {
+      "id": "l9_c3_tta_chon_003",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL true statements about radicals and inequalities:",
+      "options": [
+        "√(x²) = |x| for all real x.",
+        "Domain of 1/(√x - 2) is x ≥ 0 and x ≠ 4.",
+        "√(x² + 2x + 1) = x + 1 for ALL real x.",
+        "If a > b then -3a < -3b."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "√(x² + 2x + 1) = |x + 1|."
+    },
+    {
+      "id": "l9_c3_tta_chon_004",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL true statements about statistics and rounding:",
+      "options": [
+        "Relative frequencies sum to 100%.",
+        "Rolling two dice gives 36 outcomes.",
+        "Probability lies in [0, 1].",
+        "12.46 rounded to 1 decimal place is 12.4."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "12.46 rounds to 12.5."
+    },
+    {
+      "id": "l9_c3_tta_chon_005",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL true statements about radicals and inequalities:",
+      "options": [
+        "√(A²) = |A| for all real A.",
+        "Domain of 1/(√x - 4) is x ≥ 0 and x ≠ 16.",
+        "√(x² - 6x + 9) = x - 3 for ALL real x.",
+        "If a < b then -4a > -4b."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "√(x² - 6x + 9) = |x - 3|."
+    },
+    {
+      "id": "l9_c3_tta_chon_006",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL true statements about probability and rounding:",
+      "options": [
+        "Impossible event has probability 0.",
+        "Mode is the most frequent value.",
+        "Rolling two dice gives 36 outcomes.",
+        "15.74 rounded to 1 decimal place is 15.8."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "15.74 rounds to 15.7."
+    },
+    {
+      "id": "l9_c3_tta_dt_001",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "If x + y = 10, minimum value of x² + y² is: (Number only)",
+      "answer": "50",
+      "acceptedAnswers": [
+        "50"
+      ],
+      "explanation": "10² / 2 = 50."
+    },
+    {
+      "id": "l9_c3_tta_dt_002",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "In ΔABC with internal angle bisector AD (D on BC), AB = 6, AC = 9, BC = 10. Find BD. (Number only)",
+      "answer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "explanation": "BD/DC = 6/9 = 2/3 -> BD = 4."
+    },
+    {
+      "id": "l9_c3_tta_dt_003",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Find the units digit of 2²⁰²⁶ + 3²⁰²⁶. (Number only)",
+      "answer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "explanation": "4 + 9 = 13 -> units digit 3."
+    },
+    {
+      "id": "l9_c3_tta_dt_004",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "A tree casts a 12 m shadow at a 45° elevation angle. Height of the tree in CENTIMETRES is: (Number only)",
+      "answer": "1200",
+      "acceptedAnswers": [
+        "1200"
+      ],
+      "explanation": "12 m = 1200 cm."
+    },
+    {
+      "id": "l9_c3_tta_dt_005",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "If x + y = 14, minimum value of x² + y² is: (Number only)",
+      "answer": "98",
+      "acceptedAnswers": [
+        "98"
+      ],
+      "explanation": "14² / 2 = 98."
+    },
+    {
+      "id": "l9_c3_tta_dt_006",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "In ΔABC with internal bisector AD, AB = 8, AC = 12, BC = 15. Find BD. (Number only)",
+      "answer": "6",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "explanation": "BD/DC = 8/12 = 2/3 -> BD = 6."
+    },
+    {
+      "id": "l9_c3_tta_dt_007",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Find the units digit of 4²⁰²⁶ + 9²⁰²⁶. (Number only)",
+      "answer": "7",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "explanation": "6 + 1 = 7."
+    },
+    {
+      "id": "l9_c3_tta_dt_008",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "A lamp casts an 8 m shadow at a 45° elevation angle. Height in CENTIMETRES is: (Number only)",
+      "answer": "800",
+      "acceptedAnswers": [
+        "800"
+      ],
+      "explanation": "8 m = 800 cm."
+    },
+    {
+      "id": "l9_c3_tta_dt_009",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "If x + y = 20, minimum value of x² + y² is: (Number only)",
+      "answer": "200",
+      "acceptedAnswers": [
+        "200"
+      ],
+      "explanation": "20² / 2 = 200."
+    },
+    {
+      "id": "l9_c3_tta_dt_010",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "In ΔABC with internal bisector AD, AB = 10, AC = 15, BC = 20. Find BD. (Number only)",
+      "answer": "8",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "BD/DC = 10/15 = 2/3 -> BD = 8."
+    },
+    {
+      "id": "l9_c3_tta_dt_011",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Find the units digit of 3²⁰²⁶ + 7²⁰²⁶. (Number only)",
+      "answer": "8",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "9 + 9 = 18 -> units digit 8."
+    },
+    {
+      "id": "l9_c3_tta_dt_012",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "A building casts a 15 m shadow at a 45° elevation angle. Height in CENTIMETRES is: (Number only)",
+      "answer": "1500",
+      "acceptedAnswers": [
+        "1500"
+      ],
+      "explanation": "15 m = 1500 cm."
+    },
+    {
+      "id": "l9_c3_tta_noi_001",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each inequality/formula with its expression:",
+      "pairs": [
+        {
+          "left": "AM–GM (2 positives)",
+          "right": "a + b ≥ 2√(ab)"
+        },
+        {
+          "left": "Cauchy–Schwarz",
+          "right": "(ax + by)² ≤ (a² + b²)(x² + y²)"
+        },
+        {
+          "left": "Arc length",
+          "right": "l = πRn / 180"
+        },
+        {
+          "left": "Sector area",
+          "right": "S = πR²n / 360"
+        }
+      ],
+      "explanation": "Core formulas."
+    },
+    {
+      "id": "l9_c3_tta_noi_002",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each statistical term with its meaning:",
+      "pairs": [
+        {
+          "left": "Mode",
+          "right": "most frequent value"
+        },
+        {
+          "left": "Relative frequency",
+          "right": "frequency divided by total"
+        },
+        {
+          "left": "Mean",
+          "right": "sum divided by count"
+        },
+        {
+          "left": "Sample space",
+          "right": "set of all possible outcomes"
+        }
+      ],
+      "explanation": "Statistics definitions."
+    },
+    {
+      "id": "l9_c3_tta_noi_003",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each linear system condition with number of solutions:",
+      "pairs": [
+        {
+          "left": "a/a' ≠ b/b'",
+          "right": "Unique solution"
+        },
+        {
+          "left": "a/a' = b/b' ≠ c/c'",
+          "right": "No solution"
+        },
+        {
+          "left": "a/a' = b/b' = c/c'",
+          "right": "Infinitely many"
+        },
+        {
+          "left": "a = 0, b ≠ 0 (1 var)",
+          "right": "No solution (1 var)"
+        }
+      ],
+      "explanation": "Solution count conditions."
+    },
+    {
+      "id": "l9_c3_tta_noi_004",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each extremum expression with its optimal value:",
+      "pairs": [
+        {
+          "left": "min(√x + 4/√x), x > 0",
+          "right": "4"
+        },
+        {
+          "left": "min(√x + 9/√x), x > 0",
+          "right": "6"
+        },
+        {
+          "left": "min(√x + 16/√x), x > 0",
+          "right": "8"
+        },
+        {
+          "left": "max(6/(x+2√x+3)), x ≥ 0",
+          "right": "2"
+        }
+      ],
+      "explanation": "AM–GM and denominator bounds."
+    },
+    {
+      "id": "l9_c3_tta_noi_005",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each extremum expression with its optimal value:",
+      "pairs": [
+        {
+          "left": "min(√x + 25/√x), x > 0",
+          "right": "10"
+        },
+        {
+          "left": "min(√x + 36/√x), x > 0",
+          "right": "12"
+        },
+        {
+          "left": "min(√x + 49/√x), x > 0",
+          "right": "14"
+        },
+        {
+          "left": "max(10/(x+4√x+5)), x ≥ 0",
+          "right": "2"
+        }
+      ],
+      "explanation": "AM–GM and denominator bounds."
+    },
+    {
+      "id": "l9_c3_tta_noi_006",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each geometry concept with its property:",
+      "pairs": [
+        {
+          "left": "Inscribed angle in semicircle",
+          "right": "90°"
+        },
+        {
+          "left": "Similar triangles area ratio",
+          "right": "k²"
+        },
+        {
+          "left": "Perimeter of OAMB",
+          "right": "2(R + MA)"
+        },
+        {
+          "left": "Inscribed angles on same arc",
+          "right": "Equal"
+        }
+      ],
+      "explanation": "Core geometry properties."
+    },
+    {
+      "id": "l9_c3_tta_sx_001",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange these real numbers in ASCENDING order:",
+      "items": [
+        "√2 + √3",
+        "3",
+        "2√2",
+        "√15"
+      ],
+      "answer": "2√2; 3; √2 + √3; √15",
+      "explanation": "2.83 < 3 < 3.15 < 3.87."
+    },
+    {
+      "id": "l9_c3_tta_sx_002",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange these steps for a 20-minute round strategy in logical order:",
+      "items": [
+        "Check units and rounding",
+        "Lock 18-20 basic items first",
+        "Solve word and extremum problems"
+      ],
+      "answer": "Lock 18-20 basic items first; Solve word and extremum problems; Check units and rounding",
+      "explanation": "Two-pass exam strategy."
+    },
+    {
+      "id": "l9_c3_tta_sx_003",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange these real numbers in DESCENDING order:",
+      "items": [
+        "3√2",
+        "√20",
+        "4",
+        "√15"
+      ],
+      "answer": "√20; 3√2; 4; √15",
+      "explanation": "√20 > √18 > √16 > √15."
+    },
+    {
+      "id": "l9_c3_tta_sx_004",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange these steps to find a fixed point of a line family:",
+      "items": [
+        "Solve system for (x0, y0)",
+        "Rewrite as mA + B = 0",
+        "Set A = 0 and B = 0",
+        "State the fixed point"
+      ],
+      "answer": "Rewrite as mA + B = 0; Set A = 0 and B = 0; Solve system for (x0, y0); State the fixed point",
+      "explanation": "Standard fixed-point method."
+    },
+    {
+      "id": "l9_c3_tta_sx_005",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange these real numbers in ASCENDING order:",
+      "items": [
+        "4√2",
+        "√35",
+        "5",
+        "2√7"
+      ],
+      "answer": "5; 2√7; 4√2; √35",
+      "explanation": "√25 < √28 < √32 < √35."
+    },
+    {
+      "id": "l9_c3_tta_sx_006",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange steps to test if 3 lines are concurrent:",
+      "items": [
+        "Substitute intersection into 3rd line",
+        "Find intersection of 2 fixed lines",
+        "Solve for parameter m",
+        "State the value of m"
+      ],
+      "answer": "Find intersection of 2 fixed lines; Substitute intersection into 3rd line; Solve for parameter m; State the value of m",
+      "explanation": "Standard concurrency method."
+    },
+    {
+      "id": "l9_c3_a_tn_001",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Local artisans ___ traditional patterns to their apprentices.",
+      "options": [
+        "pass down",
+        "turn off",
+        "run out",
+        "look up"
+      ],
+      "answer": 0,
+      "explanation": "Pass down."
+    },
+    {
+      "id": "l9_c3_a_tn_002",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Could you tell me where ___ authentic pottery?",
+      "options": [
+        "to buy",
+        "buy",
+        "buying",
+        "bought"
+      ],
+      "answer": 0,
+      "explanation": "Where + to V."
+    },
+    {
+      "id": "l9_c3_a_tn_003",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "We have studied at this school ___ 2023.",
+      "options": [
+        "since",
+        "for",
+        "at",
+        "in"
+      ],
+      "answer": 0,
+      "explanation": "Since + year."
+    },
+    {
+      "id": "l9_c3_a_tn_004",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Avoid ___ up late before important exams.",
+      "options": [
+        "staying",
+        "stay",
+        "to stay",
+        "stayed"
+      ],
+      "answer": 0,
+      "explanation": "Avoid + V-ing."
+    },
+    {
+      "id": "l9_c3_a_tn_005",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "She promised ___ us with the English project.",
+      "options": [
+        "to help",
+        "help",
+        "helping",
+        "helped"
+      ],
+      "answer": 0,
+      "explanation": "Promise + to V."
+    },
+    {
+      "id": "l9_c3_a_tn_006",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "If you feel tired, you ___ rest early.",
+      "options": [
+        "should",
+        "mustn't",
+        "can't",
+        "won't"
+      ],
+      "answer": 0,
+      "explanation": "Should advice."
+    },
+    {
+      "id": "l9_c3_a_tn_007",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "At 9 p.m. yesterday, they ___ for the test.",
+      "options": [
+        "were revising",
+        "revised",
+        "revise",
+        "have revised"
+      ],
+      "answer": 0,
+      "explanation": "Past continuous."
+    },
+    {
+      "id": "l9_c3_a_tn_008",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Please switch ___ the fan when leaving.",
+      "options": [
+        "off",
+        "on",
+        "in",
+        "up"
+      ],
+      "answer": 0,
+      "explanation": "Switch off."
+    },
+    {
+      "id": "l9_c3_a_tn_009",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "The ___ you practise, the faster you solve math.",
+      "options": [
+        "more",
+        "most",
+        "much",
+        "many"
+      ],
+      "answer": 0,
+      "explanation": "Double comparative."
+    },
+    {
+      "id": "l9_c3_a_tn_010",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "I wish I ___ closer to the library.",
+      "options": [
+        "lived",
+        "live",
+        "will live",
+        "living"
+      ],
+      "answer": 0,
+      "explanation": "Wish + V2."
+    },
+    {
+      "id": "l9_c3_a_tn_011",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "She suggested ___ by underground metro.",
+      "options": [
+        "travelling",
+        "travel",
+        "to travel",
+        "travelled"
+      ],
+      "answer": 0,
+      "explanation": "Suggest + V-ing."
+    },
+    {
+      "id": "l9_c3_a_tn_012",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Would you mind ___ the door?",
+      "options": [
+        "closing",
+        "close",
+        "to close",
+        "closed"
+      ],
+      "answer": 0,
+      "explanation": "Mind + V-ing."
+    },
+    {
+      "id": "l9_c3_a_tn_013",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Different stress:",
+      "options": [
+        "community",
+        "handicraft",
+        "pottery",
+        "memory"
+      ],
+      "answer": 0,
+      "explanation": "com-MU-ni-ty."
+    },
+    {
+      "id": "l9_c3_a_tn_014",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Different sound:",
+      "options": [
+        "honest",
+        "healthy",
+        "habit",
+        "highway"
+      ],
+      "answer": 0,
+      "explanation": "Silent h."
+    },
+    {
+      "id": "l9_c3_a_tn_015",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Traffic ___ slows down morning commutes.",
+      "options": [
+        "congestion",
+        "peace",
+        "silence",
+        "shade"
+      ],
+      "answer": 0,
+      "explanation": "Congestion."
+    },
+    {
+      "id": "l9_c3_a_tn_016",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Parents try to bridge the generation ___.",
+      "options": [
+        "gap",
+        "wall",
+        "line",
+        "road"
+      ],
+      "answer": 0,
+      "explanation": "Generation gap."
+    },
+    {
+      "id": "l9_c3_a_tn_017",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "We ran ___ of paper during the workshop.",
+      "options": [
+        "out",
+        "up",
+        "in",
+        "on"
+      ],
+      "answer": 0,
+      "explanation": "Run out of."
+    },
+    {
+      "id": "l9_c3_a_tn_018",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "He gave up ___ fast food.",
+      "options": [
+        "eating",
+        "eat",
+        "ate",
+        "eaten"
+      ],
+      "answer": 0,
+      "explanation": "Give up + V-ing."
+    },
+    {
+      "id": "l9_c3_a_tn_019",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Same meaning: 'Keep calm, or you will panic.'",
+      "options": [
+        "If you don't keep calm, you will panic.",
+        "If you keep calm, you panic.",
+        "Calmness causes panic.",
+        "Unless you panic, you are calm."
+      ],
+      "answer": 0,
+      "explanation": "Conditional rewrite."
+    },
+    {
+      "id": "l9_c3_a_tn_020",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'The more easy the test is, the happier we feel.'",
+      "options": [
+        "more easy",
+        "test",
+        "happier",
+        "feel"
+      ],
+      "answer": 0,
+      "explanation": "Use 'easier'."
+    },
+    {
+      "id": "l9_c3_a_tn_021",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Math reading: '80 notebooks at 12,000 VND each.' Total:",
+      "options": [
+        "960,000 VND",
+        "900,000 VND",
+        "860,000 VND",
+        "1,000,000 VND"
+      ],
+      "answer": 0,
+      "explanation": "80 * 12,000 = 960,000."
+    },
+    {
+      "id": "l9_c3_a_tn_022",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Math reading: '200 apples split into 8 equal baskets.' Each:",
+      "options": [
+        "25 apples",
+        "20 apples",
+        "30 apples",
+        "40 apples"
+      ],
+      "answer": 0,
+      "explanation": "200 / 8 = 25."
+    },
+    {
+      "id": "l9_c3_a_tn_023",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Correct sentence:",
+      "options": [
+        "Despite the noise, she studied carefully.",
+        "Although the noise, she studied.",
+        "Despite it was noisy, she studied.",
+        "In spite the noise, she studied."
+      ],
+      "answer": 0,
+      "explanation": "Despite + noun."
+    },
+    {
+      "id": "l9_c3_a_tn_024",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Polite response: 'Thank you very much!'",
+      "options": [
+        "You're welcome!",
+        "No, I don't.",
+        "Yes, I am.",
+        "Never mind me."
+      ],
+      "answer": 0,
+      "explanation": "Polite reply."
+    },
+    {
+      "id": "l9_c3_a_tn_025",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "We should ___ down on plastic bottles to protect nature.",
+      "options": [
+        "cut",
+        "put",
+        "get",
+        "go"
+      ],
+      "answer": 0,
+      "explanation": "Cut down on."
+    },
+    {
+      "id": "l9_c3_a_tn_026",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Could you show me how ___ this software?",
+      "options": [
+        "to use",
+        "use",
+        "using",
+        "used"
+      ],
+      "answer": 0,
+      "explanation": "How + to V."
+    },
+    {
+      "id": "l9_c3_a_tn_027",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "He has worked at this factory ___ five years.",
+      "options": [
+        "for",
+        "since",
+        "in",
+        "at"
+      ],
+      "answer": 0,
+      "explanation": "For + duration."
+    },
+    {
+      "id": "l9_c3_a_tn_028",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Do you mind ___ the volume down?",
+      "options": [
+        "turning",
+        "turn",
+        "to turn",
+        "turned"
+      ],
+      "answer": 0,
+      "explanation": "Mind + V-ing."
+    },
+    {
+      "id": "l9_c3_a_tn_029",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "They decided ___ to Da Nang this summer.",
+      "options": [
+        "to travel",
+        "travel",
+        "travelling",
+        "travelled"
+      ],
+      "answer": 0,
+      "explanation": "Decide + to V."
+    },
+    {
+      "id": "l9_c3_a_tn_030",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "If you want good marks, you ___ revise regularly.",
+      "options": [
+        "should",
+        "mustn't",
+        "can't",
+        "won't"
+      ],
+      "answer": 0,
+      "explanation": "Should advice."
+    },
+    {
+      "id": "l9_c3_a_tn_031",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "At 7 p.m. yesterday, I ___ dinner with my family.",
+      "options": [
+        "was having",
+        "had",
+        "have",
+        "am having"
+      ],
+      "answer": 0,
+      "explanation": "Past continuous."
+    },
+    {
+      "id": "l9_c3_a_tn_032",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Please turn ___ the lights when you leave.",
+      "options": [
+        "off",
+        "on",
+        "in",
+        "up"
+      ],
+      "answer": 0,
+      "explanation": "Turn off."
+    },
+    {
+      "id": "l9_c3_a_tn_033",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "The ___ the air is, the healthier people feel.",
+      "options": [
+        "cleaner",
+        "clean",
+        "cleanest",
+        "cleanly"
+      ],
+      "answer": 0,
+      "explanation": "Double comparative."
+    },
+    {
+      "id": "l9_c3_a_tn_034",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "I wish I ___ how to play the guitar.",
+      "options": [
+        "knew",
+        "know",
+        "will know",
+        "knowing"
+      ],
+      "answer": 0,
+      "explanation": "Wish + V2."
+    },
+    {
+      "id": "l9_c3_a_tn_035",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "She avoids ___ snacks late at night.",
+      "options": [
+        "eating",
+        "eat",
+        "to eat",
+        "ate"
+      ],
+      "answer": 0,
+      "explanation": "Avoid + V-ing."
+    },
+    {
+      "id": "l9_c3_a_tn_036",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Fancy ___ a walk along the river?",
+      "options": [
+        "taking",
+        "take",
+        "to take",
+        "took"
+      ],
+      "answer": 0,
+      "explanation": "Fancy + V-ing."
+    },
+    {
+      "id": "l9_c3_a_tn_037",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Different stress:",
+      "options": [
+        "attraction",
+        "artisan",
+        "fragrance",
+        "pottery"
+      ],
+      "answer": 0,
+      "explanation": "at-TRAC-tion."
+    },
+    {
+      "id": "l9_c3_a_tn_038",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Different sound:",
+      "options": [
+        "school",
+        "chair",
+        "child",
+        "cheese"
+      ],
+      "answer": 0,
+      "explanation": "/k/ vs /tʃ/."
+    },
+    {
+      "id": "l9_c3_a_tn_039",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Heavy traffic causes serious ___.",
+      "options": [
+        "congestion",
+        "silence",
+        "freshness",
+        "peace"
+      ],
+      "answer": 0,
+      "explanation": "Congestion."
+    },
+    {
+      "id": "l9_c3_a_tn_040",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Good communication bridges the generation ___.",
+      "options": [
+        "gap",
+        "wall",
+        "line",
+        "road"
+      ],
+      "answer": 0,
+      "explanation": "Generation gap."
+    },
+    {
+      "id": "l9_c3_a_tn_041",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Our team ran ___ of time before finishing.",
+      "options": [
+        "out",
+        "up",
+        "in",
+        "on"
+      ],
+      "answer": 0,
+      "explanation": "Run out of."
+    },
+    {
+      "id": "l9_c3_a_tn_042",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "My dad gave up ___ coffee.",
+      "options": [
+        "drinking",
+        "drink",
+        "drank",
+        "drunk"
+      ],
+      "answer": 0,
+      "explanation": "Give up + V-ing."
+    },
+    {
+      "id": "l9_c3_a_tn_043",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Same meaning: 'Study hard, or you will fail.'",
+      "options": [
+        "If you don't study hard, you will fail.",
+        "If you study hard, you fail.",
+        "Hard study causes failure.",
+        "Unless you fail, you study."
+      ],
+      "answer": 0,
+      "explanation": "Conditional rewrite."
+    },
+    {
+      "id": "l9_c3_a_tn_044",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find mistake: 'The more fast you run, the sooner you arrive.'",
+      "options": [
+        "more fast",
+        "run",
+        "sooner",
+        "arrive"
+      ],
+      "answer": 0,
+      "explanation": "Use 'faster'."
+    },
+    {
+      "id": "l9_c3_a_tn_045",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Math reading: '50 bottles at 14,000 VND each.' Total:",
+      "options": [
+        "700,000 VND",
+        "600,000 VND",
+        "750,000 VND",
+        "800,000 VND"
+      ],
+      "answer": 0,
+      "explanation": "50 * 14,000 = 700,000."
+    },
+    {
+      "id": "l9_c3_a_tn_046",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Math reading: '240 chairs in 6 equal rows.' Per row:",
+      "options": [
+        "40 chairs",
+        "30 chairs",
+        "50 chairs",
+        "60 chairs"
+      ],
+      "answer": 0,
+      "explanation": "240 / 6 = 40."
+    },
+    {
+      "id": "l9_c3_a_tn_047",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Correct sentence:",
+      "options": [
+        "Although it was cold, they went jogging.",
+        "Despite it was cold, they went.",
+        "Although the cold weather, they went.",
+        "In spite the cold, they went."
+      ],
+      "answer": 0,
+      "explanation": "Although + clause."
+    },
+    {
+      "id": "l9_c3_a_tn_048",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Polite response: 'I'm sorry I'm late.'",
+      "options": [
+        "That's all right.",
+        "Yes, I am.",
+        "No, thanks.",
+        "Never mind me."
+      ],
+      "answer": 0,
+      "explanation": "Polite reply."
+    },
+    {
+      "id": "l9_c3_a_tn_049",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "They ___ down their ceramic craft for five generations.",
+      "options": [
+        "passed",
+        "turned",
+        "ran",
+        "looked"
+      ],
+      "answer": 0,
+      "explanation": "Passed down."
+    },
+    {
+      "id": "l9_c3_a_tn_050",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Do you know ___ to go for a quiet picnic?",
+      "options": [
+        "where",
+        "what",
+        "who",
+        "when"
+      ],
+      "answer": 0,
+      "explanation": "Where + to V."
+    },
+    {
+      "id": "l9_c3_a_tn_051",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "We haven't met our coach ___ last June.",
+      "options": [
+        "since",
+        "for",
+        "at",
+        "in"
+      ],
+      "answer": 0,
+      "explanation": "Since + point in time."
+    },
+    {
+      "id": "l9_c3_a_tn_052",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Avoid ___ too much sugar every day.",
+      "options": [
+        "eating",
+        "eat",
+        "to eat",
+        "ate"
+      ],
+      "answer": 0,
+      "explanation": "Avoid + V-ing."
+    },
+    {
+      "id": "l9_c3_a_tn_053",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "He agreed ___ us with the presentation.",
+      "options": [
+        "to help",
+        "help",
+        "helping",
+        "helped"
+      ],
+      "answer": 0,
+      "explanation": "Agree + to V."
+    },
+    {
+      "id": "l9_c3_a_tn_054",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "If you want better sleep, you ___ turn off screens early.",
+      "options": [
+        "should",
+        "mustn't",
+        "can't",
+        "won't"
+      ],
+      "answer": 0,
+      "explanation": "Should advice."
+    },
+    {
+      "id": "l9_c3_a_tn_055",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "At 8 a.m. yesterday, they ___ the old temple.",
+      "options": [
+        "were visiting",
+        "visited",
+        "visit",
+        "have visited"
+      ],
+      "answer": 0,
+      "explanation": "Past continuous."
+    },
+    {
+      "id": "l9_c3_a_tn_056",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Please switch ___ your phone during the exam.",
+      "options": [
+        "off",
+        "on",
+        "in",
+        "up"
+      ],
+      "answer": 0,
+      "explanation": "Switch off."
+    },
+    {
+      "id": "l9_c3_a_tn_057",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "The ___ we start, the sooner we finish.",
+      "options": [
+        "earlier",
+        "early",
+        "earliest",
+        "more early"
+      ],
+      "answer": 0,
+      "explanation": "Double comparative."
+    },
+    {
+      "id": "l9_c3_a_tn_058",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "I wish I ___ taller to play volleyball.",
+      "options": [
+        "were",
+        "am",
+        "will be",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "Wish + were."
+    },
+    {
+      "id": "l9_c3_a_tn_059",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "She suggested ___ a recycling club.",
+      "options": [
+        "starting",
+        "start",
+        "to start",
+        "started"
+      ],
+      "answer": 0,
+      "explanation": "Suggest + V-ing."
+    },
+    {
+      "id": "l9_c3_a_tn_060",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Would you mind ___ me that dictionary?",
+      "options": [
+        "passing",
+        "pass",
+        "to pass",
+        "passed"
+      ],
+      "answer": 0,
+      "explanation": "Mind + V-ing."
+    },
+    {
+      "id": "l9_c3_a_tn_061",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Different stress:",
+      "options": [
+        "facilities",
+        "handicraft",
+        "pottery",
+        "memory"
+      ],
+      "answer": 0,
+      "explanation": "fa-CI-li-ties."
+    },
+    {
+      "id": "l9_c3_a_tn_062",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Different sound:",
+      "options": [
+        "hour",
+        "hand",
+        "home",
+        "heart"
+      ],
+      "answer": 0,
+      "explanation": "Silent h."
+    },
+    {
+      "id": "l9_c3_a_tn_063",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Heavy rain caused bad traffic ___.",
+      "options": [
+        "congestion",
+        "peace",
+        "silence",
+        "shade"
+      ],
+      "answer": 0,
+      "explanation": "Congestion."
+    },
+    {
+      "id": "l9_c3_a_tn_064",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Open talks help bridge the generation ___.",
+      "options": [
+        "gap",
+        "wall",
+        "line",
+        "road"
+      ],
+      "answer": 0,
+      "explanation": "Generation gap."
+    },
+    {
+      "id": "l9_c3_a_tn_065",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "We ran ___ of milk this morning.",
+      "options": [
+        "out",
+        "up",
+        "in",
+        "on"
+      ],
+      "answer": 0,
+      "explanation": "Run out of."
+    },
+    {
+      "id": "l9_c3_a_tn_066",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "He gave up ___ sugary drinks.",
+      "options": [
+        "having",
+        "have",
+        "had",
+        "to have"
+      ],
+      "answer": 0,
+      "explanation": "Give up + V-ing."
+    },
+    {
+      "id": "l9_c3_a_tn_067",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Same meaning: 'Hurry up, or you will miss the train.'",
+      "options": [
+        "If you don't hurry up, you will miss the train.",
+        "If you hurry up, you miss the train.",
+        "Hurrying causes delays.",
+        "Unless you miss it, hurry."
+      ],
+      "answer": 0,
+      "explanation": "Conditional rewrite."
+    },
+    {
+      "id": "l9_c3_a_tn_068",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find mistake: 'The more busy the market is, the louder it gets.'",
+      "options": [
+        "more busy",
+        "market",
+        "louder",
+        "gets"
+      ],
+      "answer": 0,
+      "explanation": "Use 'busier'."
+    },
+    {
+      "id": "l9_c3_a_tn_069",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Math reading: '60 mugs at 15,000 VND each.' Total:",
+      "options": [
+        "900,000 VND",
+        "800,000 VND",
+        "850,000 VND",
+        "950,000 VND"
+      ],
+      "answer": 0,
+      "explanation": "60 * 15,000 = 900,000."
+    },
+    {
+      "id": "l9_c3_a_tn_070",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Math reading: '300 books split into 10 equal shelves.' Each:",
+      "options": [
+        "30 books",
+        "25 books",
+        "35 books",
+        "40 books"
+      ],
+      "answer": 0,
+      "explanation": "300 / 10 = 30."
+    },
+    {
+      "id": "l9_c3_a_tn_071",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Correct sentence:",
+      "options": [
+        "Despite the heavy traffic, we arrived on time.",
+        "Although the heavy traffic, we arrived.",
+        "Despite it was heavy, we arrived.",
+        "In spite the traffic, we arrived."
+      ],
+      "answer": 0,
+      "explanation": "Despite + noun phrase."
+    },
+    {
+      "id": "l9_c3_a_tn_072",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Polite response: 'Could you pass the salt?'",
+      "options": [
+        "Sure, here you are.",
+        "No, I don't.",
+        "Yes, I am.",
+        "Never mind me."
+      ],
+      "answer": 0,
+      "explanation": "Polite reply."
+    },
+    {
+      "id": "l9_c3_a_chon_001",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL community helpers:",
+      "options": [
+        "firefighter",
+        "garbage collector",
+        "electrician",
+        "suburb"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Helpers."
+    },
+    {
+      "id": "l9_c3_a_chon_002",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL verbs taking V-ing:",
+      "options": [
+        "enjoy",
+        "avoid",
+        "mind",
+        "decide"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Gerunds."
+    },
+    {
+      "id": "l9_c3_a_chon_003",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL urban transport terms:",
+      "options": [
+        "metro",
+        "sky train",
+        "flyover",
+        "barefoot"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Transport."
+    },
+    {
+      "id": "l9_c3_a_chon_004",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL valid Present Perfect phrases:",
+      "options": [
+        "since 2020",
+        "for three years",
+        "never seen",
+        "since two days"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Time markers."
+    },
+    {
+      "id": "l9_c3_a_chon_005",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL correct wish sentences:",
+      "options": [
+        "I wish I knew.",
+        "She wishes she could go.",
+        "We wish it were warm.",
+        "I wish I am there."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Wish."
+    },
+    {
+      "id": "l9_c3_a_chon_006",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL positive adjectives:",
+      "options": [
+        "memorable",
+        "liveable",
+        "optimistic",
+        "embarrassing"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Positive."
+    },
+    {
+      "id": "l9_c3_a_chon_007",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL correct Type 1 Conditionals:",
+      "options": [
+        "If it rains, we will stay.",
+        "If you study, you can pass.",
+        "If he runs, he might win.",
+        "If she will come, I go."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Conditionals."
+    },
+    {
+      "id": "l9_c3_a_chon_008",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL correct phrasal verbs:",
+      "options": [
+        "cut down on",
+        "pass down",
+        "carry out",
+        "hang off with"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Phrasal verbs."
+    },
+    {
+      "id": "l9_c3_a_chon_009",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL healthy habits:",
+      "options": [
+        "Eating greens",
+        "Sleeping 8 hours",
+        "Doing yoga",
+        "Skipping meals"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Healthy."
+    },
+    {
+      "id": "l9_c3_a_chon_010",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL verbs taking 'to V':",
+      "options": [
+        "want",
+        "agree",
+        "hope",
+        "enjoy"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Infinitives."
+    },
+    {
+      "id": "l9_c3_a_chon_011",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL heritage words:",
+      "options": [
+        "monument",
+        "communal",
+        "barefoot",
+        "metro"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Heritage."
+    },
+    {
+      "id": "l9_c3_a_chon_012",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL correct Present Perfect phrases:",
+      "options": [
+        "already done",
+        "never tried",
+        "just arrived",
+        "ago two years"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Markers."
+    },
+    {
+      "id": "l9_c3_a_chon_013",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL correct wish forms:",
+      "options": [
+        "I wish I had.",
+        "She wishes she were.",
+        "We wish we could.",
+        "I wish I will."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Wish."
+    },
+    {
+      "id": "l9_c3_a_chon_014",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL city problems:",
+      "options": [
+        "congestion",
+        "pollution",
+        "noise",
+        "freshness"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "City issues."
+    },
+    {
+      "id": "l9_c3_a_chon_015",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL correct First Conditionals:",
+      "options": [
+        "If it is sunny, we go.",
+        "If you try, you can win.",
+        "If he leaves early, he might catch it.",
+        "If she will study, she passes."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Type 1."
+    },
+    {
+      "id": "l9_c3_a_chon_016",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL correct phrasal verbs:",
+      "options": [
+        "look around",
+        "get around",
+        "hang out with",
+        "carry off a survey"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Phrasal verbs."
+    },
+    {
+      "id": "l9_c3_a_chon_017",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL community helpers:",
+      "options": [
+        "police officer",
+        "artisan",
+        "firefighter",
+        "highway"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Helpers."
+    },
+    {
+      "id": "l9_c3_a_chon_018",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL verbs taking V-ing:",
+      "options": [
+        "fancy",
+        "avoid",
+        "finish",
+        "plan"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Gerunds."
+    },
+    {
+      "id": "l9_c3_a_chon_019",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL urban features:",
+      "options": [
+        "flyover",
+        "sky train",
+        "metro",
+        "coconut"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "City life."
+    },
+    {
+      "id": "l9_c3_a_chon_020",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL valid Present Perfect markers:",
+      "options": [
+        "since 2021",
+        "for two years",
+        "never tried",
+        "since three days"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Markers."
+    },
+    {
+      "id": "l9_c3_a_chon_021",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL correct wish sentences:",
+      "options": [
+        "I wish I had.",
+        "She wishes she knew.",
+        "We wish we could.",
+        "I wish I can."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Wish."
+    },
+    {
+      "id": "l9_c3_a_chon_022",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL positive adjectives:",
+      "options": [
+        "exhilarating",
+        "picturesque",
+        "memorable",
+        "helpless"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Positive."
+    },
+    {
+      "id": "l9_c3_a_chon_023",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL correct Type 1 Conditionals:",
+      "options": [
+        "If it is cold, wear a coat.",
+        "If you try, you can win.",
+        "If he studies, he might pass.",
+        "If she will run, I walk."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Type 1."
+    },
+    {
+      "id": "l9_c3_a_chon_024",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL correct phrasal verbs:",
+      "options": [
+        "cut down on",
+        "hand down",
+        "find out",
+        "hang off with"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Phrasal verbs."
+    },
+    {
+      "id": "l9_c3_a_dt_001",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "ONE word: She has lived here ___ 2019.",
+      "answer": "since",
+      "acceptedAnswers": [
+        "since"
+      ],
+      "explanation": "Since + year."
+    },
+    {
+      "id": "l9_c3_a_dt_002",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "ONE word: Please turn ___ the TV.",
+      "answer": "off",
+      "acceptedAnswers": [
+        "off"
+      ],
+      "explanation": "Turn off."
+    },
+    {
+      "id": "l9_c3_a_dt_003",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "ONE word: He is proud ___ his heritage.",
+      "answer": "of",
+      "acceptedAnswers": [
+        "of"
+      ],
+      "explanation": "Proud of."
+    },
+    {
+      "id": "l9_c3_a_dt_004",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "ONE word: Local ___ paint folk pictures.",
+      "answer": "artisans",
+      "acceptedAnswers": [
+        "artisans"
+      ],
+      "explanation": "Artisans."
+    },
+    {
+      "id": "l9_c3_a_dt_005",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Comparative: The ___ (fast) you run, the sooner you finish.",
+      "answer": "faster",
+      "acceptedAnswers": [
+        "faster"
+      ],
+      "explanation": "Faster."
+    },
+    {
+      "id": "l9_c3_a_dt_006",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Wish V2: I wish I ___ (have) more time.",
+      "answer": "had",
+      "acceptedAnswers": [
+        "had"
+      ],
+      "explanation": "Had."
+    },
+    {
+      "id": "l9_c3_a_dt_007",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Gerund: Avoid ___ (make) careless mistakes.",
+      "answer": "making",
+      "acceptedAnswers": [
+        "making"
+      ],
+      "explanation": "Making."
+    },
+    {
+      "id": "l9_c3_a_dt_008",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Preposition: Keep ___ learning!",
+      "answer": "on",
+      "acceptedAnswers": [
+        "on"
+      ],
+      "explanation": "Keep on."
+    },
+    {
+      "id": "l9_c3_a_dt_009",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Noun of 'preserve':",
+      "answer": "preservation",
+      "acceptedAnswers": [
+        "preservation"
+      ],
+      "explanation": "Preservation."
+    },
+    {
+      "id": "l9_c3_a_dt_010",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Adjective of 'tradition':",
+      "answer": "traditional",
+      "acceptedAnswers": [
+        "traditional"
+      ],
+      "explanation": "Traditional."
+    },
+    {
+      "id": "l9_c3_a_dt_011",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Past continuous (2 words): At 8 p.m. yesterday, he ___ ___ (read).",
+      "answer": "was reading",
+      "acceptedAnswers": [
+        "was reading"
+      ],
+      "explanation": "Was reading."
+    },
+    {
+      "id": "l9_c3_a_dt_012",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "ONE word: ___ you practise, you will improve.",
+      "answer": "If",
+      "acceptedAnswers": [
+        "If"
+      ],
+      "explanation": "If."
+    },
+    {
+      "id": "l9_c3_a_dt_013",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "ONE word: I have lived here ___ 2017.",
+      "answer": "since",
+      "acceptedAnswers": [
+        "since"
+      ],
+      "explanation": "Since."
+    },
+    {
+      "id": "l9_c3_a_dt_014",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "ONE word: Turn ___ the light, please.",
+      "answer": "on",
+      "acceptedAnswers": [
+        "on"
+      ],
+      "explanation": "Turn on."
+    },
+    {
+      "id": "l9_c3_a_dt_015",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "ONE word: She is fond ___ music.",
+      "answer": "of",
+      "acceptedAnswers": [
+        "of"
+      ],
+      "explanation": "Fond of."
+    },
+    {
+      "id": "l9_c3_a_dt_016",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "ONE word: Skilled ___ make vases.",
+      "answer": "artisans",
+      "acceptedAnswers": [
+        "artisans"
+      ],
+      "explanation": "Artisans."
+    },
+    {
+      "id": "l9_c3_a_dt_017",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Comparative: The ___ (hard) you work, the better.",
+      "answer": "harder",
+      "acceptedAnswers": [
+        "harder"
+      ],
+      "explanation": "Harder."
+    },
+    {
+      "id": "l9_c3_a_dt_018",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Wish V2: I wish I ___ (live) near school.",
+      "answer": "lived",
+      "acceptedAnswers": [
+        "lived"
+      ],
+      "explanation": "Lived."
+    },
+    {
+      "id": "l9_c3_a_dt_019",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Gerund: He suggested ___ (walk) home.",
+      "answer": "walking",
+      "acceptedAnswers": [
+        "walking"
+      ],
+      "explanation": "Walking."
+    },
+    {
+      "id": "l9_c3_a_dt_020",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Preposition: Proud ___ our village.",
+      "answer": "of",
+      "acceptedAnswers": [
+        "of"
+      ],
+      "explanation": "Proud of."
+    },
+    {
+      "id": "l9_c3_a_dt_021",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Noun of 'attract':",
+      "answer": "attraction",
+      "acceptedAnswers": [
+        "attraction"
+      ],
+      "explanation": "Attraction."
+    },
+    {
+      "id": "l9_c3_a_dt_022",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Adjective of 'optimism':",
+      "answer": "optimistic",
+      "acceptedAnswers": [
+        "optimistic"
+      ],
+      "explanation": "Optimistic."
+    },
+    {
+      "id": "l9_c3_a_dt_023",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Past continuous (2 words): At 6 p.m. yesterday, they ___ ___ (cook).",
+      "answer": "were cooking",
+      "acceptedAnswers": [
+        "were cooking"
+      ],
+      "explanation": "Were cooking."
+    },
+    {
+      "id": "l9_c3_a_dt_024",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "ONE word: ___ it rains, bring an umbrella.",
+      "answer": "If",
+      "acceptedAnswers": [
+        "If"
+      ],
+      "explanation": "If."
+    },
+    {
+      "id": "l9_c3_a_dt_025",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "ONE word: They have known us ___ 2018.",
+      "answer": "since",
+      "acceptedAnswers": [
+        "since"
+      ],
+      "explanation": "Since."
+    },
+    {
+      "id": "l9_c3_a_dt_026",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "ONE word: Turn ___ the tap to save water.",
+      "answer": "off",
+      "acceptedAnswers": [
+        "off"
+      ],
+      "explanation": "Turn off."
+    },
+    {
+      "id": "l9_c3_a_dt_027",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "ONE word: He is keen ___ cycling.",
+      "answer": "on",
+      "acceptedAnswers": [
+        "on"
+      ],
+      "explanation": "Keen on."
+    },
+    {
+      "id": "l9_c3_a_dt_028",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "ONE word: Local ___ weave bamboo baskets.",
+      "answer": "artisans",
+      "acceptedAnswers": [
+        "artisans"
+      ],
+      "explanation": "Artisans."
+    },
+    {
+      "id": "l9_c3_a_dt_029",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Comparative: The ___ (soon) you leave, the better.",
+      "answer": "sooner",
+      "acceptedAnswers": [
+        "sooner"
+      ],
+      "explanation": "Sooner."
+    },
+    {
+      "id": "l9_c3_a_dt_030",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Wish V2: I wish I ___ (can) sing well.",
+      "answer": "could",
+      "acceptedAnswers": [
+        "could"
+      ],
+      "explanation": "Could."
+    },
+    {
+      "id": "l9_c3_a_dt_031",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Gerund: Avoid ___ (scroll) late at night.",
+      "answer": "scrolling",
+      "acceptedAnswers": [
+        "scrolling"
+      ],
+      "explanation": "Scrolling."
+    },
+    {
+      "id": "l9_c3_a_dt_032",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Preposition: Cut down ___ plastic.",
+      "answer": "on",
+      "acceptedAnswers": [
+        "on"
+      ],
+      "explanation": "Cut down on."
+    },
+    {
+      "id": "l9_c3_a_dt_033",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Noun of 'depend' (prefix in-):",
+      "answer": "independence",
+      "acceptedAnswers": [
+        "independence"
+      ],
+      "explanation": "Independence."
+    },
+    {
+      "id": "l9_c3_a_dt_034",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Adjective of 'live':",
+      "answer": "liveable",
+      "acceptedAnswers": [
+        "liveable",
+        "livable"
+      ],
+      "explanation": "Liveable."
+    },
+    {
+      "id": "l9_c3_a_dt_035",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Past continuous (2 words): At 9 a.m. yesterday, she ___ ___ (paint).",
+      "answer": "was painting",
+      "acceptedAnswers": [
+        "was painting"
+      ],
+      "explanation": "Was painting."
+    },
+    {
+      "id": "l9_c3_a_dt_036",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "ONE word: ___ you practise daily, you succeed.",
+      "answer": "If",
+      "acceptedAnswers": [
+        "If"
+      ],
+      "explanation": "If."
+    },
+    {
+      "id": "l9_c3_a_noi_001",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match verbs with nouns:",
+      "pairs": [
+        {
+          "left": "meet",
+          "right": "a deadline"
+        },
+        {
+          "left": "pass down",
+          "right": "a craft"
+        },
+        {
+          "left": "carry out",
+          "right": "a survey"
+        },
+        {
+          "left": "bridge",
+          "right": "a gap"
+        }
+      ],
+      "explanation": "Collocations."
+    },
+    {
+      "id": "l9_c3_a_noi_002",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match words with definitions:",
+      "pairs": [
+        {
+          "left": "suburb",
+          "right": "outer area"
+        },
+        {
+          "left": "priority",
+          "right": "top task"
+        },
+        {
+          "left": "flora",
+          "right": "plants"
+        },
+        {
+          "left": "fauna",
+          "right": "animals"
+        }
+      ],
+      "explanation": "Vocab."
+    },
+    {
+      "id": "l9_c3_a_noi_003",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match verbs with patterns:",
+      "pairs": [
+        {
+          "left": "enjoy",
+          "right": "V-ing"
+        },
+        {
+          "left": "decide",
+          "right": "to V"
+        },
+        {
+          "left": "should",
+          "right": "bare V"
+        },
+        {
+          "left": "mind",
+          "right": "V-ing"
+        }
+      ],
+      "explanation": "Patterns."
+    },
+    {
+      "id": "l9_c3_a_noi_004",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match tenses with markers:",
+      "pairs": [
+        {
+          "left": "Present Perfect",
+          "right": "since 2020"
+        },
+        {
+          "left": "Past Continuous",
+          "right": "at 8 p.m. yesterday"
+        },
+        {
+          "left": "Past Simple",
+          "right": "yesterday"
+        },
+        {
+          "left": "Future Simple",
+          "right": "tomorrow"
+        }
+      ],
+      "explanation": "Markers."
+    },
+    {
+      "id": "l9_c3_a_noi_005",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match nouns with adjectives:",
+      "pairs": [
+        {
+          "left": "memory",
+          "right": "memorable"
+        },
+        {
+          "left": "confidence",
+          "right": "confident"
+        },
+        {
+          "left": "nature",
+          "right": "natural"
+        },
+        {
+          "left": "history",
+          "right": "historical"
+        }
+      ],
+      "explanation": "Word forms."
+    },
+    {
+      "id": "l9_c3_a_noi_006",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match city terms:",
+      "pairs": [
+        {
+          "left": "metro",
+          "right": "underground train"
+        },
+        {
+          "left": "flyover",
+          "right": "elevated road"
+        },
+        {
+          "left": "pavement",
+          "right": "walking path"
+        },
+        {
+          "left": "downtown",
+          "right": "city centre"
+        }
+      ],
+      "explanation": "City life."
+    },
+    {
+      "id": "l9_c3_a_noi_007",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match stress patterns:",
+      "pairs": [
+        {
+          "left": "artisan",
+          "right": "1st syllable"
+        },
+        {
+          "left": "attraction",
+          "right": "2nd syllable"
+        },
+        {
+          "left": "democratic",
+          "right": "3rd syllable"
+        },
+        {
+          "left": "volunteer",
+          "right": "3rd syllable"
+        }
+      ],
+      "explanation": "Stress."
+    },
+    {
+      "id": "l9_c3_a_noi_008",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match antonyms:",
+      "pairs": [
+        {
+          "left": "ancient",
+          "right": "modern"
+        },
+        {
+          "left": "noisy",
+          "right": "quiet"
+        },
+        {
+          "left": "crowded",
+          "right": "empty"
+        },
+        {
+          "left": "polluted",
+          "right": "clean"
+        }
+      ],
+      "explanation": "Antonyms."
+    },
+    {
+      "id": "l9_c3_a_noi_009",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match verbs with nouns:",
+      "pairs": [
+        {
+          "left": "take",
+          "right": "notes"
+        },
+        {
+          "left": "keep",
+          "right": "fit"
+        },
+        {
+          "left": "do",
+          "right": "research"
+        },
+        {
+          "left": "make",
+          "right": "a plan"
+        }
+      ],
+      "explanation": "Collocations."
+    },
+    {
+      "id": "l9_c3_a_noi_010",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match words with definitions:",
+      "pairs": [
+        {
+          "left": "privacy",
+          "right": "personal space"
+        },
+        {
+          "left": "deadline",
+          "right": "due date"
+        },
+        {
+          "left": "campus",
+          "right": "school yard"
+        },
+        {
+          "left": "amenity",
+          "right": "useful facility"
+        }
+      ],
+      "explanation": "Vocab."
+    },
+    {
+      "id": "l9_c3_a_noi_011",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match verbs with patterns:",
+      "pairs": [
+        {
+          "left": "fancy",
+          "right": "V-ing"
+        },
+        {
+          "left": "promise",
+          "right": "to V"
+        },
+        {
+          "left": "can",
+          "right": "bare V"
+        },
+        {
+          "left": "avoid",
+          "right": "V-ing"
+        }
+      ],
+      "explanation": "Patterns."
+    },
+    {
+      "id": "l9_c3_a_noi_012",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match tenses with uses:",
+      "pairs": [
+        {
+          "left": "Present Perfect",
+          "right": "experience"
+        },
+        {
+          "left": "Past Continuous",
+          "right": "in progress"
+        },
+        {
+          "left": "Past Simple",
+          "right": "finished past"
+        },
+        {
+          "left": "First Conditional",
+          "right": "real future"
+        }
+      ],
+      "explanation": "Tenses."
+    },
+    {
+      "id": "l9_c3_a_noi_013",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match nouns with adjectives:",
+      "pairs": [
+        {
+          "left": "tradition",
+          "right": "traditional"
+        },
+        {
+          "left": "democracy",
+          "right": "democratic"
+        },
+        {
+          "left": "danger",
+          "right": "dangerous"
+        },
+        {
+          "left": "beauty",
+          "right": "beautiful"
+        }
+      ],
+      "explanation": "Word forms."
+    },
+    {
+      "id": "l9_c3_a_noi_014",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match transport terms:",
+      "pairs": [
+        {
+          "left": "tram",
+          "right": "street rail"
+        },
+        {
+          "left": "ferry",
+          "right": "water boat"
+        },
+        {
+          "left": "coach",
+          "right": "intercity bus"
+        },
+        {
+          "left": "subway",
+          "right": "underground train"
+        }
+      ],
+      "explanation": "Transport."
+    },
+    {
+      "id": "l9_c3_a_noi_015",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match stress patterns:",
+      "pairs": [
+        {
+          "left": "handicraft",
+          "right": "1st syllable"
+        },
+        {
+          "left": "community",
+          "right": "2nd syllable"
+        },
+        {
+          "left": "memory",
+          "right": "1st syllable"
+        },
+        {
+          "left": "pollution",
+          "right": "2nd syllable"
+        }
+      ],
+      "explanation": "Stress."
+    },
+    {
+      "id": "l9_c3_a_noi_016",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match synonyms:",
+      "pairs": [
+        {
+          "left": "huge",
+          "right": "enormous"
+        },
+        {
+          "left": "tiny",
+          "right": "very small"
+        },
+        {
+          "left": "calm",
+          "right": "peaceful"
+        },
+        {
+          "left": "clever",
+          "right": "smart"
+        }
+      ],
+      "explanation": "Synonyms."
+    },
+    {
+      "id": "l9_c3_a_noi_017",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match verbs with nouns:",
+      "pairs": [
+        {
+          "left": "take",
+          "right": "a rest"
+        },
+        {
+          "left": "keep",
+          "right": "traditions alive"
+        },
+        {
+          "left": "meet",
+          "right": "a deadline"
+        },
+        {
+          "left": "carry out",
+          "right": "a project"
+        }
+      ],
+      "explanation": "Collocations."
+    },
+    {
+      "id": "l9_c3_a_noi_018",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match words with definitions:",
+      "pairs": [
+        {
+          "left": "counsellor",
+          "right": "advisor"
+        },
+        {
+          "left": "distraction",
+          "right": "focus breaker"
+        },
+        {
+          "left": "monument",
+          "right": "historic structure"
+        },
+        {
+          "left": "amenity",
+          "right": "useful feature"
+        }
+      ],
+      "explanation": "Vocab."
+    },
+    {
+      "id": "l9_c3_a_noi_019",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match verbs with patterns:",
+      "pairs": [
+        {
+          "left": "mind",
+          "right": "V-ing"
+        },
+        {
+          "left": "agree",
+          "right": "to V"
+        },
+        {
+          "left": "must",
+          "right": "bare V"
+        },
+        {
+          "left": "enjoy",
+          "right": "V-ing"
+        }
+      ],
+      "explanation": "Patterns."
+    },
+    {
+      "id": "l9_c3_a_noi_020",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match tenses with uses:",
+      "pairs": [
+        {
+          "left": "Present Perfect",
+          "right": "since/for"
+        },
+        {
+          "left": "Past Continuous",
+          "right": "at 8 p.m. yesterday"
+        },
+        {
+          "left": "Past Simple",
+          "right": "ago"
+        },
+        {
+          "left": "First Conditional",
+          "right": "if + present"
+        }
+      ],
+      "explanation": "Tenses."
+    },
+    {
+      "id": "l9_c3_a_noi_021",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match nouns with adjectives:",
+      "pairs": [
+        {
+          "left": "confidence",
+          "right": "confident"
+        },
+        {
+          "left": "optimism",
+          "right": "optimistic"
+        },
+        {
+          "left": "memory",
+          "right": "memorable"
+        },
+        {
+          "left": "nature",
+          "right": "natural"
+        }
+      ],
+      "explanation": "Word forms."
+    },
+    {
+      "id": "l9_c3_a_noi_022",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match city terms:",
+      "pairs": [
+        {
+          "left": "subway",
+          "right": "underground rail"
+        },
+        {
+          "left": "flyover",
+          "right": "road bridge"
+        },
+        {
+          "left": "pavement",
+          "right": "sidewalk"
+        },
+        {
+          "left": "suburb",
+          "right": "outer town"
+        }
+      ],
+      "explanation": "City life."
+    },
+    {
+      "id": "l9_c3_a_noi_023",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match stress patterns:",
+      "pairs": [
+        {
+          "left": "pottery",
+          "right": "1st syllable"
+        },
+        {
+          "left": "attraction",
+          "right": "2nd syllable"
+        },
+        {
+          "left": "democratic",
+          "right": "3rd syllable"
+        },
+        {
+          "left": "volunteer",
+          "right": "3rd syllable"
+        }
+      ],
+      "explanation": "Stress."
+    },
+    {
+      "id": "l9_c3_a_noi_024",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match opposites:",
+      "pairs": [
+        {
+          "left": "modern",
+          "right": "ancient"
+        },
+        {
+          "left": "quiet",
+          "right": "noisy"
+        },
+        {
+          "left": "empty",
+          "right": "crowded"
+        },
+        {
+          "left": "clean",
+          "right": "polluted"
+        }
+      ],
+      "explanation": "Antonyms."
+    },
+    {
+      "id": "l9_c3_a_sx_001",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "save",
+        "We",
+        "energy.",
+        "should"
+      ],
+      "answer": "We should save energy.",
+      "explanation": "Modal."
+    },
+    {
+      "id": "l9_c3_a_sx_002",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "plans",
+        "Lan",
+        "to study",
+        "hard."
+      ],
+      "answer": "Lan plans to study hard.",
+      "explanation": "Plan + to V."
+    },
+    {
+      "id": "l9_c3_a_sx_003",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "The",
+        "earlier,",
+        "the",
+        "better."
+      ],
+      "answer": "The earlier, the better.",
+      "explanation": "Comparative."
+    },
+    {
+      "id": "l9_c3_a_sx_004",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "wish",
+        "I",
+        "knew",
+        "I",
+        "that."
+      ],
+      "answer": "I wish I knew that.",
+      "explanation": "Wish."
+    },
+    {
+      "id": "l9_c3_a_sx_005",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "you",
+        "If",
+        "hurry,",
+        "catch it.",
+        "you will"
+      ],
+      "answer": "If you hurry, you will catch it.",
+      "explanation": "Conditional."
+    },
+    {
+      "id": "l9_c3_a_sx_006",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "ever",
+        "Have",
+        "visited",
+        "Hue?",
+        "you"
+      ],
+      "answer": "Have you ever visited Hue?",
+      "explanation": "Present perfect."
+    },
+    {
+      "id": "l9_c3_a_sx_007",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "the rain,",
+        "Despite",
+        "went.",
+        "they"
+      ],
+      "answer": "Despite the rain, they went.",
+      "explanation": "Concession."
+    },
+    {
+      "id": "l9_c3_a_sx_008",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "pass down",
+        "Elders",
+        "skills",
+        "to",
+        "youth."
+      ],
+      "answer": "Elders pass down skills to youth.",
+      "explanation": "Phrasal verb."
+    },
+    {
+      "id": "l9_c3_a_sx_009",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "save",
+        "We",
+        "water.",
+        "must"
+      ],
+      "answer": "We must save water.",
+      "explanation": "Modal."
+    },
+    {
+      "id": "l9_c3_a_sx_010",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "hopes",
+        "Hoa",
+        "to pass",
+        "the test."
+      ],
+      "answer": "Hoa hopes to pass the test.",
+      "explanation": "Hope + to V."
+    },
+    {
+      "id": "l9_c3_a_sx_011",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "The",
+        "more,",
+        "the",
+        "better."
+      ],
+      "answer": "The more, the better.",
+      "explanation": "Comparative."
+    },
+    {
+      "id": "l9_c3_a_sx_012",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "wish",
+        "They",
+        "had",
+        "cars.",
+        "they"
+      ],
+      "answer": "They wish they had cars.",
+      "explanation": "Wish."
+    },
+    {
+      "id": "l9_c3_a_sx_013",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "you",
+        "If",
+        "sleep,",
+        "feel good.",
+        "you will"
+      ],
+      "answer": "If you sleep, you will feel good.",
+      "explanation": "Conditional."
+    },
+    {
+      "id": "l9_c3_a_sx_014",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "ever",
+        "Have",
+        "tried",
+        "pho?",
+        "you"
+      ],
+      "answer": "Have you ever tried pho?",
+      "explanation": "Present perfect."
+    },
+    {
+      "id": "l9_c3_a_sx_015",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "the cold,",
+        "Despite",
+        "swam.",
+        "they"
+      ],
+      "answer": "Despite the cold, they swam.",
+      "explanation": "Concession."
+    },
+    {
+      "id": "l9_c3_a_sx_016",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "carry out",
+        "Students",
+        "a",
+        "survey",
+        "today."
+      ],
+      "answer": "Students carry out a survey today.",
+      "explanation": "Phrasal verb."
+    },
+    {
+      "id": "l9_c3_a_sx_017",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "save",
+        "We",
+        "trees.",
+        "must"
+      ],
+      "answer": "We must save trees.",
+      "explanation": "Modal."
+    },
+    {
+      "id": "l9_c3_a_sx_018",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "decided",
+        "Minh",
+        "to join",
+        "us."
+      ],
+      "answer": "Minh decided to join us.",
+      "explanation": "Decide + to V."
+    },
+    {
+      "id": "l9_c3_a_sx_019",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "The",
+        "faster,",
+        "the",
+        "better."
+      ],
+      "answer": "The faster, the better.",
+      "explanation": "Comparative."
+    },
+    {
+      "id": "l9_c3_a_sx_020",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "wish",
+        "I",
+        "had",
+        "time.",
+        "I"
+      ],
+      "answer": "I wish I had time.",
+      "explanation": "Wish."
+    },
+    {
+      "id": "l9_c3_a_sx_021",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "you",
+        "If",
+        "rest,",
+        "recover.",
+        "you will"
+      ],
+      "answer": "If you rest, you will recover.",
+      "explanation": "Conditional."
+    },
+    {
+      "id": "l9_c3_a_sx_022",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "ever",
+        "Have",
+        "seen",
+        "it?",
+        "you"
+      ],
+      "answer": "Have you ever seen it?",
+      "explanation": "Present perfect."
+    },
+    {
+      "id": "l9_c3_a_sx_023",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "the wind,",
+        "Despite",
+        "sailed.",
+        "they"
+      ],
+      "answer": "Despite the wind, they sailed.",
+      "explanation": "Concession."
+    },
+    {
+      "id": "l9_c3_a_sx_024",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "pass down",
+        "Weavers",
+        "skills",
+        "to",
+        "youth."
+      ],
+      "answer": "Weavers pass down skills to youth.",
+      "explanation": "Phrasal verb."
+    }
+  ]
+}

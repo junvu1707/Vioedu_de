@@ -19,9 +19,9 @@
       "sx": 133
     },
     "byLevel": {
-      "NB-TH": 498,
-      "VD": 430,
-      "VDC": 212
+      "NB-TH": 463,
+      "VD": 522,
+      "VDC": 155
     }
   },
   "questions": [
@@ -182,13 +182,13 @@
       "level": "NB-TH",
       "question": "Trong một năm, một nhà máy xuất khẩu được 704 025 810 sản phẩm. Cách đọc đúng của số sản phẩm đó là:",
       "options": [
-        "Bảy trăm linh tư triệu không trăm hai mươi lăm nghìn tám trăm mười",
+        "Bảy trăm linh bốn triệu không trăm hai mươi lăm nghìn tám trăm mười",
         "Bảy trăm bốn mươi triệu không trăm hai mươi lăm nghìn tám trăm mười",
-        "Bảy trăm linh tư triệu hai trăm năm mươi nghìn tám trăm mười",
-        "Bảy trăm linh tư nghìn không trăm hai mươi lăm triệu tám trăm mười"
+        "Bảy trăm linh bốn triệu hai trăm năm mươi nghìn tám trăm mười",
+        "Bảy trăm linh bốn nghìn không trăm hai mươi lăm triệu tám trăm mười"
       ],
       "answer": 0,
-      "explanation": "Tách số theo từng lớp: lớp triệu là 704, lớp nghìn là 025, lớp đơn vị là 810. Đọc đúng là: Bảy trăm linh tư triệu không trăm hai mươi lăm nghìn tám trăm mười."
+      "explanation": "Tách số theo từng lớp: lớp triệu là 704, lớp nghìn là 025, lớp đơn vị là 810. Đọc đúng là: Bảy trăm linh bốn triệu không trăm hai mươi lăm nghìn tám trăm mười."
     },
     {
       "id": "l4_c1_t_tn_012",
@@ -959,7 +959,7 @@
       "id": "l4_c1_t_tn_063",
       "subject": "t",
       "type": "tn",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Trong một nông trại, 8 công nhân cùng thu hoạch hết một vườn cam trong 6 ngày (năng suất làm việc của mỗi người như nhau). Hỏi nếu có 12 công nhân thì sẽ thu hoạch hết vườn cam đó trong bao nhiêu ngày?",
       "options": [
         "3 ngày",
@@ -990,7 +990,7 @@
       "subject": "t",
       "type": "tn",
       "level": "VDC",
-      "question": "Khối lớp 4 của một trường có 54 học sinh đăng kí vào 4 câu lạc bộ: Toán, Văn, Mỹ thuật và Cờ vua (mỗi bạn chỉ chọn đúng 1 câu lạc bộ). Biết câu lạc bộ Cờ vua có số thành viên NHIỀU NHẤT so với 3 câu lạc bộ còn lại. Hỏi câu lạc bộ Cờ vua có ÍT NHẤT bao nhiêu học sinh?",
+      "question": "Khối lớp 4 của một trường có 54 học sinh đăng kí vào 4 câu lạc bộ: Toán, Văn, Mỹ thuật và Cờ vua (mỗi bạn chỉ chọn đúng 1 câu lạc bộ). Biết câu lạc bộ Cờ vua có số thành viên NHIỀU HƠN TỪNG câu lạc bộ trong 3 câu lạc bộ còn lại. Hỏi câu lạc bộ Cờ vua có ÍT NHẤT bao nhiêu học sinh?",
       "options": [
         "14 học sinh",
         "15 học sinh",
@@ -1034,16 +1034,16 @@
       "id": "l4_c1_t_tn_068",
       "subject": "t",
       "type": "tn",
-      "level": "NB-TH",
-      "question": "Quy ước phép toán mới \"◆\" như sau: a ◆ b = (a - b) × 4 + a. Hãy tính giá trị của 18 ◆ 12.",
+      "level": "VD",
+      "question": "Một xe ô tô giờ thứ nhất chạy được 42 km, giờ thứ hai chạy được 48 km, giờ thứ ba chạy được 54 km. Trung bình mỗi giờ ô tô chạy được bao nhiêu ki-lô-mét?",
       "options": [
-        "36",
-        "40",
-        "42",
-        "44"
+        "46 km",
+        "48 km",
+        "50 km",
+        "52 km"
       ],
-      "answer": 2,
-      "explanation": "Thay a = 18 và b = 12 vào công thức: (18 - 12) × 4 + 18 = 6 × 4 + 18 = 24 + 18 = 42."
+      "answer": 1,
+      "explanation": "Trung bình mỗi giờ ô tô chạy được: (42 + 48 + 54) : 3 = 144 : 3 = 48 (km)."
     },
     {
       "id": "l4_c1_t_tn_069",
@@ -1124,16 +1124,16 @@
       "id": "l4_c1_t_tn_074",
       "subject": "t",
       "type": "tn",
-      "level": "VD",
-      "question": "Một cửa hàng có 30 hộp bút gồm hộp nhỏ (đựng 4 cây bút) và hộp lớn (đựng 6 cây bút). Biết tổng số bút trong tất cả 30 hộp là 148 cây. Hỏi cửa hàng có bao nhiêu hộp bút lớn?",
+      "level": "VDC",
+      "question": "Hiện nay tổng số tuổi của hai mẹ con là 42 tuổi. Biết 4 năm nữa tuổi mẹ gấp 4 lần tuổi con. Hỏi hiện nay con bao nhiêu tuổi?",
       "options": [
-        "12 hộp",
-        "14 hộp",
-        "16 hộp",
-        "18 hộp"
+        "6 tuổi",
+        "8 tuổi",
+        "10 tuổi",
+        "12 tuổi"
       ],
-      "answer": 1,
-      "explanation": "Giả sử cả 30 hộp đều là hộp nhỏ thì có 30 × 4 = 120 (cây bút), thiếu 148 - 120 = 28 (cây). Mỗi hộp lớn nhiều hơn hộp nhỏ 6 - 4 = 2 (cây). Số hộp lớn là 28 : 2 = 14 (hộp)."
+      "answer": 0,
+      "explanation": "4 năm nữa tổng số tuổi hai mẹ con là: 42 + 4 + 4 = 50 (tuổi). Khi đó con có số tuổi là: 50 : (4 + 1) = 10 (tuổi). Hiện nay con có số tuổi là: 10 - 4 = 6 (tuổi)."
     },
     {
       "id": "l4_c1_t_tn_075",
@@ -1169,46 +1169,46 @@
       "id": "l4_c1_t_tn_077",
       "subject": "t",
       "type": "tn",
-      "level": "NB-TH",
-      "question": "Tính nhanh giá trị của biểu thức: 540 : 6 + 540 : 9 + 540 : 10.",
+      "level": "VD",
+      "question": "Một cửa hàng nhập về 3 tấn 6 tạ gạo. Ngày thứ nhất bán được 1/4 số gạo đó. Hỏi cửa hàng còn lại bao nhiêu ki-lô-gam gạo?",
       "options": [
-        "194",
-        "204",
-        "214",
-        "224"
+        "900 kg",
+        "2 700 kg",
+        "2 400 kg",
+        "2 800 kg"
       ],
       "answer": 1,
-      "explanation": "540 : 6 = 90; 540 : 9 = 60; 540 : 10 = 54. Tổng cộng: 90 + 60 + 54 = 204."
+      "explanation": "Đổi 3 tấn 6 tạ = 3 600 kg. Ngày thứ nhất bán được 3 600 : 4 = 900 (kg). Còn lại: 3 600 - 900 = 2 700 (kg)."
     },
     {
       "id": "l4_c1_t_tn_078",
       "subject": "t",
       "type": "tn",
-      "level": "NB-TH",
-      "question": "Quy ước phép toán mới \"●\" như sau: a ● b = a × 3 + b × 2 - 5. Hãy tính giá trị của 14 ● 9.",
+      "level": "VD",
+      "question": "Một hình bình hành có độ dài đáy là 24 cm và chiều cao tương ứng bằng 1/3 độ dài đáy. Diện tích hình bình hành đó là:",
       "options": [
-        "51",
-        "55",
-        "57",
-        "60"
+        "192 cm²",
+        "96 cm²",
+        "64 cm²",
+        "144 cm²"
       ],
-      "answer": 1,
-      "explanation": "Thay a = 14 và b = 9 vào công thức: 14 × 3 + 9 × 2 - 5 = 42 + 18 - 5 = 55."
+      "answer": 0,
+      "explanation": "Chiều cao hình bình hành là: 24 : 3 = 8 (cm). Diện tích hình bình hành là: 24 × 8 = 192 (cm²)."
     },
     {
       "id": "l4_c1_t_tn_079",
       "subject": "t",
       "type": "tn",
-      "level": "VD",
-      "question": "Một cửa hàng bán lẻ có tất cả 26 hộp sữa gồm hộp loại 6 chai và hộp loại 10 chai. Tổng cộng có 204 chai sữa. Hỏi cửa hàng có bao nhiêu hộp loại 10 chai?",
+      "level": "VDC",
+      "question": "Một mảnh đất hình chữ nhật có chu vi là 120 m. Nếu giảm chiều dài đi 6 m và tăng chiều rộng thêm 6 m thì mảnh đất trở thành hình vuông. Diện tích mảnh đất ban đầu là:",
       "options": [
-        "10 hộp",
-        "12 hộp",
-        "14 hộp",
-        "16 hộp"
+        "864 m²",
+        "900 m²",
+        "896 m²",
+        "840 m²"
       ],
-      "answer": 1,
-      "explanation": "Giả sử cả 26 hộp đều là loại 6 chai thì có 26 × 6 = 156 (chai), còn thiếu 204 - 156 = 48 (chai). Mỗi hộp 10 chai nhiều hơn hộp 6 chai là 10 - 6 = 4 (chai). Số hộp loại 10 chai là 48 : 4 = 12 (hộp)."
+      "answer": 0,
+      "explanation": "Nửa chu vi là 120 : 2 = 60 (m). Hiệu chiều dài và chiều rộng là 6 + 6 = 12 (m). Chiều dài là (60 + 12) : 2 = 36 (m), chiều rộng là 60 - 36 = 24 (m). Diện tích là 36 × 24 = 864 (m²)."
     },
     {
       "id": "l4_c1_t_tn_080",
@@ -1229,31 +1229,31 @@
       "id": "l4_c1_t_tn_081",
       "subject": "t",
       "type": "tn",
-      "level": "NB-TH",
-      "question": "Tìm số tiếp theo của dãy số có quy luật sau: 1; 4; 9; 16; 25; 36; 49; ?",
+      "level": "VD",
+      "question": "Một bể nước có 2 vòi chảy vào. Vòi thứ nhất mỗi phút chảy được 18 lít, vòi thứ hai mỗi phút chảy được 22 lít. Hỏi cả hai vòi cùng chảy trong 15 phút thì được bao nhiêu lít nước?",
       "options": [
-        "56",
-        "60",
-        "64",
-        "72"
+        "500 lít",
+        "600 lít",
+        "650 lít",
+        "700 lít"
       ],
-      "answer": 2,
-      "explanation": "Dãy gồm các số chính phương liên tiếp: 1×1, 2×2, 3×3, 4×4, 5×5, 6×6, 7×7. Số tiếp theo là 8 × 8 = 64."
+      "answer": 1,
+      "explanation": "Mỗi phút cả hai vòi chảy được: 18 + 22 = 40 (lít). Trong 15 phút cả hai vòi chảy được: 40 × 15 = 600 (lít)."
     },
     {
       "id": "l4_c1_t_tn_082",
       "subject": "t",
       "type": "tn",
-      "level": "NB-TH",
-      "question": "Tính nhanh giá trị của biểu thức: 234 : 6 + 306 : 6 - 120 : 6.",
+      "level": "VD",
+      "question": "Lúc 7 giờ 15 phút, Lan bắt đầu đi từ nhà đến trường và đến nơi lúc 7 giờ 40 phút. Thời gian Lan đi từ nhà đến trường là bao nhiêu giây?",
       "options": [
-        "60",
-        "70",
-        "80",
-        "90"
+        "1 200 giây",
+        "1 500 giây",
+        "1 800 giây",
+        "900 giây"
       ],
       "answer": 1,
-      "explanation": "Gộp chung số chia 6: (234 + 306 - 120) : 6 = 420 : 6 = 70."
+      "explanation": "Thời gian Lan đi là: 7 giờ 40 phút - 7 giờ 15 phút = 25 phút. Đổi 25 phút = 25 × 60 = 1 500 giây."
     },
     {
       "id": "l4_c1_t_tn_083",
@@ -1335,12 +1335,12 @@
       "subject": "t",
       "type": "tn",
       "level": "NB-TH",
-      "question": "Trong hình thoi ABCD, cặp cạnh đối diện nào song song với nhau?",
+      "question": "Trong hình thoi ABCD (các đỉnh theo thứ tự vòng tròn A, B, C, D), cạnh AB song song với cạnh nào dưới đây?",
       "options": [
-        "Cạnh AB song song với cạnh BC",
-        "Cạnh AB song song với cạnh CD",
-        "Cạnh AD song song với cạnh AB",
-        "Cạnh CD song song với cạnh AD"
+        "Cạnh BC",
+        "Cạnh CD",
+        "Cạnh AD",
+        "Cạnh BD"
       ],
       "answer": 1,
       "explanation": "Hình thoi ABCD có hai cặp cạnh đối diện song song là AB song song với CD, và AD song song với BC."
@@ -1853,18 +1853,18 @@
       "subject": "t",
       "type": "chon",
       "level": "NB-TH",
-      "question": "Chọn tất cả các khẳng định ĐÚNG về các hình khối và số học dưới đây:",
+      "question": "Chọn tất cả các khẳng định ĐÚNG về hình học và số học dưới đây:",
       "options": [
-        "Một hình lập phương có 6 mặt bằng nhau và 12 cạnh bằng nhau.",
+        "Một hình thoi có 4 cạnh bằng nhau và hai cặp cạnh đối diện song song.",
         "Tổng của 5 số tự nhiên liên tiếp 11 + 12 + 13 + 14 + 15 bằng 65.",
-        "Một hình lập phương chỉ có 6 đỉnh.",
+        "Một hình bình hành luôn có 4 góc vuông.",
         "Số 105 chia hết cho 2."
       ],
       "answers": [
         0,
         1
       ],
-      "explanation": "Hình lập phương có 6 mặt, 12 cạnh và 8 đỉnh; tổng 11 + 12 + 13 + 14 + 15 = 13 × 5 = 65; số 105 là số lẻ nên không chia hết cho 2."
+      "explanation": "Hình thoi có 4 cạnh bằng nhau và 2 cặp cạnh đối diện song song (đúng); tổng 11 + 12 + 13 + 14 + 15 = 13 × 5 = 65 (đúng); hình bình hành không nhất thiết có 4 góc vuông; số 105 là số lẻ nên không chia hết cho 2."
     },
     {
       "id": "l4_c1_t_chon_024",
@@ -1955,7 +1955,7 @@
         0,
         1
       ],
-      "explanation": "5 số lẻ liên tiếp có số giữa 25 thì tổng bằng 25 × 5 = 125 (đúng); bội chung nhỏ nhất của 4 và 6 là 12, 996 : 12 = 83 nên 996 là số 3 chữ số lớn nhất chia hết cho cả 4 và 6 (đúng). Tháng 4 có 30 ngày (30 : 7 dư 2) nên 1/5 là thứ Sáu; 12 × 15 tận cùng là 0."
+      "explanation": "5 số lẻ liên tiếp có số giữa 25 thì tổng bằng 25 × 5 = 125 (đúng); số nhỏ nhất khác 0 chia hết cho cả 4 và 6 của 4 và 6 là 12, 996 : 12 = 83 nên 996 là số 3 chữ số lớn nhất chia hết cho cả 4 và 6 (đúng). Tháng 4 có 30 ngày (30 : 7 dư 2) nên 1/5 là thứ Sáu; 12 × 15 tận cùng là 0."
     },
     {
       "id": "l4_c1_t_chon_029",
@@ -2058,13 +2058,13 @@
         "Tổng của dãy số đối xứng 1 + 2 + 3 + ... + 11 + 12 + 11 + ... + 2 + 1 bằng 144.",
         "Một cầu thang có 5 bậc, mỗi bước đi lên 1 hoặc 2 bậc thì có đúng 8 cách đi lên hết cầu thang.",
         "Số tự nhiên nhỏ nhất có 3 chữ số chia hết cho 6 là 106.",
-        "Một hình lập phương có tổng cộng 10 cạnh."
+        "Một hình thoi có chu vi 36 cm thì độ dài mỗi cạnh là 12 cm."
       ],
       "answers": [
         0,
         1
       ],
-      "explanation": "Tổng đối xứng đến 12 bằng 12 × 12 = 144 (đúng); cầu thang 5 bậc theo Fibonacci: 1, 2, 3, 5, 8 cách (đúng). Số nhỏ nhất 3 chữ số chia hết cho 6 là 102; hình lập phương có 12 cạnh."
+      "explanation": "Tổng đối xứng đến 12 bằng 12 × 12 = 144 (đúng); cầu thang 5 bậc theo Fibonacci: 1, 2, 3, 5, 8 cách (đúng). Số nhỏ nhất có 3 chữ số chia hết cho 6 là 102; hình thoi chu vi 36 cm có cạnh là 36 : 4 = 9 cm."
     },
     {
       "id": "l4_c1_t_chon_035",
@@ -2125,7 +2125,7 @@
       "id": "l4_c1_t_chon_038",
       "subject": "t",
       "type": "chon",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "Chọn tất cả các phân số lớn hơn 1:",
       "options": [
         "7/5",
@@ -2476,7 +2476,7 @@
       "id": "l4_c1_t_dt_028",
       "subject": "t",
       "type": "dt",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Một bạn nhỏ nghĩ ra một số tự nhiên. Bạn lấy số đó trừ đi 8, được bao nhiêu chia cho 5, rồi cộng thêm 12 thì được kết quả bằng 20. Hỏi số ban đầu bạn nhỏ nghĩ là số nào? (Chỉ điền số)",
       "answer": "48",
       "acceptedAnswers": [
@@ -2512,7 +2512,7 @@
       "id": "l4_c1_t_dt_031",
       "subject": "t",
       "type": "dt",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Tính nhanh tổng của dãy số cách đều sau: 4 + 8 + 12 + 16 + ... + 36 + 40 = ___ (Chỉ điền số)",
       "answer": "220",
       "acceptedAnswers": [
@@ -2548,7 +2548,7 @@
       "id": "l4_c1_t_dt_034",
       "subject": "t",
       "type": "dt",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Tính giá trị của dãy phép tính xen kẽ sau: 60 - 54 + 48 - 42 + 36 - 30 + 24 - 18 + 12 - 6 = ___ (Chỉ điền số)",
       "answer": "30",
       "acceptedAnswers": [
@@ -2584,7 +2584,7 @@
       "id": "l4_c1_t_dt_037",
       "subject": "t",
       "type": "dt",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Tính tổng của dãy số cách đều: 5 + 10 + 15 + 20 + ... + 70 + 75 = ___ (Chỉ điền số)",
       "answer": "600",
       "acceptedAnswers": [
@@ -2620,7 +2620,7 @@
       "id": "l4_c1_t_dt_040",
       "subject": "t",
       "type": "dt",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Tính nhanh giá trị của dãy số đối xứng: 1 + 2 + 3 + ... + 14 + 15 + 14 + ... + 3 + 2 + 1 = ___ (Chỉ điền số)",
       "answer": "225",
       "acceptedAnswers": [
@@ -2656,13 +2656,13 @@
       "id": "l4_c1_t_dt_043",
       "subject": "t",
       "type": "dt",
-      "level": "NB-TH",
-      "question": "Tính nhanh tổng của dãy số cách đều sau: 6 + 12 + 18 + 24 + ... + 54 + 60 = ___ (Chỉ điền số)",
-      "answer": "330",
+      "level": "VD",
+      "question": "Một hình thoi có độ dài hai đường chéo lần lượt là 18 cm và 14 cm. Tính diện tích hình thoi đó theo đơn vị xăng-ti-mét vuông. (Chỉ điền số)",
+      "answer": "126",
       "acceptedAnswers": [
-        "330"
+        "126"
       ],
-      "explanation": "Dãy có (60 - 6) : 6 + 1 = 10 số hạng. Tổng bằng (6 + 60) × 10 : 2 = 66 × 5 = 330."
+      "explanation": "Diện tích hình thoi là: (18 × 14) : 2 = 126 (cm²)."
     },
     {
       "id": "l4_c1_t_dt_044",
@@ -2692,7 +2692,7 @@
       "id": "l4_c1_t_dt_046",
       "subject": "t",
       "type": "dt",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Bạn Mai nghĩ ra một số tự nhiên. Mai nhân số đó với 6, trừ đi 18, rồi chia cho 4 thì được kết quả bằng 15. Hỏi số ban đầu Mai nghĩ là số nào? (Chỉ điền số)",
       "answer": "13",
       "acceptedAnswers": [
@@ -2728,13 +2728,13 @@
       "id": "l4_c1_t_dt_049",
       "subject": "t",
       "type": "dt",
-      "level": "NB-TH",
-      "question": "Tính nhanh tổng của dãy số cách đều sau: 3 + 6 + 9 + 12 + ... + 42 + 45 = ___ (Chỉ điền số)",
-      "answer": "360",
+      "level": "VD",
+      "question": "Trung bình cộng của hai số là 85. Biết số lớn hơn số bé 24 đơn vị. Tìm số lớn. (Chỉ điền số)",
+      "answer": "97",
       "acceptedAnswers": [
-        "360"
+        "97"
       ],
-      "explanation": "Số số hạng là (45 - 3) : 3 + 1 = 15 (số). Tổng bằng (3 + 45) × 15 : 2 = 48 × 15 : 2 = 24 × 15 = 360."
+      "explanation": "Tổng hai số là: 85 × 2 = 170. Số lớn là: (170 + 24) : 2 = 97."
     },
     {
       "id": "l4_c1_t_dt_050",
@@ -2753,7 +2753,7 @@
       "subject": "t",
       "type": "dt",
       "level": "VDC",
-      "question": "Khối lớp 4 có 45 học sinh được chia vào 4 tổ: Tổ 1, Tổ 2, Tổ 3 và Tổ 4. Biết Tổ 1 có số học sinh NHIỀU NHẤT so với 3 tổ còn lại. Hỏi Tổ 1 có ÍT NHẤT bao nhiêu học sinh? (Chỉ điền số)",
+      "question": "Khối lớp 4 có 45 học sinh được chia vào 4 tổ: Tổ 1, Tổ 2, Tổ 3 và Tổ 4. Biết Tổ 1 có số học sinh NHIỀU HƠN TỪNG tổ trong 3 tổ còn lại. Hỏi Tổ 1 có ÍT NHẤT bao nhiêu học sinh? (Chỉ điền số)",
       "answer": "12",
       "acceptedAnswers": [
         "12"
@@ -3072,7 +3072,7 @@
       "id": "l4_c1_t_noi_010",
       "subject": "t",
       "type": "noi",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Nối mỗi phép tính hoặc quy luật ở cột trái với kết quả đúng ở cột phải:",
       "pairs": [
         {
@@ -3098,7 +3098,7 @@
       "id": "l4_c1_t_noi_011",
       "subject": "t",
       "type": "noi",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Nối mỗi bài toán ngắn ở cột trái với đáp số đúng ở cột phải:",
       "pairs": [
         {
@@ -3124,7 +3124,7 @@
       "id": "l4_c1_t_noi_012",
       "subject": "t",
       "type": "noi",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Nối mỗi bài toán tư duy ở cột trái với đáp số đúng ở cột phải:",
       "pairs": [
         {
@@ -3150,7 +3150,7 @@
       "id": "l4_c1_t_noi_013",
       "subject": "t",
       "type": "noi",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Nối mỗi yêu cầu ở cột trái với đáp số đúng ở cột phải:",
       "pairs": [
         {
@@ -3176,7 +3176,7 @@
       "id": "l4_c1_t_noi_014",
       "subject": "t",
       "type": "noi",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Nối mỗi phép tính hoặc quy luật ở cột trái với đáp số đúng ở cột phải:",
       "pairs": [
         {
@@ -3188,7 +3188,7 @@
           "right": "32"
         },
         {
-          "left": "Số ước tự nhiên của 12",
+          "left": "Số các số tự nhiên mà 12 chia hết cho nó",
           "right": "6"
         },
         {
@@ -3202,7 +3202,7 @@
       "id": "l4_c1_t_noi_015",
       "subject": "t",
       "type": "noi",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Nối mỗi yêu cầu ở cột trái với đáp số đúng ở cột phải:",
       "pairs": [
         {
@@ -3214,21 +3214,21 @@
           "right": "70"
         },
         {
-          "left": "Số đỉnh của một hình lập phương",
-          "right": "8"
+          "left": "Số cạnh bằng nhau của một hình thoi",
+          "right": "4"
         },
         {
           "left": "Số cách phối 5 áo với 4 quần",
           "right": "20"
         }
       ],
-      "explanation": "108 là bội 3 chữ số nhỏ nhất của 9; (140 + 210) : 5 = 350 : 5 = 70; hình lập phương có 8 đỉnh; 5 × 4 = 20 cách."
+      "explanation": "108 là số có 3 chữ số nhỏ nhất chia hết cho 9; (140 + 210) : 5 = 350 : 5 = 70; hình thoi có 4 cạnh bằng nhau; 5 × 4 = 20 cách."
     },
     {
       "id": "l4_c1_t_noi_016",
       "subject": "t",
       "type": "noi",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Nối mỗi phép tính hoặc quy luật ở cột trái với đáp số đúng ở cột phải:",
       "pairs": [
         {
@@ -3244,7 +3244,7 @@
           "right": "5"
         },
         {
-          "left": "Số ước tự nhiên của 15",
+          "left": "Số các số tự nhiên mà 15 chia hết cho nó",
           "right": "4"
         }
       ],
@@ -3254,7 +3254,7 @@
       "id": "l4_c1_t_noi_017",
       "subject": "t",
       "type": "noi",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Nối mỗi bài toán tư duy ở cột trái với đáp số đúng ở cột phải:",
       "pairs": [
         {
@@ -3502,11 +3502,11 @@
       "items": [
         "Số các số có 2 chữ số chia hết cho 9",
         "Giá trị của 1 + 2 + 3 + 4 + 5 + 4 + 3 + 2 + 1",
-        "Số cạnh của 2 hình lập phương rời nhau",
+        "Chu vi hình vuông có cạnh 6 cm (tính theo cm)",
         "Hiệu giữa 100 và 65"
       ],
-      "answer": "Số các số có 2 chữ số chia hết cho 9; Số cạnh của 2 hình lập phương rời nhau; Giá trị của 1 + 2 + 3 + 4 + 5 + 4 + 3 + 2 + 1; Hiệu giữa 100 và 65",
-      "explanation": "Giá trị lần lượt: các số 2 chữ số chia hết cho 9 (18..99) có 10 số; 2 hình lập phương có 2 × 12 = 24 cạnh; 1+2+3+4+5+4+3+2+1 = 5 × 5 = 25; 100 - 65 = 35. Thứ tự tăng dần: 10 < 24 < 25 < 35."
+      "answer": "Số các số có 2 chữ số chia hết cho 9; Chu vi hình vuông có cạnh 6 cm (tính theo cm); Giá trị của 1 + 2 + 3 + 4 + 5 + 4 + 3 + 2 + 1; Hiệu giữa 100 và 65",
+      "explanation": "Giá trị lần lượt: các số 2 chữ số chia hết cho 9 (18..99) có 10 số; chu vi hình vuông cạnh 6 cm là 6 × 4 = 24 cm; 1+2+3+4+5+4+3+2+1 = 5 × 5 = 25; 100 - 65 = 35. Thứ tự tăng dần: 10 < 24 < 25 < 35."
     },
     {
       "id": "l4_c1_t_sx_013",
@@ -3602,7 +3602,7 @@
       "id": "l4_c1_t_sx_019",
       "subject": "t",
       "type": "sx",
-      "level": "VDC",
+      "level": "VD",
       "question": "Sắp xếp các biểu thức sau theo thứ tự giá trị TỪ LỚN ĐẾN BÉ:",
       "items": [
         "125 × 8",
@@ -3662,7 +3662,7 @@
       "id": "l4_c1_v_tn_004",
       "subject": "v",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Trong câu: \"Trên mặt hồ phẳng lặng, những cánh sen hồng khẽ rung rinh theo làn gió nhẹ.\", bộ phận nào là chủ ngữ?",
       "options": [
         "Trên mặt hồ phẳng lặng",
@@ -3722,7 +3722,7 @@
       "id": "l4_c1_v_tn_008",
       "subject": "v",
       "type": "tn",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "Trong câu: \"Những tia nắng ban mai nhẹ nhàng sưởi ấm khu vườn nhỏ.\", từ nào là ĐỘNG TỪ?",
       "options": [
         "tia nắng",
@@ -3782,7 +3782,7 @@
       "id": "l4_c1_v_tn_012",
       "subject": "v",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Trong câu: \"Mỗi buổi chiều, đàn cò trắng lại bay là là trên cánh đồng lúa chín.\", bộ phận nào là VỊ NGỮ?",
       "options": [
         "Mỗi buổi chiều",
@@ -3842,7 +3842,7 @@
       "id": "l4_c1_v_tn_016",
       "subject": "v",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Xét câu văn: \"Khi ánh nắng sớm vừa chiếu xuống mặt hồ, đàn vịt con nối đuôi nhau bơi ra giữa dòng nước.\" Bộ phận nào là CHỦ NGỮ của câu?",
       "options": [
         "Khi ánh nắng sớm vừa chiếu xuống mặt hồ",
@@ -3902,7 +3902,7 @@
       "id": "l4_c1_v_tn_020",
       "subject": "v",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Câu văn nào dưới đây có bộ phận in hoa là CHỦ NGỮ của câu?",
       "options": [
         "DƯỚI ÁNH NẮNG CHIỀU, mặt sông lấp lánh như dát bạc.",
@@ -4008,15 +4008,15 @@
       "subject": "v",
       "type": "tn",
       "level": "VD",
-      "question": "Câu văn nào dưới đây mắc lỗi dùng SAI quan hệ từ?",
+      "question": "Câu văn nào dưới đây có bộ phận TRẠNG NGỮ chỉ nguyên nhân?",
       "options": [
-        "Vì chủ quan không kiểm tra lại bài nên bạn ấy đã tính nhầm phép chia.",
-        "Mặc dù đường đến trường khá xa nhưng bạn Minh luôn đi học đúng giờ.",
-        "Tuy bạn Hoa học rất giỏi nhưng bạn ấy không hề kiêu ngạo.",
-        "Nếu trời đổ mưa rào rất to nhưng chúng em vẫn tiếp tục buổi dã ngoại."
+        "Sáng sớm tinh mơ, bác nông dân đã ra đồng cày ruộng.",
+        "Vì chủ quan không kiểm tra lại bài, bạn Nam đã tính nhầm phép chia.",
+        "Trên cành cây cao, mấy chú chim sâu đang hót líu lo.",
+        "Bằng giọng nói ấm áp, cô giáo kể cho chúng em nghe một câu chuyện hay."
       ],
-      "answer": 3,
-      "explanation": "Câu 4 dùng sai cặp quan hệ từ \"Nếu... nhưng...\" (lẫn lộn giữa điều kiện – kết quả và tương phản). Phải sửa thành \"Tuy/Mặc dù... nhưng...\"."
+      "answer": 1,
+      "explanation": "Trạng ngữ \"Vì chủ quan không kiểm tra lại bài\" nêu nguyên nhân dẫn đến sự việc ở nòng cốt câu."
     },
     {
       "id": "l4_c1_v_tn_028",
@@ -4082,7 +4082,7 @@
       "id": "l4_c1_v_tn_032",
       "subject": "v",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Trong câu văn: \"Sau cơn giông mùa hạ, những khóm trúc ven bờ ao lại vươn mình xanh mướt.\", bộ phận nào là CHỦ NGỮ?",
       "options": [
         "Sau cơn giông mùa hạ",
@@ -4142,7 +4142,7 @@
       "id": "l4_c1_v_tn_036",
       "subject": "v",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Trong câu văn: \"Mỗi độ thu sang, những chiếc lá bàng chuyển sang màu đỏ thẫm rồi khẽ lìa cành.\", bộ phận nào là VỊ NGỮ?",
       "options": [
         "Mỗi độ thu sang",
@@ -4158,15 +4158,15 @@
       "subject": "v",
       "type": "tn",
       "level": "NB-TH",
-      "question": "Dòng nào dưới đây viết ĐÚNG chính tả tất cả các từ?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả với âm đầu \"s\" hoặc \"x\"?",
       "options": [
-        "chân thành, sâu sắc, nâng niu, dẻo dai",
-        "trân thành, sâu sắc, nâng niu, dẻo dai",
-        "chân thành, xâu sắc, lâng niu, dẻo dai",
-        "chân thành, sâu sắc, nâng niu, dẽo dai"
+        "xây dựng",
+        "sôn xao",
+        "sử lí",
+        "xung sướng"
       ],
       "answer": 0,
-      "explanation": "Các từ \"chân thành, sâu sắc, nâng niu, dẻo dai\" đều viết đúng chuẩn chính tả tiếng Việt."
+      "explanation": "Từ viết đúng là \"xây dựng\". Các từ còn lại viết đúng phải là: \"xôn xao\", \"xử lí\", \"sung sướng\"."
     },
     {
       "id": "l4_c1_v_tn_038",
@@ -4202,16 +4202,16 @@
       "id": "l4_c1_v_tn_040",
       "subject": "v",
       "type": "tn",
-      "level": "VDC",
-      "question": "Trong các câu sau, câu nào có từ \"đường\" được dùng với nghĩa là ĐỒ ĂN, GIA VỊ (khác nghĩa với \"đường đi\")?",
+      "level": "VD",
+      "question": "Trong câu văn: \"Những cánh đồng lúa chín vàng ươm trải dài tít tắp đến tận chân trời.\", có bao nhiêu TÍNH TỪ?",
       "options": [
-        "Con đường làng uốn lượn bên những thửa ruộng lúa chín vàng.",
-        "Mẹ pha cho em một cốc nước cam thêm chút đường cho dịu vị chua.",
-        "Đường đến trường hôm nay rợp bóng cờ hoa rực rỡ.",
-        "Các bạn học sinh đi bộ ngay ngắn trên phần đường dành cho người đi bộ."
+        "1 tính từ (vàng ươm)",
+        "2 tính từ (vàng ươm, tít tắp)",
+        "3 tính từ (chín, vàng ươm, tít tắp)",
+        "4 tính từ (chín, vàng ươm, dài, tít tắp)"
       ],
-      "answer": 1,
-      "explanation": "Ở câu 2, \"đường\" chỉ chất kết tinh có vị ngọt dùng pha đồ uống (từ đồng âm với \"đường\" chỉ lối đi ở các câu 1, 3, 4)."
+      "answer": 2,
+      "explanation": "Các tính từ miêu tả đặc điểm, màu sắc, mức độ trong câu là: \"chín\", \"vàng ươm\", \"tít tắp\" (\"trải dài\" là động từ)."
     },
     {
       "id": "l4_c1_v_tn_041",
@@ -4262,31 +4262,31 @@
       "id": "l4_c1_v_tn_044",
       "subject": "v",
       "type": "tn",
-      "level": "VDC",
-      "question": "Trong các câu dưới đây, câu nào có từ \"xuân\" được dùng theo NGHĨA CHUYỂN (chỉ tuổi tác hoặc năm tháng)?",
+      "level": "VD",
+      "question": "Trong các từ sau, từ nào là TỪ GHÉP TỔNG HỢP?",
       "options": [
-        "Mùa xuân về, hoa đào và hoa mai đua nhau khoe sắc thắm.",
-        "Sáng mồng Một Tết, tiết trời xuân ấm áp và trong lành.",
-        "Ông ngoại em năm nay đã ngoài bảy mươi mùa xuân nhưng vẫn rất minh mẫn.",
-        "Tranh Đông Hồ thường được treo trong nhà mỗi dịp xuân sang."
+        "xe đạp",
+        "bánh chưng",
+        "quần áo",
+        "hoa hồng"
       ],
       "answer": 2,
-      "explanation": "Cụm từ \"bảy mươi mùa xuân\" dùng từ \"xuân\" theo nghĩa chuyển để chỉ số tuổi (70 tuổi) của ông ngoại."
+      "explanation": "\"quần áo\" là từ ghép tổng hợp chỉ chung đồ mặc; các từ \"xe đạp\", \"bánh chưng\", \"hoa hồng\" là từ ghép phân loại."
     },
     {
       "id": "l4_c1_v_tn_045",
       "subject": "v",
       "type": "tn",
       "level": "NB-TH",
-      "question": "Dòng nào dưới đây viết ĐÚNG chính tả tất cả các từ?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả với âm đầu \"ch\" hoặc \"tr\"?",
       "options": [
-        "chăm chút, sương sớm, nồng hậu, vững bước",
-        "trăm chút, sương sớm, nồng hậu, vững bước",
-        "chăm chút, xương sớm, lồng hậu, vững bước",
-        "chăm chút, sương sớm, nồng hậu, vửng bước"
+        "trăm chỉ",
+        "chân thành",
+        "chung thực",
+        "chí tuệ"
       ],
-      "answer": 0,
-      "explanation": "Các từ \"chăm chút, sương sớm, nồng hậu, vững bước\" đều viết đúng chuẩn chính tả."
+      "answer": 1,
+      "explanation": "Từ viết đúng là \"chân thành\". Các từ còn lại viết đúng phải là: \"chăm chỉ\", \"trung thực\", \"trí tuệ\"."
     },
     {
       "id": "l4_c1_v_tn_046",
@@ -4322,31 +4322,31 @@
       "id": "l4_c1_v_tn_048",
       "subject": "v",
       "type": "tn",
-      "level": "VDC",
-      "question": "Câu văn nào dưới đây có từ \"chín\" được dùng như một SỐ TỪ (từ đồng âm với \"chín\" trong \"lúa chín\")?",
+      "level": "VD",
+      "question": "Câu văn nào dưới đây sử dụng biện pháp tu từ NHÂN HÓA bằng cách gọi vật bằng từ ngữ dùng để gọi người?",
       "options": [
-        "Những chùm nhãn chín ngọt trĩu cành trong khu vườn của ông.",
-        "Cơm đã chín thơm phức cả gian bếp nhỏ.",
-        "Sáng nào đồng hồ cũng điểm chín tiếng chuông vang khi mặt trời lên cao.",
-        "Quả xoài chín vàng ươm tỏa hương thơm dịu khắp sân."
+        "Những đám mây trắng bồng bềnh trôi trên bầu trời xanh.",
+        "Chị gió khẽ hát ru những bông hoa cúc vàng trong vườn.",
+        "Mặt trời đỏ rực như một quả cầu lửa khổng lồ.",
+        "Dòng sông quê em uốn lượn quanh co giữa cánh đồng."
       ],
-      "answer": 2,
-      "explanation": "Ở câu 3, \"chín\" là số từ chỉ số lượng 9 tiếng chuông, đồng âm khác nghĩa với tính từ \"chín\" (trái cây/thức ăn đã đến độ ăn được) ở các câu còn lại."
+      "answer": 1,
+      "explanation": "Sự vật \"gió\" được gọi là \"chị\" và có hoạt động \"hát ru\" như con người."
     },
     {
       "id": "l4_c1_v_tn_049",
       "subject": "v",
       "type": "tn",
       "level": "NB-TH",
-      "question": "Dòng nào dưới đây có TẤT CẢ các từ viết đúng chính tả?",
+      "question": "Câu văn nào dưới đây có từ viết SAI chính tả?",
       "options": [
-        "săn sóc, truyền thống, nề nếp, giữ gìn",
-        "xăn sóc, truyền thống, nề nếp, giữ gìn",
-        "săn sóc, chuyền thống, lề nếp, giữ gìn",
-        "săn sóc, truyền thống, nề nếp, giũ gìn"
+        "Buổi sáng, sương mù giăng nhẹ trên mặt hồ.",
+        "Các bạn học sinh đang chăm chú nghe cô giảng bài.",
+        "Mùa xuân, trăm hoa đua nở rực rỡ khắp khu vườn.",
+        "Chúng em cùng nhau trồng cây xanh để bảo vệ môi trườn."
       ],
-      "answer": 0,
-      "explanation": "Các từ \"săn sóc, truyền thống, nề nếp, giữ gìn\" đều viết đúng chuẩn chính tả."
+      "answer": 3,
+      "explanation": "Câu 4 viết sai chính tả từ \"môi trườn\" (viết đúng phải là \"môi trường\")."
     },
     {
       "id": "l4_c1_v_tn_050",
@@ -4382,7 +4382,7 @@
       "id": "l4_c1_v_tn_052",
       "subject": "v",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Trong câu văn: \"Bên bờ suối róc rách, những bông hoa ban trắng muốt đang khe khẽ rung rinh trong gió sớm.\", cụm từ nào là CHỦ NGỮ?",
       "options": [
         "Bên bờ suối róc rách",
@@ -4442,8 +4442,8 @@
       "id": "l4_c1_v_tn_056",
       "subject": "v",
       "type": "tn",
-      "level": "VDC",
-      "question": "Trong câu văn: \"Mẹ âu yếm dặn em: 'Con nhớ mang theo áo mưa kẻo chiều trời đổ mưa nhé!'\", dấu hai chấm có tác dụng gì?",
+      "level": "VD",
+      "question": "Trong câu văn: \"Mẹ âu yếm dặn em: \"Con nhớ mang theo áo mưa kẻo chiều trời đổ mưa nhé!\"\", dấu hai chấm có tác dụng gì?",
       "options": [
         "Báo hiệu phần liệt kê các đồ vật cần mang theo",
         "Báo hiệu bộ phận đứng sau là lời nói trực tiếp của nhân vật",
@@ -4451,7 +4451,7 @@
         "Ngăn cách trạng ngữ với chủ ngữ và vị ngữ"
       ],
       "answer": 1,
-      "explanation": "Dấu hai chấm đi kèm dấu ngoặc kép (hoặc ngoặc đơn trích lời thoại) đứng sau động từ \"dặn\" có tác dụng báo hiệu lời nói trực tiếp của nhân vật."
+      "explanation": "Dấu hai chấm đi kèm dấu ngoặc kép đứng sau động từ \"dặn\" có tác dụng báo hiệu lời nói trực tiếp của nhân vật."
     },
     {
       "id": "l4_c1_v_tn_057",
@@ -4562,7 +4562,7 @@
       "id": "l4_c1_v_tn_064",
       "subject": "v",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Đọc đoạn văn sau và trả lời câu hỏi:\n\"Sáng nào trước khi đến lớp, Minh cũng dành mười phút kiểm tra lại sách vở và đồ dùng học tập theo thời khóa biểu. Có lần thấy bạn ngồi cùng bàn quên mang thước kẻ, Minh vui vẻ lấy chiếc thước dự phòng trong cặp cho bạn mượn. Nhờ thói quen ngăn nắp và chu đáo ấy, Minh luôn tự tin trong mọi tiết học.\"\nHai đức tính nổi bật của Minh được thể hiện rõ nhất trong đoạn văn là gì?",
       "options": [
         "Ngăn nắp, chu đáo và biết quan tâm giúp đỡ bạn bè.",
@@ -4608,7 +4608,7 @@
       "subject": "v",
       "type": "tn",
       "level": "VD",
-      "question": "Đoạn văn sau có bao nhiêu từ viết SAI chính tả?\n\"Trong giờ Khoa học, cô giáo yêu cầu cả lớp nêu giả thiết về hiện tượng cầu vồng. Minh đã viết một đoạn giải thích rất xúc tích, chau chuốt từng câu chữ nên được cô khen ngợi.\"",
+      "question": "Đoạn văn sau có bao nhiêu từ viết SAI chính tả?\n\"Trong giờ Khoa học, cô giáo yêu cầu cả lớp nêu dả thuyết về hiện tượng cầu vồng. Minh đã viết một đoạn giải thích rất xúc tích, chau chuốt từng câu chữ nên được cô khen ngợi.\"",
       "options": [
         "1 từ",
         "2 từ",
@@ -4616,13 +4616,13 @@
         "4 từ"
       ],
       "answer": 2,
-      "explanation": "Có 3 từ viết sai chính tả: \"giả thiết\" (trong khoa học viết đúng là \"giả thuyết\"), \"xúc tích\" (đúng: súc tích), \"chau chuốt\" (đúng: trau chuốt)."
+      "explanation": "Có 3 từ viết sai chính tả: \"dả thuyết\" (đúng: giả thuyết), \"xúc tích\" (đúng: súc tích), \"chau chuốt\" (đúng: trau chuốt)."
     },
     {
       "id": "l4_c1_v_tn_068",
       "subject": "v",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Đọc đoạn văn sau và trả lời câu hỏi:\n\"Sáng Chủ nhật nào, ông ngoại cũng dắt em ra công viên gần nhà tập thể dục. Trong lúc nghỉ chân trên ghế đá, ông hay chỉ cho em tên từng loài cây cổ thụ và kể những kỉ niệm thời đi học của ông. Em rất mong chờ những buổi sáng cuối tuần ấm áp như thế.\"\nVì sao bạn nhỏ rất mong chờ những buổi sáng Chủ nhật?",
       "options": [
         "Vì được ông ngoại mua cho nhiều đồ chơi mới ở công viên.",
@@ -4683,7 +4683,7 @@
       "subject": "v",
       "type": "tn",
       "level": "NB-TH",
-      "question": "Dấu ngoặc kép trong câu: \"Cô giáo dặn chúng em: 'Các em nhớ giữ gìn sách vở sạch đẹp nhé!'\" dùng để làm gì?",
+      "question": "Dấu ngoặc kép trong câu: \"Cô giáo dặn chúng em: \"Các em nhớ giữ gìn sách vở sạch đẹp nhé!\"\" dùng để làm gì?",
       "options": [
         "Đánh dấu tên một tác phẩm nghệ thuật",
         "Đánh dấu lời nói trực tiếp của nhân vật",
@@ -4937,19 +4937,19 @@
       "id": "l4_c1_v_chon_011",
       "subject": "v",
       "type": "chon",
-      "level": "VDC",
-      "question": "Chọn tất cả các câu văn có từ in hoa được dùng theo NGHĨA CHUYỂN:",
+      "level": "VD",
+      "question": "Chọn tất cả các TỪ LÁY trong những từ dưới đây:",
       "options": [
-        "Bác nông dân trồng những hàng chè xanh mướt trên SƯỜN đồi thoai thoải.",
-        "Ánh nắng ban mai chiếu rực rỡ xuống CHÂN núi xa xa.",
-        "Em bị đau CHÂN vì hôm qua chạy bộ quá nhanh.",
-        "Bạn ấy vô tình va nhẹ phần SƯỜN vào mép bàn."
+        "lung linh",
+        "tươi tốt",
+        "rì rào",
+        "học hành"
       ],
       "answers": [
         0,
-        1
+        2
       ],
-      "explanation": "\"sườn đồi\" và \"chân núi\" là nghĩa chuyển (chỉ các bộ phận của địa hình thiên nhiên theo sự tương đồng với bộ phận cơ thể); \"đau chân\" và \"phần sườn\" ở câu 3, 4 mang nghĩa gốc."
+      "explanation": "\"lung linh\" (láy âm đầu l-) và \"rì rào\" (láy âm đầu r-) là từ láy. \"tươi tốt\" và \"học hành\" là từ ghép."
     },
     {
       "id": "l4_c1_v_chon_012",
@@ -4973,19 +4973,19 @@
       "id": "l4_c1_v_chon_013",
       "subject": "v",
       "type": "chon",
-      "level": "VDC",
-      "question": "Chọn tất cả các câu văn có từ in hoa được dùng theo NGHĨA CHUYỂN:",
+      "level": "VD",
+      "question": "Chọn tất cả các câu văn có sử dụng DẤU GẠCH NGANG với tác dụng đánh dấu phần chú thích:",
       "options": [
-        "Con tàu rẽ sóng tiến vào vùng biển MŨI Cà Mau đầy nắng gió.",
-        "Những MẮT na mở tròn xoe báo hiệu mùa quả chín ngọt.",
-        "Chú cún khịt khịt chiếc MŨI ướt để đánh hơi xung quanh.",
-        "Đôi MẮT của bé sáng long lanh khi nghe bà kể chuyện cổ tích."
+        "Hà Nội – thủ đô ngàn năm văn hiến – luôn rực rỡ sắc hoa vào mùa xuân.",
+        "Cô giáo hỏi: – Em đã làm xong bài tập về nhà chưa?",
+        "Cây bàng – người bạn thân thiết của học sinh – tỏa bóng mát rượi giữa sân trường.",
+        "Buổi sáng, em dậy sớm tập thể dục và ăn sáng."
       ],
       "answers": [
         0,
-        1
+        2
       ],
-      "explanation": "\"Mũi Cà Mau\" (phần đất nhô ra biển) và \"mắt na\" (phần gai nổi trên vỏ quả na) là nghĩa chuyển; \"mũi ướt\" và \"đôi mắt\" ở câu 3, 4 mang nghĩa gốc chỉ bộ phận cơ thể."
+      "explanation": "Ở câu 1 và câu 3, cặp dấu gạch ngang dùng để đánh dấu bộ phận chú thích giải thích cho \"Hà Nội\" và \"Cây bàng\"."
     },
     {
       "id": "l4_c1_v_chon_014",
@@ -5046,7 +5046,7 @@
       "subject": "v",
       "type": "chon",
       "level": "NB-TH",
-      "question": "Chọn tất cả các DANH TỪ RIÊNG viết đúng quy tắc chính tả:",
+      "question": "Chọn tất cả các TỪ chỉ gồm DANH TỪ RIÊNG (không kèm danh từ chung đứng trước):",
       "options": [
         "Hải Phòng",
         "hồ Tây",
@@ -5408,18 +5408,18 @@
       "subject": "v",
       "type": "chon",
       "level": "VD",
-      "question": "Chọn tất cả các câu văn có sử dụng biện pháp SO SÁNH:",
+      "question": "Chọn tất cả các câu văn có bộ phận TRẠNG NGỮ chỉ thời gian:",
       "options": [
-        "Mặt hồ phẳng lặng như một tấm gương khổng lồ.",
-        "Tiếng suối chảy róc rách trong khe đá.",
-        "Những đám mây trắng bồng bềnh tựa như những chiếc kẹo bông gòn.",
-        "Bác gà trống cất tiếng gáy vang gọi bình minh."
+        "Vào mỗi buổi sáng, ông em thường đi dạo quanh công viên.",
+        "Trong thư viện, các bạn học sinh đang chăm chú đọc sách.",
+        "Khi tiếng trống trường vang lên, chúng em nhanh chóng xếp hàng.",
+        "Những bông hoa phượng nở đỏ rực cả một góc trời."
       ],
       "answers": [
         0,
         2
       ],
-      "explanation": "Câu 1 so sánh mặt hồ với tấm gương (từ \"như\"); câu 3 so sánh đám mây với kẹo bông gòn (từ \"tựa như\"). Câu 4 dùng nhân hóa."
+      "explanation": "\"Vào mỗi buổi sáng\" và \"Khi tiếng trống trường vang lên\" là trạng ngữ chỉ thời gian; \"Trong thư viện\" chỉ nơi chốn."
     },
     {
       "id": "l4_c1_v_chon_038",
@@ -5456,7 +5456,7 @@
       "id": "l4_c1_v_dt_002",
       "subject": "v",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Điền một tính từ gồm 2 tiếng đồng nghĩa với \"gan dạ\" (bắt đầu bằng tiếng \"dũng\") vào chỗ trống: \"Người lính cứu hỏa đã ___ lao vào đám cháy để cứu em nhỏ.\"",
       "answer": "dũng cảm",
       "acceptedAnswers": [
@@ -5480,7 +5480,7 @@
       "id": "l4_c1_v_dt_004",
       "subject": "v",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Điền một động từ gồm 2 tiếng (bắt đầu bằng tiếng \"bảo\") trái nghĩa với \"phá hoại\" vào chỗ trống: \"Mỗi học sinh đều cần có ý thức ___ môi trường xanh, sạch, đẹp.\"",
       "answer": "bảo vệ",
       "acceptedAnswers": [
@@ -5504,7 +5504,7 @@
       "id": "l4_c1_v_dt_006",
       "subject": "v",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Điền một tính từ gồm 2 tiếng (bắt đầu bằng tiếng \"khiêm\") trái nghĩa với \"kiêu ngạo\" vào chỗ trống: \"Dù đạt thành tích xuất sắc, bạn Nam vẫn luôn giữ thái độ ___ và hòa đồng với mọi người.\"",
       "answer": "khiêm tốn",
       "acceptedAnswers": [
@@ -5528,7 +5528,7 @@
       "id": "l4_c1_v_dt_008",
       "subject": "v",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Điền một tính từ gồm 2 tiếng (bắt đầu bằng tiếng \"nhút\") trái nghĩa với \"mạnh dạn\" vào chỗ trống: \"Trước kia em còn hơi ___, nhưng nay đã tự tin phát biểu trước lớp.\"",
       "answer": "nhút nhát",
       "acceptedAnswers": [
@@ -5552,7 +5552,7 @@
       "id": "l4_c1_v_dt_010",
       "subject": "v",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Điền một tính từ gồm 2 tiếng (bắt đầu bằng tiếng \"bình\") trái nghĩa với \"hốt hoảng\" vào chỗ trống: \"Trước tình huống bất ngờ, bạn lớp trưởng vẫn giữ được thái độ ___ để hướng dẫn cả lớp.\"",
       "answer": "bình tĩnh",
       "acceptedAnswers": [
@@ -5565,7 +5565,7 @@
       "subject": "v",
       "type": "dt",
       "level": "VDC",
-      "question": "Đọc câu ghép sau: \"Gió thu khẽ hát trên tán lá bàng, còn mặt hồ lặng lẽ ôm trọn bóng mây trắng vào lòng.\" Cả hai vế câu trên đều sử dụng biện pháp tu từ ___. (Điền đúng 2 tiếng)",
+      "question": "Đọc câu văn sau: \"Gió thu khẽ hát trên tán lá bàng, còn mặt hồ lặng lẽ ôm trọn bóng mây trắng vào lòng.\" Cả hai vế câu trên đều sử dụng biện pháp tu từ ___. (Điền đúng 2 tiếng)",
       "answer": "nhân hóa",
       "acceptedAnswers": [
         "nhân hóa",
@@ -5578,12 +5578,12 @@
       "subject": "v",
       "type": "dt",
       "level": "VD",
-      "question": "Câu văn sau dùng sai một quan hệ từ: \"Tuy trời đổ mưa rất to nên các bạn học sinh vẫn đến lớp đúng giờ.\" Cần thay từ \"nên\" bằng từ nào để câu văn đúng ngữ pháp? (Chỉ điền 1 tiếng)",
-      "answer": "nhưng",
+      "question": "Điền một TỪ LÁY (bắt đầu bằng chữ \"r\") miêu tả tiếng chim hót vui tai vào chỗ trống: \"Trên vòm cây xanh, đàn chim sẻ hót ___ chào đón bình minh.\"",
+      "answer": "ríu rít",
       "acceptedAnswers": [
-        "nhưng"
+        "ríu rít"
       ],
-      "explanation": "Cặp quan hệ từ biểu thị ý tương phản là \"Tuy... nhưng...\", không dùng \"Tuy... nên...\"."
+      "explanation": "\"ríu rít\" là từ láy tượng thanh miêu tả tiếng chim hót liên tiếp, vui tươi."
     },
     {
       "id": "l4_c1_v_dt_013",
@@ -5625,7 +5625,7 @@
       "id": "l4_c1_v_dt_016",
       "subject": "v",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Điền một tính từ gồm 2 tiếng (bắt đầu bằng tiếng \"cần\") đồng nghĩa với \"siêng năng\" vào chỗ trống: \"Nhờ đức tính ___ chịu khó, bác nông dân đã biến mảnh đất cằn cỗi thành vườn cây trĩu quả.\"",
       "answer": "cần cù",
       "acceptedAnswers": [
@@ -5649,7 +5649,7 @@
       "id": "l4_c1_v_dt_018",
       "subject": "v",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Điền một tính từ gồm 2 tiếng (bắt đầu bằng tiếng \"thật\") đồng nghĩa với \"trung thực\" vào chỗ trống: \"Nhặt được chiếc ví rơi ở sân trường, bạn Nam đã ___ mang nộp lại cho cô tổng phụ trách.\"",
       "answer": "thật thà",
       "acceptedAnswers": [
@@ -5673,7 +5673,7 @@
       "id": "l4_c1_v_dt_020",
       "subject": "v",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Điền một động từ gồm 2 tiếng (bắt đầu bằng tiếng \"kính\") chỉ tình cảm tôn trọng, lễ phép đối với ông bà, cha mẹ, thầy cô vào chỗ trống: \"Chúng em luôn ___ và biết ơn công lao dạy dỗ của thầy cô giáo.\"",
       "answer": "kính trọng",
       "acceptedAnswers": [
@@ -5698,7 +5698,7 @@
       "id": "l4_c1_v_dt_022",
       "subject": "v",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Đọc câu văn: \"Tiếng trống trường rộn rã thúc giục chúng em nhanh chân bước vào lớp.\" Câu văn trên sử dụng biện pháp tu từ ___ khi gán hành động \"thúc giục\" của con người cho tiếng trống. (Điền đúng 2 tiếng)",
       "answer": "nhân hóa",
       "acceptedAnswers": [
@@ -5723,7 +5723,7 @@
       "id": "l4_c1_v_dt_024",
       "subject": "v",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Điền một tính từ gồm 2 tiếng (bắt đầu bằng tiếng \"rộng\") trái nghĩa với \"chật hẹp\" vào chỗ trống: \"Ngôi trường mới xây có sân chơi rất ___ và rợp bóng cây xanh.\"",
       "answer": "rộng rãi",
       "acceptedAnswers": [
@@ -5748,8 +5748,8 @@
       "id": "l4_c1_v_dt_026",
       "subject": "v",
       "type": "dt",
-      "level": "VDC",
-      "question": "Điền một tính từ gồm 2 tiếng (bắt đầu bằng tiếng \"đoàn\") chỉ tinh thần gắn bó, đồng lòng cùng nhau làm việc vào chỗ trống: \"Nhờ tinh thần ___ nhất trí, tập thể lớp 4B đã giành giải Xuất sắc trong hội thi kéo co.\"",
+      "level": "VD",
+      "question": "Điền một từ gồm 2 tiếng (bắt đầu bằng tiếng \"đoàn\") chỉ tinh thần gắn bó, đồng lòng cùng nhau làm việc vào chỗ trống: \"Nhờ tinh thần ___ nhất trí, tập thể lớp 4B đã giành giải Xuất sắc trong hội thi kéo co.\"",
       "answer": "đoàn kết",
       "acceptedAnswers": [
         "đoàn kết"
@@ -5760,19 +5760,19 @@
       "id": "l4_c1_v_dt_027",
       "subject": "v",
       "type": "dt",
-      "level": "NB-TH",
-      "question": "Điền một quan hệ từ thích hợp vào chỗ trống trong câu sau: \"Hễ gió mùa đông bắc tràn về ___ thời tiết lại chuyển sang rét đậm.\"",
-      "answer": "thì",
+      "level": "VD",
+      "question": "Điền một tiếng còn thiếu vào chỗ trống để hoàn thành câu tục ngữ: \"Thương người như thể ___ thân.\"",
+      "answer": "thương",
       "acceptedAnswers": [
-        "thì"
+        "thương"
       ],
-      "explanation": "Cặp quan hệ từ \"Hễ... thì...\" biểu thị quan hệ điều kiện (giả thiết) – kết quả."
+      "explanation": "Câu tục ngữ hoàn chỉnh là: \"Thương người như thể thương thân.\""
     },
     {
       "id": "l4_c1_v_dt_028",
       "subject": "v",
       "type": "dt",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "Điền từ viết đúng chính tả (bổ sung hoặc bổ xung) vào chỗ trống trong câu sau: \"Cả lớp cùng đóng góp ý kiến để ___ cho bản kế hoạch trại hè thêm hoàn thiện.\"",
       "answer": "bổ sung",
       "acceptedAnswers": [
@@ -5785,19 +5785,18 @@
       "subject": "v",
       "type": "dt",
       "level": "NB-TH",
-      "question": "Điền một cặp quan hệ từ thích hợp (hoặc điền 2 tiếng còn thiếu: \"Không những\" hoặc \"Chẳng những\") vào chỗ trống trong câu sau: \"Bạn Hà ___ học giỏi mà còn hát rất hay.\" (Điền 2 tiếng, viết thường)",
-      "answer": "không những",
+      "question": "Điền một từ thích hợp vào chỗ trống để hoàn thành thành ngữ: \"Có công mài sắt, có ngày nên ___.\" (Viết thường)",
+      "answer": "kim",
       "acceptedAnswers": [
-        "không những",
-        "chẳng những"
+        "kim"
       ],
-      "explanation": "Cặp quan hệ từ \"không những... mà còn...\" (hoặc \"chẳng những... mà còn...\") biểu thị quan hệ tăng tiến."
+      "explanation": "Thành ngữ hoàn chỉnh là: \"Có công mài sắt, có ngày nên kim.\""
     },
     {
       "id": "l4_c1_v_dt_030",
       "subject": "v",
       "type": "dt",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "Điền từ viết đúng chính tả (sơ suất hoặc sơ xuất) vào chỗ trống trong câu sau: \"Em đã kiểm tra kĩ lưỡng bài làm để tránh những ___ đáng tiếc.\"",
       "answer": "sơ suất",
       "acceptedAnswers": [
@@ -5809,19 +5808,20 @@
       "id": "l4_c1_v_dt_031",
       "subject": "v",
       "type": "dt",
-      "level": "NB-TH",
-      "question": "Điền một quan hệ từ thích hợp vào chỗ trống trong câu sau: \"Trăng ___ lên cao, mặt biển càng thêm lấp lánh ánh bạc.\"",
-      "answer": "càng",
+      "level": "VD",
+      "question": "Điền một TÍNH TỪ gồm 2 tiếng (bắt đầu bằng tiếng \"kiên\") chỉ đức tính không nản lòng trước khó khăn: \"Nhờ ___ bền bỉ, bạn An đã giải được bài toán khó.\"",
+      "answer": "kiên trì",
       "acceptedAnswers": [
-        "càng"
+        "kiên trì",
+        "kiên nhẫn"
       ],
-      "explanation": "Cặp phó từ/quan hệ từ hô ứng \"càng... càng...\" diễn tả sự tăng tiến tương ứng giữa hai vế câu."
+      "explanation": "\"kiên trì\" hoặc \"kiên nhẫn\" chỉ sự bền bỉ, không bỏ cuộc."
     },
     {
       "id": "l4_c1_v_dt_032",
       "subject": "v",
       "type": "dt",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "Điền từ viết đúng chính tả (chỉn chu hoặc chỉnh chu) vào chỗ trống trong câu sau: \"Trước giờ biểu diễn văn nghệ, các bạn lớp 4C đều ăn mặc rất gọn gàng và ___.\"",
       "answer": "chỉn chu",
       "acceptedAnswers": [
@@ -5833,20 +5833,19 @@
       "id": "l4_c1_v_dt_033",
       "subject": "v",
       "type": "dt",
-      "level": "NB-TH",
-      "question": "Điền một quan hệ từ thích hợp (Vì / Mặc dù / Nếu) vào chỗ trống trong câu sau: \"___ thời tiết hôm nay trở lạnh bất ngờ, lớp 4A vẫn tham gia đầy đủ buổi tập thể dục giữa giờ.\"",
-      "answer": "Mặc dù",
+      "level": "VD",
+      "question": "Điền tiếng còn thiếu vào chỗ trống trong câu tục ngữ: \"Ăn quả nhớ kẻ ___ cây.\" (Viết thường)",
+      "answer": "trồng",
       "acceptedAnswers": [
-        "Mặc dù",
-        "mặc dù"
+        "trồng"
       ],
-      "explanation": "Hai vế câu mang ý nghĩa tương phản (trời lạnh bất ngờ nhưng vẫn tập đầy đủ) nên dùng quan hệ từ \"Mặc dù\"."
+      "explanation": "Câu tục ngữ hoàn chỉnh là: \"Ăn quả nhớ kẻ trồng cây.\""
     },
     {
       "id": "l4_c1_v_dt_034",
       "subject": "v",
       "type": "dt",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "Điền từ viết đúng chính tả (tham quan hoặc thăm quan) vào chỗ trống trong câu sau: \"Cuối tuần này, trường em tổ chức chuyến đi ___ Bảo tàng Lịch sử Quốc gia.\"",
       "answer": "tham quan",
       "acceptedAnswers": [
@@ -5858,18 +5857,13 @@
       "id": "l4_c1_v_dt_035",
       "subject": "v",
       "type": "dt",
-      "level": "NB-TH",
-      "question": "Điền một quan hệ từ thích hợp vào chỗ trống để hoàn thiện câu ghép sau: \"___ bạn Hùng chăm chỉ luyện tập hằng ngày nên bạn ấy đã bơi rất giỏi.\"",
-      "answer": "Vì",
+      "level": "VD",
+      "question": "Điền một từ trái nghĩa với \"nhút nhát\" (bắt đầu bằng tiếng \"dũng\") vào chỗ trống: \"Chú bộ đội rất ___ bảo vệ biên cương Tổ quốc.\"",
+      "answer": "dũng cảm",
       "acceptedAnswers": [
-        "Vì",
-        "vì",
-        "Do",
-        "do",
-        "Nhờ",
-        "nhờ"
+        "dũng cảm"
       ],
-      "explanation": "Cặp quan hệ từ \"Vì... nên...\" (hoặc \"Do... nên...\", \"Nhờ... nên...\") biểu thị mối quan hệ nguyên nhân – kết quả giữa hai vế câu ghép."
+      "explanation": "\"dũng cảm\" trái nghĩa với \"nhút nhát\"."
     },
     {
       "id": "l4_c1_v_dt_036",
@@ -5901,7 +5895,7 @@
       "id": "l4_c1_v_dt_038",
       "subject": "v",
       "type": "dt",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "Điền một từ láy thích hợp (gợi ý: bâng khuâng / lấp lánh / rộn ràng) vào chỗ trống: \"Ánh nắng ban mai chiếu xuống mặt sông tạo nên muôn ngàn tia sáng ___.\"",
       "answer": "lấp lánh",
       "acceptedAnswers": [
@@ -6043,8 +6037,8 @@
       "id": "l4_c1_v_noi_006",
       "subject": "v",
       "type": "noi",
-      "level": "VDC",
-      "question": "Nối mỗi từ in hoa trong ngữ cảnh ở cột trái với nhận xét đúng về từ loại hoặc nghĩa ở cột phải:",
+      "level": "VD",
+      "question": "Nối mỗi từ in hoa trong ngữ cảnh ở cột trái với từ loại đúng ở cột phải:",
       "pairs": [
         {
           "left": "Bác thợ nề cầm chiếc BAY trát vữa thật khéo.",
@@ -6055,15 +6049,15 @@
           "right": "Động từ chỉ hoạt động"
         },
         {
-          "left": "Bé soi GƯƠNG chỉnh lại chiếc khăn quàng đỏ.",
-          "right": "Danh từ mang nghĩa gốc"
+          "left": "Con đường làng rất SẠCH ĐẸP.",
+          "right": "Tính từ chỉ đặc điểm"
         },
         {
-          "left": "Bạn Lan là tấm GƯƠNG sáng về tinh thần vượt khó.",
-          "right": "Danh từ mang nghĩa chuyển"
+          "left": "Những KỈ NIỆM tuổi thơ mãi in đậm trong tâm trí.",
+          "right": "Danh từ chỉ khái niệm"
         }
       ],
-      "explanation": "\"bay\" chuyển loại giữa danh từ (dụng cụ xây dựng) và động từ (di chuyển trên không); \"gương\" dùng theo nghĩa gốc (đồ vật phản chiếu hình ảnh) và nghĩa chuyển (hình mẫu tốt để noi theo)."
+      "explanation": "\"chiếc bay\" là danh từ; \"bay lượn\" là động từ; \"sạch đẹp\" là tính từ; \"kỉ niệm\" là danh từ."
     },
     {
       "id": "l4_c1_v_noi_007",
@@ -6278,26 +6272,26 @@
       "subject": "v",
       "type": "noi",
       "level": "NB-TH",
-      "question": "Nối mỗi cặp quan hệ từ ở cột trái với mối quan hệ ý nghĩa mà nó biểu thị ở cột phải:",
+      "question": "Nối mỗi thành ngữ, tục ngữ ở cột trái với ý nghĩa phù hợp ở cột phải:",
       "pairs": [
         {
-          "left": "Vì ... nên ...",
-          "right": "Nguyên nhân – kết quả"
+          "left": "Uống nước nhớ nguồn",
+          "right": "Lòng biết ơn tổ tiên, người đi trước"
         },
         {
-          "left": "Mặc dù ... nhưng ...",
-          "right": "Tương phản"
+          "left": "Có công mài sắt, có ngày nên kim",
+          "right": "Kiên trì, nhẫn nại ắt sẽ thành công"
         },
         {
-          "left": "Nếu ... thì ...",
-          "right": "Điều kiện (giả thiết) – kết quả"
+          "left": "Lá lành đùm lá rách",
+          "right": "Tinh thần tương thân tương ái, giúp đỡ nhau"
         },
         {
-          "left": "Không những ... mà còn ...",
-          "right": "Tăng tiến"
+          "left": "Đi một ngày đàng, học một sàng khôn",
+          "right": "Mở rộng hiểu biết qua trải nghiệm thực tế"
         }
       ],
-      "explanation": "Bốn cặp quan hệ từ cơ bản trong chương trình Tiếng Việt lớp 4–5: Vì... nên... (nguyên nhân – kết quả); Mặc dù... nhưng... (tương phản); Nếu... thì... (điều kiện – kết quả); Không những... mà còn... (tăng tiến)."
+      "explanation": "Đây là các thành ngữ, tục ngữ quen thuộc trong chương trình Tiếng Việt lớp 4."
     },
     {
       "id": "l4_c1_v_noi_016",
@@ -6382,26 +6376,26 @@
       "subject": "v",
       "type": "noi",
       "level": "VD",
-      "question": "Nối mỗi từ ở cột trái với nhóm từ loại đúng ở cột phải:",
+      "question": "Nối mỗi từ ở cột trái với nhóm cấu tạo từ đúng ở cột phải:",
       "pairs": [
         {
-          "left": "bàn học",
-          "right": "Danh từ"
+          "left": "xanh xao",
+          "right": "Từ láy âm đầu"
         },
         {
-          "left": "viết bài",
-          "right": "Động từ"
+          "left": "bàn ghế",
+          "right": "Từ ghép tổng hợp"
         },
         {
-          "left": "rực rỡ",
-          "right": "Tính từ"
+          "left": "xe đạp",
+          "right": "Từ ghép phân loại"
         },
         {
-          "left": "vì... nên...",
-          "right": "Quan hệ từ"
+          "left": "lăn tăn",
+          "right": "Từ láy vần"
         }
       ],
-      "explanation": "\"bàn học\" là danh từ chỉ sự vật; \"viết bài\" là động từ chỉ hoạt động; \"rực rỡ\" là tính từ chỉ đặc điểm; \"vì... nên...\" là cặp quan hệ từ."
+      "explanation": "\"xanh xao\" láy âm đầu x; \"bàn ghế\" là từ ghép tổng hợp; \"xe đạp\" là từ ghép phân loại; \"lăn tăn\" láy vần ăn."
     },
     {
       "id": "l4_c1_v_sx_001",
@@ -6484,16 +6478,15 @@
       "subject": "v",
       "type": "sx",
       "level": "VD",
-      "question": "Sắp xếp các cụm từ sau thành một câu ghép đúng cặp quan hệ từ biểu thị nguyên nhân – kết quả:",
+      "question": "Sắp xếp các cụm từ sau thành một câu văn hoàn chỉnh có trạng ngữ chỉ nơi chốn:",
       "items": [
-        "không quản ngại nắng mưa",
-        "nên",
-        "vụ mùa năm nay",
-        "Nhờ bà con nông dân",
-        "bội thu lớn."
+        "Trên cánh đồng lúa chín,",
+        "những bác nông dân",
+        "đang vui vẻ",
+        "gặt lúa dưới ánh nắng sớm."
       ],
-      "answer": "Nhờ bà con nông dân không quản ngại nắng mưa nên vụ mùa năm nay bội thu lớn.",
-      "explanation": "Cặp quan hệ từ \"Nhờ... nên...\" nối vế chỉ nguyên nhân tích cực với vế chỉ kết quả tốt đẹp."
+      "answer": "Trên cánh đồng lúa chín, những bác nông dân đang vui vẻ gặt lúa dưới ánh nắng sớm.",
+      "explanation": "Trạng ngữ chỉ nơi chốn \"Trên cánh đồng lúa chín,\" đứng đầu câu, tiếp theo là chủ ngữ và vị ngữ."
     },
     {
       "id": "l4_c1_v_sx_007",
@@ -6654,16 +6647,15 @@
       "subject": "v",
       "type": "sx",
       "level": "VD",
-      "question": "Sắp xếp các cụm từ sau thành một câu ghép biểu thị quan hệ điều kiện – kết quả:",
+      "question": "Sắp xếp các cụm từ sau thành một câu văn hoàn chỉnh có sử dụng biện pháp so sánh:",
       "items": [
-        "của chúng ta",
-        "sẽ luôn xanh, sạch, đẹp.",
-        "Nếu mọi người",
-        "thì môi trường sống",
-        "cùng có ý thức giữ gìn vệ sinh"
+        "Dòng sông quê em",
+        "uốn lượn mềm mại",
+        "như một dải lụa đào",
+        "vắt ngang qua cánh đồng."
       ],
-      "answer": "Nếu mọi người cùng có ý thức giữ gìn vệ sinh thì môi trường sống của chúng ta sẽ luôn xanh, sạch, đẹp.",
-      "explanation": "Cặp quan hệ từ \"Nếu... thì...\" nối vế điều kiện với vế kết quả."
+      "answer": "Dòng sông quê em uốn lượn mềm mại như một dải lụa đào vắt ngang qua cánh đồng.",
+      "explanation": "Câu văn so sánh dòng sông với dải lụa đào."
     },
     {
       "id": "l4_c1_v_sx_018",
@@ -6684,16 +6676,16 @@
       "id": "l4_c1_v_sx_019",
       "subject": "v",
       "type": "sx",
-      "level": "VDC",
-      "question": "Sắp xếp các cụm từ sau thành một câu ghép hoàn chỉnh:",
+      "level": "VD",
+      "question": "Sắp xếp các cụm từ sau thành một câu văn hoàn chỉnh có trạng ngữ chỉ thời gian:",
       "items": [
-        "nhưng bạn Minh",
-        "vẫn cố gắng đến lớp đúng giờ.",
-        "Trời mưa rất to",
-        "không quản ngại"
+        "Mỗi khi thu về,",
+        "những hàng cây bàng",
+        "lại thay màu áo mới",
+        "đỏ rực cả góc sân trường."
       ],
-      "answer": "Trời mưa rất to nhưng bạn Minh không quản ngại vẫn cố gắng đến lớp đúng giờ.",
-      "explanation": "Hai vế câu có quan hệ tương phản được nối với nhau bằng quan hệ từ \"nhưng\"."
+      "answer": "Mỗi khi thu về, những hàng cây bàng lại thay màu áo mới đỏ rực cả góc sân trường.",
+      "explanation": "Trạng ngữ chỉ thời gian \"Mỗi khi thu về,\" đứng đầu câu, kết hợp biện pháp nhân hóa \"thay màu áo mới\"."
     },
     {
       "id": "l4_c1_tta_tn_001",
@@ -6738,7 +6730,7 @@
         "40"
       ],
       "answer": 1,
-      "explanation": "Total books = 6 × 45 = 270. Books per shelf = 270 : 9 = 30."
+      "explanation": "Total books = 6 × 45 = 270. Books per shelf = 270 ÷ 9 = 30."
     },
     {
       "id": "l4_c1_tta_tn_004",
@@ -6783,7 +6775,7 @@
         "15"
       ],
       "answer": 1,
-      "explanation": "Remaining marbles = 120 - 24 = 96. Marbles in each bag = 96 : 8 = 12."
+      "explanation": "Remaining marbles = 120 - 24 = 96. Marbles in each bag = 96 ÷ 8 = 12."
     },
     {
       "id": "l4_c1_tta_tn_007",
@@ -6813,7 +6805,7 @@
         "151"
       ],
       "answer": 1,
-      "explanation": "846 : 6 = 141."
+      "explanation": "846 ÷ 6 = 141."
     },
     {
       "id": "l4_c1_tta_tn_009",
@@ -6933,13 +6925,13 @@
         "80"
       ],
       "answer": 1,
-      "explanation": "Sum = 245 + 175 = 420. Difference = 23 - 16 = 7. Quotient = 420 : 7 = 60."
+      "explanation": "Sum = 245 + 175 = 420. Difference = 23 - 16 = 7. Quotient = 420 ÷ 7 = 60."
     },
     {
       "id": "l4_c1_tta_tn_017",
       "subject": "tta",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Minh has 48 marbles, which is 14 fewer than the number of marbles Tuan has. How many marbles do they have altogether?",
       "options": [
         "82",
@@ -6954,7 +6946,7 @@
       "id": "l4_c1_tta_tn_018",
       "subject": "tta",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "A string of flags repeats in the order: Red, Blue, Yellow, Green, Red, Blue, Yellow, Green, ... What colour is the 55th flag?",
       "options": [
         "Red",
@@ -6993,13 +6985,13 @@
         "20"
       ],
       "answer": 1,
-      "explanation": "Number of unique pairs among 5 players: 4 + 3 + 2 + 1 = 10 matches (or 5 × 4 : 2 = 10)."
+      "explanation": "Number of unique pairs among 5 players: 4 + 3 + 2 + 1 = 10 matches (or 5 × 4 ÷ 2 = 10)."
     },
     {
       "id": "l4_c1_tta_tn_021",
       "subject": "tta",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "A rectangular garden has a length of 15 m and a width of 8 m. If its length is increased to 3 times its original length and its width is reduced to half of its original width, what is the new area of the garden?",
       "options": [
         "120 m²",
@@ -7008,7 +7000,7 @@
         "240 m²"
       ],
       "answer": 2,
-      "explanation": "New length = 15 × 3 = 45 m. New width = 8 : 2 = 4 m. New area = 45 × 4 = 180 m²."
+      "explanation": "New length = 15 × 3 = 45 m. New width = 8 ÷ 2 = 4 m. New area = 45 × 4 = 180 m²."
     },
     {
       "id": "l4_c1_tta_tn_022",
@@ -7053,7 +7045,7 @@
         "40"
       ],
       "answer": 1,
-      "explanation": "Remaining eggs = 315 - 45 = 270. Eggs per tray = 270 : 9 = 30."
+      "explanation": "Remaining eggs = 315 - 45 = 270. Eggs per tray = 270 ÷ 9 = 30."
     },
     {
       "id": "l4_c1_tta_tn_025",
@@ -7083,7 +7075,7 @@
         "134"
       ],
       "answer": 1,
-      "explanation": "924 : 7 = 132."
+      "explanation": "924 ÷ 7 = 132."
     },
     {
       "id": "l4_c1_tta_tn_027",
@@ -7113,14 +7105,14 @@
         "Tuesday"
       ],
       "answer": 1,
-      "explanation": "25 : 7 = 3 with a remainder of 4. Counting 4 days forward from Wednesday: Thursday (1), Friday (2), Saturday (3), Sunday (4). So 25 days later is Sunday."
+      "explanation": "25 ÷ 7 = 3 with a remainder of 4. Counting 4 days forward from Wednesday: Thursday (1), Friday (2), Saturday (3), Sunday (4). So 25 days later is Sunday."
     },
     {
       "id": "l4_c1_tta_tn_029",
       "subject": "tta",
       "type": "tn",
       "level": "NB-TH",
-      "question": "Calculate: 240 : 4 + 240 : 6 + 240 : 8.",
+      "question": "Calculate: 240 ÷ 4 + 240 ÷ 6 + 240 ÷ 8.",
       "options": [
         "110",
         "120",
@@ -7128,7 +7120,7 @@
         "140"
       ],
       "answer": 2,
-      "explanation": "240 : 4 = 60; 240 : 6 = 40; 240 : 8 = 30. Total = 60 + 40 + 30 = 130."
+      "explanation": "240 ÷ 4 = 60; 240 ÷ 6 = 40; 240 ÷ 8 = 30. Total = 60 + 40 + 30 = 130."
     },
     {
       "id": "l4_c1_tta_tn_030",
@@ -7173,7 +7165,7 @@
         "260"
       ],
       "answer": 2,
-      "explanation": "Total parts = 3 + 1 = 4 parts. B = 320 : 4 = 80. A = 80 × 3 = 240."
+      "explanation": "Total parts = 3 + 1 = 4 parts. B = 320 ÷ 4 = 80. A = 80 × 3 = 240."
     },
     {
       "id": "l4_c1_tta_tn_033",
@@ -7188,7 +7180,7 @@
         "12"
       ],
       "answer": 1,
-      "explanation": "Assume all 18 are bicycles: 18 × 2 = 36 wheels. Missing wheels = 44 - 36 = 8. Each tricycle adds 3 - 2 = 1 extra wheel, so there are 8 : 1 = 8 tricycles."
+      "explanation": "Assume all 18 are bicycles: 18 × 2 = 36 wheels. Missing wheels = 44 - 36 = 8. Each tricycle adds 3 - 2 = 1 extra wheel, so there are 8 ÷ 1 = 8 tricycles."
     },
     {
       "id": "l4_c1_tta_tn_034",
@@ -7218,7 +7210,7 @@
         "220"
       ],
       "answer": 2,
-      "explanation": "There are 20 terms. Sum = (1 + 20) × 20 : 2 = 21 × 10 = 210."
+      "explanation": "There are 20 terms. Sum = (1 + 20) × 20 ÷ 2 = 21 × 10 = 210."
     },
     {
       "id": "l4_c1_tta_tn_036",
@@ -7233,7 +7225,7 @@
         "220"
       ],
       "answer": 3,
-      "explanation": "Difference in parts = 4 - 1 = 3 parts. B = 165 : 3 = 55. A = 55 × 4 = 220."
+      "explanation": "Difference in parts = 4 - 1 = 3 parts. B = 165 ÷ 3 = 55. A = 55 × 4 = 220."
     },
     {
       "id": "l4_c1_tta_tn_037",
@@ -7248,7 +7240,7 @@
         "October"
       ],
       "answer": 2,
-      "explanation": "1 year has 12 months. 29 : 12 = 2 remainder 5. Counting 5 months forward from April (4): 4 + 5 = 9, which is September."
+      "explanation": "1 year has 12 months. 29 ÷ 12 = 2 remainder 5. Counting 5 months forward from April (4): 4 + 5 = 9, which is September."
     },
     {
       "id": "l4_c1_tta_tn_038",
@@ -7278,7 +7270,7 @@
         "14"
       ],
       "answer": 1,
-      "explanation": "Assume all 24 animals are ducks (2 legs each): 24 × 2 = 48 legs. Extra legs = 68 - 48 = 20. Each sheep has 4 - 2 = 2 more legs than a duck, so there are 20 : 2 = 10 sheep."
+      "explanation": "Assume all 24 animals are ducks (2 legs each): 24 × 2 = 48 legs. Extra legs = 68 - 48 = 20. Each sheep has 4 - 2 = 2 more legs than a duck, so there are 20 ÷ 2 = 10 sheep."
     },
     {
       "id": "l4_c1_tta_tn_040",
@@ -7299,16 +7291,16 @@
       "id": "l4_c1_tta_tn_041",
       "subject": "tta",
       "type": "tn",
-      "level": "NB-TH",
-      "question": "Calculate: 360 : 6 + 360 : 9 + 360 : 10.",
+      "level": "VD",
+      "question": "The sum of two numbers is 140 and their difference is 28. What is the larger number?",
       "options": [
-        "126",
-        "136",
-        "146",
-        "156"
+        "56",
+        "74",
+        "84",
+        "92"
       ],
-      "answer": 1,
-      "explanation": "360 : 6 = 60; 360 : 9 = 40; 360 : 10 = 36. Total = 60 + 40 + 36 = 136."
+      "answer": 2,
+      "explanation": "Larger number = (Sum + Difference) ÷ 2 = (140 + 28) ÷ 2 = 168 ÷ 2 = 84."
     },
     {
       "id": "l4_c1_tta_tn_042",
@@ -7323,14 +7315,14 @@
         "Saturday"
       ],
       "answer": 1,
-      "explanation": "45 : 7 = 6 with a remainder of 3. Counting 3 days forward from Monday: Tuesday (1), Wednesday (2), Thursday (3). So 45 days later is Thursday."
+      "explanation": "45 ÷ 7 = 6 with a remainder of 3. Counting 3 days forward from Monday: Tuesday (1), Wednesday (2), Thursday (3). So 45 days later is Thursday."
     },
     {
       "id": "l4_c1_tta_tn_043",
       "subject": "tta",
       "type": "tn",
       "level": "NB-TH",
-      "question": "What is the 7th number in the following sequence? 3; 6; 10; 15; 21; ___",
+      "question": "What is the 7th number in the following sequence? 3; 6; 10; 15; 21; ...",
       "options": [
         "28",
         "34",
@@ -7344,16 +7336,16 @@
       "id": "l4_c1_tta_tn_044",
       "subject": "tta",
       "type": "tn",
-      "level": "NB-TH",
-      "question": "Calculate: 25 × 17 + 25 × 23.",
+      "level": "VD",
+      "question": "A parallelogram has a base of 16 cm and a height of 9 cm. What is its area?",
       "options": [
-        "900",
-        "1 000",
-        "1 100",
-        "1 200"
+        "50 cm²",
+        "72 cm²",
+        "144 cm²",
+        "288 cm²"
       ],
-      "answer": 1,
-      "explanation": "25 × (17 + 23) = 25 × 40 = 1 000."
+      "answer": 2,
+      "explanation": "Area of a parallelogram = base × height = 16 × 9 = 144 cm²."
     },
     {
       "id": "l4_c1_tta_tn_045",
@@ -7368,7 +7360,7 @@
         "250"
       ],
       "answer": 1,
-      "explanation": "Total parts = 8 + 1 = 9 parts. B = 270 : 9 = 30. Difference in parts = 8 - 1 = 7 parts, so A - B = 30 × 7 = 210."
+      "explanation": "Total parts = 8 + 1 = 9 parts. B = 270 ÷ 9 = 30. Difference in parts = 8 - 1 = 7 parts, so A - B = 30 × 7 = 210."
     },
     {
       "id": "l4_c1_tta_tn_046",
@@ -7390,15 +7382,15 @@
       "subject": "tta",
       "type": "tn",
       "level": "NB-TH",
-      "question": "Calculate: 280 : 4 + 280 : 7 + 280 : 10.",
+      "question": "A clock shows 3:00. What type of angle is formed by the hour hand and the minute hand?",
       "options": [
-        "128",
-        "138",
-        "148",
-        "158"
+        "Acute angle",
+        "Right angle",
+        "Obtuse angle",
+        "Straight angle"
       ],
       "answer": 1,
-      "explanation": "280 : 4 = 70; 280 : 7 = 40; 280 : 10 = 28. Total = 70 + 40 + 28 = 138."
+      "explanation": "At 3:00, the hour hand points to 3 and the minute hand points to 12, forming a 90° right angle."
     },
     {
       "id": "l4_c1_tta_tn_048",
@@ -7413,22 +7405,22 @@
         "21"
       ],
       "answer": 1,
-      "explanation": "Assume all 32 are tigers: 32 × 4 = 128 legs. Extra legs = 128 - 94 = 34. Each tiger has 4 - 2 = 2 more legs than a crane, so there are 34 : 2 = 17 cranes."
+      "explanation": "Assume all 32 are tigers: 32 × 4 = 128 legs. Extra legs = 128 - 94 = 34. Each tiger has 4 - 2 = 2 more legs than a crane, so there are 34 ÷ 2 = 17 cranes."
     },
     {
       "id": "l4_c1_tta_tn_049",
       "subject": "tta",
       "type": "tn",
-      "level": "NB-TH",
-      "question": "Calculate: 36 × 14 + 36 × 36.",
+      "level": "VD",
+      "question": "A train leaves Station A at 8:20 a.m. and arrives at Station B at 11:05 a.m. How long does the journey take?",
       "options": [
-        "1 600",
-        "1 700",
-        "1 800",
-        "1 900"
+        "2 hours 35 minutes",
+        "2 hours 45 minutes",
+        "3 hours 15 minutes",
+        "2 hours 25 minutes"
       ],
-      "answer": 2,
-      "explanation": "36 × (14 + 36) = 36 × 50 = 1 800."
+      "answer": 1,
+      "explanation": "From 8:20 a.m. to 11:05 a.m. is 2 hours 45 minutes."
     },
     {
       "id": "l4_c1_tta_tn_050",
@@ -7443,7 +7435,7 @@
         "Monday"
       ],
       "answer": 1,
-      "explanation": "30 : 7 = 4 remainder 2. Counting 2 days forward from Thursday: Friday (1), Saturday (2). So 30 days later is Saturday."
+      "explanation": "30 ÷ 7 = 4 remainder 2. Counting 2 days forward from Thursday: Friday (1), Saturday (2). So 30 days later is Saturday."
     },
     {
       "id": "l4_c1_tta_tn_051",
@@ -7458,22 +7450,22 @@
         "300"
       ],
       "answer": 1,
-      "explanation": "Total parts = 5 + 1 = 6 parts. B = 360 : 6 = 60."
+      "explanation": "Total parts = 5 + 1 = 6 parts. B = 360 ÷ 6 = 60."
     },
     {
       "id": "l4_c1_tta_tn_052",
       "subject": "tta",
       "type": "tn",
       "level": "NB-TH",
-      "question": "In the number 6,492,815, what is the place value of the digit 9?",
+      "question": "In the number 6 492 815, what is the value of the digit 9?",
       "options": [
-        "9,000",
-        "90,000",
-        "900,000",
+        "9 000",
+        "90 000",
+        "900 000",
         "900"
       ],
       "answer": 1,
-      "explanation": "The digit 9 is in the ten-thousands place, so its value is 90,000."
+      "explanation": "The digit 9 is in the ten-thousands place, so its value is 90 000."
     },
     {
       "id": "l4_c1_tta_tn_053",
@@ -7533,13 +7525,13 @@
         "54"
       ],
       "answer": 2,
-      "explanation": "After moving 6 apples, each basket has 84 : 2 = 42 apples. Originally, the first basket had 42 + 6 = 48 apples."
+      "explanation": "After moving 6 apples, each basket has 84 ÷ 2 = 42 apples. Originally, the first basket had 42 + 6 = 48 apples."
     },
     {
       "id": "l4_c1_tta_tn_057",
       "subject": "tta",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "A sequence follows the pattern: 2, 5, 11, 23, 47, ... What is the next number in this sequence?",
       "options": [
         "71",
@@ -7558,7 +7550,7 @@
       "question": "Choose ALL statements that are TRUE:",
       "options": [
         "The area of a square with a side of 9 cm is 81 cm².",
-        "450 : 5 + 10 = 100.",
+        "450 ÷ 5 + 10 = 100.",
         "The perimeter of a square with a side of 7 cm is 49 cm.",
         "24 × 5 = 110."
       ],
@@ -7566,7 +7558,7 @@
         0,
         1
       ],
-      "explanation": "9 × 9 = 81 cm² (True); 450 : 5 + 10 = 90 + 10 = 100 (True). Perimeter of a 7 cm square is 28 cm and 24 × 5 = 120."
+      "explanation": "9 × 9 = 81 cm² (True); 450 ÷ 5 + 10 = 90 + 10 = 100 (True). Perimeter of a 7 cm square is 28 cm and 24 × 5 = 120."
     },
     {
       "id": "l4_c1_tta_chon_002",
@@ -7602,7 +7594,7 @@
         0,
         2
       ],
-      "explanation": "12 × 5 = 60 cm² (True) and 32 : 4 = 8 cm (True). Meanwhile, 275 + 125 = 400 and 100 - 50 = 50."
+      "explanation": "12 × 5 = 60 cm² (True) and 32 ÷ 4 = 8 cm (True). Meanwhile, 275 + 125 = 400 and 100 - 50 = 50."
     },
     {
       "id": "l4_c1_tta_chon_004",
@@ -7613,14 +7605,14 @@
       "options": [
         "The perimeter of a rectangle with a length of 11 cm and a width of 7 cm is 36 cm.",
         "The area of a square with a side of 8 cm is 64 cm².",
-        "630 : 7 = 80.",
+        "630 ÷ 7 = 80.",
         "The number 512 900 rounded to the nearest hundred thousand is 600 000."
       ],
       "answers": [
         0,
         1
       ],
-      "explanation": "(11 + 7) × 2 = 36 cm (True) and 8 × 8 = 64 cm² (True). Meanwhile, 630 : 7 = 90 and 512 900 rounds to 500 000."
+      "explanation": "(11 + 7) × 2 = 36 cm (True) and 8 × 8 = 64 cm² (True). Meanwhile, 630 ÷ 7 = 90 and 512 900 rounds to 500 000."
     },
     {
       "id": "l4_c1_tta_chon_005",
@@ -7629,7 +7621,7 @@
       "level": "VD",
       "question": "Choose ALL statements that are TRUE:",
       "options": [
-        "720 : 8 = 90.",
+        "720 ÷ 8 = 90.",
         "The area of a rectangle with a length of 15 m and a width of 4 m is 38 m².",
         "The number 265 400 rounded to the nearest hundred thousand is 300 000.",
         "45 × 6 = 260."
@@ -7638,7 +7630,7 @@
         0,
         2
       ],
-      "explanation": "720 : 8 = 90 (True) and 265 400 rounds up to 300 000 (True). The rectangle's area is 15 × 4 = 60 m² (38 m is its perimeter) and 45 × 6 = 270."
+      "explanation": "720 ÷ 8 = 90 (True) and 265 400 rounds up to 300 000 (True). The rectangle's area is 15 × 4 = 60 m² (38 m is its perimeter) and 45 × 6 = 270."
     },
     {
       "id": "l4_c1_tta_chon_006",
@@ -7684,7 +7676,7 @@
       "question": "Choose ALL statements that are TRUE:",
       "options": [
         "The perimeter of a rectangle with length 16 cm and width 9 cm is 50 cm.",
-        "560 : 7 + 20 = 100.",
+        "560 ÷ 7 + 20 = 100.",
         "The area of a square with perimeter 20 cm is 16 cm².",
         "35 × 4 = 130."
       ],
@@ -7692,7 +7684,7 @@
         0,
         1
       ],
-      "explanation": "(16 + 9) × 2 = 50 cm (True) and 560 : 7 + 20 = 80 + 20 = 100 (True). A square with perimeter 20 cm has side 5 cm so area 25 cm², and 35 × 4 = 140."
+      "explanation": "(16 + 9) × 2 = 50 cm (True) and 560 ÷ 7 + 20 = 80 + 20 = 100 (True). A square with perimeter 20 cm has side 5 cm so area 25 cm², and 35 × 4 = 140."
     },
     {
       "id": "l4_c1_tta_chon_009",
@@ -7789,18 +7781,18 @@
       "subject": "tta",
       "type": "chon",
       "level": "VD",
-      "question": "Choose ALL 3-digit numbers that are divisible by BOTH 4 and 5:",
+      "question": "Choose ALL measurements that are equal to 450 cm²:",
       "options": [
-        "140",
-        "280",
-        "310",
-        "425"
+        "4 dm² 50 cm²",
+        "45 dm²",
+        "4 dm² 5 cm²",
+        "45 000 mm²"
       ],
       "answers": [
         0,
-        1
+        3
       ],
-      "explanation": "A number divisible by both 4 and 5 is divisible by 20 (ends in 0 and the last two digits are divisible by 4). 140 and 280 satisfy this; 310 (10 not divisible by 4) and 425 (odd) do not."
+      "explanation": "1 dm² = 100 cm², so 4 dm² 50 cm² = 450 cm². Also 1 cm² = 100 mm², so 450 cm² = 45 000 mm²."
     },
     {
       "id": "l4_c1_tta_chon_015",
@@ -7812,7 +7804,7 @@
         "There are 10 two-digit numbers divisible by 9.",
         "The unit digit of 3 × 5 × 7 × 9 × 11 is 5.",
         "A rectangle with perimeter 20 cm and integer sides has a maximum area of 24 cm² if length > width.",
-        "120 : 2 + 120 : 3 + 120 : 4 = 120."
+        "120 ÷ 2 + 120 ÷ 3 + 120 ÷ 4 = 120."
       ],
       "answers": [
         0,
@@ -7825,38 +7817,37 @@
       "id": "l4_c1_tta_chon_016",
       "subject": "tta",
       "type": "chon",
-      "level": "VD",
-      "question": "Choose ALL 3-digit numbers that are divisible by BOTH 2 and 9:",
+      "level": "NB-TH",
+      "question": "Choose ALL numbers that round to 500 000 when rounded to the nearest hundred thousand:",
       "options": [
-        "162",
-        "378",
-        "243",
-        "510"
+        "462 100",
+        "548 900",
+        "449 999",
+        "551 000"
       ],
       "answers": [
         0,
         1
       ],
-      "explanation": "162 (even, digit sum 9) and 378 (even, digit sum 18) are divisible by both 2 and 9. 243 is odd; 510 has digit sum 6 (not divisible by 9)."
+      "explanation": "Numbers from 450 000 to 549 999 round to 500 000 when rounded to the nearest hundred thousand."
     },
     {
       "id": "l4_c1_tta_chon_017",
       "subject": "tta",
       "type": "chon",
       "level": "VD",
-      "question": "Choose ALL 3-digit numbers that are divisible by BOTH 5 and 9:",
+      "question": "Choose ALL fractions that are greater than 1:",
       "options": [
-        "180",
-        "315",
-        "225",
-        "415"
+        "7/5",
+        "9/9",
+        "13/10",
+        "8/11"
       ],
       "answers": [
         0,
-        1,
         2
       ],
-      "explanation": "180 (ends in 0, digit sum 9), 315 (ends in 5, digit sum 9), and 225 (ends in 5, digit sum 9) are all divisible by both 5 and 9. 415 has digit sum 10 (not divisible by 9)."
+      "explanation": "A fraction is greater than 1 when its numerator is greater than its denominator: 7/5 > 1 and 13/10 > 1."
     },
     {
       "id": "l4_c1_tta_chon_018",
@@ -7911,13 +7902,13 @@
       "id": "l4_c1_tta_dt_002",
       "subject": "tta",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "A square has the same perimeter as a rectangle with a length of 14 cm and a width of 6 cm. What is the area of that square in cm²? (Write the number only)",
       "answer": "100",
       "acceptedAnswers": [
         "100"
       ],
-      "explanation": "Perimeter = (14 + 6) × 2 = 40 cm. Side of the square = 40 : 4 = 10 cm. Area of the square = 10 × 10 = 100 cm²."
+      "explanation": "Perimeter = (14 + 6) × 2 = 40 cm. Side of the square = 40 ÷ 4 = 10 cm. Area of the square = 10 × 10 = 100 cm²."
     },
     {
       "id": "l4_c1_tta_dt_003",
@@ -7935,7 +7926,7 @@
       "id": "l4_c1_tta_dt_004",
       "subject": "tta",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Find the 8th number in the following sequence: 4; 7; 11; 16; 22; ... (Write the number only)",
       "answer": "46",
       "acceptedAnswers": [
@@ -7959,13 +7950,13 @@
       "id": "l4_c1_tta_dt_006",
       "subject": "tta",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "A rectangle has a perimeter of 44 cm. Its length is 14 cm. What is the area of this rectangle in cm²? (Write the number only)",
       "answer": "112",
       "acceptedAnswers": [
         "112"
       ],
-      "explanation": "Half-perimeter (length + width) = 44 : 2 = 22 cm. Width = 22 - 14 = 8 cm. Area = 14 × 8 = 112 cm²."
+      "explanation": "Half-perimeter (length + width) = 44 ÷ 2 = 22 cm. Width = 22 - 14 = 8 cm. Area = 14 × 8 = 112 cm²."
     },
     {
       "id": "l4_c1_tta_dt_007",
@@ -7983,43 +7974,43 @@
       "id": "l4_c1_tta_dt_008",
       "subject": "tta",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "A rectangular playground is 24 m long. Its width is half of its length. What is the area of the playground in m²? (Write the number only)",
       "answer": "288",
       "acceptedAnswers": [
         "288"
       ],
-      "explanation": "Width = 24 : 2 = 12 m. Area = length × width = 24 × 12 = 288 m²."
+      "explanation": "Width = 24 ÷ 2 = 12 m. Area = length × width = 24 × 12 = 288 m²."
     },
     {
       "id": "l4_c1_tta_dt_009",
       "subject": "tta",
       "type": "dt",
       "level": "NB-TH",
-      "question": "Find the next number in the sequence: 12; 25; 38; 51; 64; ___",
-      "answer": "77",
+      "question": "Convert 3 hours 25 minutes into minutes. (Write the number only)",
+      "answer": "205",
       "acceptedAnswers": [
-        "77"
+        "205"
       ],
-      "explanation": "Each number increases by 13, so the next number is 64 + 13 = 77."
+      "explanation": "3 hours = 3 × 60 = 180 minutes. 180 + 25 = 205 minutes."
     },
     {
       "id": "l4_c1_tta_dt_010",
       "subject": "tta",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "A rectangular picture frame has an area of 96 cm² and a width of 8 cm. What is the perimeter of this picture frame in cm? (Write the number only)",
       "answer": "40",
       "acceptedAnswers": [
         "40"
       ],
-      "explanation": "Length = Area : width = 96 : 8 = 12 cm. Perimeter = (12 + 8) × 2 = 40 cm."
+      "explanation": "Length = Area : width = 96 ÷ 8 = 12 cm. Perimeter = (12 + 8) × 2 = 40 cm."
     },
     {
       "id": "l4_c1_tta_dt_011",
       "subject": "tta",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Look at the sequence where each term from the 3rd number onward is the sum of the two previous terms: 2; 3; 5; 8; 13; 21; ... What is the 9th number in this sequence? (Write the number only)",
       "answer": "89",
       "acceptedAnswers": [
@@ -8031,7 +8022,7 @@
       "id": "l4_c1_tta_dt_012",
       "subject": "tta",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "A rectangle has a length of 12 cm and a width of 8 cm. If its length is doubled and its width stays the same, by how many cm² does its area INCREASE? (Write the number only)",
       "answer": "96",
       "acceptedAnswers": [
@@ -8043,61 +8034,62 @@
       "id": "l4_c1_tta_dt_013",
       "subject": "tta",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "A bracelet has beads repeating in a cycle of 5 shapes: Circle, Square, Triangle, Star, Heart, Circle, Square, Triangle, Star, Heart, ... How many Star beads are there among the first 49 beads? (Write the number only)",
       "answer": "10",
       "acceptedAnswers": [
         "10"
       ],
-      "explanation": "49 : 5 = 9 full cycles with a remainder of 4 beads (Circle, Square, Triangle, Star). So there are 9 + 1 = 10 Star beads."
+      "explanation": "49 ÷ 5 = 9 full cycles with a remainder of 4 beads (Circle, Square, Triangle, Star). So there are 9 + 1 = 10 Star beads."
     },
     {
       "id": "l4_c1_tta_dt_014",
       "subject": "tta",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "A rectangular sheet of paper has a perimeter of 50 cm and a width of 10 cm. If the width is increased by 5 cm while the length stays the same, what is the new area of the sheet in cm²? (Write the number only)",
       "answer": "225",
       "acceptedAnswers": [
         "225"
       ],
-      "explanation": "Half-perimeter = 50 : 2 = 25 cm. Length = 25 - 10 = 15 cm. New width = 10 + 5 = 15 cm. New area = 15 × 15 = 225 cm²."
+      "explanation": "Half-perimeter = 50 ÷ 2 = 25 cm. Length = 25 - 10 = 15 cm. New width = 10 + 5 = 15 cm. New area = 15 × 15 = 225 cm²."
     },
     {
       "id": "l4_c1_tta_dt_015",
       "subject": "tta",
       "type": "dt",
-      "level": "NB-TH",
-      "question": "Find the next number in the sequence: 15; 27; 39; 51; 63; ___",
-      "answer": "75",
+      "level": "VD",
+      "question": "The average of three numbers is 42. Two of the numbers are 35 and 47. What is the third number? (Write the number only)",
+      "answer": "44",
       "acceptedAnswers": [
-        "75"
+        "44"
       ],
-      "explanation": "Each term increases by 12, so the next number is 63 + 12 = 75."
+      "explanation": "The sum of the three numbers is 42 × 3 = 126. The third number is 126 - (35 + 47) = 44."
     },
     {
       "id": "l4_c1_tta_dt_016",
       "subject": "tta",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "A rectangular table has a perimeter of 56 dm. Its length is 18 dm. What is the area of this table in dm²? (Write the number only)",
       "answer": "180",
       "acceptedAnswers": [
         "180"
       ],
-      "explanation": "Half-perimeter = 56 : 2 = 28 dm. Width = 28 - 18 = 10 dm. Area = 18 × 10 = 180 dm²."
+      "explanation": "Half-perimeter = 56 ÷ 2 = 28 dm. Width = 28 - 18 = 10 dm. Area = 18 × 10 = 180 dm²."
     },
     {
       "id": "l4_c1_tta_dt_017",
       "subject": "tta",
       "type": "dt",
       "level": "NB-TH",
-      "question": "Find the missing number in the sequence: 140; 126; 112; 98; ___; 70.",
-      "answer": "84",
+      "question": "Convert 4 tons 350 kg into kilograms. (Write the number only)",
+      "answer": "4350",
       "acceptedAnswers": [
-        "84"
+        "4350",
+        "4 350"
       ],
-      "explanation": "Each term decreases by 14, so the missing number is 98 - 14 = 84 (and 84 - 14 = 70)."
+      "explanation": "1 ton = 1 000 kg, so 4 tons 350 kg = 4 000 + 350 = 4 350 kg."
     },
     {
       "id": "l4_c1_tta_dt_018",
@@ -8109,7 +8101,7 @@
       "acceptedAnswers": [
         "77"
       ],
-      "explanation": "Since 9 × 9 = 81, the square's side is 9 cm and its perimeter is 9 × 4 = 36 cm. Half-perimeter of the rectangle is 36 : 2 = 18 cm. Width = 18 - 11 = 7 cm. Area = 11 × 7 = 77 cm²."
+      "explanation": "Since 9 × 9 = 81, the square's side is 9 cm and its perimeter is 9 × 4 = 36 cm. Half-perimeter of the rectangle is 36 ÷ 2 = 18 cm. Width = 18 - 11 = 7 cm. Area = 11 × 7 = 77 cm²."
     },
     {
       "id": "l4_c1_tta_dt_019",
@@ -8127,7 +8119,7 @@
       "id": "l4_c1_tta_dt_020",
       "subject": "tta",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "A fruit stall had a basket of mangoes. Half of the mangoes were sold in the morning. In the afternoon, 18 more mangoes were sold, and 14 mangoes were left. How many mangoes were in the basket at first? (Write the number only)",
       "answer": "64",
       "acceptedAnswers": [
@@ -8139,7 +8131,7 @@
       "id": "l4_c1_tta_dt_021",
       "subject": "tta",
       "type": "dt",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "A big square is made by joining 16 identical small squares of side length 5 cm (4 rows of 4). What is the perimeter of the big square in cm? (Write the number only)",
       "answer": "80",
       "acceptedAnswers": [
@@ -8157,7 +8149,7 @@
       "acceptedAnswers": [
         "56"
       ],
-      "explanation": "Half-perimeter = 30 : 2 = 15 cm. To maximize the product of two whole numbers whose sum is 15, pick the two numbers closest together: 8 and 7. Maximum area = 8 × 7 = 56 cm²."
+      "explanation": "Half-perimeter = 30 ÷ 2 = 15 cm. To maximize the product of two whole numbers whose sum is 15, pick the two numbers closest together: 8 and 7. Maximum area = 8 × 7 = 56 cm²."
     },
     {
       "id": "l4_c1_tta_dt_023",
@@ -8169,7 +8161,7 @@
       "acceptedAnswers": [
         "12"
       ],
-      "explanation": "Working backward: 60 - 12 = 48; 48 : 4 = 12."
+      "explanation": "Working backward: 60 - 12 = 48; 48 ÷ 4 = 12."
     },
     {
       "id": "l4_c1_tta_dt_024",
@@ -8187,13 +8179,13 @@
       "id": "l4_c1_tta_dt_025",
       "subject": "tta",
       "type": "dt",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "It takes 12 minutes to cut a wooden log into 4 equal pieces. At the same rate, how many minutes does it take to cut another log into 7 equal pieces? (Write the number only)",
       "answer": "24",
       "acceptedAnswers": [
         "24"
       ],
-      "explanation": "Cutting into 4 pieces needs 4 - 1 = 3 cuts, so each cut takes 12 : 3 = 4 minutes. Cutting into 7 pieces needs 7 - 1 = 6 cuts, taking 6 × 4 = 24 minutes."
+      "explanation": "Cutting into 4 pieces needs 4 - 1 = 3 cuts, so each cut takes 12 ÷ 3 = 4 minutes. Cutting into 7 pieces needs 7 - 1 = 6 cuts, taking 6 × 4 = 24 minutes."
     },
     {
       "id": "l4_c1_tta_dt_026",
@@ -8223,7 +8215,7 @@
       "id": "l4_c1_tta_dt_028",
       "subject": "tta",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "A stationery shop had a box of markers. Half of them were sold on Monday. On Tuesday, 15 markers were sold and 9 markers were left. How many markers were in the box originally? (Write the number only)",
       "answer": "48",
       "acceptedAnswers": [
@@ -8235,13 +8227,13 @@
       "id": "l4_c1_tta_dt_029",
       "subject": "tta",
       "type": "dt",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "6 workers can paint a school fence in 10 days. At the same rate, how many days will 12 workers take to paint the same fence? (Write the number only)",
       "answer": "5",
       "acceptedAnswers": [
         "5"
       ],
-      "explanation": "Total work = 6 × 10 = 60 worker-days. With 12 workers, it takes 60 : 12 = 5 days."
+      "explanation": "Total work = 6 × 10 = 60 worker-days. With 12 workers, it takes 60 ÷ 12 = 5 days."
     },
     {
       "id": "l4_c1_tta_dt_030",
@@ -8253,13 +8245,13 @@
       "acceptedAnswers": [
         "9"
       ],
-      "explanation": "If all 12 were correct, Lan would get 12 × 5 = 60 points (21 points too high). Each wrong answer reduces the score by 5 + 2 = 7 points. Wrong answers = 21 : 7 = 3. Correct answers = 12 - 3 = 9."
+      "explanation": "If all 12 were correct, Lan would get 12 × 5 = 60 points (21 points too high). Each wrong answer reduces the score by 5 + 2 = 7 points. Wrong answers = 21 ÷ 7 = 3. Correct answers = 12 - 3 = 9."
     },
     {
       "id": "l4_c1_tta_dt_031",
       "subject": "tta",
       "type": "dt",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "A big square is formed by combining 9 small identical squares of side length 7 cm (3 rows of 3). What is the perimeter of the big square in cm? (Write the number only)",
       "answer": "84",
       "acceptedAnswers": [
@@ -8315,7 +8307,7 @@
         "1,900",
         "1 900"
       ],
-      "explanation": "25 × 4 × 19 = 100 × 19 = 1,900."
+      "explanation": "25 × 4 × 19 = 100 × 19 = 1 900."
     },
     {
       "id": "l4_c1_tta_dt_036",
@@ -8327,7 +8319,7 @@
       "acceptedAnswers": [
         "169"
       ],
-      "explanation": "Side length = 52 : 4 = 13 cm. Area = 13 × 13 = 169 cm²."
+      "explanation": "Side length = 52 ÷ 4 = 13 cm. Area = 13 × 13 = 169 cm²."
     },
     {
       "id": "l4_c1_tta_dt_037",
@@ -8340,7 +8332,7 @@
         "Saturday",
         "saturday"
       ],
-      "explanation": "17 : 7 = 2 weeks with a remainder of 3 days. Counting 3 days after Wednesday gives Thursday, Friday, Saturday."
+      "explanation": "17 ÷ 7 = 2 weeks with a remainder of 3 days. Counting 3 days after Wednesday gives Thursday, Friday, Saturday."
     },
     {
       "id": "l4_c1_tta_dt_038",
@@ -8362,7 +8354,7 @@
       "question": "Match each expression on the left with its correct value on the right:",
       "pairs": [
         {
-          "left": "360 : 4",
+          "left": "360 ÷ 4",
           "right": "90"
         },
         {
@@ -8378,7 +8370,7 @@
           "right": "600"
         }
       ],
-      "explanation": "360 : 4 = 90; 125 × 8 = 1 000; 750 - 280 = 470; 435 + 165 = 600."
+      "explanation": "360 ÷ 4 = 90; 125 × 8 = 1 000; 750 - 280 = 470; 435 + 165 = 600."
     },
     {
       "id": "l4_c1_tta_noi_002",
@@ -8404,7 +8396,7 @@
           "right": "70"
         }
       ],
-      "explanation": "Perimeter = 5 × 4 = 20 cm; Area = 5 × 5 = 25 cm²; 180 : 2 = 90; 35 × 2 = 70."
+      "explanation": "Perimeter = 5 × 4 = 20 cm; Area = 5 × 5 = 25 cm²; 180 ÷ 2 = 90; 35 × 2 = 70."
     },
     {
       "id": "l4_c1_tta_noi_003",
@@ -8430,7 +8422,7 @@
           "right": "55"
         }
       ],
-      "explanation": "305 = three hundred and five; 500 : 2 = 250; 15 × 4 = 60; 90 - 35 = 55."
+      "explanation": "305 = three hundred and five; 500 ÷ 2 = 250; 15 × 4 = 60; 90 - 35 = 55."
     },
     {
       "id": "l4_c1_tta_noi_004",
@@ -8456,7 +8448,7 @@
           "right": "90"
         }
       ],
-      "explanation": "6 × 4 = 24 cm²; (6 + 4) × 2 = 20 cm; 145 + 55 = 200; 450 : 5 = 90."
+      "explanation": "6 × 4 = 24 cm²; (6 + 4) × 2 = 20 cm; 145 + 55 = 200; 450 ÷ 5 = 90."
     },
     {
       "id": "l4_c1_tta_noi_005",
@@ -8470,7 +8462,7 @@
           "right": "720"
         },
         {
-          "left": "960 : 8",
+          "left": "960 ÷ 8",
           "right": "120"
         },
         {
@@ -8482,7 +8474,7 @@
           "right": "600"
         }
       ],
-      "explanation": "240 × 3 = 720; 960 : 8 = 120; 650 - 275 = 375; 348 + 252 = 600."
+      "explanation": "240 × 3 = 720; 960 ÷ 8 = 120; 650 - 275 = 375; 348 + 252 = 600."
     },
     {
       "id": "l4_c1_tta_noi_006",
@@ -8508,7 +8500,7 @@
           "right": "75"
         }
       ],
-      "explanation": "16 × 5 = 80; 360 : 9 = 40; 150 - 85 = 65; \"15 less than 90\" means 90 - 15 = 75."
+      "explanation": "16 × 5 = 80; 360 ÷ 9 = 40; 150 - 85 = 65; \"15 less than 90\" means 90 - 15 = 75."
     },
     {
       "id": "l4_c1_tta_noi_007",
@@ -8534,7 +8526,7 @@
           "right": "45"
         }
       ],
-      "explanation": "45 + 20 = 65; 45 - 20 = 25; 14 × 5 = 70; 225 : 5 = 45."
+      "explanation": "45 + 20 = 65; 45 - 20 = 25; 14 × 5 = 70; 225 ÷ 5 = 45."
     },
     {
       "id": "l4_c1_tta_noi_008",
@@ -8544,7 +8536,7 @@
       "question": "Match each expression on the left with its correct value on the right:",
       "pairs": [
         {
-          "left": "420 : 6",
+          "left": "420 ÷ 6",
           "right": "70"
         },
         {
@@ -8560,7 +8552,7 @@
           "right": "500"
         }
       ],
-      "explanation": "420 : 6 = 70; 25 × 12 = 300; 840 - 390 = 450; 275 + 225 = 500."
+      "explanation": "420 ÷ 6 = 70; 25 × 12 = 300; 840 - 390 = 450; 275 + 225 = 500."
     },
     {
       "id": "l4_c1_tta_noi_009",
@@ -8586,13 +8578,13 @@
           "right": "72"
         }
       ],
-      "explanation": "9 × 4 = 36 cm; 8 × 5 = 40 cm²; 200 : 4 = 50; 24 × 3 = 72."
+      "explanation": "9 × 4 = 36 cm; 8 × 5 = 40 cm²; 200 ÷ 4 = 50; 24 × 3 = 72."
     },
     {
       "id": "l4_c1_tta_noi_010",
       "subject": "tta",
       "type": "noi",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Match each math problem on the left with its correct answer on the right:",
       "pairs": [
         {
@@ -8618,7 +8610,7 @@
       "id": "l4_c1_tta_noi_011",
       "subject": "tta",
       "type": "noi",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Match each problem on the left with its correct answer on the right:",
       "pairs": [
         {
@@ -8634,7 +8626,7 @@
           "right": "108"
         },
         {
-          "left": "180 : 9 + 180 : 6",
+          "left": "180 ÷ 9 + 180 ÷ 6",
           "right": "50"
         }
       ],
@@ -8644,11 +8636,11 @@
       "id": "l4_c1_tta_noi_012",
       "subject": "tta",
       "type": "noi",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Match each problem on the left with its correct answer on the right:",
       "pairs": [
         {
-          "left": "120 : 3 + 120 : 4 + 120 : 6",
+          "left": "120 ÷ 3 + 120 ÷ 4 + 120 ÷ 6",
           "right": "90"
         },
         {
@@ -8670,7 +8662,7 @@
       "id": "l4_c1_tta_noi_013",
       "subject": "tta",
       "type": "noi",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Match each problem on the left with its correct answer on the right:",
       "pairs": [
         {
@@ -8686,7 +8678,7 @@
           "right": "8"
         },
         {
-          "left": "200 : 4 + 200 : 5",
+          "left": "200 ÷ 4 + 200 ÷ 5",
           "right": "90"
         }
       ],
@@ -8696,7 +8688,7 @@
       "id": "l4_c1_tta_noi_014",
       "subject": "tta",
       "type": "noi",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Match each problem on the left with its correct answer on the right:",
       "pairs": [
         {
@@ -8708,7 +8700,7 @@
           "right": "5"
         },
         {
-          "left": "Number of factors of 18",
+          "left": "Count of whole numbers that divide 18 evenly",
           "right": "6"
         },
         {
@@ -8722,7 +8714,7 @@
       "id": "l4_c1_tta_noi_015",
       "subject": "tta",
       "type": "noi",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Match each problem on the left with its correct answer on the right:",
       "pairs": [
         {
@@ -8738,17 +8730,17 @@
           "right": "31"
         },
         {
-          "left": "150 : 3 + 150 : 5",
+          "left": "150 ÷ 3 + 150 ÷ 5",
           "right": "80"
         }
       ],
-      "explanation": "(1 + 15) × 15 : 2 = 120; 7 × 14 = 98; 1+2+4+8+16 = 31; 50 + 30 = 80."
+      "explanation": "(1 + 15) × 15 ÷ 2 = 120; 7 × 14 = 98; 1+2+4+8+16 = 31; 50 + 30 = 80."
     },
     {
       "id": "l4_c1_tta_noi_016",
       "subject": "tta",
       "type": "noi",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Match each problem on the left with its correct answer on the right:",
       "pairs": [
         {
@@ -8756,7 +8748,7 @@
           "right": "60"
         },
         {
-          "left": "Number of factors of 10",
+          "left": "Count of whole numbers that divide 10 evenly",
           "right": "4"
         },
         {
@@ -8774,7 +8766,7 @@
       "id": "l4_c1_tta_noi_017",
       "subject": "tta",
       "type": "noi",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Match each problem on the left with its correct answer on the right:",
       "pairs": [
         {
@@ -8786,7 +8778,7 @@
           "right": "99"
         },
         {
-          "left": "240 : 6 + 240 : 8",
+          "left": "240 ÷ 6 + 240 ÷ 8",
           "right": "70"
         },
         {
@@ -8831,22 +8823,22 @@
       "pairs": [
         {
           "left": "125 × 16",
-          "right": "2,000"
+          "right": "2 000"
         },
         {
-          "left": "450 : 9 + 75",
+          "left": "450 ÷ 9 + 75",
           "right": "125"
         },
         {
           "left": "19 × 37 + 19 × 63",
-          "right": "1,900"
+          "right": "1 900"
         },
         {
           "left": "2 × 3 × 4 × 5",
           "right": "120"
         }
       ],
-      "explanation": "125 × 16 = 2,000; 50 + 75 = 125; 19 × (37 + 63) = 1,900; 2 × 3 × 4 × 5 = 120."
+      "explanation": "125 × 16 = 2 000; 50 + 75 = 125; 19 × (37 + 63) = 1 900; 2 × 3 × 4 × 5 = 120."
     },
     {
       "id": "l4_c1_tta_sx_001",
@@ -8855,13 +8847,13 @@
       "level": "VD",
       "question": "Arrange the following expressions in ASCENDING order (from smallest to largest value):",
       "items": [
-        "480 : 6",
+        "480 ÷ 6",
         "15 × 6",
         "120 - 45",
         "38 + 47"
       ],
-      "answer": "120 - 45; 480 : 6; 38 + 47; 15 × 6",
-      "explanation": "Values: 120 - 45 = 75; 480 : 6 = 80; 38 + 47 = 85; 15 × 6 = 90. Order: 75 < 80 < 85 < 90."
+      "answer": "120 - 45; 480 ÷ 6; 38 + 47; 15 × 6",
+      "explanation": "Values: 120 - 45 = 75; 480 ÷ 6 = 80; 38 + 47 = 85; 15 × 6 = 90. Order: 75 < 80 < 85 < 90."
     },
     {
       "id": "l4_c1_tta_sx_002",
@@ -8886,12 +8878,12 @@
       "question": "Arrange the following expressions in DESCENDING order (from largest to smallest value):",
       "items": [
         "24 × 5",
-        "540 : 6",
+        "540 ÷ 6",
         "65 + 45",
         "200 - 95"
       ],
-      "answer": "24 × 5; 65 + 45; 200 - 95; 540 : 6",
-      "explanation": "Values: 24 × 5 = 120; 65 + 45 = 110; 200 - 95 = 105; 540 : 6 = 90. Descending order: 120 > 110 > 105 > 90."
+      "answer": "24 × 5; 65 + 45; 200 - 95; 540 ÷ 6",
+      "explanation": "Values: 24 × 5 = 120; 65 + 45 = 110; 200 - 95 = 105; 540 ÷ 6 = 90. Descending order: 120 > 110 > 105 > 90."
     },
     {
       "id": "l4_c1_tta_sx_004",
@@ -8901,12 +8893,12 @@
       "question": "Arrange the following expressions in ASCENDING order (from smallest to largest value):",
       "items": [
         "18 × 5",
-        "720 : 9",
+        "720 ÷ 9",
         "150 - 65",
         "42 + 53"
       ],
-      "answer": "720 : 9; 150 - 65; 18 × 5; 42 + 53",
-      "explanation": "Values: 720 : 9 = 80; 150 - 65 = 85; 18 × 5 = 90; 42 + 53 = 95. Ascending order: 80 < 85 < 90 < 95."
+      "answer": "720 ÷ 9; 150 - 65; 18 × 5; 42 + 53",
+      "explanation": "Values: 720 ÷ 9 = 80; 150 - 65 = 85; 18 × 5 = 90; 42 + 53 = 95. Ascending order: 80 < 85 < 90 < 95."
     },
     {
       "id": "l4_c1_tta_sx_005",
@@ -8936,7 +8928,7 @@
         "A rectangle with perimeter 28 cm and length 9 cm"
       ],
       "answer": "A square with a perimeter of 24 cm; A rectangle with length 10 cm and width 4 cm; A rectangle with perimeter 28 cm and length 9 cm; A square with a side of 7 cm",
-      "explanation": "Areas: square (side 24 : 4 = 6 cm) -> 36 cm²; 10 × 4 -> 40 cm²; rectangle (width 28 : 2 - 9 = 5 cm) -> 9 × 5 = 45 cm²; square (side 7 cm) -> 49 cm². Order: 36 < 40 < 45 < 49."
+      "explanation": "Areas: square (side 24 ÷ 4 = 6 cm) -> 36 cm²; 10 × 4 -> 40 cm²; rectangle (width 28 ÷ 2 - 9 = 5 cm) -> 9 × 5 = 45 cm²; square (side 7 cm) -> 49 cm². Order: 36 < 40 < 45 < 49."
     },
     {
       "id": "l4_c1_tta_sx_007",
@@ -8951,7 +8943,7 @@
         "Side length of a square with perimeter 144 cm"
       ],
       "answer": "Side length of a square with perimeter 144 cm; Perimeter of a rectangle 12 cm long and 5 cm wide; Perimeter of a square with area 64 cm²; Length of a rectangle with area 150 cm² and width 5 cm",
-      "explanation": "Values: 144 : 4 = 36 cm; (12 + 5) × 2 = 34 cm; side is 8 cm so perimeter is 8 × 4 = 32 cm; 150 : 5 = 30 cm. Descending order: 36 > 34 > 32 > 30."
+      "explanation": "Values: 144 ÷ 4 = 36 cm; (12 + 5) × 2 = 34 cm; side is 8 cm so perimeter is 8 × 4 = 32 cm; 150 ÷ 5 = 30 cm. Descending order: 36 > 34 > 32 > 30."
     },
     {
       "id": "l4_c1_tta_sx_008",
@@ -8961,12 +8953,12 @@
       "question": "Arrange the following expressions in DESCENDING order (from largest to smallest value):",
       "items": [
         "19 × 6",
-        "600 : 5",
+        "600 ÷ 5",
         "180 - 72",
         "54 + 58"
       ],
-      "answer": "600 : 5; 19 × 6; 54 + 58; 180 - 72",
-      "explanation": "Values: 600 : 5 = 120; 19 × 6 = 114; 54 + 58 = 112; 180 - 72 = 108. Descending order: 120 > 114 > 112 > 108."
+      "answer": "600 ÷ 5; 19 × 6; 54 + 58; 180 - 72",
+      "explanation": "Values: 600 ÷ 5 = 120; 19 × 6 = 114; 54 + 58 = 112; 180 - 72 = 108. Descending order: 120 > 114 > 112 > 108."
     },
     {
       "id": "l4_c1_tta_sx_009",
@@ -8988,7 +8980,7 @@
       "subject": "tta",
       "type": "sx",
       "level": "VD",
-      "question": "Arrange the following values in ASCENDING order (from smallest to largest):",
+      "question": "Arrange the numerical values of the following in ASCENDING order (from smallest to largest):",
       "items": [
         "Sum of 1 + 2 + 3 + ... + 10",
         "100 - 90 + 80 - 70 + 60 - 50 + 40 - 30 + 20 - 10",
@@ -9003,7 +8995,7 @@
       "subject": "tta",
       "type": "sx",
       "level": "VD",
-      "question": "Arrange the following values in DESCENDING order (from largest to smallest):",
+      "question": "Arrange the numerical values of the following in DESCENDING order (from largest to smallest):",
       "items": [
         "1 + 2 + 4 + 8 + 16 + 32",
         "Number of 2-digit numbers divisible by 5",
@@ -9018,14 +9010,14 @@
       "subject": "tta",
       "type": "sx",
       "level": "VD",
-      "question": "Arrange the following values in ASCENDING order (from smallest to largest):",
+      "question": "Arrange the numerical values of the following in ASCENDING order (from smallest to largest):",
       "items": [
         "10 + 12 + 14 + 16",
         "Number of outfits from 6 shirts and 5 skirts",
         "Perimeter of a square with area 100 cm²",
-        "48 : 2 + 48 : 3 + 48 : 2"
+        "48 ÷ 2 + 48 ÷ 3 + 48 ÷ 2"
       ],
-      "answer": "Number of outfits from 6 shirts and 5 skirts; Perimeter of a square with area 100 cm²; 10 + 12 + 14 + 16; 48 : 2 + 48 : 3 + 48 : 2",
+      "answer": "Number of outfits from 6 shirts and 5 skirts; Perimeter of a square with area 100 cm²; 10 + 12 + 14 + 16; 48 ÷ 2 + 48 ÷ 3 + 48 ÷ 2",
       "explanation": "Values: 6 × 5 = 30; square side 10 cm -> perimeter 40 cm; 10 + 12 + 14 + 16 = 52; 24 + 16 + 24 = 64. Ascending order: 30 < 40 < 52 < 64."
     },
     {
@@ -9033,7 +9025,7 @@
       "subject": "tta",
       "type": "sx",
       "level": "VD",
-      "question": "Arrange the following values in DESCENDING order (from largest to smallest):",
+      "question": "Arrange the numerical values of the following in DESCENDING order (from largest to smallest):",
       "items": [
         "1 + 2 + 3 + ... + 12",
         "Perimeter of a 15 cm square",
@@ -9041,14 +9033,14 @@
         "15 × 6 - 20"
       ],
       "answer": "1 + 2 + 3 + ... + 12; 15 × 6 - 20; Perimeter of a 15 cm square; 40 - 35 + 30 - 25 + 20 - 15 + 10 - 5",
-      "explanation": "Values: (1 + 12) × 12 : 2 = 78; 15 × 6 - 20 = 70; 15 × 4 = 60; 5 × 4 = 20. Descending order: 78 > 70 > 60 > 20."
+      "explanation": "Values: (1 + 12) × 12 ÷ 2 = 78; 15 × 6 - 20 = 70; 15 × 4 = 60; 5 × 4 = 20. Descending order: 78 > 70 > 60 > 20."
     },
     {
       "id": "l4_c1_tta_sx_014",
       "subject": "tta",
       "type": "sx",
       "level": "VD",
-      "question": "Arrange the following values in ASCENDING order (from smallest to largest):",
+      "question": "Arrange the numerical values of the following in ASCENDING order (from smallest to largest):",
       "items": [
         "1 + 2 + 3 + 4 + 5 + 6 + 7 + 8",
         "Perimeter of a 9 cm equilateral triangle",
@@ -9056,14 +9048,14 @@
         "80 - 74 + 68 - 62 + 56 - 50 + 44 - 38 + 32 - 26"
       ],
       "answer": "Number of 2-digit numbers divisible by 4; Perimeter of a 9 cm equilateral triangle; 80 - 74 + 68 - 62 + 56 - 50 + 44 - 38 + 32 - 26; 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8",
-      "explanation": "Values: 2-digit multiples of 4 (12..96) = (96 - 12) : 4 + 1 = 22; equilateral triangle perimeter = 9 × 3 = 27; alternating sum = 6 × 5 = 30; sum 1..8 = 36. Order: 22 < 27 < 30 < 36."
+      "explanation": "Values: 2-digit multiples of 4 (12..96) = (96 - 12) ÷ 4 + 1 = 22; equilateral triangle perimeter = 9 × 3 = 27; alternating sum = 6 × 5 = 30; sum 1..8 = 36. Order: 22 < 27 < 30 < 36."
     },
     {
       "id": "l4_c1_tta_sx_015",
       "subject": "tta",
       "type": "sx",
       "level": "VD",
-      "question": "Arrange the following values in DESCENDING order (from largest to smallest):",
+      "question": "Arrange the numerical values of the following in DESCENDING order (from largest to smallest):",
       "items": [
         "1 + 2 + 3 + 4 + 5 + 6 + 7 + 6 + 5 + 4 + 3 + 2 + 1",
         "Number of ways to choose 1 drink (from 6) and 1 snack (from 7)",
@@ -9078,30 +9070,30 @@
       "subject": "tta",
       "type": "sx",
       "level": "VD",
-      "question": "Arrange the following values in ASCENDING order (from smallest to largest):",
+      "question": "Arrange the numerical values of the following in ASCENDING order (from smallest to largest):",
       "items": [
         "1 + 2 + 3 + ... + 11",
-        "180 : 3 + 180 : 9",
+        "180 ÷ 3 + 180 ÷ 9",
         "Perimeter of a 12 cm square",
         "Number of ways to pair 7 shirts and 8 pairs of shorts"
       ],
-      "answer": "Perimeter of a 12 cm square; Number of ways to pair 7 shirts and 8 pairs of shorts; 1 + 2 + 3 + ... + 11; 180 : 3 + 180 : 9",
-      "explanation": "Values: 12 × 4 = 48; 7 × 8 = 56; (1 + 11) × 11 : 2 = 66; 60 + 20 = 80. Order: 48 < 56 < 66 < 80."
+      "answer": "Perimeter of a 12 cm square; Number of ways to pair 7 shirts and 8 pairs of shorts; 1 + 2 + 3 + ... + 11; 180 ÷ 3 + 180 ÷ 9",
+      "explanation": "Values: 12 × 4 = 48; 7 × 8 = 56; (1 + 11) × 11 ÷ 2 = 66; 60 + 20 = 80. Order: 48 < 56 < 66 < 80."
     },
     {
       "id": "l4_c1_tta_sx_017",
       "subject": "tta",
       "type": "sx",
       "level": "VD",
-      "question": "Arrange the following values in DESCENDING order (from largest to smallest):",
+      "question": "Arrange the numerical values of the following in DESCENDING order (from largest to smallest):",
       "items": [
         "1 + 2 + 3 + ... + 13",
         "Perimeter of a 20 cm square",
-        "300 : 5 + 300 : 20",
+        "300 ÷ 5 + 300 ÷ 20",
         "1 + 2 + 4 + 8 + 16 + 32"
       ],
-      "answer": "1 + 2 + 3 + ... + 13; Perimeter of a 20 cm square; 300 : 5 + 300 : 20; 1 + 2 + 4 + 8 + 16 + 32",
-      "explanation": "Values: (1 + 13) × 13 : 2 = 91; 20 × 4 = 80; 60 + 15 = 75; 1+2+4+8+16+32 = 63. Descending order: 91 > 80 > 75 > 63."
+      "answer": "1 + 2 + 3 + ... + 13; Perimeter of a 20 cm square; 300 ÷ 5 + 300 ÷ 20; 1 + 2 + 4 + 8 + 16 + 32",
+      "explanation": "Values: (1 + 13) × 13 ÷ 2 = 91; 20 × 4 = 80; 60 + 15 = 75; 1+2+4+8+16+32 = 63. Descending order: 91 > 80 > 75 > 63."
     },
     {
       "id": "l4_c1_tta_sx_018",
@@ -9112,25 +9104,25 @@
       "items": [
         "3/4 of 100",
         "12 × 6",
-        "560 : 7",
+        "560 ÷ 7",
         "100 - 31"
       ],
-      "answer": "100 - 31; 12 × 6; 3/4 of 100; 560 : 7",
-      "explanation": "100 - 31 = 69; 12 × 6 = 72; 3/4 of 100 = 75; 560 : 7 = 80. Ascending: 69 < 72 < 75 < 80."
+      "answer": "100 - 31; 12 × 6; 3/4 of 100; 560 ÷ 7",
+      "explanation": "100 - 31 = 69; 12 × 6 = 72; 3/4 of 100 = 75; 560 ÷ 7 = 80. Ascending: 69 < 72 < 75 < 80."
     },
     {
       "id": "l4_c1_tta_sx_019",
       "subject": "tta",
       "type": "sx",
-      "level": "VDC",
-      "question": "Arrange the following values in DESCENDING order (from largest to smallest):",
+      "level": "VD",
+      "question": "Arrange the numerical values of the following in DESCENDING order (from largest to smallest):",
       "items": [
         "Area of a 10 cm square",
         "Perimeter of a 15 cm × 25 cm rectangle",
         "1 + 3 + 5 + 7 + 9 + 11 + 13 + 15 + 17",
-        "480 : 6 - 5"
+        "480 ÷ 6 - 5"
       ],
-      "answer": "Area of a 10 cm square; 1 + 3 + 5 + 7 + 9 + 11 + 13 + 15 + 17; Perimeter of a 15 cm × 25 cm rectangle; 480 : 6 - 5",
+      "answer": "Area of a 10 cm square; 1 + 3 + 5 + 7 + 9 + 11 + 13 + 15 + 17; Perimeter of a 15 cm × 25 cm rectangle; 480 ÷ 6 - 5",
       "explanation": "Area of a 10 cm square = 100; 1+3+...+17 = 9×9 = 81; Perimeter = (15+25)×2 = 80; 480:6 - 5 = 75. Descending: 100 > 81 > 80 > 75."
     },
     {
@@ -10278,7 +10270,7 @@
       "subject": "a",
       "type": "tn",
       "level": "VD",
-      "question": "Look out the window! It ___ heavily, so we cannot play badminton outside now.",
+      "question": "Look out of the window! It ___ heavily, so we cannot play badminton outside now.",
       "options": [
         "rains",
         "rain",
@@ -10895,13 +10887,13 @@
       "level": "VD",
       "question": "Choose the word whose letters \"ea\" are pronounced differently from the others:",
       "options": [
-        "read",
+        "seat",
         "eat",
         "beach",
         "head"
       ],
       "answer": 3,
-      "explanation": "Âm \"ea\" trong \"head\" phát âm là /e/, còn trong \"read\" (nguyên thể), \"eat\", \"beach\" phát âm là /iː/."
+      "explanation": "In \"seat\", \"eat\", and \"beach\", \"ea\" is pronounced /iː/; in \"head\", \"ea\" is pronounced /e/."
     },
     {
       "id": "l4_c1_a_tn_119",
@@ -10968,15 +10960,15 @@
       "subject": "a",
       "type": "tn",
       "level": "NB-TH",
-      "question": "Which animal is very tall and has brown spots on its yellow coat?",
+      "question": "It is a big grey animal with a very long trunk and big ears. What animal is it?",
       "options": [
-        "A penguin",
-        "A giraffe",
-        "A crocodile",
-        "A hippo"
+        "A tiger",
+        "An elephant",
+        "A monkey",
+        "A zebra"
       ],
       "answer": 1,
-      "explanation": "Hươu cao cổ (giraffe) rất cao và có đốm nâu trên bộ lông vàng."
+      "explanation": "An elephant is a big grey animal with a long trunk and big ears."
     },
     {
       "id": "l4_c1_a_tn_124",
@@ -11163,15 +11155,15 @@
       "subject": "a",
       "type": "tn",
       "level": "NB-TH",
-      "question": "Can your cousin ___ table tennis? – No, he can't.",
+      "question": "Can your sister ___ well? – Yes, she won a swimming medal last month.",
       "options": [
-        "play",
-        "plays",
-        "playing",
-        "played"
+        "swim",
+        "swims",
+        "swimming",
+        "to swim"
       ],
       "answer": 0,
-      "explanation": "Sau động từ khuyết thiếu \"Can\", động từ giữ dạng nguyên thể không \"to\" (play)."
+      "explanation": "After modal verb \"Can\", use the base verb \"swim\"."
     },
     {
       "id": "l4_c1_a_tn_137",
@@ -11793,15 +11785,15 @@
       "subject": "a",
       "type": "tn",
       "level": "VD",
-      "question": "Choose the word whose letter \"e\" is pronounced differently from the others:",
+      "question": "Choose the word whose letter \"u\" is pronounced differently from the others:",
       "options": [
-        "bed",
-        "ten",
-        "egg",
-        "she"
+        "bus",
+        "cup",
+        "sun",
+        "ruler"
       ],
       "answer": 3,
-      "explanation": "Chữ \"e\" trong \"she\" phát âm là /iː/, còn trong \"bed\", \"ten\", \"egg\" phát âm là /e/."
+      "explanation": "\"ruler\" has \"u\" pronounced /uː/, while \"bus\", \"cup\", and \"sun\" have \"u\" pronounced /ʌ/."
     },
     {
       "id": "l4_c1_a_tn_179",
@@ -11853,15 +11845,15 @@
       "subject": "a",
       "type": "tn",
       "level": "NB-TH",
-      "question": "My family has dinner together at ___ (6:45) every evening.",
+      "question": "What time is it? – It is 6:25. (It is ___.)",
       "options": [
+        "six twenty-five",
         "six fifteen",
-        "six forty-five",
-        "seven forty-five",
-        "six fifty-four"
+        "six thirty-five",
+        "six forty-five"
       ],
-      "answer": 1,
-      "explanation": "6:45 đọc là \"six forty-five\"."
+      "answer": 0,
+      "explanation": "6:25 is read \"six twenty-five\"."
     },
     {
       "id": "l4_c1_a_tn_183",
@@ -12197,16 +12189,16 @@
       "id": "l4_c1_a_tn_205",
       "subject": "a",
       "type": "tn",
-      "level": "NB-TH",
-      "question": "Choose the word whose underlined part is pronounced differently: A. b<u>oo</u>k  B. l<u>oo</u>k  C. c<u>oo</u>k  D. sch<u>oo</u>l",
+      "level": "VD",
+      "question": "Choose the word whose letters \"ch\" are pronounced differently from the others:",
       "options": [
-        "book",
-        "look",
-        "cook",
-        "school"
+        "chair",
+        "chicken",
+        "school",
+        "cheese"
       ],
-      "answer": 3,
-      "explanation": "\"school\" có âm /uː/ dài, còn \"book\", \"look\", \"cook\" có âm /ʊ/ ngắn."
+      "answer": 2,
+      "explanation": "\"school\" has \"ch\" pronounced /k/, while \"chair\", \"chicken\", and \"cheese\" have \"ch\" pronounced /tʃ/."
     },
     {
       "id": "l4_c1_a_tn_206",
@@ -12273,7 +12265,7 @@
       "subject": "a",
       "type": "tn",
       "level": "NB-TH",
-      "question": "Can your little brother ride a bike? – \"No, he ___.\"",
+      "question": "Can your little brother ride a bike? – No, he ___.",
       "options": [
         "can",
         "doesn't",
@@ -12288,15 +12280,15 @@
       "subject": "a",
       "type": "tn",
       "level": "NB-TH",
-      "question": "My father works in a hospital. He takes care of sick people. He is a ___.",
+      "question": "My aunt is a ___. She cooks delicious food in a big restaurant.",
       "options": [
-        "teacher",
+        "chef",
+        "nurse",
         "farmer",
-        "doctor",
         "driver"
       ],
-      "answer": 2,
-      "explanation": "Người làm việc ở bệnh viện và chăm sóc người bệnh là bác sĩ (doctor)."
+      "answer": 0,
+      "explanation": "A chef cooks food in a restaurant."
     },
     {
       "id": "l4_c1_a_tn_212",
@@ -12347,16 +12339,16 @@
       "id": "l4_c1_a_tn_215",
       "subject": "a",
       "type": "tn",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "Choose the odd one out:",
       "options": [
-        "sunny",
-        "rainy",
-        "windy",
-        "jacket"
+        "kitchen",
+        "bedroom",
+        "bathroom",
+        "bicycle"
       ],
       "answer": 3,
-      "explanation": "\"sunny\", \"rainy\", \"windy\" là tính từ chỉ thời tiết; \"jacket\" là danh từ chỉ trang phục."
+      "explanation": "Kitchen, bedroom, and bathroom are rooms in a house; bicycle is a vehicle."
     },
     {
       "id": "l4_c1_a_tn_216",
@@ -12408,7 +12400,7 @@
       "subject": "a",
       "type": "tn",
       "level": "VD",
-      "question": "Where ___ you last Sunday? – \"I was at my grandparents' house in the countryside.\"",
+      "question": "Where ___ you last Sunday? – I was at my grandparents' house in the countryside.",
       "options": [
         "was",
         "were",
@@ -12453,7 +12445,7 @@
       "subject": "a",
       "type": "tn",
       "level": "VD",
-      "question": "Choose the word with a different stress pattern: A. 'doctor  B. 'teacher  C. po'lice  D. 'farmer",
+      "question": "Choose the word with a different stress pattern:",
       "options": [
         "doctor",
         "teacher",
@@ -13855,18 +13847,19 @@
       "subject": "a",
       "type": "chon",
       "level": "VD",
-      "question": "Choose ALL words that have the /s/ sound for the final \"s\":",
+      "question": "Choose ALL the words that are places in a town:",
       "options": [
-        "books",
-        "pens",
-        "hats",
-        "bags"
+        "bakery",
+        "library",
+        "pencil",
+        "hospital"
       ],
       "answers": [
         0,
-        2
+        1,
+        3
       ],
-      "explanation": "Âm cuối vô thanh /k/ (books) và /t/ (hats) phát âm đuôi \"s\" là /s/; còn \"pens\" và \"bags\" phát âm là /z/."
+      "explanation": "\"bakery\", \"library\", and \"hospital\" are places in a town; \"pencil\" is a school thing."
     },
     {
       "id": "l4_c1_a_chon_074",
@@ -14431,7 +14424,7 @@
       "subject": "a",
       "type": "dt",
       "level": "VDC",
-      "question": "Fill in the blank with ONE preposition opposite in meaning to \"in front of\": The vegetable garden is right ___ our house, so we go out the back door to water it.",
+      "question": "Fill in the blank with ONE preposition opposite in meaning to \"in front of\": The vegetable garden is right ___ our house, so we go out of the back door to water it.",
       "answer": "behind",
       "acceptedAnswers": [
         "behind"
@@ -14575,7 +14568,7 @@
       "id": "l4_c1_a_dt_054",
       "subject": "a",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Write the comparative form of the adjective in brackets: My new backpack is (light) ___ than my old one.",
       "answer": "lighter",
       "acceptedAnswers": [
@@ -14616,7 +14609,8 @@
       "question": "Fill in the blank with ONE word: The opposite of \"big\" is ___.",
       "answer": "small",
       "acceptedAnswers": [
-        "small"
+        "small",
+        "little"
       ],
       "explanation": "Từ trái nghĩa với \"big\" (to lớn) là \"small\" (nhỏ bé)."
     },
@@ -14648,7 +14642,7 @@
       "id": "l4_c1_a_dt_060",
       "subject": "a",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Write the comparative form of the adjective in brackets: Today is (warm) ___ than yesterday, so we don't need thick coats.",
       "answer": "warmer",
       "acceptedAnswers": [
@@ -14940,7 +14934,7 @@
       "id": "l4_c1_a_dt_084",
       "subject": "a",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Write the comparative form of the adjective in brackets: My handwriting is (neat) ___ than it was last year.",
       "answer": "neater",
       "acceptedAnswers": [
@@ -14969,7 +14963,7 @@
       "answer": "closed",
       "acceptedAnswers": [
         "closed",
-        "close"
+        "shut"
       ],
       "explanation": "Từ trái nghĩa với \"open\" (mở) là \"closed\" (đóng)."
     },
@@ -15087,7 +15081,7 @@
       "id": "l4_c1_a_dt_096",
       "subject": "a",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Write the comparative form of the adjective in brackets: My grandfather is (old) ___ than my uncle.",
       "answer": "older",
       "acceptedAnswers": [
@@ -15184,13 +15178,13 @@
       "subject": "a",
       "type": "dt",
       "level": "NB-TH",
-      "question": "Write the missing month: March, April, ___, June.",
-      "answer": "May",
+      "question": "Write the missing month: January, ___, March, April.",
+      "answer": "February",
       "acceptedAnswers": [
-        "May",
-        "may"
+        "February",
+        "february"
       ],
-      "explanation": "Tháng đứng giữa tháng 4 (April) và tháng 6 (June) là tháng 5 (May)."
+      "explanation": "February comes between January and March."
     },
     {
       "id": "l4_c1_a_dt_105",
@@ -15891,7 +15885,7 @@
       "id": "l4_c1_a_noi_023",
       "subject": "a",
       "type": "noi",
-      "level": "VDC",
+      "level": "VD",
       "question": "Match each time expression on the left with the correct tense cue and verb form on the right:",
       "pairs": [
         {
@@ -15903,8 +15897,8 @@
           "right": "the pupils are watering the flowers."
         },
         {
-          "left": "Never in winter",
-          "right": "does he swim in the cold river."
+          "left": "Every winter,",
+          "right": "he never swims in the cold river."
         },
         {
           "left": "At this exact moment,",
@@ -18552,7 +18546,7 @@
       "id": "l4_c1_a_sx_076",
       "subject": "a",
       "type": "sx",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "Rearrange the words to make a complete question:",
       "items": [
         "would",

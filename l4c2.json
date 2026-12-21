@@ -19,9 +19,9 @@
       "sx": 119
     },
     "byLevel": {
-      "NB-TH": 357,
-      "VD": 408,
-      "VDC": 255
+      "NB-TH": 368,
+      "VD": 437,
+      "VDC": 215
     }
   },
   "questions": [
@@ -98,7 +98,7 @@
         "9"
       ],
       "answer": 3,
-      "explanation": "Chữ số tận cùng của các lũy thừa của 3 lặp lại theo chu kì 4 số: 3, 9, 7, 1 (3¹→3; 3²→9; 3³→7; 3⁴→1; 3⁵→3...). Ta có 22 : 4 = 5 (dư 2), nên chữ số tận cùng của tích 22 thừa số 3 ứng với vị trí thứ 2 trong chu kì là 9."
+      "explanation": "Chữ số tận cùng của tích của các thừa số 3 lặp lại theo chu kì 4 số: 3, 9, 7, 1 (3¹→3; 3²→9; 3³→7; 3⁴→1; 3⁵→3...). Ta có 22 : 4 = 5 (dư 2), nên chữ số tận cùng của tích 22 thừa số 3 ứng với vị trí thứ 2 trong chu kì là 9."
     },
     {
       "id": "l4_c2_t_tn_006",
@@ -248,7 +248,7 @@
         "9"
       ],
       "answer": 1,
-      "explanation": "Chữ số tận cùng của các lũy thừa của 7 lặp lại theo chu kì 4: 7, 9, 3, 1. Ta có 27 : 4 = 6 (dư 3), nên chữ số tận cùng ứng với vị trí thứ 3 trong chu kì là 3."
+      "explanation": "Chữ số tận cùng của tích của các thừa số 7 lặp lại theo chu kì 4: 7, 9, 3, 1. Ta có 27 : 4 = 6 (dư 3), nên chữ số tận cùng ứng với vị trí thứ 3 trong chu kì là 3."
     },
     {
       "id": "l4_c2_t_tn_016",
@@ -630,15 +630,15 @@
       "subject": "t",
       "type": "tn",
       "level": "VD",
-      "question": "Tính nhanh giá trị của biểu thức: 140 × 37 + 280 × 19 + 140 × 25.",
+      "question": "Một cửa hàng có 2 tấn 4 tạ gạo. Buổi sáng bán được 3/8 số gạo đó. Hỏi buổi sáng cửa hàng bán được bao nhiêu ki-lô-gam gạo?",
       "options": [
-        "12 600",
-        "14 000",
-        "14 400",
-        "15 400"
+        "800 kg",
+        "900 kg",
+        "1 200 kg",
+        "1 500 kg"
       ],
       "answer": 1,
-      "explanation": "Viết 280 × 19 = 140 × 2 × 19 = 140 × 38. Khi đó biểu thức bằng 140 × (37 + 38 + 25) = 140 × 100 = 14 000."
+      "explanation": "Đổi 2 tấn 4 tạ = 2 400 kg. Buổi sáng bán được: 2 400 × 3/8 = 900 (kg)."
     },
     {
       "id": "l4_c2_t_tn_042",
@@ -705,15 +705,15 @@
       "subject": "t",
       "type": "tn",
       "level": "NB-TH",
-      "question": "Rút gọn phân số 54/72 về phân số tối giản ta được phân số nào?",
+      "question": "Trong các phân số dưới đây, phân số nào bằng phân số 4/5?",
       "options": [
-        "6/8",
-        "9/12",
-        "3/4",
-        "2/3"
+        "16/25",
+        "20/25",
+        "24/35",
+        "12/20"
       ],
-      "answer": 2,
-      "explanation": "Chia cả tử số và mẫu số của 54/72 cho 18 ta được: (54 : 18)/(72 : 18) = 3/4. Vì 3 và 4 không cùng chia hết cho số tự nhiên nào lớn hơn 1 nên 3/4 là phân số tối giản."
+      "answer": 1,
+      "explanation": "Nhân cả tử số và mẫu số của 4/5 với 5 ta được: (4 × 5)/(5 × 5) = 20/25."
     },
     {
       "id": "l4_c2_t_tn_047",
@@ -938,7 +938,7 @@
         "100"
       ],
       "answer": 1,
-      "explanation": "Dãy số có số đầu là 5 và công sai d = 4. Số hạng thứ 25 là: 5 + (25 - 1) × 4 = 5 + 96 = 101."
+      "explanation": "Dãy số có số đầu là 5 và khoảng cách giữa hai số hạng liên tiếp là 4. Số hạng thứ 25 là: 5 + (25 - 1) × 4 = 5 + 96 = 101."
     },
     {
       "id": "l4_c2_t_tn_062",
@@ -1238,22 +1238,22 @@
         "150"
       ],
       "answer": 1,
-      "explanation": "Dãy số có số đầu là 6 và công sai d = 5. Số hạng thứ 30 là: 6 + (30 - 1) × 5 = 6 + 145 = 151."
+      "explanation": "Dãy số có số đầu là 6 và khoảng cách giữa hai số hạng liên tiếp là 5. Số hạng thứ 30 là: 6 + (30 - 1) × 5 = 6 + 145 = 151."
     },
     {
       "id": "l4_c2_t_tn_082",
       "subject": "t",
       "type": "tn",
       "level": "VD",
-      "question": "Bạn Lan vẽ liên tiếp một dãy các hình theo thứ tự lặp lại: Tròn, Vuông, Tam giác, Ngôi sao, Tròn, Vuông, Tam giác, Ngôi sao, ... Hỏi hình thứ 2027 trong dãy là hình gì?",
+      "question": "Một hình thoi có tổng độ dài hai đường chéo là 34 cm, hiệu độ dài hai đường chéo là 6 cm. Tính diện tích hình thoi đó.",
       "options": [
-        "Tròn",
-        "Vuông",
-        "Tam giác",
-        "Ngôi sao"
+        "140 cm²",
+        "280 cm²",
+        "136 cm²",
+        "120 cm²"
       ],
-      "answer": 2,
-      "explanation": "Mỗi chu kì gồm 4 hình: Tròn (1), Vuông (2), Tam giác (3), Ngôi sao (4). Ta có 2027 : 4 = 506 (dư 3). Số dư 3 ứng với hình thứ 3 trong chu kì là hình Tam giác."
+      "answer": 0,
+      "explanation": "Đường chéo lớn: (34 + 6) : 2 = 20 (cm); đường chéo bé: 20 - 6 = 14 (cm). Diện tích: (20 × 14) : 2 = 140 (cm²)."
     },
     {
       "id": "l4_c2_t_tn_083",
@@ -1290,15 +1290,15 @@
       "subject": "t",
       "type": "tn",
       "level": "VDC",
-      "question": "Trong phong trào quyên góp sách thư viện, lớp 4A góp 38 quyển, lớp 4B góp 46 quyển và lớp 4C góp 42 quyển. Lớp 4D góp được số sách nhiều hơn mức trung bình cộng của cả 4 lớp là 12 quyển. Hỏi lớp 4D góp được bao nhiêu quyển sách?",
+      "question": "Hiệu của hai số là 72. Nếu thêm vào số lớn 12 đơn vị và bớt ở số bé 8 đơn vị thì hiệu mới của hai số là bao nhiêu?",
       "options": [
-        "46 quyển",
-        "58 quyển",
-        "54 quyển",
-        "60 quyển"
+        "52",
+        "76",
+        "88",
+        "92"
       ],
-      "answer": 1,
-      "explanation": "Lấy 12 quyển dư của lớp 4D bù vào tổng 3 lớp đầu thì được đúng 3 lần trung bình cộng của cả 4 lớp: TBC = (38 + 46 + 42 + 12) : 3 = 138 : 3 = 46 (quyển). Vậy lớp 4D góp được: 46 + 12 = 58 (quyển)."
+      "answer": 3,
+      "explanation": "Khi tăng số lớn thêm 12 và giảm số bé đi 8 thì hiệu tăng thêm: 12 + 8 = 20. Hiệu mới là: 72 + 20 = 92."
     },
     {
       "id": "l4_c2_t_chon_001",
@@ -2058,7 +2058,7 @@
       "id": "l4_c2_t_dt_011",
       "subject": "t",
       "type": "dt",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "Tìm số tự nhiên y biết rằng: 3/4 + y/12 = 17/12. (Chỉ điền số)",
       "answer": "8",
       "acceptedAnswers": [
@@ -2070,13 +2070,13 @@
       "id": "l4_c2_t_dt_012",
       "subject": "t",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "Tìm chữ số tận cùng của tổng T = (4 × 4 × 4 × 4 × 4) + (9 × 9 × 9 × 9). (Chỉ điền số)",
       "answer": "5",
       "acceptedAnswers": [
         "5"
       ],
-      "explanation": "Lũy thừa bậc lẻ của 4 tận cùng là 4 (5 thừa số 4 → tận cùng là 4). Lũy thừa bậc chẵn của 9 tận cùng là 1 (4 thừa số 9 → tận cùng là 1). Vậy chữ số tận cùng của tổng T là 4 + 1 = 5."
+      "explanation": "Tích của số lẻ thừa số 4 tận cùng là 4 (5 thừa số 4 → tận cùng là 4). Tích của số chẵn thừa số 9 tận cùng là 1 (4 thừa số 9 → tận cùng là 1). Vậy chữ số tận cùng của tổng T là 4 + 1 = 5."
     },
     {
       "id": "l4_c2_t_dt_013",
@@ -2507,25 +2507,25 @@
       "id": "l4_c2_t_dt_048",
       "subject": "t",
       "type": "dt",
-      "level": "VDC",
-      "question": "Tìm một số tự nhiên có 3 chữ số, biết rằng nếu xóa bỏ chữ số tận cùng là 3 đi thì số đó giảm đi 624 đơn vị. (Chỉ điền số)",
-      "answer": "693",
+      "level": "VD",
+      "question": "Một mảnh vườn hình chữ nhật có chiều dài 35 m, chiều rộng bằng 3/5 chiều dài. Tính diện tích mảnh vườn đó theo đơn vị mét vuông. (Chỉ điền số)",
+      "answer": "735",
       "acceptedAnswers": [
-        "693"
+        "735"
       ],
-      "explanation": "Xóa chữ số tận cùng 3 thì số cũ = 10 × số mới + 3. Hiệu hai số là: 9 × số mới + 3 = 624 ⇒ 9 × số mới = 621 ⇒ số mới = 69. Vậy số ban đầu là 693 (kiểm tra: 693 - 69 = 624)."
+      "explanation": "Chiều rộng mảnh vườn là: 35 × 3/5 = 21 (m). Diện tích là: 35 × 21 = 735 (m²)."
     },
     {
       "id": "l4_c2_t_dt_049",
       "subject": "t",
       "type": "dt",
       "level": "VDC",
-      "question": "Thùng thứ nhất đựng 54 lít dầu, thùng thứ hai đựng 62 lít dầu. Thùng thứ ba đựng ít hơn mức trung bình cộng của cả ba thùng là 8 lít dầu. Hỏi thùng thứ ba đựng bao nhiêu lít dầu? (Chỉ điền số)",
-      "answer": "46",
+      "question": "Hai kho chứa tất cả 450 tấn thóc. Sau khi chuyển 35 tấn từ kho thứ nhất sang kho thứ hai thì số thóc ở hai kho bằng nhau. Hỏi lúc đầu kho thứ nhất có bao nhiêu tấn thóc? (Chỉ điền số)",
+      "answer": "260",
       "acceptedAnswers": [
-        "46"
+        "260"
       ],
-      "explanation": "Bớt 8 lít ở tổng hai thùng đầu để bù cho thùng thứ ba thì phần còn lại bằng 2 lần trung bình cộng của cả ba thùng: TBC = (54 + 62 - 8) : 2 = 108 : 2 = 54 (lít). Thùng thứ ba đựng: 54 - 8 = 46 (lít)."
+      "explanation": "Sau khi chuyển mỗi kho có: 450 : 2 = 225 (tấn). Lúc đầu kho thứ nhất có: 225 + 35 = 260 (tấn)."
     },
     {
       "id": "l4_c2_t_dt_050",
@@ -2601,7 +2601,7 @@
           "right": "2/5"
         }
       ],
-      "explanation": "Chia cả tử và mẫu cho ước chung lớn nhất: 18/24 = 3/4 (:6); 20/35 = 4/7 (:5); 25/45 = 5/9 (:5); 16/40 = 2/5 (:8)."
+      "explanation": "Chia cả tử và mẫu cho số lớn nhất mà cả tử số và mẫu số đều chia hết: 18/24 = 3/4 (:6); 20/35 = 4/7 (:5); 25/45 = 5/9 (:5); 16/40 = 2/5 (:8)."
     },
     {
       "id": "l4_c2_t_noi_003",
@@ -3028,7 +3028,7 @@
       "subject": "t",
       "type": "sx",
       "level": "VD",
-      "question": "Sắp xếp các kết quả sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
+      "question": "Sắp xếp giá trị bằng số của các kết quả sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
       "items": [
         "Diện tích hình thoi có hai đường chéo 18 cm và 12 cm",
         "Diện tích hình bình hành có đáy 15 cm và chiều cao 8 cm",
@@ -3073,7 +3073,7 @@
       "subject": "t",
       "type": "sx",
       "level": "VD",
-      "question": "Sắp xếp các kết quả sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
+      "question": "Sắp xếp giá trị bằng số của các kết quả sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
       "items": [
         "Độ dài thật (tính bằng m) của đoạn đường dài 3 cm trên bản đồ tỉ lệ 1 : 2 000",
         "Diện tích hình bình hành đáy 12 m, chiều cao 6 m",
@@ -3118,7 +3118,7 @@
       "subject": "t",
       "type": "sx",
       "level": "VD",
-      "question": "Sắp xếp các kết quả sau theo thứ tự giá trị số đo TỪ LỚN ĐẾN BÉ:",
+      "question": "Sắp xếp giá trị bằng số của các kết quả sau theo thứ tự giá trị số đo TỪ LỚN ĐẾN BÉ:",
       "items": [
         "3/5 của 250",
         "Diện tích hình bình hành đáy 18 cm, chiều cao 9 cm (cm²)",
@@ -3467,7 +3467,7 @@
       "options": [
         "Trạng ngữ chỉ thời gian",
         "Trạng ngữ chỉ nơi chốn",
-        "Trạng ngữ chỉ nguyên nhân (hoặc mục đích gắn với nguyên nhân mong muốn)",
+        "Trạng ngữ chỉ nguyên nhân",
         "Trạng ngữ chỉ phương tiện"
       ],
       "answer": 2,
@@ -3598,7 +3598,7 @@
       "subject": "v",
       "type": "tn",
       "level": "VDC",
-      "question": "Đọc đoạn văn sau và trả lời câu hỏi:\n\"Mỗi tối trước khi đi ngủ, bố đều cùng em dành mười lăm phút đọc chung một cuốn sách về các nhà phát minh trên thế giới. Đọc xong một chương, bố không vội giải thích ngay mà luôn hỏi: 'Nếu là con trong hoàn cảnh đó, con sẽ thử làm cách nào?'. Nhờ thói quen trò chuyện ấy, em học được cách suy nghĩ độc lập và mạnh dạn đặt nhiều câu hỏi hơn trong giờ Khoa học.\"\nCách đọc sách cùng con của người bố mang lại tác dụng nổi bật nào?",
+      "question": "Đọc đoạn văn sau và trả lời câu hỏi:\n\"Mỗi tối trước khi đi ngủ, bố đều cùng em dành mười lăm phút đọc chung một cuốn sách về các nhà phát minh trên thế giới. Đọc xong một chương, bố không vội giải thích ngay mà luôn hỏi: “Nếu là con trong hoàn cảnh đó, con sẽ thử làm cách nào?”. Nhờ thói quen trò chuyện ấy, em học được cách suy nghĩ độc lập và mạnh dạn đặt nhiều câu hỏi hơn trong giờ Khoa học.\"\nCách đọc sách cùng con của người bố mang lại tác dụng nổi bật nào?",
       "options": [
         "Giúp bạn nhỏ thuộc lòng nguyên văn toàn bộ cuốn sách trong một tối.",
         "Khơi gợi tư duy độc lập và sự mạnh dạn đặt câu hỏi của bạn nhỏ.",
@@ -3673,7 +3673,7 @@
       "subject": "v",
       "type": "tn",
       "level": "NB-TH",
-      "question": "Dấu hai chấm trong câu văn: \"Vườn nhà ông ngoại trồng rất nhiều cây ăn trái: nhãn lồng, vải thiều, ổi găng và bưởi diễn.\" có tác dụng gì?",
+      "question": "Dấu hai chấm trong câu văn: \"Vườn nhà ông ngoại trồng rất nhiều cây ăn trái: nhãn lồng, vải thiều, ổi găng và bưởi Diễn.\" có tác dụng gì?",
       "options": [
         "Báo hiệu bộ phận đứng sau là lời liệt kê các loại cây ăn trái.",
         "Báo hiệu bộ phận đứng sau là lời nói trực tiếp của nhân vật.",
@@ -3681,7 +3681,7 @@
         "Đánh dấu ranh giới giữa trạng ngữ và chủ ngữ trong câu."
       ],
       "answer": 0,
-      "explanation": "Phần sau dấu hai chấm kể tên liên tiếp các loại cây ăn trái (nhãn lồng, vải thiều, ổi găng, bưởi diễn) nên dấu hai chấm có tác dụng báo hiệu phần liệt kê."
+      "explanation": "Phần sau dấu hai chấm kể tên liên tiếp các loại cây ăn trái (nhãn lồng, vải thiều, ổi găng, bưởi Diễn) nên dấu hai chấm có tác dụng báo hiệu phần liệt kê."
     },
     {
       "id": "l4_c2_v_tn_030",
@@ -3763,7 +3763,7 @@
       "subject": "v",
       "type": "tn",
       "level": "VDC",
-      "question": "Đọc đoạn văn sau và trả lời câu hỏi:\n\"Bên lò gốm đỏ rực của làng Bát Tràng, đôi bàn tay gầy guộc của ông Tư thoăn thoắt vuốt từng khối đất sét ướt trên bàn xoay. Chỉ sau vài phút, cục đất nâu thô kệch bỗng hiện lên dáng một chiếc bình cổ thanh thoát. Ông khẽ mỉm cười bảo tôi: 'Đất cũng có tâm hồn cháu ạ, mình kiên nhẫn và nâng niu thì đất mới nở thành hoa.'\"\nCâu nói của ông Tư ở cuối đoạn văn muốn gửi gắm điều gì?",
+      "question": "Đọc đoạn văn sau và trả lời câu hỏi:\n\"Bên lò gốm đỏ rực của làng Bát Tràng, đôi bàn tay gầy guộc của ông Tư thoăn thoắt vuốt từng khối đất sét ướt trên bàn xoay. Chỉ sau vài phút, cục đất nâu thô kệch bỗng hiện lên dáng một chiếc bình cổ thanh thoát. Ông khẽ mỉm cười bảo tôi: “Đất cũng có tâm hồn cháu ạ, mình kiên nhẫn và nâng niu thì đất mới nở thành hoa.”\"\nCâu nói của ông Tư ở cuối đoạn văn muốn gửi gắm điều gì?",
       "options": [
         "Người thợ gốm phải đặt trọn sự kiên trì, tỉ mỉ và tình yêu nghề thì mới tạo nên sản phẩm đẹp có giá trị.",
         "Đất sét ở làng Bát Tràng có thể dùng để trồng rất nhiều loại hoa quý.",
@@ -3853,7 +3853,7 @@
       "subject": "v",
       "type": "tn",
       "level": "VD",
-      "question": "Đoạn văn sau có bao nhiêu từ viết SAI chính tả?\n\"Trước buổi biểu diễn văn nghệ, bạn lớp trưởng nhắc cả tổ kiểm tra lại trang phục và đạo cụ thật cẩn thận. Nhờ chuẩn bị chu đáo, không ai bị lúng túng hay sơ xuất, khiến đọc giả phía dưới vỗ tay tán thưởng nhiệt liệt.\"",
+      "question": "Đoạn văn sau có bao nhiêu từ viết SAI chính tả?\n\"Trước buổi biểu diễn văn nghệ, bạn lớp trưởng nhắc cả tổ kiểm tra lại trang phục và đạo cụ thật cẩn thận. Nhờ chuẩn bị chu đáo, không ai bị lúng túng hay sơ xuất, khiến đọc giả trong bài viết giới thiệu sách mới tán thưởng nhiệt liệt.\"",
       "options": [
         "1 từ",
         "2 từ",
@@ -3939,19 +3939,19 @@
       "explanation": "\"tươi tốt\" gồm hai tiếng đều có nghĩa rõ ràng (tươi, tốt) hợp lại chỉ trạng thái xanh tươi, phát triển tốt nên là từ ghép tổng hợp (không phải từ láy). Ba từ còn lại đều là từ láy."
     },
     {
-      "id": "l4_c2_v_tn_047",
-      "subject": "v",
+      "level": "VD",
       "type": "tn",
-      "level": "NB-TH",
-      "question": "Cặp từ in hoa trong câu nào dưới đây là TỪ ĐỒNG ÂM (không phải từ nhiều nghĩa)?",
+      "question": "Trong câu văn: \"Dưới ánh trăng vàng dịu, dòng sông êm đềm trôi như một dải lụa bạc.\", có bao nhiêu TÍNH TỪ?",
       "options": [
-        "MẮT bé tròn xoe – quả na mở MẮT to.",
-        "CHÂN bạn Hùng rất khỏe – sương phủ kín CHÂN núi.",
-        "Bác nông dân đang cày trên cánh ĐỒNG – bức tượng ĐỒNG đặt trong bảo tàng.",
-        "Cổ áo sơ mi trắng tinh – CỔ chai thủy tinh thon nhỏ."
+        "2 tính từ (vàng dịu, êm đềm)",
+        "3 tính từ (vàng, dịu, êm đềm)",
+        "3 tính từ (vàng dịu, êm đềm, bạc)",
+        "1 tính từ (êm đềm)"
       ],
-      "answer": 2,
-      "explanation": "\"cánh đồng\" (khoảng đất rộng trồng trọt) và \"tượng đồng\" (kim loại đồng) giống nhau về âm nhưng nghĩa hoàn toàn không liên quan nên là từ đồng âm. Ba phương án kia là từ nhiều nghĩa."
+      "answer": 0,
+      "explanation": "Các tính từ miêu tả đặc điểm trong câu là \"vàng dịu\" và \"êm đềm\" (\"bạc\" là danh từ chỉ chất liệu).",
+      "id": "l4_c2_v_tn_047",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_tn_048",
@@ -4059,26 +4059,26 @@
       "explanation": "\"học hành\" gồm hai tiếng đều có nghĩa rõ ràng (học: tiếp thu kiến thức; hành: thực hành) nên là từ ghép tổng hợp. Ba từ còn lại đều là từ láy."
     },
     {
-      "id": "l4_c2_v_tn_055",
-      "subject": "v",
+      "level": "VD",
       "type": "tn",
-      "level": "NB-TH",
-      "question": "Cặp từ in hoa trong trường hợp nào dưới đây là TỪ ĐỒNG ÂM?",
+      "question": "Câu văn nào dưới đây có bộ phận TRẠNG NGỮ chỉ mục đích?",
       "options": [
-        "CỔ hươu cao cổ – CỔ tay đeo đồng hồ.",
-        "SƯỜN chú ngựa – SƯỜN đồi thoai thoải.",
-        "Hạt ĐẬU xanh – chú chim ĐẬU trên cành nhãn.",
-        "MIỆNG bé chúm chím – MIỆNG giếng làng."
+        "Để chuẩn bị tốt cho kì thi, bạn Lan chăm chỉ ôn bài mỗi tối.",
+        "Vì trời mưa rất to, buổi đá bóng phải tạm hoãn.",
+        "Trên cành cây cao, tiếng chim hót vang lừng.",
+        "Mỗi buổi sáng, em đều tập thể dục cùng bố."
       ],
-      "answer": 2,
-      "explanation": "\"hạt đậu\" (danh từ chỉ một loại hạt thực vật) và \"chim đậu\" (động từ chỉ trạng thái dừng đỗ) có nghĩa hoàn toàn khác nhau nên là từ đồng âm. Ba cặp kia là từ nhiều nghĩa."
+      "answer": 0,
+      "explanation": "\"Để chuẩn bị tốt cho kì thi\" là trạng ngữ chỉ mục đích.",
+      "id": "l4_c2_v_tn_055",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_tn_056",
       "subject": "v",
       "type": "tn",
       "level": "NB-TH",
-      "question": "Trong câu văn: \"Bác nông dân gọi những con sâu phá hoại mùa màng là 'những vị khách không mời'.\", dấu ngoặc đơn/ngoặc kép ở cụm từ \"những vị khách không mời\" dùng để làm gì?",
+      "question": "Trong câu văn: \"Bác nông dân gọi những con sâu phá hoại mùa màng là “những vị khách không mời”.\", dấu ngoặc kép ở cụm từ \"những vị khách không mời\" dùng để làm gì?",
       "options": [
         "Đánh dấu tên một cuốn sách thiếu nhi.",
         "Ngăn cách trạng ngữ với chủ ngữ.",
@@ -4179,19 +4179,19 @@
       "explanation": "\"bờ bãi\" gồm hai tiếng đều có nghĩa độc lập (bờ sông và bãi bồi ven sông) nên là từ ghép tổng hợp dù cùng âm đầu \"b\". Ba từ kia đều là từ láy."
     },
     {
-      "id": "l4_c2_v_tn_063",
-      "subject": "v",
+      "level": "VD",
       "type": "tn",
-      "level": "NB-TH",
-      "question": "Cặp từ in hoa trong trường hợp nào dưới đây là TỪ ĐỒNG ÂM?",
+      "question": "Trong các nhóm từ sau, nhóm nào gồm toàn TỪ GHÉP PHÂN LOẠI?",
       "options": [
-        "MŨI chú cún con – MŨI thuyền nan.",
-        "LƯNG ông nội – LƯNG chừng dốc núi.",
-        "Con ĐƯỜNG nhựa mới mở – ĐƯỜNG bay thẳng từ Hà Nội đi Đà Nẵng – một cân ĐƯỜNG phèn (cặp \"con đường\" và \"đường phèn\").",
-        "TAY bé nhỏ nhắn – TAY vịn cầu thang."
+        "bàn ghế, quần áo, sách vở",
+        "xe đạp, máy bay, tàu hỏa",
+        "tươi tốt, xanh xao, lung linh",
+        "ông bà, cha mẹ, anh em"
       ],
-      "answer": 2,
-      "explanation": "\"con đường\" (lối đi lại) và \"đường phèn\" (chất kết tinh có vị ngọt) có nghĩa hoàn toàn không liên quan nên là từ đồng âm. Ba phương án còn lại là từ nhiều nghĩa."
+      "answer": 1,
+      "explanation": "\"xe đạp\", \"máy bay\", \"tàu hỏa\" đều là từ ghép phân loại (chỉ từng loại phương tiện cụ thể).",
+      "id": "l4_c2_v_tn_063",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_tn_064",
@@ -4305,22 +4305,22 @@
       "explanation": "Câu 1 (\"Để bảo vệ nguồn nước sạch,\") và câu 2 (\"Nhằm giúp các bạn vùng lũ sớm trở lại trường,\") trả lời cho câu hỏi \"Để làm gì?\" nên là trạng ngữ chỉ mục đích. Câu 3 chỉ phương tiện, câu 4 chỉ thời gian."
     },
     {
-      "id": "l4_c2_v_chon_003",
-      "subject": "v",
+      "level": "VD",
       "type": "chon",
-      "level": "NB-TH",
-      "question": "Chọn tất cả các câu văn có sử dụng từ ĐỒNG ÂM với từ \"cờ\" trong \"lá cờ đỏ sao vàng\":",
+      "question": "Chọn tất cả các TỪ LÁY trong những từ dưới đây:",
       "options": [
-        "Cuối tuần này, hai anh em rủ nhau đánh cờ vua ngoài hiên nhà.",
-        "Bạn Long vừa giành huy chương Vàng môn cờ tướng cấp huyện.",
-        "Trên cột cờ giữa sân trường, lá cờ Tổ quốc tung bay phấp phới.",
-        "Đội nghi thức rước cờ thật trang nghiêm trong buổi lễ chào cờ đầu tuần."
+        "long lanh",
+        "mặt mũi",
+        "róc rách",
+        "bạn bè"
       ],
       "answers": [
         0,
-        1
+        2
       ],
-      "explanation": "Ở câu 1 và 2, \"cờ\" chỉ bộ môn trò chơi trí tuệ (cờ vua, cờ tướng), đồng âm khác nghĩa với \"cờ\" là biểu trưng bằng vải (lá cờ Tổ quốc) ở câu 3 và 4."
+      "explanation": "\"long lanh\" và \"róc rách\" là từ láy; \"mặt mũi\" và \"bạn bè\" là từ ghép.",
+      "id": "l4_c2_v_chon_003",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_chon_004",
@@ -4359,22 +4359,22 @@
       "explanation": "\"máy tính\" (loại máy dùng để tính toán) và \"bút mực\" (loại bút viết bằng mực) là từ ghép phân loại. \"sách vở, bàn ghế\" là từ ghép tổng hợp."
     },
     {
-      "id": "l4_c2_v_chon_006",
-      "subject": "v",
-      "type": "chon",
       "level": "VD",
-      "question": "Chọn tất cả các câu văn có sử dụng từ \"ngọt\" theo NGHĨA CHUYỂN:",
+      "type": "chon",
+      "question": "Chọn tất cả các câu văn có sử dụng biện pháp tu từ NHÂN HÓA:",
       "options": [
-        "Giọng hát của bạn Mai vang lên thật ngọt ngào và truyền cảm.",
-        "Chú thợ mộc bào những nhát bào sắc ngọt trên tấm gỗ mít.",
-        "Quả cam sành vừa hái trong vườn có vị ngọt lịm.",
-        "Mẹ cho thêm một thìa mật ong để cốc nước chanh dịu vị ngọt."
+        "Chú chuồn chuồn ớt sà xuống mặt ao soi gương.",
+        "Những bông hoa hướng dương rực rỡ như vầng mặt trời nhỏ.",
+        "Cây phượng già trầm ngâm đứng gác ở góc sân trường.",
+        "Con đường làng quanh co uốn lượn qua cánh đồng."
       ],
       "answers": [
         0,
-        1
+        2
       ],
-      "explanation": "\"giọng hát ngọt ngào\" (êm tai, dễ chịu) và \"nhát bào sắc ngọt\" (sắc bén, dứt khoát) là nghĩa chuyển; \"vị ngọt lịm\" và \"dịu vị ngọt\" ở câu 3, 4 là nghĩa gốc chỉ vị giác."
+      "explanation": "Câu 1 gọi \"chú\" và tả hành động \"soi gương\"; câu 3 tả cây phượng \"trầm ngâm đứng gác\" như con người.",
+      "id": "l4_c2_v_chon_006",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_chon_007",
@@ -4395,22 +4395,22 @@
       "explanation": "Câu 1 (\"Trên những thửa ruộng bậc thang,\") và câu 2 (\"Dưới gốc cây đa đầu làng,\") trả lời cho câu hỏi \"Ở đâu?\" nên là trạng ngữ chỉ nơi chốn."
     },
     {
-      "id": "l4_c2_v_chon_008",
-      "subject": "v",
-      "type": "chon",
       "level": "VD",
-      "question": "Chọn tất cả các câu văn có từ \"chạy\" được dùng theo NGHĨA CHUYỂN:",
+      "type": "chon",
+      "question": "Chọn tất cả các TÍNH TỪ trong những từ dưới đây:",
       "options": [
-        "Chiếc đồng hồ treo tường vẫn chạy đều đặn suốt nhiều năm nay.",
-        "Con đường nhựa mới mở chạy dọc theo bờ sông xanh mát.",
-        "Đàn nai con đang chạy tung tăng trên bãi cỏ rộng.",
-        "Mỗi buổi sáng, hai bố con em đều chạy bộ quanh hồ."
+        "mênh mông",
+        "chạy nhảy",
+        "dịu dàng",
+        "ngôi trường"
       ],
       "answers": [
         0,
-        1
+        2
       ],
-      "explanation": "\"đồng hồ chạy\" (hoạt động của máy móc) và \"con đường chạy dọc\" (kéo dài theo một hướng) là nghĩa chuyển; \"chạy\" ở câu 3, 4 là nghĩa gốc chỉ hoạt động di chuyển nhanh bằng chân."
+      "explanation": "\"mênh mông\" và \"dịu dàng\" là tính từ; \"chạy nhảy\" là động từ; \"ngôi trường\" là danh từ.",
+      "id": "l4_c2_v_chon_008",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_chon_009",
@@ -4431,22 +4431,22 @@
       "explanation": "Câu 1 và câu 2 có vị ngữ bắt đầu bằng từ \"là\" dùng để giới thiệu/nhận định về sự vật, con người (\"Ai là gì?\")."
     },
     {
-      "id": "l4_c2_v_chon_010",
-      "subject": "v",
-      "type": "chon",
       "level": "VD",
-      "question": "Chọn tất cả các câu văn có từ \"lưng\" được dùng theo NGHĨA CHUYỂN:",
+      "type": "chon",
+      "question": "Chọn tất cả các câu văn có bộ phận TRẠNG NGỮ chỉ phương tiện:",
       "options": [
-        "Làn sương mỏng giăng ngang lưng chừng núi tạo nên khung cảnh thật thơ mộng.",
-        "Chiếc ghế gỗ này có phần lưng tựa rất cao và chắc chắn.",
-        "Bà ngoại xoa lưng cho bé ngủ ngon giấc vào buổi trưa.",
-        "Mồ hôi ướt đẫm lưng áo của bác nông dân giữa trưa hè."
+        "Bằng chiếc xe đạp cũ, bố đưa em đến trường mỗi ngày.",
+        "Với đôi bàn tay khéo léo, bác thợ mộc đã đóng chiếc bàn thật đẹp.",
+        "Trong khu vườn nhỏ, những khóm hoa hồng đang nở rộ.",
+        "Vào mùa thu, bầu trời trong xanh và mát mẻ."
       ],
       "answers": [
         0,
         1
       ],
-      "explanation": "\"lưng chừng núi\" (khoảng giữa sườn núi) và \"lưng tựa của chiếc ghế\" là nghĩa chuyển; \"xoa lưng\" và \"lưng áo\" (gắn với phần lưng cơ thể người) ở câu 3, 4 là nghĩa gốc."
+      "explanation": "\"Bằng chiếc xe đạp cũ\" và \"Với đôi bàn tay khéo léo\" là trạng ngữ chỉ phương tiện.",
+      "id": "l4_c2_v_chon_010",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_chon_011",
@@ -4467,22 +4467,23 @@
       "explanation": "\"ông bà\" và \"thầy cô\" có hai tiếng bình đẳng về nghĩa nên là từ ghép tổng hợp (đẳng lập). \"áo dài, cây phượng\" là từ ghép phân loại (chính phụ)."
     },
     {
-      "id": "l4_c2_v_chon_012",
-      "subject": "v",
+      "level": "NB-TH",
       "type": "chon",
-      "level": "VD",
-      "question": "Chọn tất cả các câu văn có từ \"tay\" được dùng theo NGHĨA CHUYỂN:",
+      "question": "Chọn tất cả các DANH TỪ CHỈ HIỆN TƯỢNG TỰ NHIÊN:",
       "options": [
-        "Chiếc ghế mây này có phần tay vịn uốn cong rất êm ái.",
-        "Cậu ấy là một tay cờ xuất sắc nhất của câu lạc bộ trường em.",
-        "Bé rửa tay sạch sẽ bằng xà phòng trước khi ngồi vào bàn ăn.",
-        "Mẹ nắm chặt tay em dắt qua ngã tư đông người."
+        "sấm chớp",
+        "bão tố",
+        "hiền hậu",
+        "cầu vồng"
       ],
       "answers": [
         0,
-        1
+        1,
+        3
       ],
-      "explanation": "\"tay vịn của chiếc ghế\" (bộ phận đồ vật) và \"tay cờ xuất sắc\" (người giỏi một lĩnh vực) là nghĩa chuyển; \"tay\" ở câu 3, 4 mang nghĩa gốc chỉ bộ phận cơ thể."
+      "explanation": "\"sấm chớp\", \"bão tố\", \"cầu vồng\" là danh từ chỉ hiện tượng tự nhiên; \"hiền hậu\" là tính từ.",
+      "id": "l4_c2_v_chon_012",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_chon_013",
@@ -4503,22 +4504,22 @@
       "explanation": "Câu 1 và câu 2 có trạng ngữ trả lời cho câu hỏi \"Khi nào?\" nên là trạng ngữ chỉ thời gian. Câu 3 chỉ phương tiện, câu 4 chỉ nguyên nhân."
     },
     {
-      "id": "l4_c2_v_chon_014",
-      "subject": "v",
-      "type": "chon",
       "level": "VD",
-      "question": "Chọn tất cả các câu văn có từ \"mũi\" được dùng theo NGHĨA CHUYỂN:",
+      "type": "chon",
+      "question": "Chọn tất cả các TỪ GHÉP TỔNG HỢP trong những từ dưới đây:",
       "options": [
-        "Chiếc thuyền nan nhẹ nhàng lướt đi, rẽ sóng bằng phần mũi thuyền cong vút.",
-        "Em gọt cẩn thận đầu mũi bút chì trước khi bắt đầu giờ tập vẽ.",
-        "Bé hít một hơi thật sâu bằng mũi để cảm nhận hương hoa nhài thơm ngát.",
-        "Trời trở lạnh khiến mũi của chú cún con hơi ướt và lành lạnh."
+        "ruộng đồng",
+        "xe máy",
+        "trâu bò",
+        "hoa cúc"
       ],
       "answers": [
         0,
-        1
+        2
       ],
-      "explanation": "\"mũi thuyền\" và \"mũi bút chì\" chỉ bộ phận nhọn ở phía trước/đầu sự vật nên là nghĩa chuyển; \"mũi\" ở câu 3, 4 là nghĩa gốc chỉ cơ quan khứu giác."
+      "explanation": "\"ruộng đồng\" và \"trâu bò\" là từ ghép tổng hợp; \"xe máy\" và \"hoa cúc\" là từ ghép phân loại.",
+      "id": "l4_c2_v_chon_014",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_chon_015",
@@ -4557,40 +4558,40 @@
       "explanation": "\"cây phượng\" (loài cây cụ thể) và \"xe đạp\" (loại xe cụ thể) có tiếng phụ bổ sung nghĩa cho tiếng chính nên là từ ghép chính phụ. \"bàn ghế\" và \"quần áo\" là từ ghép đẳng lập."
     },
     {
-      "id": "l4_c2_v_chon_017",
-      "subject": "v",
-      "type": "chon",
       "level": "VD",
-      "question": "Chọn tất cả các câu văn có từ \"chân\" được dùng theo NGHĨA CHUYỂN:",
-      "options": [
-        "Mây trắng bồng bềnh trôi ngang sườn đồi và phủ kín chân núi.",
-        "Em cẩn thận kê lại chân bàn cho khỏi cập kênh trước khi viết bài.",
-        "Chú mèo mướp có bốn bàn chân mềm mại bước đi không gây tiếng động.",
-        "Sau giờ thể dục, đôi chân của bạn Hùng hơi mỏi nhưng bạn vẫn rất vui."
-      ],
-      "answers": [
-        0,
-        1
-      ],
-      "explanation": "\"chân núi\" và \"chân bàn\" chỉ bộ phận dưới cùng tiếp giáp mặt đất/nâng đỡ sự vật nên là nghĩa chuyển. \"chân\" ở câu 3, 4 chỉ bộ phận cơ thể người/động vật (nghĩa gốc)."
-    },
-    {
-      "id": "l4_c2_v_chon_018",
-      "subject": "v",
       "type": "chon",
-      "level": "VD",
-      "question": "Chọn tất cả các câu văn có sử dụng cặp quan hệ từ biểu thị quan hệ TƯƠNG PHẢN:",
+      "question": "Chọn tất cả các câu văn có sử dụng biện pháp tu từ SO SÁNH:",
       "options": [
-        "Mặc dù đường đến trường còn xa nhưng bạn Mai chưa bao giờ đi học muộn.",
-        "Vì trời đổ mưa rào bất chợt nên trận bóng đá phải tạm dừng.",
-        "Tuy tuổi đã cao nhưng ông nội em vẫn rất minh mẫn và chăm đọc sách.",
-        "Nhờ kiên trì luyện viết mỗi ngày mà nét chữ của Lan ngày càng đẹp."
+        "Tiếng suối chảy róc rách nghe như tiếng đàn cầm.",
+        "Bác gấu đen bước đi nặng nề trong khu rừng.",
+        "Mặt biển phẳng lặng tựa một tấm gương xanh khổng lồ.",
+        "Những hạt mưa rơi tí tách trên mái ngói."
       ],
       "answers": [
         0,
         2
       ],
-      "explanation": "Các cặp quan hệ từ \"Mặc dù ... nhưng ...\" và \"Tuy ... nhưng ...\" biểu thị quan hệ tương phản. Câu 2 và 4 biểu thị quan hệ nguyên nhân - kết quả."
+      "explanation": "Câu 1 so sánh tiếng suối với tiếng đàn cầm (từ \"như\"); câu 3 so sánh mặt biển với tấm gương (từ \"tựa\").",
+      "id": "l4_c2_v_chon_017",
+      "subject": "v"
+    },
+    {
+      "level": "VD",
+      "type": "chon",
+      "question": "Chọn tất cả các câu văn dùng ĐÚNG DẤU GẠCH NGANG:",
+      "options": [
+        "Hà Nội – trái tim của cả nước – luôn rực rỡ trong nắng thu.",
+        "Em rất thích học môn – Toán và Tiếng Việt.",
+        "Cô giáo hỏi: – Hôm nay bạn nào trực nhật lớp?",
+        "Sáng nay, – trời rất mát mẻ."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Câu 1 dùng dấu gạch ngang đánh dấu phần chú thích; câu 3 dùng dấu gạch ngang đánh dấu lời nói trực tiếp.",
+      "id": "l4_c2_v_chon_018",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_chon_019",
@@ -4630,22 +4631,22 @@
       "explanation": "\"Trước lúc bình minh\" và \"Sau cơn mưa rào đầu hạ\" là trạng ngữ chỉ thời gian. Câu 2 là trạng ngữ nơi chốn; câu 4 là trạng ngữ nguyên nhân."
     },
     {
-      "id": "l4_c2_v_chon_021",
-      "subject": "v",
-      "type": "chon",
       "level": "VD",
-      "question": "Chọn tất cả các câu văn có từ \"mắt\" được dùng theo NGHĨA CHUYỂN:",
+      "type": "chon",
+      "question": "Chọn tất cả các ĐỘNG TỪ chỉ hoạt động trạng thái trong những từ dưới đây:",
       "options": [
-        "Mẹ chọn mua những quả na chín có mắt na mở to và đều đặn.",
-        "Bác ngư dân cẩn thận vá lại từng mắt lưới bị rách trước chuyến ra khơi.",
-        "Đôi mắt tròn xoe của bé ánh lên niềm vui khi nhận được món quà mới.",
-        "Em luôn giữ khoảng cách ngồi học hợp lí để bảo vệ đôi mắt khỏe mạnh."
+        "suy nghĩ",
+        "xanh biếc",
+        "lắng nghe",
+        "quyển vở"
       ],
       "answers": [
         0,
-        1
+        2
       ],
-      "explanation": "\"mắt na\" và \"mắt lưới\" chỉ bộ phận có hình dáng giống con mắt nên dùng theo nghĩa chuyển. \"mắt\" ở câu 3, 4 là nghĩa gốc chỉ cơ quan thị giác."
+      "explanation": "\"suy nghĩ\" và \"lắng nghe\" là động từ; \"xanh biếc\" là tính từ; \"quyển vở\" là danh từ.",
+      "id": "l4_c2_v_chon_021",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_chon_022",
@@ -4704,23 +4705,23 @@
       "explanation": "\"mặt mũi\" (mặt và mũi), \"đi đứng\" (đi và đứng), \"chùa chiền\" (chùa và chiền đều có nghĩa gốc chỉ nơi thờ tự) đều là từ ghép dù trùng phụ âm đầu. Chỉ có \"long lanh\" là từ láy."
     },
     {
-      "id": "l4_c2_v_chon_025",
-      "subject": "v",
-      "type": "chon",
       "level": "VD",
-      "question": "Chọn tất cả các cặp câu sử dụng TỪ ĐỒNG ÂM (nghĩa hoàn toàn khác nhau):",
+      "type": "chon",
+      "question": "Chọn tất cả các từ viết ĐÚNG chính tả:",
       "options": [
-        "Mẹ mua một cân đường kính trắng. / Con đường làng uốn quanh lũy tre.",
-        "Các bạn nam đang đá bóng ngoài sân. / Hòn đá cuội nằm lấp lánh dưới suối.",
-        "Đầu của chú mèo rất tròn. / Đầu làng có một cây đa cổ thụ.",
-        "Bác trai em là kĩ sư. / Mẹ đang bác trứng trong bếp cho bữa tối."
+        "chia sẻ",
+        "súc tích",
+        "chỉn chu",
+        "dành rụm"
       ],
       "answers": [
         0,
         1,
-        3
+        2
       ],
-      "explanation": "Đường (gia vị) – đường (lối đi); đá (động tác chân) – đá (vật liệu/hòn đá); bác (người thân) – bác (cách nấu trứng) là các cặp từ đồng âm. Còn \"đầu mèo – đầu làng\" là từ nhiều nghĩa."
+      "explanation": "\"chia sẻ\", \"súc tích\", \"chỉn chu\" viết đúng chính tả; \"dành rụm\" viết đúng phải là \"dành dụm\".",
+      "id": "l4_c2_v_chon_025",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_chon_026",
@@ -4749,7 +4750,7 @@
       "question": "Chọn tất cả các câu văn có từ \"nắng\" được dùng với vai trò là DANH TỪ:",
       "options": [
         "Ánh nắng ban mai chiếu rực rỡ qua ô cửa sổ lớp học.",
-        "Cơn nắng gắt giữa trưa khiến mặt đường hầm hập nóng.",
+        "Cái nắng gắt giữa trưa khiến mặt đường hầm hập nóng.",
         "Hôm nay trời nắng rất đẹp, thích hợp cho buổi dã ngoại.",
         "Mẹ tranh thủ phơi thóc khi trời còn đang nắng to."
       ],
@@ -4779,23 +4780,22 @@
       "explanation": "\"bạn bè\" (bạn và bè), \"cây cỏ\" (cây và cỏ), \"máu mủ\" (máu và mủ, chỉ người ruột thịt) đều là từ ghép tổng hợp có hai tiếng cùng mang nghĩa. Chỉ \"rì rào\" là từ láy."
     },
     {
-      "id": "l4_c2_v_chon_029",
-      "subject": "v",
-      "type": "chon",
       "level": "VD",
-      "question": "Chọn tất cả các cặp câu sử dụng TỪ ĐỒNG ÂM (nghĩa hoàn toàn khác nhau):",
+      "type": "chon",
+      "question": "Chọn tất cả các câu văn thuộc kiểu câu \"Ai làm gì?\":",
       "options": [
-        "Mùa thu lá vàng rơi đầy sân. / Cuối ngày, các bạn thu dọn đồ dùng học tập.",
-        "Sườn đồi phủ đầy hoa sim tím. / Bác nông dân vác cuốc đi qua sườn núi.",
-        "Đàn cò trắng bay qua cánh đồng. / Bạn Mai chơi đàn dương cầm rất hay.",
-        "Lúa ngoài đồng đã chín vàng. / Em học lớp 4 và năm nay em chín tuổi."
+        "Các bạn học sinh đang trồng cây xanh ở sân trường.",
+        "Bông hoa hồng trong vườn thật rực rỡ.",
+        "Bác nông dân đang cày ruộng dưới nắng sớm.",
+        "Hà Nội là thủ đô của nước Việt Nam."
       ],
       "answers": [
         0,
-        2,
-        3
+        2
       ],
-      "explanation": "Thu (mùa) – thu (gom lại); đàn (bầy) – đàn (nhạc cụ); chín (độ chín của lúa) – chín (số 9) là các cặp từ đồng âm. Còn \"sườn đồi – sườn núi\" cùng dùng nghĩa chuyển từ từ nhiều nghĩa \"sườn\"."
+      "explanation": "Câu 1 và câu 3 có vị ngữ nêu hoạt động (\"đang trồng cây...\", \"đang cày ruộng...\") thuộc kiểu câu Ai làm gì?.",
+      "id": "l4_c2_v_chon_029",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_chon_030",
@@ -4855,23 +4855,22 @@
       "explanation": "\"rừng rú\" (rừng và rú đều chỉ vùng núi rừng), \"chim chóc\" (chim và chóc), \"non nước\" (núi và sông nước) đều là từ ghép tổng hợp dù trùng phụ âm đầu. Chỉ \"mênh mang\" là từ láy."
     },
     {
-      "id": "l4_c2_v_chon_033",
-      "subject": "v",
-      "type": "chon",
       "level": "VD",
-      "question": "Chọn tất cả các cặp câu sử dụng TỪ NHIỀU NGHĨA (có nét nghĩa gốc liên quan, không phải từ đồng âm):",
+      "type": "chon",
+      "question": "Chọn tất cả các từ đồng nghĩa với từ \"siêng năng\":",
       "options": [
-        "Bàn tay mẹ thật ấm áp. / Chiếc ghế gỗ có hai tay vịn chắc chắn.",
-        "Cổ hươu cao cổ rất dài. / Chiếc cổ chai thủy tinh thon nhỏ.",
-        "Chú kiến bò trên cành cây. / Con bò vàng đang gặm cỏ ngoài bãi.",
-        "Miệng bé cười rất tươi. / Miệng giếng làng được xây bằng đá ong."
+        "chăm chỉ",
+        "lười biếng",
+        "cần cù",
+        "nhút nhát"
       ],
       "answers": [
         0,
-        1,
-        3
+        2
       ],
-      "explanation": "Tay (người – ghế), cổ (động vật – chai), miệng (người – giếng) đều là từ nhiều nghĩa (chuyển nghĩa theo hình dáng/vị trí). Còn \"kiến bò\" (động từ) và \"con bò\" (danh từ) là từ đồng âm."
+      "explanation": "\"chăm chỉ\" và \"cần cù\" đồng nghĩa với \"siêng năng\".",
+      "id": "l4_c2_v_chon_033",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_chon_034",
@@ -4920,7 +4919,7 @@
       "id": "l4_c2_v_dt_003",
       "subject": "v",
       "type": "dt",
-      "level": "VD",
+      "level": "NB-TH",
       "question": "Xác định vị ngữ trong câu kể \"Ai là gì?\" sau: \"Tiếng Việt là tài sản vô cùng quý báu của dân tộc ta.\" Vị ngữ của câu bắt đầu bằng từ nào? (Chỉ điền 1 tiếng)",
       "answer": "là",
       "acceptedAnswers": [
@@ -4944,8 +4943,8 @@
       "id": "l4_c2_v_dt_005",
       "subject": "v",
       "type": "dt",
-      "level": "VD",
-      "question": "Điền từ viết đúng chính tả (chậm rãi hoặc chậm dãi) vào chỗ trống trong câu sau: \"Ông nội bước đi ___ trên con đường làng rợp bóng tre xanh.\"",
+      "level": "NB-TH",
+      "question": "Tìm từ viết SAI chính tả trong câu sau và sửa lại cho đúng (viết thường): \"Chú rùa bò chậm dãi qua bãi cỏ xanh.\"",
       "answer": "chậm rãi",
       "acceptedAnswers": [
         "chậm rãi"
@@ -4992,8 +4991,8 @@
       "id": "l4_c2_v_dt_009",
       "subject": "v",
       "type": "dt",
-      "level": "VD",
-      "question": "Điền từ viết đúng chính tả (trắc trở hoặc chắt trở) vào chỗ trống trong câu sau: \"Dù chặng đường phía trước còn nhiều ___, cả đội vẫn quyết tâm về đích an toàn.\"",
+      "level": "NB-TH",
+      "question": "Tìm từ viết SAI chính tả trong câu sau và sửa lại cho đúng (viết thường): \"Con đường vượt núi thật lắm chắt trở.\"",
       "answer": "trắc trở",
       "acceptedAnswers": [
         "trắc trở"
@@ -5040,7 +5039,7 @@
       "id": "l4_c2_v_dt_013",
       "subject": "v",
       "type": "dt",
-      "level": "VD",
+      "level": "NB-TH",
       "question": "Xét câu văn: \"Những giọt sương mai đọng trên tán lá như những viên pha lê trong suốt.\" Trong câu văn trên, từ ngữ dùng để kết nối hai vế so sánh là từ nào? (Chỉ điền 1 tiếng)",
       "answer": "như",
       "acceptedAnswers": [
@@ -5110,31 +5109,28 @@
       "explanation": "Cách viết chuẩn chính tả là \"vô hình trung\" (từ Hán Việt: trong cái không hình dáng), không viết \"vô hình chung\"."
     },
     {
-      "id": "l4_c2_v_dt_019",
-      "subject": "v",
-      "type": "dt",
       "level": "VD",
-      "question": "Điền một quan hệ từ thích hợp vào chỗ trống để tạo câu ghép biểu thị quan hệ tương phản: \"Mặc dù đường đến trường còn xa ___ bạn An luôn đi học đúng giờ.\"",
-      "answer": "nhưng",
+      "type": "dt",
+      "question": "Điền một TÍNH TỪ (bắt đầu bằng chữ \"g\") vào chỗ trống để hoàn thành câu tục ngữ: \"Muốn biết phải hỏi, muốn ___ phải học.\" (Viết thường)",
+      "answer": "giỏi",
       "acceptedAnswers": [
-        "nhưng"
+        "giỏi"
       ],
-      "explanation": "Cặp quan hệ từ \"Mặc dù... nhưng...\" dùng để nối hai vế câu có ý nghĩa tương phản nhau."
+      "explanation": "Câu tục ngữ hoàn chỉnh: \"Muốn biết phải hỏi, muốn giỏi phải học.\"",
+      "id": "l4_c2_v_dt_019",
+      "subject": "v"
     },
     {
-      "id": "l4_c2_v_dt_020",
-      "subject": "v",
-      "type": "dt",
       "level": "VD",
-      "question": "Điền cặp quan hệ từ thích hợp (1 từ) vào chỗ trống trong câu sau: \"___ thời tiết thuận lợi nên vụ lúa chiêm năm nay được mùa lớn.\"",
-      "answer": "Vì",
+      "type": "dt",
+      "question": "Điền một TÍNH TỪ gồm 2 tiếng (bắt đầu bằng tiếng \"dũng\") chỉ người gan dạ, không sợ nguy hiểm: \"Anh bộ đội rất ___ bảo vệ Tổ quốc.\" (Viết thường)",
+      "answer": "dũng cảm",
       "acceptedAnswers": [
-        "Vì",
-        "vì",
-        "Do",
-        "do"
+        "dũng cảm"
       ],
-      "explanation": "Câu văn biểu thị quan hệ nguyên nhân - kết quả, cặp quan hệ từ chuẩn là \"Vì ... nên ...\" (hoặc \"Do ... nên ...\")."
+      "explanation": "\"dũng cảm\" là tính từ chỉ sự gan dạ, không sợ khó khăn, nguy hiểm.",
+      "id": "l4_c2_v_dt_020",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_dt_021",
@@ -5173,16 +5169,16 @@
       "explanation": "\"mặt mũi\" và \"học hỏi\" đều có cả hai tiếng mang nghĩa rõ ràng nên là từ ghép. Chỉ có \"nhẹ nhàng\" (tiếng \"nhàng\" không đứng độc lập có nghĩa) là từ láy."
     },
     {
-      "id": "l4_c2_v_dt_024",
-      "subject": "v",
-      "type": "dt",
       "level": "VD",
-      "question": "Xét hai câu: \"Mắt người sáng trong.\" và \"Quả na mở mắt rất đều.\" Hai từ \"mắt\" trong hai câu trên là từ đồng âm hay từ nhiều nghĩa? (Điền đúng 3 tiếng: từ đồng âm hoặc từ nhiều nghĩa)",
-      "answer": "từ nhiều nghĩa",
+      "type": "dt",
+      "question": "Điền một TỪ LÁY tượng thanh (bắt đầu bằng chữ \"r\") vào chỗ trống: \"Tiếng suối chảy ___ giữa núi rừng yên tĩnh.\" (Viết thường)",
+      "answer": "róc rách",
       "acceptedAnswers": [
-        "từ nhiều nghĩa"
+        "róc rách"
       ],
-      "explanation": "Hai từ \"mắt\" có nét nghĩa chung liên quan đến hình dáng tròn/bộ phận giống con mắt nên chúng là từ nhiều nghĩa (nghĩa gốc – nghĩa chuyển)."
+      "explanation": "\"róc rách\" là từ láy miêu tả tiếng nước suối chảy.",
+      "id": "l4_c2_v_dt_024",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_dt_025",
@@ -5215,24 +5211,24 @@
       "subject": "v",
       "type": "dt",
       "level": "VD",
-      "question": "Trong ba từ \"tươi tốt\", \"cây cỏ\" và \"xinh xắn\", từ nào là TỪ LÁY? (Viết đúng 1 từ gồm 2 tiếng)",
-      "answer": "xinh xắn",
+      "question": "Điền từ viết đúng chính tả (chỉ sự gọn gàng, cẩn thận, chu đáo) bắt đầu bằng tiếng \"chỉn\" vào chỗ trống: \"Bạn Nam luôn ăn mặc rất ___ khi đến trường.\" (Viết thường)",
+      "answer": "chỉn chu",
       "acceptedAnswers": [
-        "xinh xắn"
+        "chỉn chu"
       ],
-      "explanation": "\"tươi tốt\" và \"cây cỏ\" đều có hai tiếng mang nghĩa rõ ràng nên là từ ghép. Chỉ \"xinh xắn\" là từ láy âm đầu."
+      "explanation": "Từ viết đúng chính tả là \"chỉn chu\" (không phải \"chỉnh chu\")."
     },
     {
-      "id": "l4_c2_v_dt_028",
-      "subject": "v",
+      "level": "NB-TH",
       "type": "dt",
-      "level": "VD",
-      "question": "Xét hai câu: \"Lá phổi giúp cơ thể hô hấp.\" và \"Chiếc lá bàng rơi nhẹ xuống sân trường.\" Hai từ \"lá\" trong hai câu trên là từ đồng âm hay từ nhiều nghĩa? (Điền đúng 3 tiếng: từ đồng âm hoặc từ nhiều nghĩa)",
-      "answer": "từ nhiều nghĩa",
+      "question": "Điền tiếng còn thiếu vào chỗ trống để hoàn thành câu tục ngữ: \"Một cây làm chẳng nên non, ba cây ___ lại nên hòn núi cao.\" (Viết thường)",
+      "answer": "chụm",
       "acceptedAnswers": [
-        "từ nhiều nghĩa"
+        "chụm"
       ],
-      "explanation": "\"lá phổi\" được đặt tên theo hình dáng/bản chất mỏng, xòe rộng tương đồng với \"lá cây\" nên đây là từ nhiều nghĩa."
+      "explanation": "Câu ca dao hoàn chỉnh: \"Một cây làm chẳng nên non / Ba cây chụm lại nên hòn núi cao.\"",
+      "id": "l4_c2_v_dt_028",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_dt_029",
@@ -5265,24 +5261,25 @@
       "subject": "v",
       "type": "dt",
       "level": "VD",
-      "question": "Trong ba từ \"bờ bãi\", \"non nước\" và \"long lanh\", từ nào là TỪ LÁY? (Viết đúng 1 từ gồm 2 tiếng)",
-      "answer": "long lanh",
+      "question": "Điền một DANH TỪ chỉ người làm nghề dạy học (2 tiếng, bắt đầu bằng tiếng \"giáo\") vào chỗ trống: \"Cô ___ đang say sưa giảng bài trên bục giảng.\" (Viết thường)",
+      "answer": "giáo viên",
       "acceptedAnswers": [
-        "long lanh"
+        "giáo viên"
       ],
-      "explanation": "\"bờ bãi\" và \"non nước\" đều là từ ghép tổng hợp (cả hai tiếng đều có nghĩa). Chỉ \"long lanh\" là từ láy âm đầu."
+      "explanation": "\"giáo viên\" là danh từ chỉ người làm nghề dạy học."
     },
     {
-      "id": "l4_c2_v_dt_032",
-      "subject": "v",
-      "type": "dt",
       "level": "VD",
-      "question": "Xét hai câu: \"Cái bàn gỗ mới đóng đặt ngay ngắn ở góc phòng.\" và \"Cả nhóm đang bàn kế hoạch cho buổi dã ngoại.\" Hai từ \"bàn\" trong hai câu trên là từ đồng âm hay từ nhiều nghĩa? (Điền đúng 3 tiếng: từ đồng âm hoặc từ nhiều nghĩa)",
-      "answer": "từ đồng âm",
+      "type": "dt",
+      "question": "Điền từ trái nghĩa với \"khiêm tốn\" (gồm 2 tiếng, bắt đầu bằng tiếng \"kiêu\") vào chỗ trống: \"Dù đạt giải cao nhưng bạn Minh không hề ___.\" (Viết thường)",
+      "answer": "kiêu ngạo",
       "acceptedAnswers": [
-        "từ đồng âm"
+        "kiêu ngạo",
+        "kiêu căng"
       ],
-      "explanation": "\"cái bàn\" (danh từ chỉ đồ vật) và \"bàn kế hoạch\" (động từ chỉ hành động trao đổi, thảo luận) có nghĩa hoàn toàn khác nhau nên là từ đồng âm."
+      "explanation": "\"kiêu ngạo\" (hoặc \"kiêu căng\") trái nghĩa với \"khiêm tốn\".",
+      "id": "l4_c2_v_dt_032",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_dt_033",
@@ -5364,30 +5361,30 @@
       "explanation": "Phân biệt chuẩn 3 kiểu câu kể (Ai làm gì?, Ai thế nào?, Ai là gì?) và câu khiến."
     },
     {
-      "id": "l4_c2_v_noi_003",
-      "subject": "v",
-      "type": "noi",
       "level": "VD",
-      "question": "Nối mỗi từ in hoa trong ngữ cảnh ở cột trái với nghĩa tương ứng ở cột phải:",
+      "type": "noi",
+      "question": "Nối mỗi cặp từ ở cột trái với mối quan hệ từ vựng đúng ở cột phải:",
       "pairs": [
         {
-          "left": "Con ĐƯỜNG làng uốn lượn bên lũy tre xanh.",
-          "right": "Lối đi lại (nghĩa của từ đồng âm)"
+          "left": "chăm chỉ – siêng năng",
+          "right": "Cặp từ đồng nghĩa"
         },
         {
-          "left": "Mẹ mua một cân ĐƯỜNG trắng để làm bánh.",
-          "right": "Gia vị có vị ngọt (nghĩa của từ đồng âm)"
+          "left": "dũng cảm – nhút nhát",
+          "right": "Cặp từ trái nghĩa"
         },
         {
-          "left": "Ánh nắng sớm chiếu rực rỡ xuống ĐẦU ngõ.",
-          "right": "Vị trí mở đầu, phía trước (nghĩa chuyển)"
+          "left": "xanh xao – lấp lánh",
+          "right": "Đều là từ láy"
         },
         {
-          "left": "Em đội mũ cẩn thận lên ĐẦU trước khi ra nắng.",
-          "right": "Bộ phận cơ thể người (nghĩa gốc)"
+          "left": "bàn ghế – quần áo",
+          "right": "Đều là từ ghép tổng hợp"
         }
       ],
-      "explanation": "Phân biệt rõ từ đồng âm (đường đi / đường ăn) và từ nhiều nghĩa (đầu người – nghĩa gốc / đầu ngõ – nghĩa chuyển)."
+      "explanation": "Phân biệt chính xác từ đồng nghĩa, trái nghĩa, từ láy và từ ghép tổng hợp trong Tiếng Việt lớp 4.",
+      "id": "l4_c2_v_noi_003",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_noi_004",
@@ -5494,30 +5491,30 @@
       "explanation": "Bốn cặp từ đồng nghĩa chuẩn xác thường gặp trong các bài đọc lớp 4."
     },
     {
-      "id": "l4_c2_v_noi_008",
-      "subject": "v",
-      "type": "noi",
       "level": "VD",
-      "question": "Nối mỗi cặp quan hệ từ ở cột trái với mối quan hệ ý nghĩa tương ứng giữa các vế câu ghép ở cột phải:",
+      "type": "noi",
+      "question": "Nối mỗi trạng ngữ ở cột trái với ý nghĩa mà nó biểu thị ở cột phải:",
       "pairs": [
         {
-          "left": "Vì... nên...",
-          "right": "Quan hệ nguyên nhân – kết quả"
+          "left": "Sáng sớm tinh mơ,",
+          "right": "Trạng ngữ chỉ thời gian"
         },
         {
-          "left": "Nếu... thì...",
-          "right": "Quan hệ điều kiện – kết quả"
+          "left": "Trên cánh đồng lúa chín,",
+          "right": "Trạng ngữ chỉ nơi chốn"
         },
         {
-          "left": "Tuy... nhưng...",
-          "right": "Quan hệ tương phản"
+          "left": "Vì chủ quan khi làm bài,",
+          "right": "Trạng ngữ chỉ nguyên nhân"
         },
         {
-          "left": "Không những... mà còn...",
-          "right": "Quan hệ tăng tiến"
+          "left": "Để đạt kết quả cao,",
+          "right": "Trạng ngữ chỉ mục đích"
         }
       ],
-      "explanation": "Mỗi cặp quan hệ từ biểu thị một kiểu quan hệ ngữ nghĩa chuẩn xác trong câu ghép tiếng Việt."
+      "explanation": "Các loại trạng ngữ trong chương trình Tiếng Việt lớp 4: thời gian, nơi chốn, nguyên nhân, mục đích.",
+      "id": "l4_c2_v_noi_008",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_noi_009",
@@ -5572,63 +5569,63 @@
       "explanation": "Phân loại chính xác 4 kiểu cấu tạo từ phức trọng tâm lớp 4: bàn ghế (ghép đẳng lập), hoa hồng (ghép chính phụ), mộc mạc (láy âm đầu), chênh vênh (láy vần)."
     },
     {
-      "id": "l4_c2_v_noi_011",
-      "subject": "v",
-      "type": "noi",
       "level": "VD",
-      "question": "Nối mỗi danh nhân, địa danh ở cột trái với thông tin lịch sử - địa lí tương ứng ở cột phải:",
+      "type": "noi",
+      "question": "Nối mỗi thành ngữ ở cột trái với ý nghĩa phù hợp ở cột phải:",
       "pairs": [
         {
-          "left": "Ngô Quyền",
-          "right": "Đánh tan quân Nam Hán trên sông Bạch Đằng năm 938"
+          "left": "Kề vai sát cánh",
+          "right": "Đoàn kết, gắn bó cùng nhau"
         },
         {
-          "left": "Lý Thái Tổ",
-          "right": "Ban Chiếu dời đô về Thăng Long năm 1010"
+          "left": "Chịu thương chịu khó",
+          "right": "Chăm chỉ, nhẫn nại vượt khó"
         },
         {
-          "left": "Đinh Bộ Lĩnh",
-          "right": "Dẹp loạn 12 sứ quân, lập nên nước Đại Cồ Việt"
+          "left": "Thẳng như ruột ngựa",
+          "right": "Tính tình bộc trực, thật thà"
         },
         {
-          "left": "Vịnh Hạ Long",
-          "right": "Di sản thiên nhiên thế giới thuộc tỉnh Quảng Ninh"
+          "left": "Gan vàng dạ sắt",
+          "right": "Ý chí kiên cường, bất khuất"
         }
       ],
-      "explanation": "Kiến thức lịch sử - địa lí Việt Nam chuẩn trong chương trình Tiếng Việt và Lịch sử - Địa lí lớp 4."
+      "explanation": "Giải nghĩa các thành ngữ quen thuộc về phẩm chất con người trong Tiếng Việt lớp 4.",
+      "id": "l4_c2_v_noi_011",
+      "subject": "v"
     },
     {
-      "id": "l4_c2_v_noi_012",
-      "subject": "v",
+      "level": "NB-TH",
       "type": "noi",
-      "level": "VD",
-      "question": "Nối mỗi từ in hoa theo ngữ cảnh ở cột trái với từ loại chính xác của nó ở cột phải:",
+      "question": "Nối mỗi từ in hoa trong câu ở cột trái với từ loại đúng ở cột phải:",
       "pairs": [
         {
-          "left": "Cơn MƯA chiều tưới mát cánh đồng khô hạn.",
+          "left": "Những BÔNG HOA nở rộ trong vườn.",
           "right": "Danh từ"
         },
         {
-          "left": "Ngoài sân, trời bắt đầu MƯA rả rích.",
+          "left": "Đàn chim én BAY LƯỢN trên bầu trời.",
           "right": "Động từ"
         },
         {
-          "left": "Ánh nắng sớm mai thật DỊU DÀNG và ấm áp.",
+          "left": "Ánh nắng ban mai thật ẤM ÁP.",
           "right": "Tính từ"
         },
         {
-          "left": "CHÚNG EM rất yêu mái trường tiểu học của mình.",
-          "right": "Đại từ xưng hô"
+          "left": "Sông HỒNG uốn lượn qua thủ đô.",
+          "right": "Danh từ riêng"
         }
       ],
-      "explanation": "Xác định từ loại dựa vào vai trò và ngữ cảnh trong câu: cơn mưa (Danh từ), trời mưa (Động từ), thật dịu dàng (Tính từ), chúng em (Đại từ xưng hô)."
+      "explanation": "\"bông hoa\" là danh từ chung; \"bay lượn\" là động từ; \"ấm áp\" là tính từ; \"Hồng\" (Sông Hồng) là danh từ riêng.",
+      "id": "l4_c2_v_noi_012",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_noi_013",
       "subject": "v",
       "type": "noi",
       "level": "VD",
-      "question": "Nối mỗi dấu câu in đậm trong câu ở cột trái với công dụng chuẩn xác của nó ở cột phải:",
+      "question": "Nối mỗi dấu câu được nêu ở cột trái với công dụng chuẩn xác của nó ở cột phải:",
       "pairs": [
         {
           "left": "Mùa xuân đến, trăm hoa đua nở rực rỡ. (dấu phẩy)",
@@ -5676,56 +5673,56 @@
       "explanation": "Phân biệt rõ bẫy từ ghép trùng phụ âm đầu (tươi tốt, đi đứng) với từ láy âm đầu (lấp lánh) và từ láy vần (bồn chồn)."
     },
     {
-      "id": "l4_c2_v_noi_015",
-      "subject": "v",
-      "type": "noi",
       "level": "VD",
-      "question": "Nối mỗi cặp từ in hoa ở cột trái với mối quan hệ nghĩa tương ứng ở cột phải:",
+      "type": "noi",
+      "question": "Nối mỗi câu văn ở cột trái với kiểu câu kể tương ứng ở cột phải:",
       "pairs": [
         {
-          "left": "Con ĐƯỜNG làng – ĐƯỜNG kính trắng",
-          "right": "Từ đồng âm"
+          "left": "Bạn Lan là lớp trưởng lớp 4A.",
+          "right": "Câu kể Ai là gì?"
         },
         {
-          "left": "MẮT người – MẮT lưới đánh cá",
-          "right": "Từ nhiều nghĩa"
+          "left": "Các bạn học sinh đang quét sân trường.",
+          "right": "Câu kể Ai làm gì?"
         },
         {
-          "left": "Chăm chỉ – Siêng năng",
-          "right": "Từ đồng nghĩa"
+          "left": "Cánh đồng lúa chín vàng rực rỡ.",
+          "right": "Câu kể Ai thế nào?"
         },
         {
-          "left": "Đoàn kết – Chia rẽ",
-          "right": "Từ trái nghĩa"
+          "left": "Mùa xuân, cây cối đâm chồi nảy lộc.",
+          "right": "Câu có trạng ngữ chỉ thời gian"
         }
       ],
-      "explanation": "Phân biệt chính xác 4 quan hệ nghĩa cơ bản trong chương trình Tiếng Việt lớp 4."
+      "explanation": "Phân loại các kiểu câu kể cơ bản trong Tiếng Việt lớp 4.",
+      "id": "l4_c2_v_noi_015",
+      "subject": "v"
     },
     {
-      "id": "l4_c2_v_noi_016",
-      "subject": "v",
-      "type": "noi",
       "level": "VD",
-      "question": "Nối mỗi câu có từ \"câu\" hoặc \"đá\" ở cột trái với từ loại/nghĩa chính xác ở cột phải:",
+      "type": "noi",
+      "question": "Nối mỗi câu văn ở cột trái với biện pháp tu từ được sử dụng ở cột phải:",
       "pairs": [
         {
-          "left": "Ông ngoại đi CÂU cá bên bờ ao.",
-          "right": "Động từ (bắt cá bằng cần câu)"
+          "left": "Mặt trời đỏ rực như hòn than hồng.",
+          "right": "So sánh"
         },
         {
-          "left": "Em đặt một CÂU văn có trạng ngữ.",
-          "right": "Danh từ (đơn vị ngôn ngữ)"
+          "left": "Bác đồng hồ chăm chỉ tích tắc suốt ngày đêm.",
+          "right": "Nhân hóa"
         },
         {
-          "left": "Hòn ĐÁ cuội tròn nhẵn dưới lòng suối.",
-          "right": "Danh từ (chất rắn tự nhiên)"
+          "left": "Dưới ánh nắng, giọt sương long lanh như hạt ngọc.",
+          "right": "So sánh hình ảnh thiên nhiên"
         },
         {
-          "left": "Các bạn nam đang ĐÁ cầu ngoài sân.",
-          "right": "Động từ (dùng chân tác động)"
+          "left": "Chị gió khẽ lay cành bàng xanh mát.",
+          "right": "Nhân hóa sự vật tự nhiên"
         }
       ],
-      "explanation": "Nhận diện chuẩn từ đồng âm khác từ loại dựa trên ngữ cảnh cụ thể của từng câu."
+      "explanation": "Nhận diện biện pháp tu từ so sánh và nhân hóa trong văn miêu tả lớp 4.",
+      "id": "l4_c2_v_noi_016",
+      "subject": "v"
     },
     {
       "id": "l4_c2_v_noi_017",
@@ -6014,12 +6011,12 @@
       "items": [
         "nào là nhãn lồng,",
         "Vườn cây ăn trái",
-        "ổi găng và bưởi diễn.",
+        "ổi găng và bưởi Diễn.",
         "của ông ngoại",
         "trồng đủ loại quả ngon:",
         "vải thiều,"
       ],
-      "answer": "Vườn cây ăn trái của ông ngoại trồng đủ loại quả ngon: nào là nhãn lồng, vải thiều, ổi găng và bưởi diễn.",
+      "answer": "Vườn cây ăn trái của ông ngoại trồng đủ loại quả ngon: nào là nhãn lồng, vải thiều, ổi găng và bưởi Diễn.",
       "explanation": "Câu kể hoàn chỉnh sử dụng dấu hai chấm báo hiệu liệt kê và dấu phẩy ngăn cách các bộ phận đồng chức."
     },
     {
@@ -6035,13 +6032,13 @@
         "6/9"
       ],
       "answer": 1,
-      "explanation": "Divide both numerator and denominator by their greatest common factor 12: 24 : 12 = 2 and 36 : 12 = 3. The simplest form is 2/3."
+      "explanation": "Divide both numerator and denominator by their greatest common factor 12: 24 ÷ 12 = 2 and 36 ÷ 12 = 3. The simplest form is 2/3."
     },
     {
       "id": "l4_c2_tta_tn_002",
       "subject": "tta",
       "type": "tn",
-      "level": "VD",
+      "level": "NB-TH",
       "question": "A parallelogram has a base of 16 cm and a corresponding height of 9 cm. What is its area?",
       "options": [
         "50 cm²",
@@ -6065,7 +6062,7 @@
         "33"
       ],
       "answer": 2,
-      "explanation": "The middle (3rd) odd number is the average: 135 : 5 = 27. The 5 consecutive odd numbers are 23, 25, 27, 29, 31. The largest is 31."
+      "explanation": "The middle (3rd) odd number is the average: 135 ÷ 5 = 27. The 5 consecutive odd numbers are 23, 25, 27, 29, 31. The largest is 31."
     },
     {
       "id": "l4_c2_tta_tn_004",
@@ -6131,7 +6128,7 @@
       "id": "l4_c2_tta_tn_008",
       "subject": "tta",
       "type": "tn",
-      "level": "VD",
+      "level": "NB-TH",
       "question": "A parallelogram has an area of 156 cm² and a base of 13 cm. What is its corresponding height?",
       "options": [
         "11 cm",
@@ -6140,7 +6137,7 @@
         "14 cm"
       ],
       "answer": 1,
-      "explanation": "Height = Area : base = 156 : 13 = 12 cm."
+      "explanation": "Height = Area : base = 156 ÷ 13 = 12 cm."
     },
     {
       "id": "l4_c2_tta_tn_009",
@@ -6162,7 +6159,7 @@
       "subject": "tta",
       "type": "tn",
       "level": "NB-TH",
-      "question": "Calculate in simplest form: 3/8 : 9/16.",
+      "question": "Calculate in simplest form: 3/8 ÷ 9/16.",
       "options": [
         "27/128",
         "2/3",
@@ -6170,7 +6167,7 @@
         "6/9"
       ],
       "answer": 1,
-      "explanation": "3/8 : 9/16 = 3/8 × 16/9 = 48/72 = 2/3."
+      "explanation": "3/8 ÷ 9/16 = 3/8 × 16/9 = 48/72 = 2/3."
     },
     {
       "id": "l4_c2_tta_tn_011",
@@ -6185,7 +6182,7 @@
         "96"
       ],
       "answer": 2,
-      "explanation": "Total parts = 3 + 5 = 8 parts. One part = 144 : 8 = 18. The larger number = 18 × 5 = 90."
+      "explanation": "Total parts = 3 + 5 = 8 parts. One part = 144 ÷ 8 = 18. The larger number = 18 × 5 = 90."
     },
     {
       "id": "l4_c2_tta_tn_012",
@@ -6215,7 +6212,7 @@
         "1/5"
       ],
       "answer": 0,
-      "explanation": "Missing fraction = 9/20 : 3/4 = 9/20 × 4/3 = 36/60 = 3/5."
+      "explanation": "Missing fraction = 9/20 ÷ 3/4 = 9/20 × 4/3 = 36/60 = 3/5."
     },
     {
       "id": "l4_c2_tta_tn_014",
@@ -6230,13 +6227,13 @@
         "112"
       ],
       "answer": 2,
-      "explanation": "Difference in parts = 5 - 2 = 3 parts. One part = 42 : 3 = 14. Total parts = 5 + 2 = 7 parts, so the sum is 14 × 7 = 98."
+      "explanation": "Difference in parts = 5 - 2 = 3 parts. One part = 42 ÷ 3 = 14. Total parts = 5 + 2 = 7 parts, so the sum is 14 × 7 = 98."
     },
     {
       "id": "l4_c2_tta_tn_015",
       "subject": "tta",
       "type": "tn",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "A rhombus has a perimeter of 52 cm. What is the length of one side of this rhombus?",
       "options": [
         "11 cm",
@@ -6245,7 +6242,7 @@
         "14 cm"
       ],
       "answer": 2,
-      "explanation": "All 4 sides of a rhombus are equal, so one side = 52 : 4 = 13 cm."
+      "explanation": "All 4 sides of a rhombus are equal, so one side = 52 ÷ 4 = 13 cm."
     },
     {
       "id": "l4_c2_tta_tn_016",
@@ -6320,14 +6317,14 @@
         "72"
       ],
       "answer": 2,
-      "explanation": "The total stays 120 marbles. After moving, total parts = 2 + 3 = 5 parts. Box A has 120 × 2 : 5 = 48 marbles afterward. Originally Box A had 48 + 15 = 63 marbles."
+      "explanation": "The total stays 120 marbles. After moving, total parts = 2 + 3 = 5 parts. Box A has 120 × 2 ÷ 5 = 48 marbles afterward. Originally Box A had 48 + 15 = 63 marbles."
     },
     {
       "id": "l4_c2_tta_tn_021",
       "subject": "tta",
       "type": "tn",
       "level": "VDC",
-      "question": "Find the smallest positive whole number N that leaves a remainder of 1 when divided by 3, 4, and 5.",
+      "question": "Find the smallest positive whole number N greater than 1 that leaves a remainder of 1 when divided by 3, 4, and 5.",
       "options": [
         "31",
         "61",
@@ -6350,7 +6347,7 @@
         "2/3"
       ],
       "answer": 1,
-      "explanation": "Divide both numerator and denominator by 15: (45 : 15)/(75 : 15) = 3/5."
+      "explanation": "Divide both numerator and denominator by 15: (45 ÷ 15)/(75 ÷ 15) = 3/5."
     },
     {
       "id": "l4_c2_tta_tn_023",
@@ -6432,15 +6429,15 @@
       "subject": "tta",
       "type": "tn",
       "level": "NB-TH",
-      "question": "What is the simplest form of the fraction 36/60?",
+      "question": "Which fraction below is equivalent to 5/6?",
       "options": [
-        "6/10",
-        "3/5",
-        "9/15",
-        "2/5"
+        "15/24",
+        "20/24",
+        "25/36",
+        "10/18"
       ],
       "answer": 1,
-      "explanation": "Divide both numerator and denominator by 12: (36 : 12)/(60 : 12) = 3/5."
+      "explanation": "Multiplying both numerator and denominator of 5/6 by 4 gives 20/24."
     },
     {
       "id": "l4_c2_tta_tn_029",
@@ -6485,7 +6482,7 @@
         "36 minutes"
       ],
       "answer": 0,
-      "explanation": "Cutting into 6 sections requires 5 cuts, so each cut takes 15 : 5 = 3 minutes. Cutting into 14 sections requires 13 cuts, taking 13 × 3 = 39 minutes."
+      "explanation": "Cutting into 6 sections requires 5 cuts, so each cut takes 15 ÷ 5 = 3 minutes. Cutting into 14 sections requires 13 cuts, taking 13 × 3 = 39 minutes."
     },
     {
       "id": "l4_c2_tta_tn_032",
@@ -6500,7 +6497,7 @@
         "33"
       ],
       "answer": 1,
-      "explanation": "The middle (4th) number is the average: 231 : 7 = 33. Going down by 2 three times gives the smallest number: 33 - 6 = 27."
+      "explanation": "The middle (4th) number is the average: 231 ÷ 7 = 33. Going down by 2 three times gives the smallest number: 33 - 6 = 27."
     },
     {
       "id": "l4_c2_tta_tn_033",
@@ -6515,7 +6512,7 @@
         "24"
       ],
       "answer": 2,
-      "explanation": "Assume all 34 animals are chickens: 34 × 2 = 68 legs. Extra legs = 92 - 68 = 24 legs. Number of rabbits = 24 : 2 = 12. Number of chickens = 34 - 12 = 22."
+      "explanation": "Assume all 34 animals are chickens: 34 × 2 = 68 legs. Extra legs = 92 - 68 = 24 legs. Number of rabbits = 24 ÷ 2 = 12. Number of chickens = 34 - 12 = 22."
     },
     {
       "id": "l4_c2_tta_tn_034",
@@ -6530,7 +6527,7 @@
         "18"
       ],
       "answer": 1,
-      "explanation": "Sum = 48 + 36 = 84; Difference = 15 - 9 = 6. Quotient = 84 : 6 = 14."
+      "explanation": "Sum = 48 + 36 = 84; Difference = 15 - 9 = 6. Quotient = 84 ÷ 6 = 14."
     },
     {
       "id": "l4_c2_tta_tn_035",
@@ -6575,13 +6572,13 @@
         "3 buses"
       ],
       "answer": 0,
-      "explanation": "145 : 32 = 4 with a remainder of 17 pupils. Those 17 remaining pupils still need 1 extra bus, so at least 4 + 1 = 5 buses are needed."
+      "explanation": "145 ÷ 32 = 4 with a remainder of 17 pupils. Those 17 remaining pupils still need 1 extra bus, so at least 4 + 1 = 5 buses are needed."
     },
     {
       "id": "l4_c2_tta_tn_038",
       "subject": "tta",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "A bakery has 190 eggs. Each birthday cake requires 8 eggs. AT MOST how many whole birthday cakes can the bakery make?",
       "options": [
         "24 cakes",
@@ -6590,13 +6587,13 @@
         "25 cakes"
       ],
       "answer": 1,
-      "explanation": "190 : 8 = 23 with a remainder of 6 eggs. Since 6 eggs are not enough to make another full cake, the bakery can make at most 23 cakes."
+      "explanation": "190 ÷ 8 = 23 with a remainder of 6 eggs. Since 6 eggs are not enough to make another full cake, the bakery can make at most 23 cakes."
     },
     {
       "id": "l4_c2_tta_tn_039",
       "subject": "tta",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "A fruit shop had 240 kg of apples. It sold 65 kg in the morning and TWICE AS MUCH in the afternoon. How many kilograms of apples were LEFT at the end of the day?",
       "options": [
         "110 kg",
@@ -6620,7 +6617,7 @@
         "96"
       ],
       "answer": 0,
-      "explanation": "Product of 12 and 9 = 12 × 9 = 108. Quotient of 96 and 4 = 96 : 4 = 24. Difference = 108 - 24 = 84."
+      "explanation": "Product of 12 and 9 = 12 × 9 = 108. Quotient of 96 and 4 = 96 ÷ 4 = 24. Difference = 108 - 24 = 84."
     },
     {
       "id": "l4_c2_tta_tn_041",
@@ -6650,7 +6647,7 @@
         "169 cm²"
       ],
       "answer": 2,
-      "explanation": "Perimeter of the rectangle = (16 + 8) × 2 = 48 cm. So the square has side length 48 : 4 = 12 cm, and its area is 12 × 12 = 144 cm²."
+      "explanation": "Perimeter of the rectangle = (16 + 8) × 2 = 48 cm. So the square has side length 48 ÷ 4 = 12 cm, and its area is 12 × 12 = 144 cm²."
     },
     {
       "id": "l4_c2_tta_tn_043",
@@ -6665,13 +6662,13 @@
         "8 boxes"
       ],
       "answer": 3,
-      "explanation": "130 : 18 = 7 with a remainder of 4 books. The remaining 4 books still need 1 more box, so at least 7 + 1 = 8 boxes are needed."
+      "explanation": "130 ÷ 18 = 7 with a remainder of 4 books. The remaining 4 books still need 1 more box, so at least 7 + 1 = 8 boxes are needed."
     },
     {
       "id": "l4_c2_tta_tn_044",
       "subject": "tta",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "The average of 4 numbers is 45. When a 5th number is added, the average of all 5 numbers becomes 48. What is the 5th number?",
       "options": [
         "60",
@@ -6686,7 +6683,7 @@
       "id": "l4_c2_tta_tn_045",
       "subject": "tta",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "A silk ribbon is 125 cm long. Mai cuts it into equal pieces of 9 cm each. AT MOST how many full pieces of 9 cm can she get, and how many centimetres of ribbon are LEFT?",
       "options": [
         "14 pieces and 1 cm left",
@@ -6695,52 +6692,52 @@
         "13 pieces and 6 cm left"
       ],
       "answer": 1,
-      "explanation": "125 : 9 = 13 with a remainder of 8. So Mai can cut at most 13 full pieces of 9 cm, and 8 cm of ribbon are left."
+      "explanation": "125 ÷ 9 = 13 with a remainder of 8. So Mai can cut at most 13 full pieces of 9 cm, and 8 cm of ribbon are left."
     },
     {
       "id": "l4_c2_tta_tn_046",
       "subject": "tta",
       "type": "tn",
-      "level": "NB-TH",
-      "question": "Find the QUOTIENT when the SUM of 54 and 42 is divided by the DIFFERENCE between 20 and 12.",
+      "level": "VD",
+      "question": "A rectangle has an area of 108 cm² and a width of 9 cm. What is its perimeter?",
       "options": [
-        "14",
-        "12",
-        "16",
-        "8"
+        "21 cm",
+        "42 cm",
+        "38 cm",
+        "44 cm"
       ],
       "answer": 1,
-      "explanation": "Sum = 54 + 42 = 96; Difference = 20 - 12 = 8. Quotient = 96 : 8 = 12."
+      "explanation": "Length = 108 ÷ 9 = 12 cm. Perimeter = (12 + 9) × 2 = 42 cm."
     },
     {
       "id": "l4_c2_tta_tn_047",
       "subject": "tta",
       "type": "tn",
       "level": "NB-TH",
-      "question": "What is the PRODUCT of 9 and the number that is 8 LESS THAN 21?",
+      "question": "How many minutes are there in 3/4 of an hour?",
       "options": [
-        "108",
-        "126",
-        "117",
-        "189"
+        "30 minutes",
+        "40 minutes",
+        "45 minutes",
+        "50 minutes"
       ],
       "answer": 2,
-      "explanation": "\"8 less than 21\" is 21 - 8 = 13. The product of 9 and 13 is 9 × 13 = 117."
+      "explanation": "1 hour = 60 minutes. 3/4 of an hour = 60 × 3 ÷ 4 = 45 minutes."
     },
     {
       "id": "l4_c2_tta_tn_048",
       "subject": "tta",
       "type": "tn",
       "level": "VD",
-      "question": "A grocery store had 300 kg of rice. It sold 75 kg on Day 1 and TWICE AS MUCH on Day 2. How many kilograms of rice were LEFT?",
+      "question": "The sum of two numbers is 96 and their ratio is 3 : 5. What is the smaller number?",
       "options": [
-        "150 kg",
-        "125 kg",
-        "50 kg",
-        "75 kg"
+        "24",
+        "32",
+        "36",
+        "60"
       ],
-      "answer": 3,
-      "explanation": "Day 2 sales = 75 × 2 = 150 kg. Total sold = 75 + 150 = 225 kg. Rice left = 300 - 225 = 75 kg."
+      "answer": 2,
+      "explanation": "Total parts = 3 + 5 = 8. Smaller number = 96 ÷ 8 × 3 = 36."
     },
     {
       "id": "l4_c2_tta_tn_049",
@@ -6755,13 +6752,13 @@
         "7 boats"
       ],
       "answer": 0,
-      "explanation": "215 : 24 = 8 with a remainder of 23 pupils. Those 23 remaining pupils need 1 more boat, so at least 8 + 1 = 9 boats are needed."
+      "explanation": "215 ÷ 24 = 8 with a remainder of 23 pupils. Those 23 remaining pupils need 1 more boat, so at least 8 + 1 = 9 boats are needed."
     },
     {
       "id": "l4_c2_tta_tn_050",
       "subject": "tta",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "The average of 5 numbers is 38. After one number is removed, the average of the remaining 4 numbers becomes 35. What was the removed number?",
       "options": [
         "45",
@@ -6776,16 +6773,16 @@
       "id": "l4_c2_tta_tn_051",
       "subject": "tta",
       "type": "tn",
-      "level": "VDC",
-      "question": "A piece of rope is 160 cm long. Tom cuts it into equal pieces of 12 cm each. AT MOST how many full 12-cm pieces can he cut, and how many cm of rope are LEFT?",
+      "level": "VD",
+      "question": "A library has 320 books. 3/8 of them are science books and the rest are storybooks. How many storybooks are there?",
       "options": [
-        "14 pieces and 4 cm left",
-        "12 pieces and 16 cm left",
-        "13 pieces and 4 cm left",
-        "13 pieces and 8 cm left"
+        "120",
+        "180",
+        "200",
+        "220"
       ],
       "answer": 2,
-      "explanation": "160 : 12 = 13 with a remainder of 4. Therefore, Tom can cut at most 13 full pieces of 12 cm, and 4 cm are left."
+      "explanation": "Science books = 320 × 3 ÷ 8 = 120. Storybooks = 320 - 120 = 200."
     },
     {
       "id": "l4_c2_tta_chon_001",
@@ -6821,7 +6818,7 @@
         0,
         1
       ],
-      "explanation": "18/27 = 2/3 (True) and 14 × 5 = 70 cm² (True). The rhombus area is (10 × 8) : 2 = 40 cm², and 3/4 = 6/8 > 5/8."
+      "explanation": "18/27 = 2/3 (True) and 14 × 5 = 70 cm² (True). The rhombus area is (10 × 8) ÷ 2 = 40 cm², and 3/4 = 6/8 > 5/8."
     },
     {
       "id": "l4_c2_tta_chon_003",
@@ -6870,13 +6867,13 @@
         "5/9 + 8/18",
         "4/7 × 14/8",
         "11/12 - 1/6",
-        "3/5 : 5/3"
+        "3/5 ÷ 5/3"
       ],
       "answers": [
         0,
         1
       ],
-      "explanation": "5/9 + 8/18 = 5/9 + 4/9 = 1 (True); 4/7 × 14/8 = 56/56 = 1 (True). Meanwhile 11/12 - 2/12 = 9/12 = 3/4 and 3/5 : 5/3 = 9/25."
+      "explanation": "5/9 + 8/18 = 5/9 + 4/9 = 1 (True); 4/7 × 14/8 = 56/56 = 1 (True). Meanwhile 11/12 - 2/12 = 9/12 = 3/4 and 3/5 ÷ 5/3 = 9/25."
     },
     {
       "id": "l4_c2_tta_chon_006",
@@ -6886,7 +6883,7 @@
       "question": "Choose ALL statements that are TRUE:",
       "options": [
         "14/21 is equivalent to 2/3.",
-        "On a 1 : 500 map, 4 cm represents an actual length of 20 m.",
+        "On a 1 ÷ 500 map, 4 cm represents an actual length of 20 m.",
         "7/12 is greater than 2/3.",
         "There are 20 matches in a round-robin tournament of 6 players."
       ],
@@ -6894,7 +6891,7 @@
         0,
         1
       ],
-      "explanation": "14/21 = 2/3 (True) and 4 × 500 cm = 2 000 cm = 20 m (True). Meanwhile 2/3 = 8/12 > 7/12, and 6 players play (6 × 5) : 2 = 15 matches."
+      "explanation": "14/21 = 2/3 (True) and 4 × 500 cm = 2 000 cm = 20 m (True). Meanwhile 2/3 = 8/12 > 7/12, and 6 players play (6 × 5) ÷ 2 = 15 matches."
     },
     {
       "id": "l4_c2_tta_chon_007",
@@ -6904,7 +6901,7 @@
       "question": "Choose ALL statements that are TRUE:",
       "options": [
         "Adding 4 to both numerator and denominator of 11/19 gives a fraction equal to 15/23.",
-        "On a 1 : 50 000 map, 6 cm represents an actual distance of 3 km.",
+        "On a 1 ÷ 50 000 map, 6 cm represents an actual distance of 3 km.",
         "A rhombus with diagonals 12 cm and 15 cm has an area of 90 cm².",
         "The unit digit of 9 × 9 × 9 is 1."
       ],
@@ -6913,7 +6910,7 @@
         1,
         2
       ],
-      "explanation": "(11+4)/(19+4) = 15/23 (True); 6 × 50 000 = 300 000 cm = 3 km (True); (12 × 15) : 2 = 90 cm² (True). Meanwhile 9 × 9 × 9 = 729 ends in 9."
+      "explanation": "(11+4)/(19+4) = 15/23 (True); 6 × 50 000 = 300 000 cm = 3 km (True); (12 × 15) ÷ 2 = 90 cm² (True). Meanwhile 9 × 9 × 9 = 729 ends in 9."
     },
     {
       "id": "l4_c2_tta_chon_008",
@@ -6950,7 +6947,7 @@
         1,
         2
       ],
-      "explanation": "30 : 7 = 4 remainder 2 -> Monday + 2 days = Wednesday (True); 108 × 4 : 9 = 48 (True); two-digit multiples of 5 from 10 to 95: (95 - 10) : 5 + 1 = 18 (True). A square with perimeter 48 cm has side 12 cm and area 144 cm² (False)."
+      "explanation": "30 ÷ 7 = 4 remainder 2 -> Monday + 2 days = Wednesday (True); 108 × 4 ÷ 9 = 48 (True); two-digit multiples of 5 from 10 to 95: (95 - 10) ÷ 5 + 1 = 18 (True). A square with perimeter 48 cm has side 12 cm and area 144 cm² (False)."
     },
     {
       "id": "l4_c2_tta_chon_010",
@@ -6988,7 +6985,7 @@
         1,
         2
       ],
-      "explanation": "1 008 has digit sum 9 and is the least 4-digit multiple of 9 (True); 120 × 3 : 8 = 45 (True); 2 × 60 + 35 = 155 minutes (True). The rectangle's perimeter is (15 + 8) × 2 = 46 cm (False)."
+      "explanation": "1 008 has digit sum 9 and is the least 4-digit multiple of 9 (True); 120 × 3 ÷ 8 = 45 (True); 2 × 60 + 35 = 155 minutes (True). The rectangle's perimeter is (15 + 8) × 2 = 46 cm (False)."
     },
     {
       "id": "l4_c2_tta_chon_012",
@@ -7007,7 +7004,7 @@
         1,
         3
       ],
-      "explanation": "12 × 7 = 84 cm² (True); 9 × 4 = 36 cm (True); side = 44 : 4 = 11 cm -> area = 11 × 11 = 121 cm² (True). A 10 cm × 6 cm rectangle has a perimeter of 32 cm (60 cm² is its area, not perimeter)."
+      "explanation": "12 × 7 = 84 cm² (True); 9 × 4 = 36 cm (True); side = 44 ÷ 4 = 11 cm -> area = 11 × 11 = 121 cm² (True). A 10 cm × 6 cm rectangle has a perimeter of 32 cm (60 cm² is its area, not perimeter)."
     },
     {
       "id": "l4_c2_tta_chon_013",
@@ -7016,7 +7013,7 @@
       "level": "VD",
       "question": "Choose ALL math statements that are TRUE:",
       "options": [
-        "The number that is 7 fewer than 25 is 18.",
+        "The number that is 7 less than 25 is 18.",
         "The product of 15 and 6 is 90.",
         "The quotient of 96 and 8 is 14.",
         "15 more than twice 18 equals 51."
@@ -7026,7 +7023,7 @@
         1,
         3
       ],
-      "explanation": "25 - 7 = 18 (True); 15 × 6 = 90 (True); 2 × 18 + 15 = 36 + 15 = 51 (True). Meanwhile, 96 : 8 = 12, not 14 (False)."
+      "explanation": "25 - 7 = 18 (True); 15 × 6 = 90 (True); 2 × 18 + 15 = 36 + 15 = 51 (True). Meanwhile, 96 ÷ 8 = 12, not 14 (False)."
     },
     {
       "id": "l4_c2_tta_chon_014",
@@ -7045,7 +7042,7 @@
         1,
         3
       ],
-      "explanation": "35 - 9 = 26 (True); 24 × 3 = 72 (True); 1+3+5+7+9 = 25 (True). Quotient means division, so 120 : 5 = 24, not 600 (False)."
+      "explanation": "35 - 9 = 26 (True); 24 × 3 = 72 (True); 1+3+5+7+9 = 25 (True). Quotient means division, so 120 ÷ 5 = 24, not 600 (False)."
     },
     {
       "id": "l4_c2_tta_chon_015",
@@ -7073,7 +7070,7 @@
       "level": "VD",
       "question": "Choose ALL mathematical statements that are TRUE:",
       "options": [
-        "14 fewer than 50 equals 36.",
+        "14 less than 50 equals 36.",
         "Three times 32 equals 96.",
         "The product of 14 and 7 is 2.",
         "18 more than twice 25 equals 68."
@@ -7114,7 +7111,7 @@
       "acceptedAnswers": [
         "70"
       ],
-      "explanation": "Area of a rhombus = (diagonal 1 × diagonal 2) : 2 = (14 × 10) : 2 = 70 cm²."
+      "explanation": "Area of a rhombus = (diagonal 1 × diagonal 2) ÷ 2 = (14 × 10) ÷ 2 = 70 cm²."
     },
     {
       "id": "l4_c2_tta_dt_002",
@@ -7126,7 +7123,7 @@
       "acceptedAnswers": [
         "67"
       ],
-      "explanation": "Giving 1 extra pencil to each student requires 4 + 5 = 9 more pencils, so there are 9 : 1 = 9 students. Total pencils = 9 × 7 + 4 = 67."
+      "explanation": "Giving 1 extra pencil to each student requires 4 + 5 = 9 more pencils, so there are 9 ÷ 1 = 9 students. Total pencils = 9 × 7 + 4 = 67."
     },
     {
       "id": "l4_c2_tta_dt_003",
@@ -7138,7 +7135,7 @@
       "acceptedAnswers": [
         "64"
       ],
-      "explanation": "Number of hens = 144 × 5 : 9 = 80. Number of roosters = 144 - 80 = 64 (or 4/9 of 144 = 64)."
+      "explanation": "Number of hens = 144 × 5 ÷ 9 = 80. Number of roosters = 144 - 80 = 64 (or 4/9 of 144 = 64)."
     },
     {
       "id": "l4_c2_tta_dt_004",
@@ -7162,7 +7159,7 @@
       "acceptedAnswers": [
         "12"
       ],
-      "explanation": "Area = (d1 × d2) : 2 ⇒ d1 × d2 = 96 × 2 = 192. The other diagonal = 192 : 16 = 12 cm."
+      "explanation": "Area = (d1 × d2) ÷ 2 ⇒ d1 × d2 = 96 × 2 = 192. The other diagonal = 192 ÷ 16 = 12 cm."
     },
     {
       "id": "l4_c2_tta_dt_006",
@@ -7174,7 +7171,7 @@
       "acceptedAnswers": [
         "30"
       ],
-      "explanation": "The middle (3rd) even number is 170 : 5 = 34. The 5 consecutive even numbers are 30, 32, 34, 36, 38. The smallest is 30."
+      "explanation": "The middle (3rd) even number is 170 ÷ 5 = 34. The 5 consecutive even numbers are 30, 32, 34, 36, 38. The smallest is 30."
     },
     {
       "id": "l4_c2_tta_dt_007",
@@ -7246,19 +7243,19 @@
       "acceptedAnswers": [
         "21"
       ],
-      "explanation": "Total matches = (7 × 6) : 2 = 21."
+      "explanation": "Total matches = (7 × 6) ÷ 2 = 21."
     },
     {
       "id": "l4_c2_tta_dt_013",
       "subject": "tta",
       "type": "dt",
-      "level": "NB-TH",
+      "level": "VD",
       "question": "A school field is 90 m long and 60 m wide. On a map with a scale of 1 : 3 000, what is the area of the field on the map in cm²? (Write the number only)",
       "answer": "6",
       "acceptedAnswers": [
         "6"
       ],
-      "explanation": "90 m = 9 000 cm ⇒ map length = 9 000 : 3 000 = 3 cm. 60 m = 6 000 cm ⇒ map width = 6 000 : 3 000 = 2 cm. Map area = 3 × 2 = 6 cm²."
+      "explanation": "90 m = 9 000 cm ⇒ map length = 9 000 ÷ 3 000 = 3 cm. 60 m = 6 000 cm ⇒ map width = 6 000 ÷ 3 000 = 2 cm. Map area = 3 × 2 = 6 cm²."
     },
     {
       "id": "l4_c2_tta_dt_014",
@@ -7282,7 +7279,7 @@
       "acceptedAnswers": [
         "104"
       ],
-      "explanation": "Half-perimeter = 42 : 2 = 21 cm. Length = 21 - 8 = 13 cm. Area = 13 × 8 = 104 cm²."
+      "explanation": "Half-perimeter = 42 ÷ 2 = 21 cm. Length = 21 - 8 = 13 cm. Area = 13 × 8 = 104 cm²."
     },
     {
       "id": "l4_c2_tta_dt_016",
@@ -7318,7 +7315,7 @@
       "acceptedAnswers": [
         "42"
       ],
-      "explanation": "Working backwards: 56 : 8 = 7; 7 + 5 = 12; 12 × 4 = 48; 48 - 6 = 42. Check: ((42 + 6) : 4 - 5) × 8 = (12 - 5) × 8 = 56."
+      "explanation": "Working backwards: 56 ÷ 8 = 7; 7 + 5 = 12; 12 × 4 = 48; 48 - 6 = 42. Check: ((42 + 6) ÷ 4 - 5) × 8 = (12 - 5) × 8 = 56."
     },
     {
       "id": "l4_c2_tta_dt_019",
@@ -7341,7 +7338,8 @@
       "answer": "2000",
       "acceptedAnswers": [
         "2000",
-        "2 000"
+        "2 000",
+        "2,000"
       ],
       "explanation": "Actual distance = 5 × 40 000 = 200 000 cm = 2 000 m."
     },
@@ -7367,7 +7365,7 @@
       "acceptedAnswers": [
         "300"
       ],
-      "explanation": "2 melons weigh the same as 2 × 3 = 6 apples. So 3 + 6 = 9 apples weigh 900 g -> 1 apple weighs 900 : 9 = 100 g. Therefore, 1 melon weighs 100 × 3 = 300 g."
+      "explanation": "2 melons weigh the same as 2 × 3 = 6 apples. So 3 + 6 = 9 apples weigh 900 g -> 1 apple weighs 900 ÷ 9 = 100 g. Therefore, 1 melon weighs 100 × 3 = 300 g."
     },
     {
       "id": "l4_c2_tta_dt_023",
@@ -7397,25 +7395,25 @@
       "id": "l4_c2_tta_dt_025",
       "subject": "tta",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "The average of three numbers is 32. The first number is 24. The second number is TWICE AS MUCH AS the third number. Find the SECOND number. (Write the number only)",
       "answer": "48",
       "acceptedAnswers": [
         "48"
       ],
-      "explanation": "Sum of all three numbers = 32 × 3 = 96. Sum of the 2nd and 3rd numbers = 96 - 24 = 72. Since 2nd = 2 × 3rd, total parts = 3 -> 3rd = 72 : 3 = 24, so 2nd = 24 × 2 = 48."
+      "explanation": "Sum of all three numbers = 32 × 3 = 96. Sum of the 2nd and 3rd numbers = 96 - 24 = 72. Since 2nd = 2 × 3rd, total parts = 3 -> 3rd = 72 ÷ 3 = 24, so 2nd = 24 × 2 = 48."
     },
     {
       "id": "l4_c2_tta_dt_026",
       "subject": "tta",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "A farmer wants to pack 1 000 kg of rice into bags. Each bag can hold at most 45 kg of rice. AT LEAST how many bags does the farmer need to pack ALL the rice? (Write the number only)",
       "answer": "23",
       "acceptedAnswers": [
         "23"
       ],
-      "explanation": "1 000 : 45 = 22 with a remainder of 10 kg. Since the remaining 10 kg still needs 1 more bag, at least 22 + 1 = 23 bags are needed."
+      "explanation": "1 000 ÷ 45 = 22 with a remainder of 10 kg. Since the remaining 10 kg still needs 1 more bag, at least 22 + 1 = 23 bags are needed."
     },
     {
       "id": "l4_c2_tta_dt_027",
@@ -7445,13 +7443,13 @@
       "id": "l4_c2_tta_dt_029",
       "subject": "tta",
       "type": "dt",
-      "level": "VDC",
+      "level": "VD",
       "question": "There are 375 candies in a big jar. Each gift bag needs 16 candies. AT MOST how many full gift bags can be made? (Write the number only)",
       "answer": "23",
       "acceptedAnswers": [
         "23"
       ],
-      "explanation": "375 : 16 = 23 with a remainder of 7 candies. Since 7 candies cannot fill another bag, at most 23 full bags can be made."
+      "explanation": "375 ÷ 16 = 23 with a remainder of 7 candies. Since 7 candies cannot fill another bag, at most 23 full bags can be made."
     },
     {
       "id": "l4_c2_tta_dt_030",
@@ -7463,43 +7461,43 @@
       "acceptedAnswers": [
         "38"
       ],
-      "explanation": "Average of all 4 baskets = (26 + 31 + 33 + 6) : 3 = 96 : 3 = 32 oranges. Thus, the 4th basket has 32 + 6 = 38 oranges. Check: (26+31+33+38):4 = 32."
+      "explanation": "Average of all 4 baskets = (26 + 31 + 33 + 6) ÷ 3 = 96 ÷ 3 = 32 oranges. Thus, the 4th basket has 32 + 6 = 38 oranges. Check: (26+31+33+38):4 = 32."
     },
     {
       "id": "l4_c2_tta_dt_031",
       "subject": "tta",
       "type": "dt",
       "level": "NB-TH",
-      "question": "Lisa has 58 stamps. Kevin has 15 FEWER stamps than Lisa. How many stamps do they have ALTOGETHER? (Write the number only)",
-      "answer": "101",
+      "question": "Convert 5 m² 8 dm² into dm². (Write the number only)",
+      "answer": "508",
       "acceptedAnswers": [
-        "101"
+        "508"
       ],
-      "explanation": "Kevin has 58 - 15 = 43 stamps. Altogether they have 58 + 43 = 101 stamps."
+      "explanation": "1 m² = 100 dm², so 5 m² 8 dm² = 500 + 8 = 508 dm²."
     },
     {
       "id": "l4_c2_tta_dt_032",
       "subject": "tta",
       "type": "dt",
-      "level": "NB-TH",
-      "question": "A rectangular poster has a width of 11 cm, and its length is 7 cm MORE THAN its width. What is the AREA of the poster in cm²? (Write the number only)",
-      "answer": "198",
+      "level": "VD",
+      "question": "A rhombus has diagonals of length 16 cm and 11 cm. What is its area in cm²? (Write the number only)",
+      "answer": "88",
       "acceptedAnswers": [
-        "198"
+        "88"
       ],
-      "explanation": "Length = 11 + 7 = 18 cm. Area = 18 × 11 = 198 cm²."
+      "explanation": "Area of a rhombus = (16 × 11) ÷ 2 = 88 cm²."
     },
     {
       "id": "l4_c2_tta_dt_033",
       "subject": "tta",
       "type": "dt",
-      "level": "VDC",
-      "question": "A farmer packs 420 apples into wooden crates. Each crate can hold AT MOST 18 apples. AT LEAST how many crates does the farmer need to pack ALL the apples? (Write the number only)",
-      "answer": "24",
+      "level": "VD",
+      "question": "The difference between two numbers is 45. The larger number is 4 times the smaller number. Find the larger number. (Write the number only)",
+      "answer": "60",
       "acceptedAnswers": [
-        "24"
+        "60"
       ],
-      "explanation": "420 : 18 = 23 with a remainder of 6 apples. The remaining 6 apples require 1 extra crate, so at least 23 + 1 = 24 crates are needed."
+      "explanation": "Difference in parts = 4 - 1 = 3 parts. Smaller number = 45 ÷ 3 = 15. Larger number = 15 × 4 = 60."
     },
     {
       "id": "l4_c2_tta_dt_034",
@@ -7511,7 +7509,7 @@
       "acceptedAnswers": [
         "32"
       ],
-      "explanation": "Average of all 3 boxes = (35 + 41 - 4) : 2 = 72 : 2 = 36 kg. Therefore, Box 3 weighs 36 - 4 = 32 kg. Check: (35 + 41 + 32) : 3 = 36."
+      "explanation": "Average of all 3 boxes = (35 + 41 - 4) ÷ 2 = 72 ÷ 2 = 36 kg. Therefore, Box 3 weighs 36 - 4 = 32 kg. Check: (35 + 41 + 32) ÷ 3 = 36."
     },
     {
       "id": "l4_c2_tta_noi_001",
@@ -7537,7 +7535,7 @@
           "right": "35"
         }
       ],
-      "explanation": "60 : 4 = 15; 45 × 2 : 5 = 18; 32 × 3 : 4 = 24; 42 × 5 : 6 = 35."
+      "explanation": "60 ÷ 4 = 15; 45 × 2 ÷ 5 = 18; 32 × 3 ÷ 4 = 24; 42 × 5 ÷ 6 = 35."
     },
     {
       "id": "l4_c2_tta_noi_002",
@@ -7547,7 +7545,7 @@
       "question": "Match each expression on the left with its correct value on the right:",
       "pairs": [
         {
-          "left": "Area of a 12 cm × 7 cm parallelogram",
+          "left": "Area of a parallelogram with base 12 cm and height 7 cm",
           "right": "84 cm²"
         },
         {
@@ -7563,7 +7561,7 @@
           "right": "105"
         }
       ],
-      "explanation": "12 × 7 = 84 cm²; (16 × 9) : 2 = 72 cm²; 75 × 4 : 5 = 60; (5 + 30) × 6 : 2 = 105."
+      "explanation": "12 × 7 = 84 cm²; (16 × 9) ÷ 2 = 72 cm²; 75 × 4 ÷ 5 = 60; (5 + 30) × 6 ÷ 2 = 105."
     },
     {
       "id": "l4_c2_tta_noi_003",
@@ -7599,19 +7597,19 @@
       "question": "Match each fraction division on the left with its simplest result on the right:",
       "pairs": [
         {
-          "left": "2/5 : 1/5",
+          "left": "2/5 ÷ 1/5",
           "right": "2"
         },
         {
-          "left": "3/4 : 3/2",
+          "left": "3/4 ÷ 3/2",
           "right": "1/2"
         },
         {
-          "left": "4/9 : 2/3",
+          "left": "4/9 ÷ 2/3",
           "right": "2/3"
         },
         {
-          "left": "5/6 : 5/18",
+          "left": "5/6 ÷ 5/18",
           "right": "3"
         }
       ],
@@ -7625,11 +7623,11 @@
       "question": "Match each problem on the left with its correct answer on the right:",
       "pairs": [
         {
-          "left": "Perimeter of a 16 cm rhombus",
+          "left": "Perimeter of a rhombus with side 16 cm",
           "right": "64 cm"
         },
         {
-          "left": "Area of a 15 cm × 8 cm parallelogram",
+          "left": "Area of a parallelogram with base 15 cm and height 8 cm",
           "right": "120 cm²"
         },
         {
@@ -7641,7 +7639,7 @@
           "right": "3"
         }
       ],
-      "explanation": "16 × 4 = 64 cm; 15 × 8 = 120 cm²; 90 × 3 : 5 = 54; 3⁵ = 243 ends in 3."
+      "explanation": "16 × 4 = 64 cm; 15 × 8 = 120 cm²; 90 × 3 ÷ 5 = 54; 3⁵ = 243 ends in 3."
     },
     {
       "id": "l4_c2_tta_noi_006",
@@ -7663,7 +7661,7 @@
           "right": "3/2"
         },
         {
-          "left": "9/10 : 3",
+          "left": "9/10 ÷ 3",
           "right": "3/10"
         }
       ],
@@ -7715,7 +7713,7 @@
           "right": "2/3"
         },
         {
-          "left": "7/12 : 7/4",
+          "left": "7/12 ÷ 7/4",
           "right": "1/3"
         }
       ],
@@ -7767,7 +7765,7 @@
           "right": "1/6"
         },
         {
-          "left": "5/6 : 5/12",
+          "left": "5/6 ÷ 5/12",
           "right": "2"
         }
       ],
@@ -7797,7 +7795,7 @@
           "right": "45"
         }
       ],
-      "explanation": "2+4+6+8+10 = 30; 100 : 4 = 25; 2×60 + 15 = 135; (18×5) : 2 = 45."
+      "explanation": "2+4+6+8+10 = 30; 100 ÷ 4 = 25; 2×60 + 15 = 135; (18×5) ÷ 2 = 45."
     },
     {
       "id": "l4_c2_tta_noi_012",
@@ -7823,7 +7821,7 @@
           "right": "12"
         }
       ],
-      "explanation": "Sum: 37 + 28 = 65; Difference: 73 - 29 = 44; Product: 16 × 5 = 80; Quotient: 108 : 9 = 12."
+      "explanation": "Sum: 37 + 28 = 65; Difference: 73 - 29 = 44; Product: 16 × 5 = 80; Quotient: 108 ÷ 9 = 12."
     },
     {
       "id": "l4_c2_tta_noi_013",
@@ -7901,7 +7899,7 @@
           "right": "38"
         }
       ],
-      "explanation": "26 : 6 = 4 R2 -> at least 5 cars, at most 4 notebooks; 35 - 8 = 27; 19 × 2 = 38."
+      "explanation": "26 ÷ 6 = 4 R2 -> at least 5 cars, at most 4 notebooks; 35 - 8 = 27; 19 × 2 = 38."
     },
     {
       "id": "l4_c2_tta_noi_016",
@@ -7953,14 +7951,14 @@
           "right": "81"
         }
       ],
-      "explanation": "37 : 5 = 7 R2 -> at least 8 tents, at most 7 books; 50 - 16 = 34; 27 × 3 = 81."
+      "explanation": "37 ÷ 5 = 7 R2 -> at least 8 tents, at most 7 books; 50 - 16 = 34; 27 × 3 = 81."
     },
     {
       "id": "l4_c2_tta_sx_001",
       "subject": "tta",
       "type": "sx",
       "level": "VD",
-      "question": "Arrange the following values in ASCENDING order (from smallest to largest):",
+      "question": "Arrange the following values in ASCENDING order of their numerical measures (from smallest to largest):",
       "items": [
         "Area of a rhombus with diagonals 12 cm and 8 cm",
         "Area of a parallelogram with base 9 cm and height 6 cm",
@@ -7968,7 +7966,7 @@
         "3/5 of 75"
       ],
       "answer": "3/5 of 75; Area of a rhombus with diagonals 12 cm and 8 cm; Area of a parallelogram with base 9 cm and height 6 cm; Sum of 2 + 4 + 8 + 16 + 32",
-      "explanation": "Values: 75 × 3 : 5 = 45; rhombus area = 12 × 8 : 2 = 48; parallelogram area = 9 × 6 = 54; 2+4+8+16+32 = 62. Ascending order: 45 < 48 < 54 < 62."
+      "explanation": "Values: 75 × 3 ÷ 5 = 45; rhombus area = 12 × 8 ÷ 2 = 48; parallelogram area = 9 × 6 = 54; 2+4+8+16+32 = 62. Ascending order: 45 < 48 < 54 < 62."
     },
     {
       "id": "l4_c2_tta_sx_002",
@@ -8005,7 +8003,7 @@
       "subject": "tta",
       "type": "sx",
       "level": "VD",
-      "question": "Arrange the following values in DESCENDING order (from largest to smallest):",
+      "question": "Arrange the following values in DESCENDING order of their numerical measures (from largest to smallest):",
       "items": [
         "Area of a parallelogram with base 14 cm and height 6 cm",
         "Area of a rhombus with diagonals 18 cm and 10 cm",
@@ -8013,7 +8011,7 @@
         "Sum of 1 + 2 + 3 + ... + 12"
       ],
       "answer": "Area of a rhombus with diagonals 18 cm and 10 cm; Area of a parallelogram with base 14 cm and height 6 cm; Sum of 1 + 2 + 3 + ... + 12; 4/7 of 126",
-      "explanation": "Values: rhombus = (18 × 10) : 2 = 90; parallelogram = 14 × 6 = 84; sum 1..12 = 78; 126 × 4 : 7 = 72. Order: 90 > 84 > 78 > 72."
+      "explanation": "Values: rhombus = (18 × 10) ÷ 2 = 90; parallelogram = 14 × 6 = 84; sum 1..12 = 78; 126 × 4 ÷ 7 = 72. Order: 90 > 84 > 78 > 72."
     },
     {
       "id": "l4_c2_tta_sx_005",
@@ -8082,13 +8080,13 @@
       "level": "VD",
       "question": "Arrange the following arithmetic expressions in ASCENDING order of their values (from smallest to largest):",
       "items": [
-        "120 : 3 + 120 : 6",
+        "120 ÷ 3 + 120 ÷ 6",
         "100 - 95 + 90 - 85 + ... + 10 - 5",
         "3/4 of 88",
         "1 + 2 + 3 + ... + 10"
       ],
-      "answer": "100 - 95 + 90 - 85 + ... + 10 - 5; 1 + 2 + 3 + ... + 10; 120 : 3 + 120 : 6; 3/4 of 88",
-      "explanation": "Values: 10 pairs of 5 = 50; 1+2+...+10 = 55; 40 + 20 = 60; 88 × 3 : 4 = 66. Ascending order: 50 < 55 < 60 < 66."
+      "answer": "100 - 95 + 90 - 85 + ... + 10 - 5; 1 + 2 + 3 + ... + 10; 120 ÷ 3 + 120 ÷ 6; 3/4 of 88",
+      "explanation": "Values: 10 pairs of 5 = 50; 1+2+...+10 = 55; 40 + 20 = 60; 88 × 3 ÷ 4 = 66. Ascending order: 50 < 55 < 60 < 66."
     },
     {
       "id": "l4_c2_tta_sx_010",
@@ -8110,7 +8108,7 @@
       "subject": "tta",
       "type": "sx",
       "level": "VD",
-      "question": "Arrange the following values in DESCENDING order (from largest to smallest):",
+      "question": "Arrange the following values in DESCENDING order of their numerical measures (from largest to smallest):",
       "items": [
         "45 × 4",
         "Area of a rhombus with diagonals 20 cm and 17 cm (cm²)",
@@ -8118,7 +8116,7 @@
         "Area of a parallelogram with base 16 cm and height 12 cm (cm²)"
       ],
       "answer": "3/5 of 350; Area of a parallelogram with base 16 cm and height 12 cm (cm²); 45 × 4; Area of a rhombus with diagonals 20 cm and 17 cm (cm²)",
-      "explanation": "Values: 3/5 of 350 = 210; 16 × 12 = 192; 45 × 4 = 180; (20 × 17) : 2 = 170. Descending order: 210 > 192 > 180 > 170."
+      "explanation": "Values: 3/5 of 350 = 210; 16 × 12 = 192; 45 × 4 = 180; (20 × 17) ÷ 2 = 170. Descending order: 210 > 192 > 180 > 170."
     },
     {
       "id": "l4_c2_tta_sx_012",
@@ -8148,7 +8146,7 @@
         "15 less than 92"
       ],
       "answer": "Three times 28; 15 less than 92; The quotient of 216 and 3; The sum of 34 and 35",
-      "explanation": "Values: 28 × 3 = 84; 92 - 15 = 77; 216 : 3 = 72; 34 + 35 = 69. Descending order: 84 > 77 > 72 > 69."
+      "explanation": "Values: 28 × 3 = 84; 92 - 15 = 77; 216 ÷ 3 = 72; 34 + 35 = 69. Descending order: 84 > 77 > 72 > 69."
     },
     {
       "id": "l4_c2_tta_sx_014",
@@ -8163,7 +8161,7 @@
         "9 less than 40"
       ],
       "answer": "9 less than 40; The quotient of 160 and 5; Twice 18; The product of 5 and 8",
-      "explanation": "Values: 40 - 9 = 31; 160 : 5 = 32; 18 × 2 = 36; 5 × 8 = 40. Ascending order: 31 < 32 < 36 < 40."
+      "explanation": "Values: 40 - 9 = 31; 160 ÷ 5 = 32; 18 × 2 = 36; 5 × 8 = 40. Ascending order: 31 < 32 < 36 < 40."
     },
     {
       "id": "l4_c2_tta_sx_015",
@@ -8193,7 +8191,7 @@
         "12 less than 65"
       ],
       "answer": "The quotient of 192 and 4; 12 less than 65; Twice 28; The product of 15 and 4",
-      "explanation": "Values: 192 : 4 = 48; 65 - 12 = 53; 28 × 2 = 56; 15 × 4 = 60. Ascending order: 48 < 53 < 56 < 60."
+      "explanation": "Values: 192 ÷ 4 = 48; 65 - 12 = 53; 28 × 2 = 56; 15 × 4 = 60. Ascending order: 48 < 53 < 56 < 60."
     },
     {
       "id": "l4_c2_tta_sx_017",
@@ -8320,7 +8318,7 @@
       "subject": "a",
       "type": "tn",
       "level": "VD",
-      "question": "Choose the word whose underlined ending \"-ed\" (in past tense) is pronounced differently from the others:",
+      "question": "Choose the word whose ending \"-ed\" (in past tense) is pronounced DIFFERENTLY from the others:",
       "options": [
         "played",
         "cleaned",
@@ -8349,7 +8347,7 @@
       "id": "l4_c2_a_tn_010",
       "subject": "a",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Read the passage and answer the question:\n\"Last Friday, Class 4A took a field trip to a botanical garden. At 8:30 a.m., a guide showed them rare orchids and giant lotus leaves. At 10:00 a.m., the pupils sketched their favourite plants in notebooks. Before getting back on the bus at noon, everyone ate packed lunches under the bamboo trees.\"\nWhat did Class 4A do right before getting back on the bus?",
       "options": [
         "They looked at rare orchids.",
@@ -8455,7 +8453,7 @@
       "subject": "a",
       "type": "tn",
       "level": "VD",
-      "question": "Yesterday evening, while my mother was cooking, my father ___ the dining table and I ___ my homework.",
+      "question": "Yesterday evening, my father ___ the dining table and I ___ my homework before dinner.",
       "options": [
         "set / did",
         "sets / do",
@@ -8529,7 +8527,7 @@
       "id": "l4_c2_a_tn_022",
       "subject": "a",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Read the passage and answer the question:\n\"Next weekend, Nam's family is going to travel to Sa Pa by sleeper bus. They plan to leave Ha Noi on Friday night and arrive early Saturday morning. On Saturday, they are going to visit Cat Cat Village and take a cable car up to Fansipan Peak. On Sunday morning, they will buy local fruit at the market before returning home.\"\nHow is Nam's family going to travel from Ha Noi to Sa Pa?",
       "options": [
         "By train",
@@ -8709,7 +8707,7 @@
       "id": "l4_c2_a_tn_034",
       "subject": "a",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Read the passage and answer the question:\n\"During Tet holiday, Mai's family always cleans and decorates their house with peach blossoms and kumquat trees. On New Year's Eve, they watch colourful fireworks together on TV. On the first morning of Tet, Mai wears her new red ao dai, wishes her grandparents good health, and receives lucky money in bright red envelopes.\"\nWhen does Mai wear her new red ao dai and wish her grandparents good health?",
       "options": [
         "Before cleaning the house",
@@ -8889,7 +8887,7 @@
       "id": "l4_c2_a_tn_046",
       "subject": "a",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Read the passage and answer the question:\n\"Last Wednesday, Hoa forgot her umbrella at school because it was sunny in the morning. When classes ended at 4:30 p.m., a sudden rainstorm started. Luckily, her best friend Lan shared her big pink umbrella so they could walk to the bus stop without getting wet.\"\nWhy did Hoa forget her umbrella at school?",
       "options": [
         "Because her umbrella was broken.",
@@ -9069,7 +9067,7 @@
       "id": "l4_c2_a_tn_058",
       "subject": "a",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Read the passage and answer the question:\n\"During our autumn holiday, my grandparents took me to Dong Ho Folk Painting Village in Bac Ninh. An elderly artist showed me how to press carved wooden blocks onto special handmade paper made from do tree bark. I even printed my own picture of a rooster and framed it for my study corner.\"\nWhat did the narrator print at Dong Ho Village?",
       "options": [
         "A picture of a green dragon",
@@ -9249,7 +9247,7 @@
       "id": "l4_c2_a_tn_070",
       "subject": "a",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Read the passage and answer the question:\n\"Every year on 5th June, our school celebrates World Environment Day. Last year, Grade 4 pupils brought old newspapers and empty plastic bottles to exchange for small green cactus pots. At the end of the morning, the headteacher praised Class 4C for collecting the most recyclable items.\"\nWhy did the headteacher praise Class 4C?",
       "options": [
         "Because they won the football tournament.",
@@ -9429,7 +9427,7 @@
       "id": "l4_c2_a_tn_082",
       "subject": "a",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Read the passage and answer the question:\n\"Next Friday, our school is going to hold a Charity Book Fair in the courtyard. Pupils can donate used storybooks and comic books at 5,000 or 10,000 dong each. All the money raised from the fair will be used to buy warm winter coats for children in mountainous areas.\"\nWhat will the money from the Charity Book Fair be used for?",
       "options": [
         "To build a new swimming pool",
@@ -9640,7 +9638,7 @@
       "subject": "a",
       "type": "tn",
       "level": "VD",
-      "question": "Choose the word whose underlined part is pronounced DIFFERENTLY from the others: (<u>ch</u>ess, <u>ch</u>ildren, <u>ch</u>icken, s<u>ch</u>ool)",
+      "question": "Choose the word whose \"ch\" part is pronounced DIFFERENTLY from the others:",
       "options": [
         "chess",
         "children",
@@ -9655,7 +9653,7 @@
       "subject": "a",
       "type": "tn",
       "level": "VD",
-      "question": "Choose the word whose underlined part is pronounced DIFFERENTLY from the others: (<u>h</u>our, <u>h</u>obby, <u>h</u>oliday, <u>h</u>elpful)",
+      "question": "Choose the word whose \"h\" part is pronounced DIFFERENTLY from the others:",
       "options": [
         "hour",
         "hobby",
@@ -9744,7 +9742,7 @@
       "id": "l4_c2_a_tn_103",
       "subject": "a",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Read the passage and answer the question:\n\"Last Sunday, Khoa and his younger sister visited the Science Museum in the city centre. They arrived at 8:30 a.m. and spent two hours exploring the space hall, where they saw a real model of a rocket. After lunch at a nearby café, they joined a robot-building workshop before taking the bus home at 3:00 p.m.\"\nWhat did Khoa and his sister do right AFTER having lunch?",
       "options": [
         "They visited the space hall to see a rocket model.",
@@ -9759,7 +9757,7 @@
       "id": "l4_c2_a_tn_104",
       "subject": "a",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Read the passage and answer the question:\n\"Every Saturday morning, Minh helps his grandfather in the vegetable garden behind their house. Minh waters the tomato plants while his grandfather checks the fence and collects ripe cucumbers. They never use harmful chemicals because they want their family to eat fresh, healthy food.\"\nWhy do Minh and his grandfather avoid using harmful chemicals?",
       "options": [
         "Because they want to finish gardening faster.",
@@ -9985,22 +9983,22 @@
       "subject": "a",
       "type": "tn",
       "level": "VD",
-      "question": "Hoa apologized ___ her art teacher for accidentally spilling some paint.",
+      "question": "In Art class yesterday, Lan listened carefully ___ her teacher before painting a picture.",
       "options": [
+        "for",
         "at",
-        "with",
         "to",
-        "for"
+        "with"
       ],
       "answer": 2,
-      "explanation": "Cấu trúc \"apologize to someone for something\": xin lỗi ai về việc gì."
+      "explanation": "The verb \"listen\" goes with the preposition \"to\" (listen to someone)."
     },
     {
       "id": "l4_c2_a_tn_120",
       "subject": "a",
       "type": "tn",
       "level": "VD",
-      "question": "Choose the word whose underlined part is pronounced DIFFERENTLY from the others: (b<u>oo</u>k, c<u>oo</u>k, g<u>oo</u>d, z<u>oo</u>)",
+      "question": "Choose the word whose \"oo\" part is pronounced DIFFERENTLY from the others:",
       "options": [
         "book",
         "cook",
@@ -10015,7 +10013,7 @@
       "subject": "a",
       "type": "tn",
       "level": "VD",
-      "question": "Choose the word whose underlined part is pronounced DIFFERENTLY from the others: (<u>th</u>is, mo<u>th</u>er, fa<u>th</u>er, <u>th</u>anks)",
+      "question": "Choose the word whose \"th\" part is pronounced DIFFERENTLY from the others:",
       "options": [
         "thanks",
         "this",
@@ -10104,7 +10102,7 @@
       "id": "l4_c2_a_tn_127",
       "subject": "a",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Read the passage and answer the question:\n\"Last Saturday, Class 4B organised a 'Green Book Exchange' in the schoolyard. Each pupil brought two old storybooks that were still clean and tidy to trade for different ones. Minh brought a comic book and a space encyclopedia, and he happily went home with a detective novel and a book about dinosaurs.\"\nWhat did Minh take home AFTER the book exchange?",
       "options": [
         "A comic book and a space encyclopedia.",
@@ -10119,7 +10117,7 @@
       "id": "l4_c2_a_tn_128",
       "subject": "a",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Read the passage and answer the question:\n\"During the summer break, Phong stayed at his uncle's coastal village for ten days. Every early morning, he walked along the sandy beach to collect colourful seashells before the sun grew hot. In the evenings, he enjoyed listening to his uncle tell exciting stories about fishermen and lighthouses.\"\nWhen did Phong usually collect seashells along the beach?",
       "options": [
         "Late in the evening after dinner.",
@@ -10450,7 +10448,7 @@
       "subject": "a",
       "type": "tn",
       "level": "VD",
-      "question": "Choose the word whose underlined part is pronounced DIFFERENTLY from the others: (s<u>u</u>n, r<u>u</u>n, c<u>u</u>p, p<u>u</u>t)",
+      "question": "Choose the word whose \"u\" part is pronounced DIFFERENTLY from the others:",
       "options": [
         "sun",
         "put",
@@ -10464,7 +10462,7 @@
       "id": "l4_c2_a_tn_151",
       "subject": "a",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Read the passage and answer the question:\n\"Usually, Trang goes to bed at 9:30 p.m. on weekdays. However, tonight is Friday evening, so she is still awake at 10:00 p.m. Right now, she is sitting at her desk and writing a birthday card for her grandfather, whose birthday is on Sunday morning.\"\nWhy is Trang still awake at 10:00 p.m. tonight?",
       "options": [
         "Because she always goes to bed at 10:30 p.m. on weekdays.",
@@ -10479,7 +10477,7 @@
       "id": "l4_c2_a_tn_152",
       "subject": "a",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Read the passage and answer the question:\n\"Our school astronomy club meets twice a month, on the first and third Fridays at 4:00 p.m. Today is the third Friday of October, and the sky is crystal clear. At the moment, the club members are setting up two telescopes on the rooftop to observe the moon.\"\nHow often does the school astronomy club meet?",
       "options": [
         "Every Friday afternoon at 4:00 p.m.",
@@ -10750,7 +10748,7 @@
       "subject": "a",
       "type": "tn",
       "level": "VD",
-      "question": "Choose the word whose underlined part is pronounced DIFFERENTLY from the others: (s<u>ea</u>, t<u>ea</u>, p<u>ea</u>ce, br<u>ea</u>d)",
+      "question": "Choose the word whose \"ea\" part is pronounced DIFFERENTLY from the others:",
       "options": [
         "sea",
         "bread",
@@ -10765,7 +10763,7 @@
       "subject": "a",
       "type": "tn",
       "level": "VD",
-      "question": "Choose the word whose underlined part is pronounced DIFFERENTLY from the others: (<u>c</u>ity, <u>c</u>inema, <u>c</u>ake, pen<u>c</u>il)",
+      "question": "Choose the word whose \"c\" part is pronounced DIFFERENTLY from the others:",
       "options": [
         "city",
         "cinema",
@@ -10824,7 +10822,7 @@
       "id": "l4_c2_a_tn_175",
       "subject": "a",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Read the passage and answer the question:\n\"Every morning, Mr. Hung opens his small bookshop at 7:30 a.m. and sweeps the pavement outside. Normally, he reads a newspaper until his first customer arrives. However, today is the first day of September, so at 7:45 a.m. he is already busy wrapping new textbooks for dozens of excited pupils.\"\nWhat is Mr. Hung doing at 7:45 a.m. today?",
       "options": [
         "He is sweeping the pavement outside his shop.",
@@ -10839,7 +10837,7 @@
       "id": "l4_c2_a_tn_176",
       "subject": "a",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Read the passage and answer the question:\n\"In our town, the riverside night market opens only on Saturday and Sunday evenings, from 6:00 p.m. to 10:00 p.m. Families love walking along the glowing stalls to taste traditional cakes and watch folk music shows. Right now, it is 7:30 p.m. on Saturday, and Mai's family is listening to Quan Ho folk singers near the bridge.\"\nOn which days of the week does the riverside night market open?",
       "options": [
         "Every evening from Monday to Friday.",
@@ -11110,7 +11108,7 @@
       "subject": "a",
       "type": "tn",
       "level": "VD",
-      "question": "Choose the word whose underlined part is pronounced DIFFERENTLY from the others: (sn<u>ow</u>, wind<u>ow</u>, yell<u>ow</u>, c<u>ow</u>)",
+      "question": "Choose the word whose \"ow\" part is pronounced DIFFERENTLY from the others:",
       "options": [
         "snow",
         "cow",
@@ -11125,7 +11123,7 @@
       "subject": "a",
       "type": "tn",
       "level": "VD",
-      "question": "Choose the word whose underlined part is pronounced DIFFERENTLY from the others: (<u>g</u>arden, <u>g</u>uitar, <u>g</u>iraffe, <u>g</u>reen)",
+      "question": "Choose the word whose \"g\" part is pronounced DIFFERENTLY from the others:",
       "options": [
         "garden",
         "guitar",
@@ -11184,7 +11182,7 @@
       "id": "l4_c2_a_tn_199",
       "subject": "a",
       "type": "tn",
-      "level": "VDC",
+      "level": "VD",
       "question": "Read the passage and answer the question:\n\"Every Thursday at 3:45 p.m., Class 4A visits the school vegetable patch to pull weeds and water the spinach beds. Normally, every pupil brings a small watering can. Today is Thursday, and at 4:00 p.m., the sky is cloudy with a light drizzle, so the class is staying inside the science room to label seed packets instead.\"\nWhy is Class 4A staying inside the science room right now?",
       "options": [
         "Because they forgot all their watering cans at home.",
@@ -11988,7 +11986,7 @@
       "subject": "a",
       "type": "chon",
       "level": "VD",
-      "question": "Choose ALL words whose underlined \"-ed\" ending is pronounced /ɪd/:",
+      "question": "Choose ALL words whose \"-ed\" ending is pronounced /ɪd/:",
       "options": [
         "wanted",
         "visited",
@@ -12598,7 +12596,7 @@
       "id": "l4_c2_a_dt_006",
       "subject": "a",
       "type": "dt",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "Write the correct form of the verb in brackets: Every Sunday morning, my sister (fly) ___ her kite with our neighbours on the wide lawn.",
       "answer": "flies",
       "acceptedAnswers": [
@@ -12745,11 +12743,12 @@
       "id": "l4_c2_a_dt_018",
       "subject": "a",
       "type": "dt",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "Write the correct form of the verb in brackets: Tomorrow morning, our class (be) ___ going to clean up the school garden together.",
       "answer": "is",
       "acceptedAnswers": [
-        "is"
+        "is",
+        "are"
       ],
       "explanation": "Danh từ tập hợp số ít \"our class\" đi với \"is\" trong cấu trúc \"is going to\"."
     },
@@ -13170,7 +13169,7 @@
       "id": "l4_c2_a_dt_053",
       "subject": "a",
       "type": "dt",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "Write the correct form of the verb in brackets: My younger sister always (study) ___ English vocabulary for twenty minutes before dinner.",
       "answer": "studies",
       "acceptedAnswers": [
@@ -13267,19 +13266,19 @@
       "subject": "a",
       "type": "dt",
       "level": "VD",
-      "question": "Fill in the blank with ONE word (for / since / at / on): My family has lived in this quiet neighbourhood ___ six years.",
+      "question": "Fill in the blank with ONE preposition: \"My family stayed in Da Nang ___ six days last summer.\"",
       "answer": "for",
       "acceptedAnswers": [
         "for"
       ],
-      "explanation": "Trước khoảng thời gian kéo dài (\"six years\") dùng giới từ \"for\"."
+      "explanation": "Use \"for\" before a period of time (six days)."
     },
     {
       "id": "l4_c2_a_dt_062",
       "subject": "a",
       "type": "dt",
       "level": "VD",
-      "question": "Fill in the blank with ONE word (with / for / at / of): My mother is busy ___ preparing traditional dishes for the family dinner.",
+      "question": "Fill in the blank with ONE word (with / for / at / of): My mother is busy ___ the preparations for the family dinner.",
       "answer": "with",
       "acceptedAnswers": [
         "with"
@@ -13314,7 +13313,7 @@
       "id": "l4_c2_a_dt_065",
       "subject": "a",
       "type": "dt",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "Write the correct form of the verb in brackets: My uncle always (watch) ___ the evening weather forecast at 7:00 p.m.",
       "answer": "watches",
       "acceptedAnswers": [
@@ -13471,7 +13470,7 @@
       "id": "l4_c2_a_dt_078",
       "subject": "a",
       "type": "dt",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "Write the correct form of the verb in brackets: Every evening, my grandfather (carry) ___ a small watering can to water his bonsai trees.",
       "answer": "carries",
       "acceptedAnswers": [
@@ -13616,7 +13615,7 @@
       "id": "l4_c2_a_dt_090",
       "subject": "a",
       "type": "dt",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "Write the correct form of the verb in brackets: Every afternoon, my mother (tidy) ___ the living room before cooking dinner.",
       "answer": "tidies",
       "acceptedAnswers": [
@@ -13761,7 +13760,7 @@
       "id": "l4_c2_a_dt_102",
       "subject": "a",
       "type": "dt",
-      "level": "VDC",
+      "level": "NB-TH",
       "question": "Write the correct form of the verb in brackets: Every evening, Linh (hurry) ___ home right after chess club to have dinner with her family.",
       "answer": "hurries",
       "acceptedAnswers": [
@@ -15450,7 +15449,7 @@
         },
         {
           "left": "The Earth always",
-          "right": "orbits around the Sun."
+          "right": "orbits the Sun."
         },
         {
           "left": "At the moment, my brothers",
@@ -15956,7 +15955,7 @@
       "id": "l4_c2_a_sx_024",
       "subject": "a",
       "type": "sx",
-      "level": "VDC",
+      "level": "VD",
       "question": "Rearrange the words to make a complete sentence:",
       "items": [
         "visited",
@@ -16427,7 +16426,7 @@
       "id": "l4_c2_a_sx_052",
       "subject": "a",
       "type": "sx",
-      "level": "VDC",
+      "level": "VD",
       "question": "Rearrange the words to make a complete sentence:",
       "items": [
         "at midnight",
@@ -16558,7 +16557,7 @@
       "id": "l4_c2_a_sx_060",
       "subject": "a",
       "type": "sx",
-      "level": "VDC",
+      "level": "VD",
       "question": "Rearrange the words to make a complete sentence:",
       "items": [
         "at 7:30 a.m.",
@@ -16677,7 +16676,7 @@
       "level": "VDC",
       "question": "Rearrange the words to make a complete sentence contrasting Present Simple and Present Continuous:",
       "items": [
-        "usually plays",
+        "usually plays football",
         "Nam",
         "on Sundays,",
         "is visiting",
@@ -16685,7 +16684,7 @@
         "he",
         "his grandparents."
       ],
-      "answer": "Nam usually plays on Sundays, but today he is visiting his grandparents.",
+      "answer": "Nam usually plays football on Sundays, but today he is visiting his grandparents.",
       "explanation": "Đối chiếu thói quen Chủ nhật (Hiện tại đơn) với ngoại lệ hôm nay (Hiện tại tiếp diễn)."
     },
     {
