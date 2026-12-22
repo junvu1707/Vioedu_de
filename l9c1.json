@@ -2,6 +2,25 @@
   "file": "l9c1",
   "grade": 9,
   "round": "c1",
+  "roundName": "Vòng Sơ loại (bám chủ điểm VioEdu L9)",
+  "totalQuestions": 597,
+  "summary": {
+    "bySubject": {
+      "t": 597
+    },
+    "byType": {
+      "tn": 249,
+      "chon": 99,
+      "dt": 149,
+      "noi": 50,
+      "sx": 50
+    },
+    "byLevel": {
+      "NB-TH": 180,
+      "VD": 239,
+      "VDC": 178
+    }
+  },
   "questions": [
     {
       "id": "l9_c1_t_tn_001",
@@ -15,7 +34,8 @@
         "x ≠ 4"
       ],
       "answer": 0,
-      "explanation": "Biểu thức dưới căn phải không âm: 3x − 12 ≥ 0, suy ra x ≥ 4."
+      "explanation": "Biểu thức dưới căn phải không âm: 3x − 12 ≥ 0, suy ra x ≥ 4.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_002",
@@ -29,7 +49,8 @@
         "x ≠ 7/2"
       ],
       "answer": 1,
-      "explanation": "Ta cần 7 − 2x ≥ 0, nên x ≤ 7/2."
+      "explanation": "Ta cần 7 − 2x ≥ 0, nên x ≤ 7/2.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_003",
@@ -43,7 +64,8 @@
         "√5"
       ],
       "answer": 1,
-      "explanation": "√(x²) = |x| = 5, không phải x."
+      "explanation": "√(x²) = |x| = 5, không phải x.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_004",
@@ -57,7 +79,8 @@
         "9a²"
       ],
       "answer": 2,
-      "explanation": "√(81a²) = 9√(a²) = 9|a|."
+      "explanation": "√(81a²) = 9√(a²) = 9|a|.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_005",
@@ -71,7 +94,8 @@
         "2√2"
       ],
       "answer": 0,
-      "explanation": "√50 = 5√2 và √8 = 2√2, hiệu bằng 3√2."
+      "explanation": "√50 = 5√2 và √8 = 2√2, hiệu bằng 3√2.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_006",
@@ -85,7 +109,8 @@
         "12"
       ],
       "answer": 1,
-      "explanation": "√12 · √3 = √36 = 6."
+      "explanation": "√12 · √3 = √36 = 6.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_007",
@@ -99,7 +124,8 @@
         "25"
       ],
       "answer": 0,
-      "explanation": "Nhân cả tử và mẫu với √5: 5/√5 = √5."
+      "explanation": "Nhân cả tử và mẫu với √5: 5/√5 = √5.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_008",
@@ -113,7 +139,8 @@
         "7√7"
       ],
       "answer": 1,
-      "explanation": "(√7)² = 7 và √49 = 7, tổng bằng 14."
+      "explanation": "(√7)² = 7 và √49 = 7, tổng bằng 14.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_009",
@@ -127,7 +154,8 @@
         "Không so sánh được"
       ],
       "answer": 2,
-      "explanation": "Vì 10 > 9 nên √10 > √9 = 3."
+      "explanation": "Vì 10 > 9 nên √10 > √9 = 3.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_010",
@@ -141,7 +169,8 @@
         "36"
       ],
       "answer": 1,
-      "explanation": "√(4x²) = 2|x| = 6 khi x = −3."
+      "explanation": "√(4x²) = 2|x| = 6 khi x = −3.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_011",
@@ -155,7 +184,8 @@
         "6"
       ],
       "answer": 2,
-      "explanation": "3x = 15 nên x = 5."
+      "explanation": "3x = 15 nên x = 5.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_012",
@@ -169,7 +199,8 @@
         "x ≤ 3"
       ],
       "answer": 1,
-      "explanation": "−2x > −6; chia hai vế cho −2 phải đổi chiều, được x < 3."
+      "explanation": "−2x > −6; chia hai vế cho −2 phải đổi chiều, được x < 3.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_013",
@@ -183,7 +214,8 @@
         "Không đủ dữ kiện"
       ],
       "answer": 0,
-      "explanation": "Thay x = 2 được 5 − 6 = −1 ≤ 0, nên x = 2 là nghiệm."
+      "explanation": "Thay x = 2 được 5 − 6 = −1 ≤ 0, nên x = 2 là nghiệm.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_014",
@@ -197,7 +229,8 @@
         "x = 6"
       ],
       "answer": 2,
-      "explanation": "4x − 4 = 2x + 6 nên 2x = 10, x = 5. (Đáp án đúng là lựa chọn C.)"
+      "explanation": "4x − 4 = 2x + 6 nên 2x = 10, x = 5. (Đáp án đúng là lựa chọn C.)",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_015",
@@ -211,7 +244,8 @@
         "x < 3"
       ],
       "answer": 0,
-      "explanation": "5x ≥ 15, chia cho 5 dương nên giữ chiều: x ≥ 3."
+      "explanation": "5x ≥ 15, chia cho 5 dương nên giữ chiều: x ≥ 3.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_016",
@@ -225,7 +259,8 @@
         "x = 16"
       ],
       "answer": 2,
-      "explanation": "x − 2 = 12 nên x = 14."
+      "explanation": "x − 2 = 12 nên x = 14.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_017",
@@ -239,7 +274,8 @@
         "Vô nghiệm"
       ],
       "answer": 2,
-      "explanation": "Thay m = 2 được x = 6."
+      "explanation": "Thay m = 2 được x = 6.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_018",
@@ -253,7 +289,8 @@
         "x ≥ 1"
       ],
       "answer": 1,
-      "explanation": "−4x < −4; chia cho −4 đổi chiều, x > 1."
+      "explanation": "−4x < −4; chia cho −4 đổi chiều, x > 1.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_019",
@@ -267,7 +304,8 @@
         "x = 5"
       ],
       "answer": 2,
-      "explanation": "6x + 2 = 4x + 10 nên 2x = 8, x = 4. (Đáp án đúng là lựa chọn C.)"
+      "explanation": "6x + 2 = 4x + 10 nên 2x = 8, x = 4. (Đáp án đúng là lựa chọn C.)",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_020",
@@ -281,7 +319,8 @@
         "8"
       ],
       "answer": 2,
-      "explanation": "2x = 14 nên x = 7."
+      "explanation": "2x = 14 nên x = 7.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_021",
@@ -295,7 +334,8 @@
         "(2; 5)"
       ],
       "answer": 1,
-      "explanation": "Cộng hai phương trình được 2x = 8, x = 4; suy ra y = 3."
+      "explanation": "Cộng hai phương trình được 2x = 8, x = 4; suy ra y = 3.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_022",
@@ -309,7 +349,8 @@
         "(1; 4)"
       ],
       "answer": 1,
-      "explanation": "Lấy phương trình đầu trừ phương trình sau: x = 3, rồi y = 2."
+      "explanation": "Lấy phương trình đầu trừ phương trình sau: x = 3, rồi y = 2.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_023",
@@ -323,7 +364,8 @@
         "14"
       ],
       "answer": 2,
-      "explanation": "Gọi số lớn là a, số bé là b. a+b=18, a−b=4 nên a=11."
+      "explanation": "Gọi số lớn là a, số bé là b. a+b=18, a−b=4 nên a=11.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_024",
@@ -337,7 +379,8 @@
         "37"
       ],
       "answer": 1,
-      "explanation": "Hai chữ số là 6 và 4; hàng chục là 6 nên số cần tìm là 64."
+      "explanation": "Hai chữ số là 6 và 4; hàng chục là 6 nên số cần tìm là 64.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_025",
@@ -351,7 +394,8 @@
         "(0; 3)"
       ],
       "answer": 1,
-      "explanation": "Cộng hai phương trình: 4x=8, x=2; thay vào x+y=3 được y=1."
+      "explanation": "Cộng hai phương trình: 4x=8, x=2; thay vào x+y=3 được y=1.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_026",
@@ -365,7 +409,8 @@
         "2/3"
       ],
       "answer": 0,
-      "explanation": "Cộng năng suất: 1/3 + 1/6 = 1/2 bể mỗi giờ."
+      "explanation": "Cộng năng suất: 1/3 + 1/6 = 1/2 bể mỗi giờ.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_027",
@@ -379,7 +424,8 @@
         "12 nghìn"
       ],
       "answer": 1,
-      "explanation": "Trừ hai giao dịch: một quyển vở có giá 19−12=7 nghìn đồng."
+      "explanation": "Trừ hai giao dịch: một quyển vở có giá 19−12=7 nghìn đồng.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_028",
@@ -393,7 +439,8 @@
         "(4; 2)"
       ],
       "answer": 1,
-      "explanation": "Từ phương trình hai, y=2x−3. Thay vào phương trình một: 5x−6=9, x=3, y=3. (Đáp án đúng là B.)"
+      "explanation": "Từ phương trình hai, y=2x−3. Thay vào phương trình một: 5x−6=9, x=3, y=3. (Đáp án đúng là B.)",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_029",
@@ -407,7 +454,8 @@
         "−5"
       ],
       "answer": 1,
-      "explanation": "Trong y=ax+b, hệ số góc là a=−3."
+      "explanation": "Trong y=ax+b, hệ số góc là a=−3.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_030",
@@ -421,7 +469,8 @@
         "(−4; 0)"
       ],
       "answer": 1,
-      "explanation": "Trên trục tung x=0, khi đó y=−4."
+      "explanation": "Trên trục tung x=0, khi đó y=−4.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_031",
@@ -435,7 +484,8 @@
         "y = 7x + 1"
       ],
       "answer": 1,
-      "explanation": "Hai đường thẳng phân biệt song song khi có cùng hệ số góc; ở đây cùng a=4."
+      "explanation": "Hai đường thẳng phân biệt song song khi có cùng hệ số góc; ở đây cùng a=4.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_032",
@@ -449,7 +499,8 @@
         "7"
       ],
       "answer": 1,
-      "explanation": "Thay x=1, y=5: 5=a+2 nên a=3."
+      "explanation": "Thay x=1, y=5: 5=a+2 nên a=3.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_033",
@@ -463,7 +514,8 @@
         "−9"
       ],
       "answer": 2,
-      "explanation": "y=−2(−1)+7=9."
+      "explanation": "y=−2(−1)+7=9.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_034",
@@ -477,7 +529,8 @@
         "(0; 2)"
       ],
       "answer": 1,
-      "explanation": "Trên trục hoành y=0: 3x−6=0 nên x=2."
+      "explanation": "Trên trục hoành y=0: 3x−6=0 nên x=2.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_035",
@@ -491,7 +544,8 @@
         "4"
       ],
       "answer": 1,
-      "explanation": "Cho 2x+1=−x+7, suy ra 3x=6, x=2. (Đáp án đúng là lựa chọn B.)"
+      "explanation": "Cho 2x+1=−x+7, suy ra 3x=6, x=2. (Đáp án đúng là lựa chọn B.)",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_036",
@@ -505,7 +559,8 @@
         "a = b"
       ],
       "answer": 1,
-      "explanation": "Hàm số bậc nhất có dạng y=ax+b với a khác 0."
+      "explanation": "Hàm số bậc nhất có dạng y=ax+b với a khác 0.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_037",
@@ -519,7 +574,8 @@
         "14 cm"
       ],
       "answer": 1,
-      "explanation": "Theo Pythagore, cạnh huyền = √(6²+8²)=√100=10 cm."
+      "explanation": "Theo Pythagore, cạnh huyền = √(6²+8²)=√100=10 cm.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_038",
@@ -533,7 +589,8 @@
         "3/4"
       ],
       "answer": 0,
-      "explanation": "sin α = cạnh đối/cạnh huyền = 3/5."
+      "explanation": "sin α = cạnh đối/cạnh huyền = 3/5.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_039",
@@ -547,7 +604,8 @@
         "1/13"
       ],
       "answer": 0,
-      "explanation": "sin²α+cos²α=1 nên sin α=√(1−144/169)=5/13."
+      "explanation": "sin²α+cos²α=1 nên sin α=√(1−144/169)=5/13.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_040",
@@ -561,7 +619,8 @@
         "20 cm"
       ],
       "answer": 0,
-      "explanation": "sin 30° = 1/2 nên cạnh đối = 10·1/2 = 5 cm."
+      "explanation": "sin 30° = 1/2 nên cạnh đối = 10·1/2 = 5 cm.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_041",
@@ -575,7 +634,8 @@
         "M là tâm đường tròn"
       ],
       "answer": 1,
-      "explanation": "Đường thẳng đi qua tâm và vuông góc với dây thì đi qua trung điểm dây; ngược lại, OM là đường trung trực của AB."
+      "explanation": "Đường thẳng đi qua tâm và vuông góc với dây thì đi qua trung điểm dây; ngược lại, OM là đường trung trực của AB.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_042",
@@ -589,7 +649,8 @@
         "200°"
       ],
       "answer": 1,
-      "explanation": "Góc nội tiếp bằng nửa số đo cung bị chắn: 100°/2=50°."
+      "explanation": "Góc nội tiếp bằng nửa số đo cung bị chắn: 100°/2=50°.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_043",
@@ -603,7 +664,8 @@
         "38 cm²"
       ],
       "answer": 1,
-      "explanation": "S = 1/2·12·7 = 42 cm²."
+      "explanation": "S = 1/2·12·7 = 42 cm².",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_044",
@@ -617,7 +679,8 @@
         "8:27"
       ],
       "answer": 1,
-      "explanation": "Tỉ số diện tích bằng bình phương tỉ số đồng dạng: 2²:3²=4:9."
+      "explanation": "Tỉ số diện tích bằng bình phương tỉ số đồng dạng: 2²:3²=4:9.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_045",
@@ -631,7 +694,8 @@
         "8"
       ],
       "answer": 1,
-      "explanation": "Tổng là 35; chia cho 5 được 7."
+      "explanation": "Tổng là 35; chia cho 5 được 7.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_046",
@@ -645,7 +709,8 @@
         "2/5"
       ],
       "answer": 0,
-      "explanation": "Có 2 kết quả thuận lợi trên 10 viên, xác suất là 2/10=1/5."
+      "explanation": "Có 2 kết quả thuận lợi trên 10 viên, xác suất là 2/10=1/5.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_047",
@@ -659,7 +724,8 @@
         "385 000 đồng"
       ],
       "answer": 0,
-      "explanation": "Số tiền giảm là 60 000 đồng; giá mới là 400 000−60 000=340 000 đồng."
+      "explanation": "Số tiền giảm là 60 000 đồng; giá mới là 400 000−60 000=340 000 đồng.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_048",
@@ -673,7 +739,8 @@
         "280 000 đồng"
       ],
       "answer": 2,
-      "explanation": "VAT = 250 000·8%=20 000 đồng; tổng là 270 000 đồng. (Đáp án đúng là C.)"
+      "explanation": "VAT = 250 000·8%=20 000 đồng; tổng là 270 000 đồng. (Đáp án đúng là C.)",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_049",
@@ -687,7 +754,8 @@
         "9"
       ],
       "answer": 0,
-      "explanation": "Chữ số tận cùng của lũy thừa 7 lặp chu kỳ 7,9,3,1 (chu kỳ 4). 20 chia hết cho 4 nên tận cùng là 1. (Đáp án đúng là A.)"
+      "explanation": "Chữ số tận cùng của lũy thừa 7 lặp chu kỳ 7,9,3,1 (chu kỳ 4). 20 chia hết cho 4 nên tận cùng là 1. (Đáp án đúng là A.)",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_050",
@@ -701,7 +769,8 @@
         "x ≠ 2"
       ],
       "answer": 1,
-      "explanation": "Căn ở mẫu phải dương: x−2>0, suy ra x>2."
+      "explanation": "Căn ở mẫu phải dương: x−2>0, suy ra x>2.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_001",
@@ -719,7 +788,8 @@
         2,
         3
       ],
-      "explanation": "Điều kiện x+1≥0, tức x≥−1. Các giá trị phù hợp là −1, 0, 3."
+      "explanation": "Điều kiện x+1≥0, tức x≥−1. Các giá trị phù hợp là −1, 0, 3.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_002",
@@ -737,7 +807,8 @@
         2,
         3
       ],
-      "explanation": "x²≥0 nên √(x²) xác định; x²+1>0 nên căn và phân thức ở các lựa chọn tương ứng luôn xác định."
+      "explanation": "x²≥0 nên √(x²) xác định; x²+1>0 nên căn và phân thức ở các lựa chọn tương ứng luôn xác định.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_003",
@@ -755,7 +826,8 @@
         2,
         3
       ],
-      "explanation": "Căn bậc hai chính luôn không âm; √(x²)=|x| và x²+1≥1."
+      "explanation": "Căn bậc hai chính luôn không âm; √(x²)=|x| và x²+1≥1.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_004",
@@ -772,7 +844,8 @@
         0,
         2
       ],
-      "explanation": "√12=2√3 và √75=5√3; hai đẳng thức còn lại sai."
+      "explanation": "√12=2√3 và √75=5√3; hai đẳng thức còn lại sai.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_005",
@@ -789,7 +862,8 @@
         0,
         1
       ],
-      "explanation": "2x<6 nên x<3; trong tập đã cho có 0 và 2. (Chỉ 0 và 2 đúng.)"
+      "explanation": "2x<6 nên x<3; trong tập đã cho có 0 và 2. (Chỉ 0 và 2 đúng.)",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_006",
@@ -806,7 +880,8 @@
         0,
         1
       ],
-      "explanation": "Chia hai vế cho −4 đổi chiều: x≤−2."
+      "explanation": "Chia hai vế cho −4 đổi chiều: x≤−2.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_007",
@@ -824,7 +899,8 @@
         1,
         3
       ],
-      "explanation": "Tổng tọa độ lần lượt là 5, 5, 6, 5."
+      "explanation": "Tổng tọa độ lần lượt là 5, 5, 6, 5.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_008",
@@ -841,7 +917,8 @@
         0,
         2
       ],
-      "explanation": "Đường thẳng song song phải có cùng hệ số góc −2 và tung độ gốc khác nhau."
+      "explanation": "Đường thẳng song song phải có cùng hệ số góc −2 và tung độ gốc khác nhau.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_009",
@@ -857,10 +934,10 @@
       "answers": [
         0,
         1,
-        2,
         3
       ],
-      "explanation": "Thay hoành độ từng điểm vào y=2x−1 đều thỏa mãn."
+      "explanation": "Thay hoành độ vào y=2x−1: (0;−1), (1;1), (−1;−3) thỏa mãn; còn (2;2) không thuộc vì 2·2−1=3≠2.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_010",
@@ -878,7 +955,8 @@
         1,
         3
       ],
-      "explanation": "Các định nghĩa đúng là sin=đối/huyền, cos=kề/huyền, cot=kề/đối; tan=đối/kề."
+      "explanation": "Các định nghĩa đúng là sin=đối/huyền, cos=kề/huyền, cot=kề/đối; tan=đối/kề.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_011",
@@ -896,7 +974,8 @@
         1,
         3
       ],
-      "explanation": "Các bộ 3-4-5, 5-12-13 và 6-8-10 thỏa định lý Pythagore; 2²+3²≠4²."
+      "explanation": "Các bộ 3-4-5, 5-12-13 và 6-8-10 thỏa định lý Pythagore; 2²+3²≠4².",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_012",
@@ -914,7 +993,8 @@
         1,
         2
       ],
-      "explanation": "Ba khẳng định đầu đúng; chỉ dây đi qua tâm mới là đường kính."
+      "explanation": "Ba khẳng định đầu đúng; chỉ dây đi qua tâm mới là đường kính.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_013",
@@ -931,7 +1011,8 @@
         2,
         3
       ],
-      "explanation": "Với góc nhọn, 0<sin α<1."
+      "explanation": "Với góc nhọn, 0<sin α<1.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_014",
@@ -949,7 +1030,8 @@
         2,
         3
       ],
-      "explanation": "Chu vi tỉ lệ theo hệ số đồng dạng; diện tích tỉ lệ với bình phương hệ số; góc tương ứng bằng nhau."
+      "explanation": "Chu vi tỉ lệ theo hệ số đồng dạng; diện tích tỉ lệ với bình phương hệ số; góc tương ứng bằng nhau.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_015",
@@ -968,7 +1050,8 @@
         2,
         3
       ],
-      "explanation": "Các bộ có tổng lần lượt 15, 15, 15, 15; cả bốn bộ đều có trung bình 5."
+      "explanation": "Các bộ có tổng lần lượt 15, 15, 15, 15; cả bốn bộ đều có trung bình 5.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_016",
@@ -986,7 +1069,8 @@
         1,
         3
       ],
-      "explanation": "Các số chẵn là 2,4; số lớn hơn 2 là 3,4; số nguyên tố là 2,3 nên xác suất 1/2, không phải 3/4."
+      "explanation": "Các số chẵn là 2,4; số lớn hơn 2 là 3,4; số nguyên tố là 2,3 nên xác suất 1/2, không phải 3/4.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_017",
@@ -1004,7 +1088,8 @@
         1,
         3
       ],
-      "explanation": "10%·300=30; 25%·80=20; 15%·200=30; 5%·600=30."
+      "explanation": "10%·300=30; 25%·80=20; 15%·200=30; 5%·600=30.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_018",
@@ -1021,7 +1106,8 @@
         2,
         3
       ],
-      "explanation": "Các số nguyên nằm giữa 1 và 5 là 2, 3, 4; trong các lựa chọn có 2 và 4."
+      "explanation": "Các số nguyên nằm giữa 1 và 5 là 2, 3, 4; trong các lựa chọn có 2 và 4.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_019",
@@ -1038,7 +1124,8 @@
         0,
         2
       ],
-      "explanation": "x²+1 và x²+4 luôn dương nên hai mẫu này không bao giờ bằng 0."
+      "explanation": "x²+1 và x²+4 luôn dương nên hai mẫu này không bao giờ bằng 0.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_020",
@@ -1056,7 +1143,8 @@
         1,
         3
       ],
-      "explanation": "Cộng hoặc chia cho số dương giữ chiều; nhân với số âm đổi chiều nên −2a>−2b."
+      "explanation": "Cộng hoặc chia cho số dương giữ chiều; nhân với số âm đổi chiều nên −2a>−2b.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_dt_001",
@@ -1064,7 +1152,11 @@
       "type": "dt",
       "question": "Tìm điều kiện xác định của √(5x−15): x ≥ ?",
       "answer": "3",
-      "explanation": "5x−15≥0 nên x≥3."
+      "explanation": "5x−15≥0 nên x≥3.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "3"
+      ]
     },
     {
       "id": "l9_c1_t_dt_002",
@@ -1072,7 +1164,11 @@
       "type": "dt",
       "question": "Tính √(169).",
       "answer": "13",
-      "explanation": "13²=169 nên căn bậc hai số học bằng 13."
+      "explanation": "13²=169 nên căn bậc hai số học bằng 13.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "13"
+      ]
     },
     {
       "id": "l9_c1_t_dt_003",
@@ -1080,7 +1176,11 @@
       "type": "dt",
       "question": "Tính √(12)·√(3).",
       "answer": "6",
-      "explanation": "Tích bằng √36=6."
+      "explanation": "Tích bằng √36=6.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "6"
+      ]
     },
     {
       "id": "l9_c1_t_dt_004",
@@ -1088,7 +1188,11 @@
       "type": "dt",
       "question": "Rút gọn √48 dưới dạng a√3. Tìm a.",
       "answer": "4",
-      "explanation": "√48=√(16·3)=4√3."
+      "explanation": "√48=√(16·3)=4√3.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "4"
+      ]
     },
     {
       "id": "l9_c1_t_dt_005",
@@ -1096,7 +1200,11 @@
       "type": "dt",
       "question": "Rút gọn √75 dưới dạng a√3. Tìm a.",
       "answer": "5",
-      "explanation": "√75=√(25·3)=5√3."
+      "explanation": "√75=√(25·3)=5√3.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "5"
+      ]
     },
     {
       "id": "l9_c1_t_dt_006",
@@ -1104,7 +1212,11 @@
       "type": "dt",
       "question": "Với x=−8, giá trị √(x²) bằng bao nhiêu?",
       "answer": "8",
-      "explanation": "√(x²)=|x|=8."
+      "explanation": "√(x²)=|x|=8.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "8"
+      ]
     },
     {
       "id": "l9_c1_t_dt_007",
@@ -1112,7 +1224,11 @@
       "type": "dt",
       "question": "Tìm x biết 4x+9=25.",
       "answer": "4",
-      "explanation": "4x=16 nên x=4."
+      "explanation": "4x=16 nên x=4.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "4"
+      ]
     },
     {
       "id": "l9_c1_t_dt_008",
@@ -1120,7 +1236,11 @@
       "type": "dt",
       "question": "Giải bất phương trình 3x−6>0. Điền số nguyên nhỏ nhất thỏa mãn.",
       "answer": "3",
-      "explanation": "3x>6 nên x>2; số nguyên nhỏ nhất thỏa mãn là 3."
+      "explanation": "3x>6 nên x>2; số nguyên nhỏ nhất thỏa mãn là 3.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "3"
+      ]
     },
     {
       "id": "l9_c1_t_dt_009",
@@ -1128,7 +1248,11 @@
       "type": "dt",
       "question": "Giải phương trình 5(x−1)=20. Nghiệm x bằng bao nhiêu?",
       "answer": "5",
-      "explanation": "5x−5=20 nên x=5."
+      "explanation": "5x−5=20 nên x=5.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "5"
+      ]
     },
     {
       "id": "l9_c1_t_dt_010",
@@ -1136,7 +1260,11 @@
       "type": "dt",
       "question": "Tìm nghiệm của 7−2x=1.",
       "answer": "3",
-      "explanation": "−2x=−6 nên x=3."
+      "explanation": "−2x=−6 nên x=3.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "3"
+      ]
     },
     {
       "id": "l9_c1_t_dt_011",
@@ -1144,7 +1272,11 @@
       "type": "dt",
       "question": "Hệ x+y=10, x−y=2 có x bằng bao nhiêu?",
       "answer": "6",
-      "explanation": "Cộng hai phương trình được 2x=12, x=6."
+      "explanation": "Cộng hai phương trình được 2x=12, x=6.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "6"
+      ]
     },
     {
       "id": "l9_c1_t_dt_012",
@@ -1152,7 +1284,11 @@
       "type": "dt",
       "question": "Hệ x+y=10, x−y=2 có y bằng bao nhiêu?",
       "answer": "4",
-      "explanation": "Từ x=6 và x+y=10 suy ra y=4."
+      "explanation": "Từ x=6 và x+y=10 suy ra y=4.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "4"
+      ]
     },
     {
       "id": "l9_c1_t_dt_013",
@@ -1160,7 +1296,11 @@
       "type": "dt",
       "question": "Hai số có tổng 26, hiệu 8. Số bé là bao nhiêu?",
       "answer": "9",
-      "explanation": "Số bé=(26−8)/2=9."
+      "explanation": "Số bé=(26−8)/2=9.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "9"
+      ]
     },
     {
       "id": "l9_c1_t_dt_014",
@@ -1168,7 +1308,11 @@
       "type": "dt",
       "question": "Một số có hai chữ số, tổng hai chữ số là 11; hàng chục hơn hàng đơn vị 3. Chữ số hàng chục là bao nhiêu?",
       "answer": "7",
-      "explanation": "Hai chữ số là 7 và 4."
+      "explanation": "Hai chữ số là 7 và 4.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "7"
+      ]
     },
     {
       "id": "l9_c1_t_dt_015",
@@ -1176,7 +1320,11 @@
       "type": "dt",
       "question": "Với y=4x−7, tính y khi x=3.",
       "answer": "5",
-      "explanation": "y=12−7=5."
+      "explanation": "y=12−7=5.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "5"
+      ]
     },
     {
       "id": "l9_c1_t_dt_016",
@@ -1184,7 +1332,11 @@
       "type": "dt",
       "question": "Đường thẳng y=−6x+9 có hệ số góc a bằng bao nhiêu?",
       "answer": "-6",
-      "explanation": "Hệ số góc là hệ số của x."
+      "explanation": "Hệ số góc là hệ số của x.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "-6"
+      ]
     },
     {
       "id": "l9_c1_t_dt_017",
@@ -1192,7 +1344,11 @@
       "type": "dt",
       "question": "Đồ thị y=3x+6 cắt trục tung tại tung độ bằng bao nhiêu?",
       "answer": "6",
-      "explanation": "Cho x=0 thì y=6."
+      "explanation": "Cho x=0 thì y=6.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "6"
+      ]
     },
     {
       "id": "l9_c1_t_dt_018",
@@ -1200,7 +1356,11 @@
       "type": "dt",
       "question": "Đồ thị y=2x−10 cắt trục hoành tại hoành độ bằng bao nhiêu?",
       "answer": "5",
-      "explanation": "Cho y=0: 2x−10=0 nên x=5."
+      "explanation": "Cho y=0: 2x−10=0 nên x=5.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "5"
+      ]
     },
     {
       "id": "l9_c1_t_dt_019",
@@ -1208,7 +1368,11 @@
       "type": "dt",
       "question": "Tam giác vuông có hai cạnh góc vuông 9 và 12. Cạnh huyền bằng bao nhiêu?",
       "answer": "15",
-      "explanation": "Cạnh huyền=√(9²+12²)=15."
+      "explanation": "Cạnh huyền=√(9²+12²)=15.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "15"
+      ]
     },
     {
       "id": "l9_c1_t_dt_020",
@@ -1216,7 +1380,11 @@
       "type": "dt",
       "question": "Tam giác vuông có cạnh huyền 10, một cạnh góc vuông 6. Cạnh góc vuông còn lại bằng bao nhiêu?",
       "answer": "8",
-      "explanation": "Cạnh còn lại=√(10²−6²)=8."
+      "explanation": "Cạnh còn lại=√(10²−6²)=8.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "8"
+      ]
     },
     {
       "id": "l9_c1_t_dt_021",
@@ -1224,7 +1392,11 @@
       "type": "dt",
       "question": "Nếu sin α=3/5 và α là góc nhọn, cos α bằng bao nhiêu?",
       "answer": "4/5",
-      "explanation": "cos α=√(1−sin²α)=4/5."
+      "explanation": "cos α=√(1−sin²α)=4/5.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "4/5"
+      ]
     },
     {
       "id": "l9_c1_t_dt_022",
@@ -1232,7 +1404,11 @@
       "type": "dt",
       "question": "Nếu góc ở tâm chắn cung 80°, số đo góc ở tâm bằng bao nhiêu độ?",
       "answer": "80",
-      "explanation": "Số đo góc ở tâm bằng số đo cung bị chắn."
+      "explanation": "Số đo góc ở tâm bằng số đo cung bị chắn.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "80"
+      ]
     },
     {
       "id": "l9_c1_t_dt_023",
@@ -1240,7 +1416,11 @@
       "type": "dt",
       "question": "Góc nội tiếp chắn cung 120° có số đo bao nhiêu độ?",
       "answer": "60",
-      "explanation": "Góc nội tiếp bằng nửa số đo cung bị chắn."
+      "explanation": "Góc nội tiếp bằng nửa số đo cung bị chắn.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "60"
+      ]
     },
     {
       "id": "l9_c1_t_dt_024",
@@ -1248,7 +1428,11 @@
       "type": "dt",
       "question": "Tam giác có đáy 15 cm, chiều cao 8 cm. Diện tích bằng bao nhiêu cm²?",
       "answer": "60",
-      "explanation": "S=1/2·15·8=60 cm²."
+      "explanation": "S=1/2·15·8=60 cm².",
+      "level": "VD",
+      "acceptedAnswers": [
+        "60"
+      ]
     },
     {
       "id": "l9_c1_t_dt_025",
@@ -1256,7 +1440,11 @@
       "type": "dt",
       "question": "Hai tam giác đồng dạng có tỉ số cạnh tương ứng 2:7. Tỉ số diện tích là bao nhiêu?",
       "answer": "4/49",
-      "explanation": "Tỉ số diện tích là bình phương tỉ số đồng dạng."
+      "explanation": "Tỉ số diện tích là bình phương tỉ số đồng dạng.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "4/49"
+      ]
     },
     {
       "id": "l9_c1_t_dt_026",
@@ -1264,7 +1452,11 @@
       "type": "dt",
       "question": "Dãy 3, 5, 7, 9, 11 có số trung bình cộng bằng bao nhiêu?",
       "answer": "7",
-      "explanation": "Tổng 35 chia 5 bằng 7."
+      "explanation": "Tổng 35 chia 5 bằng 7.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "7"
+      ]
     },
     {
       "id": "l9_c1_t_dt_027",
@@ -1272,7 +1464,11 @@
       "type": "dt",
       "question": "Một hộp có 6 viên bi trắng và 4 viên bi đen. Xác suất lấy được bi đen là bao nhiêu?",
       "answer": "2/5",
-      "explanation": "Có 4 kết quả thuận lợi trên 10 kết quả đồng khả năng."
+      "explanation": "Có 4 kết quả thuận lợi trên 10 kết quả đồng khả năng.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "2/5"
+      ]
     },
     {
       "id": "l9_c1_t_dt_028",
@@ -1280,7 +1476,11 @@
       "type": "dt",
       "question": "Giá 800 000 đồng giảm 10%. Giá sau giảm là bao nhiêu nghìn đồng?",
       "answer": "720",
-      "explanation": "Giá sau giảm=800 000·90%=720 000 đồng."
+      "explanation": "Giá sau giảm=800 000·90%=720 000 đồng.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "720"
+      ]
     },
     {
       "id": "l9_c1_t_dt_029",
@@ -1288,7 +1488,11 @@
       "type": "dt",
       "question": "Giá chưa thuế là 500 000 đồng, VAT 10%. Tổng tiền phải trả là bao nhiêu nghìn đồng?",
       "answer": "550",
-      "explanation": "Tổng tiền=500 000·1,10=550 000 đồng."
+      "explanation": "Tổng tiền=500 000·1,10=550 000 đồng.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "550"
+      ]
     },
     {
       "id": "l9_c1_t_dt_030",
@@ -1296,7 +1500,11 @@
       "type": "dt",
       "question": "Chữ số tận cùng của 3^4 là bao nhiêu?",
       "answer": "1",
-      "explanation": "3⁴=81 nên chữ số tận cùng là 1."
+      "explanation": "3⁴=81 nên chữ số tận cùng là 1.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "1"
+      ]
     },
     {
       "id": "l9_c1_t_noi_001",
@@ -1339,7 +1547,8 @@
           "right": "Mọi x ∈ ℝ"
         }
       ],
-      "explanation": "Căn thức cần biểu thức dưới căn không âm; nếu căn ở mẫu thì biểu thức dưới căn phải dương."
+      "explanation": "Căn thức cần biểu thức dưới căn không âm; nếu căn ở mẫu thì biểu thức dưới căn phải dương.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_noi_002",
@@ -1382,7 +1591,8 @@
           "right": "5√5"
         }
       ],
-      "explanation": "Tách thừa số chính phương ra ngoài dấu căn."
+      "explanation": "Tách thừa số chính phương ra ngoài dấu căn.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_noi_003",
@@ -1399,8 +1609,8 @@
           "right": "x≤−2"
         },
         {
-          "left": "5−x<1",
-          "right": "x>4"
+          "left": "3x>15",
+          "right": "x>5"
         },
         {
           "left": "x/4≤2",
@@ -1425,7 +1635,8 @@
           "right": "x≤8"
         }
       ],
-      "explanation": "Giải từng bất phương trình; lưu ý đổi chiều khi chia cho số âm."
+      "explanation": "Giải từng bất phương trình: 2x>8 ⇒ x>4; −3x≥6 ⇒ x≤−2; 3x>15 ⇒ x>5; x/4≤2 ⇒ x≤8.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_noi_004",
@@ -1446,8 +1657,8 @@
           "right": "(2; 3)"
         },
         {
-          "left": "x+2y=8; x=2",
-          "right": "(2; 3)"
+          "left": "x+y=6; x=1",
+          "right": "(1; 5)"
         }
       ],
       "answer": [
@@ -1468,7 +1679,8 @@
           "right": "(2; 3)"
         }
       ],
-      "explanation": "Giải bằng cộng đại số hoặc thế để tìm cặp nghiệm."
+      "explanation": "Thay từng cặp nghiệm vào hệ phương trình tương ứng để kiểm tra.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_005",
@@ -1511,7 +1723,8 @@
           "right": "−1"
         }
       ],
-      "explanation": "Hệ số góc của y=ax+b là a."
+      "explanation": "Hệ số góc của y=ax+b là a.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_006",
@@ -1554,7 +1767,8 @@
           "right": "Cạnh kề / cạnh đối"
         }
       ],
-      "explanation": "Đây là bốn định nghĩa tỉ số lượng giác của góc nhọn trong tam giác vuông."
+      "explanation": "Đây là bốn định nghĩa tỉ số lượng giác của góc nhọn trong tam giác vuông.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_007",
@@ -1597,7 +1811,8 @@
           "right": "Cạnh huyền 13"
         }
       ],
-      "explanation": "Áp dụng định lý Pythagore."
+      "explanation": "Áp dụng định lý Pythagore.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_008",
@@ -1640,7 +1855,8 @@
           "right": "Cách đều tâm"
         }
       ],
-      "explanation": "Các tính chất cơ bản của dây, đường kính và góc nội tiếp."
+      "explanation": "Các tính chất cơ bản của dây, đường kính và góc nội tiếp.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_noi_009",
@@ -1683,7 +1899,8 @@
           "right": "Tổng số quan sát"
         }
       ],
-      "explanation": "Các khái niệm thống kê và xác suất cơ bản."
+      "explanation": "Các khái niệm thống kê và xác suất cơ bản.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_noi_010",
@@ -1726,7 +1943,8 @@
           "right": "20"
         }
       ],
-      "explanation": "Tăng p% là nhân 1+p%; giảm p% là nhân 1−p%."
+      "explanation": "Tăng p% là nhân 1+p%; giảm p% là nhân 1−p%.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_sx_001",
@@ -1739,13 +1957,9 @@
         "Thu được 2x=12",
         "Kết luận x=6"
       ],
-      "answer": [
-        1,
-        2,
-        0,
-        3
-      ],
-      "explanation": "Trừ 5 được 2x=12, chia 2 được x=6."
+      "answer": "Trừ 5 ở hai vế; Thu được 2x=12; Chia hai vế cho 2; Kết luận x=6",
+      "explanation": "Trừ 5 được 2x=12, chia 2 được x=6.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_sx_002",
@@ -1758,13 +1972,9 @@
         "Thu được −2x>6",
         "Kết luận x<−3"
       ],
-      "answer": [
-        1,
-        2,
-        0,
-        3
-      ],
-      "explanation": "Trừ 4 được −2x>6; chia số âm đổi chiều nên x<−3."
+      "answer": "Trừ 4 ở hai vế; Thu được −2x>6; Chia hai vế cho −2 và đổi chiều; Kết luận x<−3",
+      "explanation": "Trừ 4 được −2x>6; chia số âm đổi chiều nên x<−3.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_sx_003",
@@ -1777,13 +1987,9 @@
         "Chuyển vế được 4x≥8",
         "Chia hai vế cho 4"
       ],
-      "answer": [
-        1,
-        2,
-        3,
-        0
-      ],
-      "explanation": "Điều kiện dưới căn không âm dẫn đến x≥2."
+      "answer": "Đặt điều kiện 4x−8≥0; Chuyển vế được 4x≥8; Chia hai vế cho 4; Kết luận x≥2",
+      "explanation": "Điều kiện dưới căn không âm dẫn đến x≥2.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_sx_004",
@@ -1796,13 +2002,9 @@
         "Tính √36=6",
         "Kết quả 6√2"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Tách thừa số chính phương 36 ra ngoài dấu căn."
+      "answer": "Viết 72=36·2; Tách căn thành √36·√2; Tính √36=6; Kết quả 6√2",
+      "explanation": "Tách thừa số chính phương 36 ra ngoài dấu căn.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_005",
@@ -1815,13 +2017,9 @@
         "Thay vào x+y=9 được y=3",
         "Kết luận nghiệm (6;3)"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Cộng hai phương trình để khử y, sau đó thế tìm y."
+      "answer": "Cộng hai phương trình được 2x=12; Suy ra x=6; Thay vào x+y=9 được y=3; Kết luận nghiệm (6;3)",
+      "explanation": "Cộng hai phương trình để khử y, sau đó thế tìm y.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_006",
@@ -1834,13 +2032,9 @@
         "Suy ra x=2",
         "Giao điểm là (2;0)"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Điểm trên trục hoành có tung độ bằng 0."
+      "answer": "Đặt y=0; Giải 3x−6=0; Suy ra x=2; Giao điểm là (2;0)",
+      "explanation": "Điểm trên trục hoành có tung độ bằng 0.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_007",
@@ -1853,13 +2047,9 @@
         "Lấy căn c=17",
         "Kết luận cạnh huyền dài 17"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Theo định lý Pythagore, c=√(64+225)=17."
+      "answer": "Áp dụng c²=8²+15²; Tính c²=289; Lấy căn c=17; Kết luận cạnh huyền dài 17",
+      "explanation": "Theo định lý Pythagore, c=√(64+225)=17.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_008",
@@ -1872,13 +2062,9 @@
         "Đếm 3 kết quả thuận lợi trên 6 kết quả đồng khả năng",
         "Kết luận xác suất bằng 1/2"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Có 3 số chẵn trong 6 số nên xác suất là 3/6=1/2."
+      "answer": "Liệt kê kết quả có thể: 1,2,3,4,5,6; Xác định kết quả thuận lợi: 2,4,6; Đếm 3 kết quả thuận lợi trên 6 kết quả đồng khả năng; Kết luận xác suất bằng 1/2",
+      "explanation": "Có 3 số chẵn trong 6 số nên xác suất là 3/6=1/2.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_sx_009",
@@ -1891,13 +2077,9 @@
         "Lấy 200 000−30 000",
         "Kết luận giá mới là 170 000 đồng"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Giảm 15% tương ứng 30 000 đồng; giá còn 170 000 đồng."
+      "answer": "Tính số tiền giảm: 200 000·15%; Tính số tiền giảm được 30 000 đồng; Lấy 200 000−30 000; Kết luận giá mới là 170 000 đồng",
+      "explanation": "Giảm 15% tương ứng 30 000 đồng; giá còn 170 000 đồng.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_sx_010",
@@ -1910,13 +2092,9 @@
         "Suy ra góc nhọn còn lại tương ứng bằng nhau",
         "Kết luận hai tam giác đồng dạng theo góc-góc"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Hai tam giác có hai góc tương ứng bằng nhau nên đồng dạng theo trường hợp góc-góc."
+      "answer": "Xét hai tam giác đều vuông; Có một góc nhọn tương ứng bằng nhau; Suy ra góc nhọn còn lại tương ứng bằng nhau; Kết luận hai tam giác đồng dạng theo góc-góc",
+      "explanation": "Hai tam giác có hai góc tương ứng bằng nhau nên đồng dạng theo trường hợp góc-góc.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_051",
@@ -1930,7 +2108,8 @@
         "x ≠ −5"
       ],
       "answer": 0,
-      "explanation": "Cần 2x+10≥0, suy ra x≥−5."
+      "explanation": "Cần 2x+10≥0, suy ra x≥−5.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_052",
@@ -1944,7 +2123,8 @@
         "x ≠ 5"
       ],
       "answer": 1,
-      "explanation": "15−3x≥0 nên x≤5."
+      "explanation": "15−3x≥0 nên x≤5.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_053",
@@ -1958,7 +2138,8 @@
         "14"
       ],
       "answer": 1,
-      "explanation": "√(x²)=|x| nên hiệu bằng 0."
+      "explanation": "√(x²)=|x| nên hiệu bằng 0.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_054",
@@ -1972,7 +2153,8 @@
         "49√2"
       ],
       "answer": 0,
-      "explanation": "√98=√(49·2)=7√2."
+      "explanation": "√98=√(49·2)=7√2.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_055",
@@ -1986,7 +2168,8 @@
         "6√5"
       ],
       "answer": 0,
-      "explanation": "√45=3√5 nên hiệu bằng 0."
+      "explanation": "√45=3√5 nên hiệu bằng 0.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_056",
@@ -2000,7 +2183,8 @@
         "4"
       ],
       "answer": 0,
-      "explanation": "Nhân cả tử và mẫu với √2: 2√2/2=√2."
+      "explanation": "Nhân cả tử và mẫu với √2: 2√2/2=√2.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_057",
@@ -2014,7 +2198,8 @@
         "−a²"
       ],
       "answer": 1,
-      "explanation": "Căn bậc hai số học bằng |a|; do a<0 nên |a|=−a."
+      "explanation": "Căn bậc hai số học bằng |a|; do a<0 nên |a|=−a.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_058",
@@ -2028,7 +2213,8 @@
         "3,9"
       ],
       "answer": 1,
-      "explanation": "Vì √17≈4,12 nên 4,2>√17."
+      "explanation": "Vì √17≈4,12 nên 4,2>√17.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_059",
@@ -2042,7 +2228,8 @@
         "20"
       ],
       "answer": 1,
-      "explanation": "0,2²=0,04."
+      "explanation": "0,2²=0,04.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_060",
@@ -2056,7 +2243,8 @@
         "−36"
       ],
       "answer": 2,
-      "explanation": "Bình phương hai vế được x=36."
+      "explanation": "Bình phương hai vế được x=36.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_061",
@@ -2070,7 +2258,8 @@
         "5"
       ],
       "answer": 1,
-      "explanation": "7x=21 nên x=3."
+      "explanation": "7x=21 nên x=3.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_062",
@@ -2084,7 +2273,8 @@
         "9"
       ],
       "answer": 2,
-      "explanation": "3x=9 nên x=3."
+      "explanation": "3x=9 nên x=3.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_063",
@@ -2098,7 +2288,8 @@
         "x≤2"
       ],
       "answer": 0,
-      "explanation": "−5x≤10; chia cho −5 đổi chiều: x≥−2."
+      "explanation": "−5x≤10; chia cho −5 đổi chiều: x≥−2.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_064",
@@ -2112,7 +2303,8 @@
         "x>3"
       ],
       "answer": 1,
-      "explanation": "Chia hai vế cho −7 phải đổi chiều: x>−3."
+      "explanation": "Chia hai vế cho −7 phải đổi chiều: x>−3.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_065",
@@ -2126,7 +2318,8 @@
         "5"
       ],
       "answer": 2,
-      "explanation": "2x+6=5x−6 nên 12=3x, x=4. (Đáp án đúng C.)"
+      "explanation": "2x+6=5x−6 nên 12=3x, x=4. (Đáp án đúng C.)",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_066",
@@ -2140,7 +2333,8 @@
         "11"
       ],
       "answer": 2,
-      "explanation": "x+4=14 nên x=10. (Đáp án đúng C.)"
+      "explanation": "x+4=14 nên x=10. (Đáp án đúng C.)",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_067",
@@ -2154,7 +2348,8 @@
         "x>3"
       ],
       "answer": 0,
-      "explanation": "3x≤9 nên x≤3."
+      "explanation": "3x≤9 nên x≤3.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_068",
@@ -2168,7 +2363,8 @@
         "9"
       ],
       "answer": 3,
-      "explanation": "m+2=1 nên x=9."
+      "explanation": "m+2=1 nên x=9.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_069",
@@ -2182,7 +2378,8 @@
         "(6;5)"
       ],
       "answer": 0,
-      "explanation": "Cộng hai phương trình: 2x=16, x=8; y=3."
+      "explanation": "Cộng hai phương trình: 2x=16, x=8; y=3.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_070",
@@ -2196,7 +2393,8 @@
         "(2;6)"
       ],
       "answer": 1,
-      "explanation": "Từ x−y=2, y=x−2. Thay vào: 3x−2=10 nên x=4, y=2."
+      "explanation": "Từ x−y=2, y=x−2. Thay vào: 3x−2=10 nên x=4, y=2.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_071",
@@ -2210,7 +2408,8 @@
         "21"
       ],
       "answer": 1,
-      "explanation": "Số bé=(32−6)/2=13."
+      "explanation": "Số bé=(32−6)/2=13.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_072",
@@ -2224,7 +2423,8 @@
         "80 nghìn"
       ],
       "answer": 1,
-      "explanation": "Lấy tổng thứ nhất trừ tổng thứ hai: vé người lớn=60 nghìn. (Đáp án B.)"
+      "explanation": "Lấy tổng thứ nhất trừ tổng thứ hai: vé người lớn=60 nghìn. (Đáp án B.)",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_073",
@@ -2238,7 +2438,8 @@
         "(5;1)"
       ],
       "answer": 0,
-      "explanation": "Trừ phương trình dưới khỏi trên: 2x=8, x=4, y=2."
+      "explanation": "Trừ phương trình dưới khỏi trên: 2x=8, x=4, y=2.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_074",
@@ -2252,7 +2453,8 @@
         "120x=2"
       ],
       "answer": 1,
-      "explanation": "Quãng đường bằng vận tốc nhân thời gian: 2x=120."
+      "explanation": "Quãng đường bằng vận tốc nhân thời gian: 2x=120.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_075",
@@ -2266,7 +2468,8 @@
         "−4"
       ],
       "answer": 1,
-      "explanation": "Tung độ gốc là b=4."
+      "explanation": "Tung độ gốc là b=4.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_076",
@@ -2280,7 +2483,8 @@
         "y=−2x+5"
       ],
       "answer": 1,
-      "explanation": "Hai đường thẳng phân biệt song song khi hệ số góc bằng nhau."
+      "explanation": "Hai đường thẳng phân biệt song song khi hệ số góc bằng nhau.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_077",
@@ -2294,7 +2498,8 @@
         "(4;2)"
       ],
       "answer": 0,
-      "explanation": "Thay x=1 được y=6."
+      "explanation": "Thay x=1 được y=6.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_078",
@@ -2308,7 +2513,8 @@
         "(0;−3)"
       ],
       "answer": 1,
-      "explanation": "Cho y=0: 4x+12=0 nên x=−3."
+      "explanation": "Cho y=0: 4x+12=0 nên x=−3.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_079",
@@ -2322,7 +2528,8 @@
         "Cắt nhau tại trục tung"
       ],
       "answer": 1,
-      "explanation": "Cùng hệ số góc 3 nhưng tung độ gốc khác nhau."
+      "explanation": "Cùng hệ số góc 3 nhưng tung độ gốc khác nhau.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_080",
@@ -2336,7 +2543,8 @@
         "16 cm"
       ],
       "answer": 2,
-      "explanation": "√(17²−8²)=√225=15."
+      "explanation": "√(17²−8²)=√225=15.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_081",
@@ -2350,7 +2558,8 @@
         "huyền/kề"
       ],
       "answer": 1,
-      "explanation": "Theo định nghĩa cos α=cạnh kề/cạnh huyền."
+      "explanation": "Theo định nghĩa cos α=cạnh kề/cạnh huyền.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_082",
@@ -2364,7 +2573,8 @@
         "90°"
       ],
       "answer": 1,
-      "explanation": "tan 45°=1."
+      "explanation": "tan 45°=1.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_083",
@@ -2378,7 +2588,8 @@
         "90°"
       ],
       "answer": 0,
-      "explanation": "Trong góc nhọn, sin 30°=1/2."
+      "explanation": "Trong góc nhọn, sin 30°=1/2.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_084",
@@ -2392,7 +2603,8 @@
         "90°"
       ],
       "answer": 0,
-      "explanation": "tan α=chiều cao/bóng=6/(6√3)=1/√3 nên α=30°."
+      "explanation": "tan α=chiều cao/bóng=6/(6√3)=1/√3 nên α=30°.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_085",
@@ -2406,7 +2618,8 @@
         "18 cm"
       ],
       "answer": 2,
-      "explanation": "Đường kính bằng hai lần bán kính."
+      "explanation": "Đường kính bằng hai lần bán kính.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_086",
@@ -2420,7 +2633,8 @@
         "94°"
       ],
       "answer": 0,
-      "explanation": "Góc nội tiếp bằng nửa số đo cung bị chắn."
+      "explanation": "Góc nội tiếp bằng nửa số đo cung bị chắn.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_087",
@@ -2434,7 +2648,8 @@
         "8 cm"
       ],
       "answer": 2,
-      "explanation": "Đường vuông góc từ tâm đến dây chia dây đôi; nửa dây=√(5²−3²)=4."
+      "explanation": "Đường vuông góc từ tâm đến dây chia dây đôi; nửa dây=√(5²−3²)=4.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_088",
@@ -2448,7 +2663,8 @@
         "8:14"
       ],
       "answer": 1,
-      "explanation": "Tỉ số chu vi bằng tỉ số đồng dạng."
+      "explanation": "Tỉ số chu vi bằng tỉ số đồng dạng.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_089",
@@ -2462,7 +2678,8 @@
         "110 cm²"
       ],
       "answer": 1,
-      "explanation": "S=(8+14)·5/2=55 cm²."
+      "explanation": "S=(8+14)·5/2=55 cm².",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_090",
@@ -2476,7 +2693,8 @@
         "Bằng một phần tư cạnh thứ ba"
       ],
       "answer": 1,
-      "explanation": "Đường trung bình bằng một nửa cạnh thứ ba."
+      "explanation": "Đường trung bình bằng một nửa cạnh thứ ba.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_091",
@@ -2490,7 +2708,8 @@
         "6"
       ],
       "answer": 1,
-      "explanation": "Tổng 25 chia 5 bằng 5."
+      "explanation": "Tổng 25 chia 5 bằng 5.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_092",
@@ -2504,7 +2723,8 @@
         "15"
       ],
       "answer": 2,
-      "explanation": "Tổng tần số là 2+3+5=10."
+      "explanation": "Tổng tần số là 2+3+5=10.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_093",
@@ -2518,7 +2738,8 @@
         "2/3"
       ],
       "answer": 1,
-      "explanation": "Các mặt thuận lợi là 5 và 6, nên xác suất 2/6=1/3."
+      "explanation": "Các mặt thuận lợi là 5 và 6, nên xác suất 2/6=1/3.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_094",
@@ -2532,7 +2753,8 @@
         "650 000"
       ],
       "answer": 2,
-      "explanation": "5% của 600 000 là 30 000; giá mới 630 000."
+      "explanation": "5% của 600 000 là 30 000; giá mới 630 000.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_095",
@@ -2546,7 +2768,8 @@
         "1 100 000"
       ],
       "answer": 1,
-      "explanation": "12,5% của 1 200 000 là 150 000; còn 1 050 000."
+      "explanation": "12,5% của 1 200 000 là 150 000; còn 1 050 000.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_096",
@@ -2560,7 +2783,8 @@
         "8"
       ],
       "answer": 3,
-      "explanation": "Chữ số tận cùng của lũy thừa 2 có chu kỳ 2,4,8,6; 15 chia 4 dư 3 nên tận cùng là 8."
+      "explanation": "Chữ số tận cùng của lũy thừa 2 có chu kỳ 2,4,8,6; 15 chia 4 dư 3 nên tận cùng là 8.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_097",
@@ -2574,7 +2798,8 @@
         "6"
       ],
       "answer": 1,
-      "explanation": "Các giá trị là −2, −1, 0, 1: có 4 giá trị."
+      "explanation": "Các giá trị là −2, −1, 0, 1: có 4 giá trị.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_098",
@@ -2588,7 +2813,8 @@
         "12"
       ],
       "answer": 1,
-      "explanation": "Chọn hàng chục 3 cách, hàng đơn vị 2 cách: 3·2=6."
+      "explanation": "Chọn hàng chục 3 cách, hàng đơn vị 2 cách: 3·2=6.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_099",
@@ -2602,7 +2828,8 @@
         "a/c>b/c"
       ],
       "answer": 1,
-      "explanation": "Nhân hai vế với số âm c làm đổi chiều: ac>bc."
+      "explanation": "Nhân hai vế với số âm c làm đổi chiều: ac>bc.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_021",
@@ -2619,7 +2846,8 @@
         0,
         2
       ],
-      "explanation": "x²+3 luôn dương; x²+2 luôn dương nên hai biểu thức tương ứng xác định với mọi x."
+      "explanation": "x²+3 luôn dương; x²+2 luôn dương nên hai biểu thức tương ứng xác định với mọi x.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_022",
@@ -2636,7 +2864,8 @@
         2,
         3
       ],
-      "explanation": "Điều kiện 2x−4≥0 nên x≥2."
+      "explanation": "Điều kiện 2x−4≥0 nên x≥2.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_023",
@@ -2653,7 +2882,8 @@
         0,
         2
       ],
-      "explanation": "Căn bậc hai của bình phương là trị tuyệt đối; √45=3√5."
+      "explanation": "Căn bậc hai của bình phương là trị tuyệt đối; √45=3√5.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_024",
@@ -2671,7 +2901,8 @@
         1,
         2
       ],
-      "explanation": "Giải được x≤3; các giá trị phù hợp là 0, 2, 3."
+      "explanation": "Giải được x≤3; các giá trị phù hợp là 0, 2, 3.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_025",
@@ -2689,7 +2920,8 @@
         1,
         2
       ],
-      "explanation": "Cả ba bất phương trình đầu tương đương x>2; bất phương trình cuối tương đương x<2."
+      "explanation": "Cả ba bất phương trình đầu tương đương x>2; bất phương trình cuối tương đương x<2.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_026",
@@ -2707,7 +2939,8 @@
         1,
         3
       ],
-      "explanation": "Tổng hai tọa độ phải bằng 7."
+      "explanation": "Tổng hai tọa độ phải bằng 7.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_027",
@@ -2724,7 +2957,8 @@
         0,
         2
       ],
-      "explanation": "Cùng hệ số góc −3 và khác tung độ gốc."
+      "explanation": "Cùng hệ số góc −3 và khác tung độ gốc.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_028",
@@ -2742,7 +2976,8 @@
         1,
         2
       ],
-      "explanation": "Thay từng hoành độ vào hàm số; ba điểm đầu thỏa mãn."
+      "explanation": "Thay từng hoành độ vào hàm số; ba điểm đầu thỏa mãn.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_029",
@@ -2760,7 +2995,8 @@
         1,
         3
       ],
-      "explanation": "Sin là đối/huyền; cos là kề/huyền; tan là đối/kề; cot là kề/đối."
+      "explanation": "Sin là đối/huyền; cos là kề/huyền; tan là đối/kề; cot là kề/đối.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_030",
@@ -2778,7 +3014,8 @@
         1,
         3
       ],
-      "explanation": "Các bộ đúng thỏa a²+b²=c²."
+      "explanation": "Các bộ đúng thỏa a²+b²=c².",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_031",
@@ -2796,7 +3033,8 @@
         1,
         2
       ],
-      "explanation": "Ba tính chất đầu đúng; không phải mọi dây đều đi qua tâm."
+      "explanation": "Ba tính chất đầu đúng; không phải mọi dây đều đi qua tâm.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_032",
@@ -2814,7 +3052,8 @@
         1,
         2
       ],
-      "explanation": "Góc nội tiếp bằng nửa góc ở tâm cùng chắn cung; chắn nửa đường tròn thì 90°."
+      "explanation": "Góc nội tiếp bằng nửa góc ở tâm cùng chắn cung; chắn nửa đường tròn thì 90°.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_033",
@@ -2832,7 +3071,8 @@
         1,
         2
       ],
-      "explanation": "Diện tích hình vuông bằng cạnh bình phương, không phải 4 lần cạnh."
+      "explanation": "Diện tích hình vuông bằng cạnh bình phương, không phải 4 lần cạnh.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_034",
@@ -2850,7 +3090,8 @@
         1,
         3
       ],
-      "explanation": "Đồng dạng bảo toàn góc và tỉ lệ cạnh; diện tích chỉ bằng nhau nếu tỉ số đồng dạng bằng 1."
+      "explanation": "Đồng dạng bảo toàn góc và tỉ lệ cạnh; diện tích chỉ bằng nhau nếu tỉ số đồng dạng bằng 1.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_035",
@@ -2868,7 +3109,8 @@
         1,
         2
       ],
-      "explanation": "Tổng 10 thẻ; xác suất đỏ 2/10, xanh 3/10, không vàng 5/10, vàng 5/10."
+      "explanation": "Tổng 10 thẻ; xác suất đỏ 2/10, xanh 3/10, không vàng 5/10, vàng 5/10.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_036",
@@ -2886,7 +3128,8 @@
         1,
         2
       ],
-      "explanation": "Ba bộ đầu có trung bình 6; bộ cuối có trung bình 17/3."
+      "explanation": "Ba bộ đầu có trung bình 6; bộ cuối có trung bình 17/3.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_037",
@@ -2904,7 +3147,8 @@
         1,
         2
       ],
-      "explanation": "20% của 500 000 là 100 000; tổng mới là 600 000."
+      "explanation": "20% của 500 000 là 100 000; tổng mới là 600 000.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_038",
@@ -2922,7 +3166,8 @@
         2,
         3
       ],
-      "explanation": "Các số nguyên là −2, −1, 0, 1; trong lựa chọn có −2, 0, 1."
+      "explanation": "Các số nguyên là −2, −1, 0, 1; trong lựa chọn có −2, 0, 1.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_039",
@@ -2939,7 +3184,8 @@
         0,
         2
       ],
-      "explanation": "x²+5>0 và |x|+1>0 với mọi x."
+      "explanation": "x²+5>0 và |x|+1>0 với mọi x.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_040",
@@ -2957,7 +3203,8 @@
         1,
         3
       ],
-      "explanation": "Cộng hoặc chia cho số dương giữ chiều; nhân với −1 đổi chiều."
+      "explanation": "Cộng hoặc chia cho số dương giữ chiều; nhân với −1 đổi chiều.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_dt_031",
@@ -2965,7 +3212,11 @@
       "type": "dt",
       "question": "Tìm điều kiện xác định của √(7x+14): x ≥ ?",
       "answer": "-2",
-      "explanation": "7x+14≥0 nên x≥−2."
+      "explanation": "7x+14≥0 nên x≥−2.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "-2"
+      ]
     },
     {
       "id": "l9_c1_t_dt_032",
@@ -2973,7 +3224,11 @@
       "type": "dt",
       "question": "Tìm giá trị √(225).",
       "answer": "15",
-      "explanation": "15²=225."
+      "explanation": "15²=225.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "15"
+      ]
     },
     {
       "id": "l9_c1_t_dt_033",
@@ -2981,7 +3236,11 @@
       "type": "dt",
       "question": "Rút gọn √147 dưới dạng a√3. Giá trị a là:",
       "answer": "7",
-      "explanation": "√147=√(49·3)=7√3."
+      "explanation": "√147=√(49·3)=7√3.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "7"
+      ]
     },
     {
       "id": "l9_c1_t_dt_034",
@@ -2989,7 +3248,11 @@
       "type": "dt",
       "question": "Tính √(0,81).",
       "answer": "0,9",
-      "explanation": "0,9²=0,81."
+      "explanation": "0,9²=0,81.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "0,9"
+      ]
     },
     {
       "id": "l9_c1_t_dt_035",
@@ -2997,7 +3260,11 @@
       "type": "dt",
       "question": "Với a=−4, tính √(a²)+a.",
       "answer": "0",
-      "explanation": "√(a²)=|a|=4; 4+(−4)=0."
+      "explanation": "√(a²)=|a|=4; 4+(−4)=0.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "0"
+      ]
     },
     {
       "id": "l9_c1_t_dt_036",
@@ -3005,7 +3272,11 @@
       "type": "dt",
       "question": "Giải phương trình 6x−11=25. Nghiệm x là:",
       "answer": "6",
-      "explanation": "6x=36 nên x=6."
+      "explanation": "6x=36 nên x=6.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "6"
+      ]
     },
     {
       "id": "l9_c1_t_dt_037",
@@ -3013,7 +3284,11 @@
       "type": "dt",
       "question": "Giải phương trình 3(x+2)=2x+11. Nghiệm x là:",
       "answer": "5",
-      "explanation": "3x+6=2x+11 nên x=5."
+      "explanation": "3x+6=2x+11 nên x=5.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "5"
+      ]
     },
     {
       "id": "l9_c1_t_dt_038",
@@ -3021,7 +3296,11 @@
       "type": "dt",
       "question": "Giải bất phương trình 8−2x≥4. Giá trị nguyên lớn nhất của x là:",
       "answer": "2",
-      "explanation": "−2x≥−4 nên x≤2."
+      "explanation": "−2x≥−4 nên x≤2.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "2"
+      ]
     },
     {
       "id": "l9_c1_t_dt_039",
@@ -3029,7 +3308,11 @@
       "type": "dt",
       "question": "Giải bất phương trình 5x+3<18. Số nguyên lớn nhất thỏa mãn là:",
       "answer": "2",
-      "explanation": "5x<15 nên x<3; số nguyên lớn nhất là 2."
+      "explanation": "5x<15 nên x<3; số nguyên lớn nhất là 2.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "2"
+      ]
     },
     {
       "id": "l9_c1_t_dt_040",
@@ -3037,7 +3320,11 @@
       "type": "dt",
       "question": "Phương trình (2x−1)/3=5 có nghiệm x bằng:",
       "answer": "8",
-      "explanation": "2x−1=15 nên x=8."
+      "explanation": "2x−1=15 nên x=8.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "8"
+      ]
     },
     {
       "id": "l9_c1_t_dt_041",
@@ -3045,7 +3332,11 @@
       "type": "dt",
       "question": "Hệ x+y=13, x−y=3 có x bằng:",
       "answer": "8",
-      "explanation": "Cộng hai phương trình: 2x=16 nên x=8."
+      "explanation": "Cộng hai phương trình: 2x=16 nên x=8.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "8"
+      ]
     },
     {
       "id": "l9_c1_t_dt_042",
@@ -3053,7 +3344,11 @@
       "type": "dt",
       "question": "Hệ x+y=13, x−y=3 có y bằng:",
       "answer": "5",
-      "explanation": "x=8 nên y=5."
+      "explanation": "x=8 nên y=5.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "5"
+      ]
     },
     {
       "id": "l9_c1_t_dt_043",
@@ -3061,7 +3356,11 @@
       "type": "dt",
       "question": "Hai số có tổng 41, hiệu 9. Số lớn là:",
       "answer": "25",
-      "explanation": "Số lớn=(41+9)/2=25."
+      "explanation": "Số lớn=(41+9)/2=25.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "25"
+      ]
     },
     {
       "id": "l9_c1_t_dt_044",
@@ -3069,7 +3368,11 @@
       "type": "dt",
       "question": "Một số có hai chữ số, tổng chữ số là 12, chữ số hàng chục hơn hàng đơn vị 4. Chữ số hàng đơn vị là:",
       "answer": "4",
-      "explanation": "Hai chữ số là 8 và 4."
+      "explanation": "Hai chữ số là 8 và 4.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "4"
+      ]
     },
     {
       "id": "l9_c1_t_dt_045",
@@ -3077,7 +3380,11 @@
       "type": "dt",
       "question": "Với y=−3x+10, tính y khi x=4.",
       "answer": "-2",
-      "explanation": "y=−12+10=−2."
+      "explanation": "y=−12+10=−2.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "-2"
+      ]
     },
     {
       "id": "l9_c1_t_dt_046",
@@ -3085,7 +3392,11 @@
       "type": "dt",
       "question": "Đường thẳng y=8x−11 có hệ số góc bằng:",
       "answer": "8",
-      "explanation": "Hệ số góc là hệ số của x."
+      "explanation": "Hệ số góc là hệ số của x.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "8"
+      ]
     },
     {
       "id": "l9_c1_t_dt_047",
@@ -3093,7 +3404,11 @@
       "type": "dt",
       "question": "Đồ thị y=−5x+13 cắt trục tung tại tung độ:",
       "answer": "13",
-      "explanation": "Tại trục tung x=0 nên y=13."
+      "explanation": "Tại trục tung x=0 nên y=13.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "13"
+      ]
     },
     {
       "id": "l9_c1_t_dt_048",
@@ -3101,7 +3416,11 @@
       "type": "dt",
       "question": "Đường thẳng y=4x+20 cắt trục hoành tại hoành độ:",
       "answer": "-5",
-      "explanation": "Cho y=0: 4x+20=0, x=−5."
+      "explanation": "Cho y=0: 4x+20=0, x=−5.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "-5"
+      ]
     },
     {
       "id": "l9_c1_t_dt_049",
@@ -3109,7 +3428,11 @@
       "type": "dt",
       "question": "Tam giác vuông có hai cạnh góc vuông 7 cm và 24 cm. Cạnh huyền dài bao nhiêu cm?",
       "answer": "25",
-      "explanation": "√(7²+24²)=√625=25."
+      "explanation": "√(7²+24²)=√625=25.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "25"
+      ]
     },
     {
       "id": "l9_c1_t_dt_050",
@@ -3117,7 +3440,11 @@
       "type": "dt",
       "question": "Tam giác vuông có cạnh huyền 25 cm, một cạnh góc vuông 15 cm. Cạnh còn lại dài bao nhiêu cm?",
       "answer": "20",
-      "explanation": "√(25²−15²)=√400=20."
+      "explanation": "√(25²−15²)=√400=20.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "20"
+      ]
     },
     {
       "id": "l9_c1_t_dt_051",
@@ -3125,7 +3452,11 @@
       "type": "dt",
       "question": "Nếu cos α=5/13 với α nhọn thì sin α bằng:",
       "answer": "12/13",
-      "explanation": "sin α=√(1−25/169)=12/13."
+      "explanation": "sin α=√(1−25/169)=12/13.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "12/13"
+      ]
     },
     {
       "id": "l9_c1_t_dt_052",
@@ -3133,7 +3464,11 @@
       "type": "dt",
       "question": "Nếu tan α=1/√3 và α là góc nhọn thì α bằng bao nhiêu độ?",
       "answer": "30",
-      "explanation": "tan 30°=1/√3."
+      "explanation": "tan 30°=1/√3.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "30"
+      ]
     },
     {
       "id": "l9_c1_t_dt_053",
@@ -3141,7 +3476,11 @@
       "type": "dt",
       "question": "Góc ở tâm chắn cung 145° có số đo bao nhiêu độ?",
       "answer": "145",
-      "explanation": "Số đo góc ở tâm bằng số đo cung bị chắn."
+      "explanation": "Số đo góc ở tâm bằng số đo cung bị chắn.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "145"
+      ]
     },
     {
       "id": "l9_c1_t_dt_054",
@@ -3149,7 +3488,11 @@
       "type": "dt",
       "question": "Góc nội tiếp chắn cung 74° có số đo bao nhiêu độ?",
       "answer": "37",
-      "explanation": "Góc nội tiếp bằng nửa số đo cung."
+      "explanation": "Góc nội tiếp bằng nửa số đo cung.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "37"
+      ]
     },
     {
       "id": "l9_c1_t_dt_055",
@@ -3157,7 +3500,11 @@
       "type": "dt",
       "question": "Hình bình hành có đáy 12 cm, chiều cao 7 cm. Diện tích bằng bao nhiêu cm²?",
       "answer": "84",
-      "explanation": "S=đáy·chiều cao=12·7=84."
+      "explanation": "S=đáy·chiều cao=12·7=84.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "84"
+      ]
     },
     {
       "id": "l9_c1_t_dt_056",
@@ -3165,7 +3512,11 @@
       "type": "dt",
       "question": "Hai tam giác đồng dạng có tỉ số cạnh tương ứng 5:8. Tỉ số diện tích (tam giác thứ nhất/thứ hai) là:",
       "answer": "25/64",
-      "explanation": "Tỉ số diện tích bằng bình phương tỉ số đồng dạng."
+      "explanation": "Tỉ số diện tích bằng bình phương tỉ số đồng dạng.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "25/64"
+      ]
     },
     {
       "id": "l9_c1_t_dt_057",
@@ -3173,7 +3524,11 @@
       "type": "dt",
       "question": "Các số liệu 6, 7, 7, 8, 12 có số trung bình cộng bằng:",
       "answer": "8",
-      "explanation": "Tổng 40 chia 5 bằng 8."
+      "explanation": "Tổng 40 chia 5 bằng 8.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "8"
+      ]
     },
     {
       "id": "l9_c1_t_dt_058",
@@ -3181,7 +3536,11 @@
       "type": "dt",
       "question": "Gieo xúc xắc cân đối một lần. Xác suất ra số chấm là bội của 3 bằng:",
       "answer": "1/3",
-      "explanation": "Các mặt thuận lợi là 3 và 6, có 2/6=1/3."
+      "explanation": "Các mặt thuận lợi là 3 và 6, có 2/6=1/3.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "1/3"
+      ]
     },
     {
       "id": "l9_c1_t_dt_059",
@@ -3189,7 +3548,11 @@
       "type": "dt",
       "question": "Một mặt hàng 750 000 đồng giảm 8%. Giá sau giảm là bao nhiêu nghìn đồng?",
       "answer": "690",
-      "explanation": "Giảm 60 000 đồng, còn 690 000 đồng."
+      "explanation": "Giảm 60 000 đồng, còn 690 000 đồng.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "690"
+      ]
     },
     {
       "id": "l9_c1_t_dt_060",
@@ -3197,7 +3560,11 @@
       "type": "dt",
       "question": "Chữ số tận cùng của 9^17 là:",
       "answer": "9",
-      "explanation": "Lũy thừa của 9 có chữ số tận cùng luân phiên 9,1; số mũ lẻ tận cùng 9."
+      "explanation": "Lũy thừa của 9 có chữ số tận cùng luân phiên 9,1; số mũ lẻ tận cùng 9.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "9"
+      ]
     },
     {
       "id": "l9_c1_t_noi_011",
@@ -3240,7 +3607,8 @@
           "right": "Mọi x thực"
         }
       ],
-      "explanation": "Điều kiện căn không âm; căn ở mẫu phải dương."
+      "explanation": "Điều kiện căn không âm; căn ở mẫu phải dương.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_noi_012",
@@ -3283,7 +3651,8 @@
           "right": "10√2"
         }
       ],
-      "explanation": "Tách thừa số chính phương ra ngoài dấu căn."
+      "explanation": "Tách thừa số chính phương ra ngoài dấu căn.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_noi_013",
@@ -3326,7 +3695,8 @@
           "right": "x>−5"
         }
       ],
-      "explanation": "Giải từng bất phương trình và đổi chiều khi chia cho số âm."
+      "explanation": "Giải từng bất phương trình và đổi chiều khi chia cho số âm.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_noi_014",
@@ -3369,7 +3739,8 @@
           "right": "(3;4)"
         }
       ],
-      "explanation": "Giải hệ bằng cộng đại số hoặc thế."
+      "explanation": "Giải hệ bằng cộng đại số hoặc thế.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_noi_015",
@@ -3412,7 +3783,8 @@
           "right": "−2"
         }
       ],
-      "explanation": "Tung độ gốc của y=ax+b là b."
+      "explanation": "Tung độ gốc của y=ax+b là b.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_016",
@@ -3425,16 +3797,16 @@
           "right": "1/2"
         },
         {
-          "left": "cos 60°",
-          "right": "1/2"
+          "left": "cos 30°",
+          "right": "√3/2"
         },
         {
           "left": "tan 45°",
           "right": "1"
         },
         {
-          "left": "cos 0°",
-          "right": "1"
+          "left": "tan 60°",
+          "right": "√3"
         }
       ],
       "answer": [
@@ -3455,7 +3827,8 @@
           "right": "1"
         }
       ],
-      "explanation": "Dùng các giá trị lượng giác của góc đặc biệt."
+      "explanation": "Bảng giá trị lượng giác góc đặc biệt: sin 30° = 1/2, cos 30° = √3/2, tan 45° = 1, tan 60° = √3.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_017",
@@ -3498,7 +3871,8 @@
           "right": "Cạnh huyền 15"
         }
       ],
-      "explanation": "Áp dụng định lý Pythagore."
+      "explanation": "Áp dụng định lý Pythagore.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_018",
@@ -3541,7 +3915,8 @@
           "right": "Đỉnh nằm trên đường tròn"
         }
       ],
-      "explanation": "Nhận biết các yếu tố cơ bản của đường tròn."
+      "explanation": "Nhận biết các yếu tố cơ bản của đường tròn.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_019",
@@ -3584,7 +3959,8 @@
           "right": "3/5"
         }
       ],
-      "explanation": "Xác suất bằng số kết quả thuận lợi chia tổng số kết quả đồng khả năng."
+      "explanation": "Xác suất bằng số kết quả thuận lợi chia tổng số kết quả đồng khả năng.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_noi_020",
@@ -3627,7 +4003,8 @@
           "right": "0,60"
         }
       ],
-      "explanation": "Tăng p% nhân với 1+p%; giảm p% nhân với 1−p%."
+      "explanation": "Tăng p% nhân với 1+p%; giảm p% nhân với 1−p%.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_sx_011",
@@ -3640,13 +4017,9 @@
         "Chia hai vế cho 4",
         "Kết luận x=7"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Cộng 7 rồi chia 4 để được x=7."
+      "answer": "Cộng 7 vào hai vế; Thu được 4x=28; Chia hai vế cho 4; Kết luận x=7",
+      "explanation": "Cộng 7 rồi chia 4 để được x=7.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_sx_012",
@@ -3659,13 +4032,9 @@
         "Chia hai vế cho −3 và đổi chiều",
         "Kết luận x<−3"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Sau khi trừ 5, chia số âm phải đổi chiều."
+      "answer": "Trừ 5 ở hai vế; Thu được −3x>9; Chia hai vế cho −3 và đổi chiều; Kết luận x<−3",
+      "explanation": "Sau khi trừ 5, chia số âm phải đổi chiều.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_sx_013",
@@ -3678,13 +4047,9 @@
         "Chia hai vế cho 2",
         "Kết luận x>3"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Mẫu chứa căn phải khác 0 và căn xác định, nên biểu thức dưới căn dương."
+      "answer": "Yêu cầu 2x−6>0; Chuyển vế 2x>6; Chia hai vế cho 2; Kết luận x>3",
+      "explanation": "Mẫu chứa căn phải khác 0 và căn xác định, nên biểu thức dưới căn dương.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_sx_014",
@@ -3697,13 +4062,9 @@
         "Tính √36=6",
         "Kết quả 6√5"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Đưa thừa số chính phương 36 ra ngoài căn."
+      "answer": "Viết 180=36·5; Tách √180=√36·√5; Tính √36=6; Kết quả 6√5",
+      "explanation": "Đưa thừa số chính phương 36 ra ngoài căn.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_sx_015",
@@ -3716,13 +4077,9 @@
         "Thay vào x+y=14 được y=4",
         "Kết luận (x;y)=(10;4)"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Cộng để khử y, rồi thế tìm x và y."
+      "answer": "Cộng hai phương trình được 2x=20; Suy ra x=10; Thay vào x+y=14 được y=4; Kết luận (x;y)=(10;4)",
+      "explanation": "Cộng để khử y, rồi thế tìm x và y.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_016",
@@ -3735,13 +4092,9 @@
         "Suy ra x=3",
         "Giao điểm là (3;0)"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Điểm thuộc trục hoành có tung độ bằng 0."
+      "answer": "Đặt y=0; Giải −2x+6=0; Suy ra x=3; Giao điểm là (3;0)",
+      "explanation": "Điểm thuộc trục hoành có tung độ bằng 0.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_017",
@@ -3754,13 +4107,9 @@
         "Rút gọn phân số",
         "Kết quả sin α=3/5"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Theo định nghĩa sin bằng cạnh đối chia cạnh huyền."
+      "answer": "Viết sin α=cạnh đối/cạnh huyền; Thay số: sin α=9/15; Rút gọn phân số; Kết quả sin α=3/5",
+      "explanation": "Theo định nghĩa sin bằng cạnh đối chia cạnh huyền.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_018",
@@ -3773,13 +4122,9 @@
         "Tính 16·4/2=32",
         "Kết luận S=32 cm²"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Áp dụng công thức diện tích hình thang."
+      "answer": "Viết công thức S=(a+b)h/2; Thay số S=(6+10)·4/2; Tính 16·4/2=32; Kết luận S=32 cm²",
+      "explanation": "Áp dụng công thức diện tích hình thang.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_019",
@@ -3792,13 +4137,9 @@
         "Có 2 kết quả thuận lợi trên 5 kết quả đồng khả năng",
         "Xác suất bằng 2/5"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Có hai thẻ mang số lớn hơn 3."
+      "answer": "Xác định không gian mẫu gồm 5 thẻ; Các kết quả thuận lợi là 4 và 5; Có 2 kết quả thuận lợi trên 5 kết quả đồng khả năng; Xác suất bằng 2/5",
+      "explanation": "Có hai thẻ mang số lớn hơn 3.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_sx_020",
@@ -3811,13 +4152,9 @@
         "Cộng VAT vào hóa đơn ban đầu",
         "Tổng tiền bằng 378 000 đồng"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Thuế là 28 000 đồng, tổng thanh toán 378 000 đồng."
+      "answer": "Tính VAT: 350 000·8%; VAT bằng 28 000 đồng; Cộng VAT vào hóa đơn ban đầu; Tổng tiền bằng 378 000 đồng",
+      "explanation": "Thuế là 28 000 đồng, tổng thanh toán 378 000 đồng.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_100",
@@ -3831,7 +4168,8 @@
         "x≠4"
       ],
       "answer": 1,
-      "explanation": "Cần x²−16≥0, tức (x−4)(x+4)≥0; suy ra x≤−4 hoặc x≥4."
+      "explanation": "Cần x²−16≥0, tức (x−4)(x+4)≥0; suy ra x≤−4 hoặc x≥4.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_101",
@@ -3845,7 +4183,8 @@
         "x≠4"
       ],
       "answer": 0,
-      "explanation": "Cần 5x−20≥0, suy ra x≥4."
+      "explanation": "Cần 5x−20≥0, suy ra x≥4.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_102",
@@ -3859,7 +4198,8 @@
         "x>3"
       ],
       "answer": 1,
-      "explanation": "18−6x≥0 nên x≤3."
+      "explanation": "18−6x≥0 nên x≤3.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_103",
@@ -3873,7 +4213,8 @@
         "−x²"
       ],
       "answer": 1,
-      "explanation": "√(x²)=|x|; với x<0 thì |x|=−x."
+      "explanation": "√(x²)=|x|; với x<0 thì |x|=−x.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_104",
@@ -3887,7 +4228,8 @@
         "121√2"
       ],
       "answer": 0,
-      "explanation": "242=121·2 nên √242=11√2."
+      "explanation": "242=121·2 nên √242=11√2.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_105",
@@ -3901,7 +4243,8 @@
         "8√3"
       ],
       "answer": 0,
-      "explanation": "√48=4√3 nên hiệu bằng 0."
+      "explanation": "√48=4√3 nên hiệu bằng 0.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_106",
@@ -3915,7 +4258,8 @@
         "15√5"
       ],
       "answer": 0,
-      "explanation": "Nhân cả tử và mẫu với √5 được 3√5/5."
+      "explanation": "Nhân cả tử và mẫu với √5 được 3√5/5.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_107",
@@ -3929,7 +4273,8 @@
         "3"
       ],
       "answer": 1,
-      "explanation": "0,03²=0,0009."
+      "explanation": "0,03²=0,0009.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_108",
@@ -3943,7 +4288,8 @@
         "√9"
       ],
       "answer": 3,
-      "explanation": "√9=3; các số còn lại đều lớn hơn 3."
+      "explanation": "√9=3; các số còn lại đều lớn hơn 3.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_109",
@@ -3957,7 +4303,8 @@
         "6"
       ],
       "answer": 2,
-      "explanation": "5x=25 nên x=5."
+      "explanation": "5x=25 nên x=5.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_110",
@@ -3971,7 +4318,8 @@
         "5"
       ],
       "answer": 1,
-      "explanation": "8x−4=3x+11 nên 5x=15, x=3. Đáp án đúng là B."
+      "explanation": "8x−4=3x+11 nên 5x=15, x=3. Đáp án đúng là B.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_111",
@@ -3985,7 +4333,8 @@
         "4"
       ],
       "answer": 0,
-      "explanation": "−2x=8 nên x=−4."
+      "explanation": "−2x=8 nên x=−4.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_112",
@@ -3999,7 +4348,8 @@
         "x<−4"
       ],
       "answer": 0,
-      "explanation": "3x>12 nên x>4."
+      "explanation": "3x>12 nên x>4.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_113",
@@ -4013,7 +4363,8 @@
         "x≤3"
       ],
       "answer": 1,
-      "explanation": "Chia hai vế cho −6 và đổi chiều: x≤−3."
+      "explanation": "Chia hai vế cho −6 và đổi chiều: x≤−3.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_114",
@@ -4027,7 +4378,8 @@
         "x>2"
       ],
       "answer": 1,
-      "explanation": "−5x<10; chia cho −5 đổi chiều, được x>−2."
+      "explanation": "−5x<10; chia cho −5 đổi chiều, được x>−2.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_115",
@@ -4041,7 +4393,8 @@
         "14"
       ],
       "answer": 2,
-      "explanation": "x−3=8 nên x=11."
+      "explanation": "x−3=8 nên x=11.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_116",
@@ -4055,7 +4408,8 @@
         "(8;7)"
       ],
       "answer": 0,
-      "explanation": "Cộng hai phương trình được 2x=20, x=10, y=5."
+      "explanation": "Cộng hai phương trình được 2x=20, x=10, y=5.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_117",
@@ -4069,7 +4423,8 @@
         "(4;4)"
       ],
       "answer": 0,
-      "explanation": "Lấy phương trình đầu trừ phương trình sau được x=5, y=3."
+      "explanation": "Lấy phương trình đầu trừ phương trình sau được x=5, y=3.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_118",
@@ -4083,7 +4438,8 @@
         "40"
       ],
       "answer": 0,
-      "explanation": "Số bé=(54−14)/2=20. Đáp án đúng là A."
+      "explanation": "Số bé=(54−14)/2=20. Đáp án đúng là A.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_119",
@@ -4097,7 +4453,8 @@
         "84"
       ],
       "answer": 2,
-      "explanation": "Gọi số ban đầu là x: 1,2x=96 nên x=80."
+      "explanation": "Gọi số ban đầu là x: 1,2x=96 nên x=80.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_120",
@@ -4111,7 +4468,8 @@
         "55%"
       ],
       "answer": 2,
-      "explanation": "18/40=0,45=45%."
+      "explanation": "18/40=0,45=45%.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_121",
@@ -4125,7 +4483,8 @@
         "−6"
       ],
       "answer": 1,
-      "explanation": "Trong y=ax+b, hệ số góc là a."
+      "explanation": "Trong y=ax+b, hệ số góc là a.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_122",
@@ -4139,7 +4498,8 @@
         "(−4;0)"
       ],
       "answer": 1,
-      "explanation": "Cho x=0 thì y=9."
+      "explanation": "Cho x=0 thì y=9.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_123",
@@ -4153,7 +4513,8 @@
         "(0;2)"
       ],
       "answer": 1,
-      "explanation": "Cho y=0: 2x−10=0 nên x=5."
+      "explanation": "Cho y=0: 2x−10=0 nên x=5.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_124",
@@ -4167,7 +4528,8 @@
         "Vuông góc"
       ],
       "answer": 1,
-      "explanation": "Hai đường có cùng hệ số góc nhưng tung độ gốc khác nhau."
+      "explanation": "Hai đường có cùng hệ số góc nhưng tung độ gốc khác nhau.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_125",
@@ -4181,7 +4543,8 @@
         "(−1;−2)"
       ],
       "answer": 0,
-      "explanation": "Thay x=1 được y=4."
+      "explanation": "Thay x=1 được y=4.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_126",
@@ -4195,7 +4558,8 @@
         "16 cm"
       ],
       "answer": 2,
-      "explanation": "√(9²+12²)=√225=15."
+      "explanation": "√(9²+12²)=√225=15.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_127",
@@ -4209,7 +4573,8 @@
         "5/4"
       ],
       "answer": 2,
-      "explanation": "cos α=√(1−sin²α)=4/5."
+      "explanation": "cos α=√(1−sin²α)=4/5.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_128",
@@ -4223,7 +4588,8 @@
         "90°"
       ],
       "answer": 2,
-      "explanation": "cos 60°=1/2."
+      "explanation": "cos 60°=1/2.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_129",
@@ -4237,7 +4603,8 @@
         "90°"
       ],
       "answer": 2,
-      "explanation": "tan 60°=√3."
+      "explanation": "tan 60°=√3.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_130",
@@ -4251,7 +4618,8 @@
         "12/13"
       ],
       "answer": 0,
-      "explanation": "tan α=cạnh đối/cạnh kề=5/12."
+      "explanation": "tan α=cạnh đối/cạnh kề=5/12.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_131",
@@ -4265,7 +4633,8 @@
         "36 cm"
       ],
       "answer": 1,
-      "explanation": "Bán kính bằng một nửa đường kính."
+      "explanation": "Bán kính bằng một nửa đường kính.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_132",
@@ -4279,7 +4648,8 @@
         "Cung tròn"
       ],
       "answer": 1,
-      "explanation": "Dây cung đi qua tâm chính là đường kính."
+      "explanation": "Dây cung đi qua tâm chính là đường kính.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_133",
@@ -4293,7 +4663,8 @@
         "120°"
       ],
       "answer": 1,
-      "explanation": "Góc nội tiếp bằng nửa số đo cung bị chắn."
+      "explanation": "Góc nội tiếp bằng nửa số đo cung bị chắn.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_134",
@@ -4307,7 +4678,8 @@
         "144°"
       ],
       "answer": 1,
-      "explanation": "Số đo cung nhỏ bằng số đo góc ở tâm chắn cung đó."
+      "explanation": "Số đo cung nhỏ bằng số đo góc ở tâm chắn cung đó.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_135",
@@ -4321,7 +4693,8 @@
         "Là tiếp tuyến"
       ],
       "answer": 1,
-      "explanation": "Đường vuông góc từ tâm đến dây đi qua trung điểm của dây."
+      "explanation": "Đường vuông góc từ tâm đến dây đi qua trung điểm của dây.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_136",
@@ -4335,7 +4708,8 @@
         "25/9"
       ],
       "answer": 2,
-      "explanation": "Tỉ số diện tích bằng bình phương tỉ số đồng dạng."
+      "explanation": "Tỉ số diện tích bằng bình phương tỉ số đồng dạng.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_137",
@@ -4349,7 +4723,8 @@
         "182 cm"
       ],
       "answer": 1,
-      "explanation": "Chu vi=2(13+7)=40 cm."
+      "explanation": "Chu vi=2(13+7)=40 cm.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_138",
@@ -4363,7 +4738,8 @@
         "160 cm²"
       ],
       "answer": 2,
-      "explanation": "Diện tích hình thoi bằng tích hai đường chéo chia 2: 10·16/2=80."
+      "explanation": "Diện tích hình thoi bằng tích hai đường chéo chia 2: 10·16/2=80.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_139",
@@ -4377,7 +4753,8 @@
         "112 cm"
       ],
       "answer": 1,
-      "explanation": "Đường trung bình bằng nửa tổng hai đáy: (8+14)/2=11."
+      "explanation": "Đường trung bình bằng nửa tổng hai đáy: (8+14)/2=11.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_140",
@@ -4391,7 +4768,8 @@
         "8"
       ],
       "answer": 1,
-      "explanation": "Tổng là 30; chia 5 được 6."
+      "explanation": "Tổng là 30; chia 5 được 6.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_141",
@@ -4405,7 +4783,8 @@
         "24"
       ],
       "answer": 2,
-      "explanation": "Tổng tần số=4+6+3=13."
+      "explanation": "Tổng tần số=4+6+3=13.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_142",
@@ -4419,7 +4798,8 @@
         "2/3"
       ],
       "answer": 1,
-      "explanation": "Các mặt thuận lợi là 1 và 2 nên xác suất 2/6=1/3."
+      "explanation": "Các mặt thuận lợi là 1 và 2 nên xác suất 2/6=1/3.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_143",
@@ -4433,7 +4813,8 @@
         "238 000"
       ],
       "answer": 1,
-      "explanation": "Giảm 30 000 đồng, còn 220 000 đồng."
+      "explanation": "Giảm 30 000 đồng, còn 220 000 đồng.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_144",
@@ -4447,7 +4828,8 @@
         "900 000"
       ],
       "answer": 2,
-      "explanation": "VAT=80 000 đồng; tổng=880 000 đồng."
+      "explanation": "VAT=80 000 đồng; tổng=880 000 đồng.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_145",
@@ -4461,7 +4843,8 @@
         "9"
       ],
       "answer": 0,
-      "explanation": "Chu kỳ chữ số tận cùng của lũy thừa 3 là 3,9,7,1; số mũ 8 chia 4 dư 0 nên tận cùng 1."
+      "explanation": "Chu kỳ chữ số tận cùng của lũy thừa 3 là 3,9,7,1; số mũ 8 chia 4 dư 0 nên tận cùng 1.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_146",
@@ -4475,7 +4858,8 @@
         "9"
       ],
       "answer": 1,
-      "explanation": "Các số là −3,−2,−1,0,1,2,3: có 7 số."
+      "explanation": "Các số là −3,−2,−1,0,1,2,3: có 7 số.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_147",
@@ -4489,7 +4873,8 @@
         "16"
       ],
       "answer": 0,
-      "explanation": "Hàng chục có 3 cách chọn (2,5,7), hàng đơn vị có 3 cách còn lại, nên có 9 số."
+      "explanation": "Hàng chục có 3 cách chọn (2,5,7), hàng đơn vị có 3 cách còn lại, nên có 9 số.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_041",
@@ -4506,7 +4891,8 @@
         0,
         2
       ],
-      "explanation": "x²+1 và x²+4 luôn dương nên hai biểu thức đó xác định với mọi x."
+      "explanation": "x²+1 và x²+4 luôn dương nên hai biểu thức đó xác định với mọi x.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_042",
@@ -4524,7 +4910,8 @@
         2,
         3
       ],
-      "explanation": "Điều kiện 3x+6≥0 nên x≥−2."
+      "explanation": "Điều kiện 3x+6≥0 nên x≥−2.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_043",
@@ -4542,7 +4929,8 @@
         2,
         3
       ],
-      "explanation": "Căn bậc hai số học không âm; √12=2√3 và √75=5√3."
+      "explanation": "Căn bậc hai số học không âm; √12=2√3 và √75=5√3.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_044",
@@ -4560,7 +4948,8 @@
         1,
         2
       ],
-      "explanation": "Giải được x≤3."
+      "explanation": "Giải được x≤3.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_045",
@@ -4579,7 +4968,8 @@
         2,
         3
       ],
-      "explanation": "Cả bốn bất phương trình đều tương đương x<−4."
+      "explanation": "Cả bốn bất phương trình đều tương đương x<−4.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_046",
@@ -4597,7 +4987,8 @@
         1,
         2
       ],
-      "explanation": "Thay từng cặp vào biểu thức 2x+y."
+      "explanation": "Thay từng cặp vào biểu thức 2x+y.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_047",
@@ -4614,7 +5005,8 @@
         0,
         2
       ],
-      "explanation": "Đường thẳng song song có cùng hệ số góc và khác tung độ gốc."
+      "explanation": "Đường thẳng song song có cùng hệ số góc và khác tung độ gốc.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_048",
@@ -4632,7 +5024,8 @@
         1,
         2
       ],
-      "explanation": "Thay hoành độ vào hàm số, ba điểm đầu thỏa mãn."
+      "explanation": "Thay hoành độ vào hàm số, ba điểm đầu thỏa mãn.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_049",
@@ -4650,7 +5043,8 @@
         1,
         2
       ],
-      "explanation": "cot α=kề/đối."
+      "explanation": "cot α=kề/đối.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_050",
@@ -4668,7 +5062,8 @@
         1,
         3
       ],
-      "explanation": "Các bộ đúng thỏa mãn định lý Pythagore."
+      "explanation": "Các bộ đúng thỏa mãn định lý Pythagore.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_051",
@@ -4686,7 +5081,8 @@
         1,
         3
       ],
-      "explanation": "Đường kính là dây lớn nhất; không phải mọi dây đều là đường kính."
+      "explanation": "Đường kính là dây lớn nhất; không phải mọi dây đều là đường kính.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_052",
@@ -4704,7 +5100,8 @@
         1,
         2
       ],
-      "explanation": "Góc ở tâm bằng cung chắn; góc nội tiếp bằng nửa cung chắn."
+      "explanation": "Góc ở tâm bằng cung chắn; góc nội tiếp bằng nửa cung chắn.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_053",
@@ -4722,7 +5119,8 @@
         1,
         3
       ],
-      "explanation": "Diện tích tam giác cần chia tích đáy và chiều cao cho 2."
+      "explanation": "Diện tích tam giác cần chia tích đáy và chiều cao cho 2.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_054",
@@ -4740,7 +5138,8 @@
         2,
         3
       ],
-      "explanation": "Cạnh tương ứng tỉ lệ, không nhất thiết bằng nhau."
+      "explanation": "Cạnh tương ứng tỉ lệ, không nhất thiết bằng nhau.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_055",
@@ -4758,7 +5157,8 @@
         1,
         2
       ],
-      "explanation": "Có 10 viên; xác suất trắng 4/10=2/5, đen 6/10=3/5."
+      "explanation": "Có 10 viên; xác suất trắng 4/10=2/5, đen 6/10=3/5.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_056",
@@ -4776,7 +5176,8 @@
         1,
         2
       ],
-      "explanation": "Ba bộ đầu có tổng lần lượt 15, 15, 15."
+      "explanation": "Ba bộ đầu có tổng lần lượt 15, 15, 15.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_057",
@@ -4794,7 +5195,8 @@
         1,
         2
       ],
-      "explanation": "400 000·15%=60 000; còn 340 000 đồng."
+      "explanation": "400 000·15%=60 000; còn 340 000 đồng.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_058",
@@ -4812,7 +5214,8 @@
         1,
         2
       ],
-      "explanation": "Các số nguyên phù hợp trong lựa chọn là −2, −1 và 3."
+      "explanation": "Các số nguyên phù hợp trong lựa chọn là −2, −1 và 3.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_059",
@@ -4830,7 +5233,8 @@
         1,
         3
       ],
-      "explanation": "Các mẫu x²+1, |x|+3 và x²+9 luôn dương."
+      "explanation": "Các mẫu x²+1, |x|+3 và x²+9 luôn dương.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_060",
@@ -4849,7 +5253,8 @@
         2,
         3
       ],
-      "explanation": "Cộng/trừ cùng số, nhân số dương giữ chiều; nhân −1 đổi chiều."
+      "explanation": "Cộng/trừ cùng số, nhân số dương giữ chiều; nhân −1 đổi chiều.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_dt_061",
@@ -4857,7 +5262,11 @@
       "type": "dt",
       "question": "Tìm điều kiện xác định của √(9x−27): x≥?",
       "answer": "3",
-      "explanation": "9x−27≥0 nên x≥3."
+      "explanation": "9x−27≥0 nên x≥3.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "3"
+      ]
     },
     {
       "id": "l9_c1_t_dt_062",
@@ -4865,7 +5274,11 @@
       "type": "dt",
       "question": "Tính √(324).",
       "answer": "18",
-      "explanation": "18²=324."
+      "explanation": "18²=324.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "18"
+      ]
     },
     {
       "id": "l9_c1_t_dt_063",
@@ -4873,7 +5286,11 @@
       "type": "dt",
       "question": "Rút gọn √192 dưới dạng a√3. Tìm a.",
       "answer": "8",
-      "explanation": "192=64·3 nên √192=8√3."
+      "explanation": "192=64·3 nên √192=8√3.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "8"
+      ]
     },
     {
       "id": "l9_c1_t_dt_064",
@@ -4881,7 +5298,11 @@
       "type": "dt",
       "question": "Tính √(1,44).",
       "answer": "1,2",
-      "explanation": "1,2²=1,44."
+      "explanation": "1,2²=1,44.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "1,2"
+      ]
     },
     {
       "id": "l9_c1_t_dt_065",
@@ -4889,7 +5310,11 @@
       "type": "dt",
       "question": "Với a=−9, tính √(a²)−|a|.",
       "answer": "0",
-      "explanation": "√(a²)=|a| nên hiệu bằng 0."
+      "explanation": "√(a²)=|a| nên hiệu bằng 0.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "0"
+      ]
     },
     {
       "id": "l9_c1_t_dt_066",
@@ -4897,7 +5322,11 @@
       "type": "dt",
       "question": "Giải 8x+7=55. Nghiệm x là:",
       "answer": "6",
-      "explanation": "8x=48 nên x=6."
+      "explanation": "8x=48 nên x=6.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "6"
+      ]
     },
     {
       "id": "l9_c1_t_dt_067",
@@ -4905,7 +5334,11 @@
       "type": "dt",
       "question": "Giải 5(x−2)=3x+6. Nghiệm x là:",
       "answer": "8",
-      "explanation": "5x−10=3x+6 nên 2x=16, x=8."
+      "explanation": "5x−10=3x+6 nên 2x=16, x=8.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "8"
+      ]
     },
     {
       "id": "l9_c1_t_dt_068",
@@ -4913,7 +5346,11 @@
       "type": "dt",
       "question": "Giải 11−3x≤2. Giá trị nguyên nhỏ nhất của x thỏa mãn là:",
       "answer": "3",
-      "explanation": "−3x≤−9 nên x≥3; số nguyên nhỏ nhất là 3."
+      "explanation": "−3x≤−9 nên x≥3; số nguyên nhỏ nhất là 3.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "3"
+      ]
     },
     {
       "id": "l9_c1_t_dt_069",
@@ -4921,7 +5358,11 @@
       "type": "dt",
       "question": "Giải 4x−9<7. Giá trị nguyên lớn nhất của x là:",
       "answer": "3",
-      "explanation": "4x<16 nên x<4; số nguyên lớn nhất là 3."
+      "explanation": "4x<16 nên x<4; số nguyên lớn nhất là 3.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "3"
+      ]
     },
     {
       "id": "l9_c1_t_dt_070",
@@ -4929,7 +5370,11 @@
       "type": "dt",
       "question": "Giải phương trình (3x+2)/5=4. Nghiệm x là:",
       "answer": "6",
-      "explanation": "3x+2=20 nên x=6."
+      "explanation": "3x+2=20 nên x=6.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "6"
+      ]
     },
     {
       "id": "l9_c1_t_dt_071",
@@ -4937,7 +5382,11 @@
       "type": "dt",
       "question": "Hệ x+y=17, x−y=7 có x bằng:",
       "answer": "12",
-      "explanation": "Cộng hai phương trình: 2x=24."
+      "explanation": "Cộng hai phương trình: 2x=24.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "12"
+      ]
     },
     {
       "id": "l9_c1_t_dt_072",
@@ -4945,7 +5394,11 @@
       "type": "dt",
       "question": "Hệ x+y=17, x−y=7 có y bằng:",
       "answer": "5",
-      "explanation": "x=12 nên y=5."
+      "explanation": "x=12 nên y=5.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "5"
+      ]
     },
     {
       "id": "l9_c1_t_dt_073",
@@ -4953,7 +5406,11 @@
       "type": "dt",
       "question": "Hai số có tổng 68, hiệu 22. Số bé là:",
       "answer": "23",
-      "explanation": "Số bé=(68−22)/2=23."
+      "explanation": "Số bé=(68−22)/2=23.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "23"
+      ]
     },
     {
       "id": "l9_c1_t_dt_074",
@@ -4961,7 +5418,11 @@
       "type": "dt",
       "question": "Một số có hai chữ số có tổng chữ số bằng 11; chữ số hàng chục hơn hàng đơn vị 3. Chữ số hàng chục là:",
       "answer": "7",
-      "explanation": "Hai chữ số là 7 và 4."
+      "explanation": "Hai chữ số là 7 và 4.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "7"
+      ]
     },
     {
       "id": "l9_c1_t_dt_075",
@@ -4969,7 +5430,11 @@
       "type": "dt",
       "question": "Với y=5x−8, tính y khi x=−2.",
       "answer": "-18",
-      "explanation": "y=5·(−2)−8=−18."
+      "explanation": "y=5·(−2)−8=−18.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "-18"
+      ]
     },
     {
       "id": "l9_c1_t_dt_076",
@@ -4977,7 +5442,11 @@
       "type": "dt",
       "question": "Hệ số góc của đường thẳng y=−9x+4 là:",
       "answer": "-9",
-      "explanation": "Hệ số góc là hệ số đứng trước x."
+      "explanation": "Hệ số góc là hệ số đứng trước x.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "-9"
+      ]
     },
     {
       "id": "l9_c1_t_dt_077",
@@ -4985,7 +5454,11 @@
       "type": "dt",
       "question": "Đồ thị y=3x−14 cắt trục tung tại tung độ:",
       "answer": "-14",
-      "explanation": "Cho x=0 thì y=−14."
+      "explanation": "Cho x=0 thì y=−14.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "-14"
+      ]
     },
     {
       "id": "l9_c1_t_dt_078",
@@ -4993,7 +5466,11 @@
       "type": "dt",
       "question": "Đường thẳng y=−6x+18 cắt trục hoành tại hoành độ:",
       "answer": "3",
-      "explanation": "Cho y=0: −6x+18=0 nên x=3."
+      "explanation": "Cho y=0: −6x+18=0 nên x=3.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "3"
+      ]
     },
     {
       "id": "l9_c1_t_dt_079",
@@ -5001,7 +5478,11 @@
       "type": "dt",
       "question": "Tam giác vuông có hai cạnh góc vuông 20 cm và 21 cm. Cạnh huyền dài bao nhiêu cm?",
       "answer": "29",
-      "explanation": "√(20²+21²)=√841=29."
+      "explanation": "√(20²+21²)=√841=29.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "29"
+      ]
     },
     {
       "id": "l9_c1_t_dt_080",
@@ -5009,7 +5490,11 @@
       "type": "dt",
       "question": "Tam giác vuông có cạnh huyền 41 cm, một cạnh góc vuông 9 cm. Cạnh còn lại dài bao nhiêu cm?",
       "answer": "40",
-      "explanation": "√(41²−9²)=√1600=40."
+      "explanation": "√(41²−9²)=√1600=40.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "40"
+      ]
     },
     {
       "id": "l9_c1_t_dt_081",
@@ -5017,7 +5502,11 @@
       "type": "dt",
       "question": "Nếu sin α=5/13 với α nhọn thì cos α bằng:",
       "answer": "12/13",
-      "explanation": "cos α=√(1−25/169)=12/13."
+      "explanation": "cos α=√(1−25/169)=12/13.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "12/13"
+      ]
     },
     {
       "id": "l9_c1_t_dt_082",
@@ -5025,7 +5514,11 @@
       "type": "dt",
       "question": "Nếu cos α=√3/2 và α là góc nhọn thì α bằng bao nhiêu độ?",
       "answer": "30",
-      "explanation": "cos 30°=√3/2."
+      "explanation": "cos 30°=√3/2.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "30"
+      ]
     },
     {
       "id": "l9_c1_t_dt_083",
@@ -5033,7 +5526,11 @@
       "type": "dt",
       "question": "Góc nội tiếp chắn cung 98° có số đo bao nhiêu độ?",
       "answer": "49",
-      "explanation": "Góc nội tiếp bằng nửa số đo cung bị chắn."
+      "explanation": "Góc nội tiếp bằng nửa số đo cung bị chắn.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "49"
+      ]
     },
     {
       "id": "l9_c1_t_dt_084",
@@ -5041,7 +5538,11 @@
       "type": "dt",
       "question": "Góc ở tâm chắn cung 156° có số đo bao nhiêu độ?",
       "answer": "156",
-      "explanation": "Góc ở tâm bằng số đo cung bị chắn."
+      "explanation": "Góc ở tâm bằng số đo cung bị chắn.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "156"
+      ]
     },
     {
       "id": "l9_c1_t_dt_085",
@@ -5049,7 +5550,11 @@
       "type": "dt",
       "question": "Hình thang có hai đáy 9 cm và 15 cm, chiều cao 6 cm. Diện tích là bao nhiêu cm²?",
       "answer": "72",
-      "explanation": "S=(9+15)·6/2=72."
+      "explanation": "S=(9+15)·6/2=72.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "72"
+      ]
     },
     {
       "id": "l9_c1_t_dt_086",
@@ -5057,7 +5562,11 @@
       "type": "dt",
       "question": "Hai tam giác đồng dạng có tỉ số cạnh tương ứng 2:7. Tỉ số diện tích là:",
       "answer": "4/49",
-      "explanation": "Tỉ số diện tích bằng bình phương tỉ số đồng dạng."
+      "explanation": "Tỉ số diện tích bằng bình phương tỉ số đồng dạng.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "4/49"
+      ]
     },
     {
       "id": "l9_c1_t_dt_087",
@@ -5065,7 +5574,11 @@
       "type": "dt",
       "question": "Dữ liệu 4, 6, 8, 10, 12 có số trung bình cộng là:",
       "answer": "8",
-      "explanation": "Tổng 40 chia 5 bằng 8."
+      "explanation": "Tổng 40 chia 5 bằng 8.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "8"
+      ]
     },
     {
       "id": "l9_c1_t_dt_088",
@@ -5073,7 +5586,11 @@
       "type": "dt",
       "question": "Gieo xúc xắc cân đối. Xác suất xuất hiện số nguyên tố là:",
       "answer": "1/2",
-      "explanation": "Các số nguyên tố là 2, 3, 5; xác suất 3/6=1/2."
+      "explanation": "Các số nguyên tố là 2, 3, 5; xác suất 3/6=1/2.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "1/2"
+      ]
     },
     {
       "id": "l9_c1_t_dt_089",
@@ -5081,7 +5598,11 @@
       "type": "dt",
       "question": "Một món hàng giá 960 000 đồng giảm 25%. Giá sau giảm là bao nhiêu nghìn đồng?",
       "answer": "720",
-      "explanation": "Giảm 240 000 đồng, còn 720 000 đồng."
+      "explanation": "Giảm 240 000 đồng, còn 720 000 đồng.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "720"
+      ]
     },
     {
       "id": "l9_c1_t_dt_090",
@@ -5089,7 +5610,11 @@
       "type": "dt",
       "question": "Chữ số tận cùng của 7^6 là:",
       "answer": "9",
-      "explanation": "Chu kỳ tận cùng của lũy thừa 7 là 7,9,3,1; số mũ 6 chia 4 dư 2 nên tận cùng 9."
+      "explanation": "Chu kỳ tận cùng của lũy thừa 7 là 7,9,3,1; số mũ 6 chia 4 dư 2 nên tận cùng 9.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "9"
+      ]
     },
     {
       "id": "l9_c1_t_noi_021",
@@ -5132,7 +5657,8 @@
           "right": "Mọi x thực"
         }
       ],
-      "explanation": "Căn thức cần biểu thức dưới căn không âm; căn ở mẫu cần dương."
+      "explanation": "Căn thức cần biểu thức dưới căn không âm; căn ở mẫu cần dương.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_noi_022",
@@ -5175,7 +5701,8 @@
           "right": "9√2"
         }
       ],
-      "explanation": "Tách thừa số chính phương ra ngoài dấu căn."
+      "explanation": "Tách thừa số chính phương ra ngoài dấu căn.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_noi_023",
@@ -5218,7 +5745,8 @@
           "right": "x<−6"
         }
       ],
-      "explanation": "Giải từng bất phương trình; chú ý đổi chiều khi chia số âm."
+      "explanation": "Giải từng bất phương trình; chú ý đổi chiều khi chia số âm.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_noi_024",
@@ -5261,7 +5789,8 @@
           "right": "(3;5)"
         }
       ],
-      "explanation": "Dùng phép cộng đại số hoặc thế để xác định nghiệm."
+      "explanation": "Dùng phép cộng đại số hoặc thế để xác định nghiệm.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_noi_025",
@@ -5304,7 +5833,8 @@
           "right": "−7"
         }
       ],
-      "explanation": "Hệ số góc là hệ số a trong y=ax+b."
+      "explanation": "Hệ số góc là hệ số a trong y=ax+b.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_noi_026",
@@ -5347,7 +5877,8 @@
           "right": "0"
         }
       ],
-      "explanation": "Sử dụng bảng giá trị lượng giác của các góc đặc biệt."
+      "explanation": "Sử dụng bảng giá trị lượng giác của các góc đặc biệt.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_noi_027",
@@ -5390,7 +5921,8 @@
           "right": "Cạnh huyền 29"
         }
       ],
-      "explanation": "Áp dụng định lý Pythagore."
+      "explanation": "Áp dụng định lý Pythagore.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_028",
@@ -5433,7 +5965,8 @@
           "right": "Góc có đỉnh tại tâm đường tròn"
         }
       ],
-      "explanation": "Nhận diện các yếu tố cơ bản của đường tròn."
+      "explanation": "Nhận diện các yếu tố cơ bản của đường tròn.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_029",
@@ -5476,7 +6009,8 @@
           "right": "4/5"
         }
       ],
-      "explanation": "Xác suất bằng số kết quả thuận lợi chia tổng số kết quả đồng khả năng."
+      "explanation": "Xác suất bằng số kết quả thuận lợi chia tổng số kết quả đồng khả năng.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_030",
@@ -5519,7 +6053,8 @@
           "right": "0,92"
         }
       ],
-      "explanation": "Tăng p% tương ứng nhân 1+p%; giảm p% tương ứng nhân 1−p%."
+      "explanation": "Tăng p% tương ứng nhân 1+p%; giảm p% tương ứng nhân 1−p%.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_021",
@@ -5532,13 +6067,9 @@
         "Chia hai vế cho 6",
         "Kết luận x=5"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Chuyển hằng số rồi chia hệ số của x."
+      "answer": "Trừ 5 ở hai vế; Thu được 6x=30; Chia hai vế cho 6; Kết luận x=5",
+      "explanation": "Chuyển hằng số rồi chia hệ số của x.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_sx_022",
@@ -5551,13 +6082,9 @@
         "Chia hai vế cho −4 và đổi chiều",
         "Kết luận x>2"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Khi chia hai vế cho số âm, phải đổi chiều bất đẳng thức."
+      "answer": "Trừ 9 ở hai vế; Thu được −4x<−8; Chia hai vế cho −4 và đổi chiều; Kết luận x>2",
+      "explanation": "Khi chia hai vế cho số âm, phải đổi chiều bất đẳng thức.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_sx_023",
@@ -5570,13 +6097,9 @@
         "Đồng thời yêu cầu x−4≠0",
         "Kết luận x≥3 và x≠4"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Căn thức cần không âm và mẫu số phải khác 0."
+      "answer": "Yêu cầu 5x−15≥0; Suy ra x≥3; Đồng thời yêu cầu x−4≠0; Kết luận x≥3 và x≠4",
+      "explanation": "Căn thức cần không âm và mẫu số phải khác 0.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_sx_024",
@@ -5589,13 +6112,9 @@
         "Tính √100=10",
         "Kết quả 10√3"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Đưa thừa số chính phương 100 ra ngoài căn."
+      "answer": "Viết 300=100·3; Tách √300=√100·√3; Tính √100=10; Kết quả 10√3",
+      "explanation": "Đưa thừa số chính phương 100 ra ngoài căn.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_sx_025",
@@ -5608,13 +6127,9 @@
         "Thay vào x+y=18 được y=7",
         "Kết luận (x;y)=(11;7)"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Khử y bằng phép cộng, sau đó thế tìm y."
+      "answer": "Cộng hai phương trình được 2x=22; Suy ra x=11; Thay vào x+y=18 được y=7; Kết luận (x;y)=(11;7)",
+      "explanation": "Khử y bằng phép cộng, sau đó thế tìm y.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_sx_026",
@@ -5627,13 +6142,9 @@
         "Suy ra x=4",
         "Giao điểm là (4;0)"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Điểm trên trục hoành có tung độ bằng 0."
+      "answer": "Đặt y=0; Giải 3x−12=0; Suy ra x=4; Giao điểm là (4;0)",
+      "explanation": "Điểm trên trục hoành có tung độ bằng 0.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_sx_027",
@@ -5646,13 +6157,9 @@
         "Rút gọn nếu cần",
         "Kết quả cos α=12/13"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Theo định nghĩa cos bằng cạnh kề chia cạnh huyền."
+      "answer": "Viết cos α=cạnh kề/cạnh huyền; Thay số cos α=12/13; Rút gọn nếu cần; Kết quả cos α=12/13",
+      "explanation": "Theo định nghĩa cos bằng cạnh kề chia cạnh huyền.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_028",
@@ -5665,13 +6172,9 @@
         "Tính 216/2=108",
         "Kết luận S=108 cm²"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Diện tích hình thoi bằng nửa tích hai đường chéo."
+      "answer": "Viết công thức S=d1·d2/2; Thay số S=12·18/2; Tính 216/2=108; Kết luận S=108 cm²",
+      "explanation": "Diện tích hình thoi bằng nửa tích hai đường chéo.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_029",
@@ -5684,13 +6187,9 @@
         "Có 3 kết quả thuận lợi",
         "Xác suất bằng 3/6=1/2"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Có 3 số chẵn trong 6 thẻ."
+      "answer": "Xác định có 6 kết quả đồng khả năng; Các kết quả thuận lợi là 2, 4, 6; Có 3 kết quả thuận lợi; Xác suất bằng 3/6=1/2",
+      "explanation": "Có 3 số chẵn trong 6 thẻ.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_030",
@@ -5703,13 +6202,9 @@
         "Lấy giá ban đầu trừ số tiền giảm",
         "Giá sau giảm là 405 000 đồng"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Giá sau giảm bằng 450 000−45 000."
+      "answer": "Tính số tiền giảm: 450 000·10%; Số tiền giảm là 45 000 đồng; Lấy giá ban đầu trừ số tiền giảm; Giá sau giảm là 405 000 đồng",
+      "explanation": "Giá sau giảm bằng 450 000−45 000.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_148",
@@ -5723,7 +6218,8 @@
         "16√2"
       ],
       "answer": 0,
-      "explanation": "288=144·2 nên √288=12√2."
+      "explanation": "288=144·2 nên √288=12√2.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_149",
@@ -5737,7 +6233,8 @@
         "7"
       ],
       "answer": 2,
-      "explanation": "9x−4=5x+20 nên 4x=24, x=6."
+      "explanation": "9x−4=5x+20 nên 4x=24, x=6.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_150",
@@ -5751,7 +6248,8 @@
         "8 cm"
       ],
       "answer": 2,
-      "explanation": "√(10²−8²)=√36=6 cm."
+      "explanation": "√(10²−8²)=√36=6 cm.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_151",
@@ -5765,7 +6263,8 @@
         "x > 7/2"
       ],
       "answer": 0,
-      "explanation": "Cần 7−2x ≥ 0, suy ra x ≤ 7/2."
+      "explanation": "Cần 7−2x ≥ 0, suy ra x ≤ 7/2.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_152",
@@ -5779,7 +6278,8 @@
         "x ≠ 1"
       ],
       "answer": 1,
-      "explanation": "Biểu thức dưới căn không âm và mẫu số khác 0."
+      "explanation": "Biểu thức dưới căn không âm và mẫu số khác 0.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_153",
@@ -5793,7 +6293,8 @@
         "−36"
       ],
       "answer": 1,
-      "explanation": "Căn bậc hai số học √(x²)=|x|=6."
+      "explanation": "Căn bậc hai số học √(x²)=|x|=6.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_154",
@@ -5807,7 +6308,8 @@
         "25√2"
       ],
       "answer": 0,
-      "explanation": "500=100·5 nên √500=10√5."
+      "explanation": "500=100·5 nên √500=10√5.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_155",
@@ -5821,7 +6323,8 @@
         "6√5"
       ],
       "answer": 0,
-      "explanation": "3√20=6√5 và 2√45=6√5."
+      "explanation": "3√20=6√5 và 2√45=6√5.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_156",
@@ -5835,7 +6338,8 @@
         "7√5/5"
       ],
       "answer": 0,
-      "explanation": "Nhân cả tử và mẫu với √7."
+      "explanation": "Nhân cả tử và mẫu với √7.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_157",
@@ -5849,7 +6353,8 @@
         "2,7"
       ],
       "answer": 2,
-      "explanation": "√2,25=1,5 và √0,49=0,7; tổng bằng 2,2. Đáp án đúng là C."
+      "explanation": "√2,25=1,5 và √0,49=0,7; tổng bằng 2,2. Đáp án đúng là C.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_158",
@@ -5863,7 +6368,8 @@
         "4"
       ],
       "answer": 2,
-      "explanation": "√18≈4,243 lớn hơn 4,1; √17≈4,123 và 4."
+      "explanation": "√18≈4,243 lớn hơn 4,1; √17≈4,123 và 4.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_159",
@@ -5877,7 +6383,8 @@
         "−11"
       ],
       "answer": 0,
-      "explanation": "Bình phương căn bậc hai số học của 11 bằng 11."
+      "explanation": "Bình phương căn bậc hai số học của 11 bằng 11.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_160",
@@ -5891,7 +6398,8 @@
         "7"
       ],
       "answer": 1,
-      "explanation": "7x=35 nên x=5."
+      "explanation": "7x=35 nên x=5.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_161",
@@ -5905,7 +6413,8 @@
         "6"
       ],
       "answer": 2,
-      "explanation": "6x+3=5x+8 nên x=5. Đáp án đúng là C."
+      "explanation": "6x+3=5x+8 nên x=5. Đáp án đúng là C.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_162",
@@ -5919,7 +6428,8 @@
         "5"
       ],
       "answer": 0,
-      "explanation": "−3x=15 nên x=−5."
+      "explanation": "−3x=15 nên x=−5.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_163",
@@ -5933,7 +6443,8 @@
         "x ≤ −4"
       ],
       "answer": 0,
-      "explanation": "5x≥20 nên x≥4."
+      "explanation": "5x≥20 nên x≥4.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_164",
@@ -5947,7 +6458,8 @@
         "x > 3"
       ],
       "answer": 1,
-      "explanation": "Chia hai vế cho −8 phải đổi chiều: x>−3."
+      "explanation": "Chia hai vế cho −8 phải đổi chiều: x>−3.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_165",
@@ -5961,7 +6473,8 @@
         "x ≥ −3"
       ],
       "answer": 1,
-      "explanation": "−2x≤−6; chia −2 và đổi chiều được x≥3."
+      "explanation": "−2x≤−6; chia −2 và đổi chiều được x≥3.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_166",
@@ -5975,7 +6488,8 @@
         "10"
       ],
       "answer": 1,
-      "explanation": "2x−1=15 nên 2x=16, x=8. Đáp án đúng là B."
+      "explanation": "2x−1=15 nên 2x=16, x=8. Đáp án đúng là B.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_167",
@@ -5989,7 +6503,8 @@
         "(8;5)"
       ],
       "answer": 0,
-      "explanation": "Cộng hai phương trình được 3x=21, x=7, y=6."
+      "explanation": "Cộng hai phương trình được 3x=21, x=7, y=6.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_168",
@@ -6003,7 +6518,8 @@
         "(3;6)"
       ],
       "answer": 0,
-      "explanation": "Lấy phương trình đầu trừ phương trình sau: 2x=8, x=4, y=5. Đáp án đúng là A."
+      "explanation": "Lấy phương trình đầu trừ phương trình sau: 2x=8, x=4, y=5. Đáp án đúng là A.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_169",
@@ -6017,7 +6533,8 @@
         "54"
       ],
       "answer": 2,
-      "explanation": "Số lớn=(73+19)/2=46."
+      "explanation": "Số lớn=(73+19)/2=46.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_170",
@@ -6031,7 +6548,8 @@
         "345 000 đồng"
       ],
       "answer": 0,
-      "explanation": "Số tiền giảm là 54 000 đồng, còn 306 000 đồng."
+      "explanation": "Số tiền giảm là 54 000 đồng, còn 306 000 đồng.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_171",
@@ -6045,7 +6563,8 @@
         "532 000 đồng"
       ],
       "answer": 1,
-      "explanation": "Giá trước VAT nhân 1,08 bằng 540 000; giá gốc là 500 000."
+      "explanation": "Giá trước VAT nhân 1,08 bằng 540 000; giá gốc là 500 000.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_172",
@@ -6059,7 +6578,8 @@
         "−12"
       ],
       "answer": 2,
-      "explanation": "Tung độ gốc là b=12."
+      "explanation": "Tung độ gốc là b=12.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_173",
@@ -6073,7 +6593,8 @@
         "(0;4)"
       ],
       "answer": 1,
-      "explanation": "Cho y=0 thì 4x−16=0, x=4."
+      "explanation": "Cho y=0 thì 4x−16=0, x=4.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_174",
@@ -6087,7 +6608,8 @@
         "(−1;−1)"
       ],
       "answer": 0,
-      "explanation": "Cho 3x+2=−x+2 suy ra x=0, y=2."
+      "explanation": "Cho 3x+2=−x+2 suy ra x=0, y=2.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_175",
@@ -6101,7 +6623,8 @@
         "y=−x+5"
       ],
       "answer": 1,
-      "explanation": "Hai đường thẳng song song phân biệt có cùng hệ số góc và khác tung độ gốc."
+      "explanation": "Hai đường thẳng song song phân biệt có cùng hệ số góc và khác tung độ gốc.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_176",
@@ -6115,7 +6638,8 @@
         "1/13"
       ],
       "answer": 0,
-      "explanation": "cos α=√(1−144/169)=5/13."
+      "explanation": "cos α=√(1−144/169)=5/13.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_177",
@@ -6129,7 +6653,8 @@
         "4/3"
       ],
       "answer": 0,
-      "explanation": "Tam giác vuông tương ứng có hai cạnh góc vuông 3 và 4, cạnh huyền 5."
+      "explanation": "Tam giác vuông tương ứng có hai cạnh góc vuông 3 và 4, cạnh huyền 5.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_178",
@@ -6143,7 +6668,8 @@
         "12/13"
       ],
       "answer": 1,
-      "explanation": "tan α là nghịch đảo của cot α."
+      "explanation": "tan α là nghịch đảo của cot α.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_179",
@@ -6157,7 +6683,8 @@
         "25 cm"
       ],
       "answer": 2,
-      "explanation": "√(26²−10²)=√576=24 cm."
+      "explanation": "√(26²−10²)=√576=24 cm.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_180",
@@ -6171,7 +6698,8 @@
         "5"
       ],
       "answer": 2,
-      "explanation": "Áp dụng Pythagore: chiều cao=√(25−9)=4 m."
+      "explanation": "Áp dụng Pythagore: chiều cao=√(25−9)=4 m.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_181",
@@ -6185,7 +6713,8 @@
         "94°"
       ],
       "answer": 0,
-      "explanation": "Góc nội tiếp bằng nửa số đo cung bị chắn."
+      "explanation": "Góc nội tiếp bằng nửa số đo cung bị chắn.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_182",
@@ -6199,7 +6728,8 @@
         "290°"
       ],
       "answer": 2,
-      "explanation": "Số đo góc ở tâm bằng số đo cung bị chắn."
+      "explanation": "Số đo góc ở tâm bằng số đo cung bị chắn.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_183",
@@ -6213,7 +6743,8 @@
         "Bằng dây cung"
       ],
       "answer": 0,
-      "explanation": "Đường kính vuông góc với dây thì đi qua trung điểm của dây."
+      "explanation": "Đường kính vuông góc với dây thì đi qua trung điểm của dây.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_184",
@@ -6227,7 +6758,8 @@
         "252 cm²"
       ],
       "answer": 1,
-      "explanation": "S=18·7/2=63 cm²."
+      "explanation": "S=18·7/2=63 cm².",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_185",
@@ -6241,7 +6773,8 @@
         "16"
       ],
       "answer": 1,
-      "explanation": "Tỉ số chu vi bằng tỉ số đồng dạng."
+      "explanation": "Tỉ số chu vi bằng tỉ số đồng dạng.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_186",
@@ -6255,7 +6788,8 @@
         "187 cm"
       ],
       "answer": 1,
-      "explanation": "Đường trung bình=(11+17)/2=14 cm."
+      "explanation": "Đường trung bình=(11+17)/2=14 cm.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_187",
@@ -6269,7 +6803,8 @@
         "8,0"
       ],
       "answer": 1,
-      "explanation": "Trung bình=(6·2+7·3+8·5)/10=73/10=7,3."
+      "explanation": "Trung bình=(6·2+7·3+8·5)/10=73/10=7,3.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_188",
@@ -6283,7 +6818,8 @@
         "24"
       ],
       "answer": 2,
-      "explanation": "Tổng tần số=5+8+4+3=20."
+      "explanation": "Tổng tần số=5+8+4+3=20.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_189",
@@ -6297,7 +6833,8 @@
         "2/3"
       ],
       "answer": 1,
-      "explanation": "Các mặt thuận lợi là 3 và 6, nên xác suất 2/6=1/3."
+      "explanation": "Các mặt thuận lợi là 3 và 6, nên xác suất 2/6=1/3.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_190",
@@ -6311,7 +6848,8 @@
         "4/5"
       ],
       "answer": 1,
-      "explanation": "Có 5 viên không xanh trong tổng 10 viên, xác suất 1/2."
+      "explanation": "Có 5 viên không xanh trong tổng 10 viên, xác suất 1/2.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_191",
@@ -6325,7 +6863,8 @@
         "1 300 000 đồng"
       ],
       "answer": 2,
-      "explanation": "Mức tăng 60 000 đồng; giá mới 1 260 000 đồng."
+      "explanation": "Mức tăng 60 000 đồng; giá mới 1 260 000 đồng.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_192",
@@ -6339,7 +6878,8 @@
         "150 000 đồng"
       ],
       "answer": 2,
-      "explanation": "1 500 000·8%=120 000 đồng."
+      "explanation": "1 500 000·8%=120 000 đồng.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_193",
@@ -6353,7 +6893,8 @@
         "9"
       ],
       "answer": 3,
-      "explanation": "Lũy thừa của 9 có chữ số tận cùng luân phiên 9,1; số mũ lẻ nên tận cùng là 9."
+      "explanation": "Lũy thừa của 9 có chữ số tận cùng luân phiên 9,1; số mũ lẻ nên tận cùng là 9.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_194",
@@ -6367,7 +6908,8 @@
         "9"
       ],
       "answer": 1,
-      "explanation": "Các số −5,−4,−3,−2,−1,0,1 có 7 giá trị."
+      "explanation": "Các số −5,−4,−3,−2,−1,0,1 có 7 giá trị.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_195",
@@ -6381,7 +6923,8 @@
         "16"
       ],
       "answer": 2,
-      "explanation": "Có 4 cách chọn hàng chục và 3 cách chọn hàng đơn vị: 4·3=12."
+      "explanation": "Có 4 cách chọn hàng chục và 3 cách chọn hàng đơn vị: 4·3=12.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_196",
@@ -6395,7 +6938,8 @@
         "x+1<y+1"
       ],
       "answer": 1,
-      "explanation": "Nhân hai vế với số âm −2 thì phải đổi chiều."
+      "explanation": "Nhân hai vế với số âm −2 thì phải đổi chiều.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_197",
@@ -6409,7 +6953,8 @@
         "8"
       ],
       "answer": 1,
-      "explanation": "Vì (−6)³=−216."
+      "explanation": "Vì (−6)³=−216.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_198",
@@ -6423,7 +6968,8 @@
         "32"
       ],
       "answer": 0,
-      "explanation": "∛(64a³)=4a; với a=−2 được −8. Đáp án đúng là A."
+      "explanation": "∛(64a³)=4a; với a=−2 được −8. Đáp án đúng là A.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_199",
@@ -6437,7 +6983,8 @@
         "13"
       ],
       "answer": 3,
-      "explanation": "2x−6=x+7 nên x=13. Đáp án đúng là D."
+      "explanation": "2x−6=x+7 nên x=13. Đáp án đúng là D.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_200",
@@ -6451,7 +6998,8 @@
         "(9;1)"
       ],
       "answer": 0,
-      "explanation": "Lấy phương trình thứ hai trừ phương trình thứ nhất: 3y=9, y=3, x=7."
+      "explanation": "Lấy phương trình thứ hai trừ phương trình thứ nhất: 3y=9, y=3, x=7.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_061",
@@ -6468,7 +7016,8 @@
         2,
         3
       ],
-      "explanation": "Điều kiện 2x−8≥0 nên x≥4."
+      "explanation": "Điều kiện 2x−8≥0 nên x≥4.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_062",
@@ -6485,7 +7034,8 @@
         0,
         1
       ],
-      "explanation": "x²+9 và x²+1 luôn dương."
+      "explanation": "x²+9 và x²+1 luôn dương.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_063",
@@ -6503,7 +7053,8 @@
         2,
         3
       ],
-      "explanation": "Căn bậc hai số học luôn không âm; √(a²)=|a|."
+      "explanation": "Căn bậc hai số học luôn không âm; √(a²)=|a|.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_064",
@@ -6521,7 +7072,8 @@
         1,
         2
       ],
-      "explanation": "2x<7 nên x<3,5; các giá trị nguyên đã cho là 1, 2, 3."
+      "explanation": "2x<7 nên x<3,5; các giá trị nguyên đã cho là 1, 2, 3.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_065",
@@ -6539,7 +7091,8 @@
         1,
         2
       ],
-      "explanation": "Ba bất phương trình đầu tương đương; bất phương trình cuối đổi chiều thành x≤5."
+      "explanation": "Ba bất phương trình đầu tương đương; bất phương trình cuối đổi chiều thành x≤5.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_066",
@@ -6557,7 +7110,8 @@
         1,
         2
       ],
-      "explanation": "Hiệu tọa độ thứ nhất và thứ hai lần lượt là 4, 4, 4, 3."
+      "explanation": "Hiệu tọa độ thứ nhất và thứ hai lần lượt là 4, 4, 4, 3.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_067",
@@ -6574,7 +7128,8 @@
         0,
         2
       ],
-      "explanation": "Hệ số góc đều bằng −4 và tung độ gốc khác 6."
+      "explanation": "Hệ số góc đều bằng −4 và tung độ gốc khác 6.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_068",
@@ -6592,7 +7147,8 @@
         1,
         2
       ],
-      "explanation": "Thay hoành độ vào hàm số; ba điểm đầu thỏa mãn."
+      "explanation": "Thay hoành độ vào hàm số; ba điểm đầu thỏa mãn.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_069",
@@ -6610,7 +7166,8 @@
         1,
         3
       ],
-      "explanation": "tan α=đối/kề."
+      "explanation": "tan α=đối/kề.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_070",
@@ -6628,7 +7185,8 @@
         1,
         3
       ],
-      "explanation": "Các bộ đúng thỏa mãn định lý Pythagore."
+      "explanation": "Các bộ đúng thỏa mãn định lý Pythagore.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_071",
@@ -6646,7 +7204,8 @@
         1,
         2
       ],
-      "explanation": "Hai dây bằng nhau thì cách đều tâm."
+      "explanation": "Hai dây bằng nhau thì cách đều tâm.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_072",
@@ -6664,7 +7223,8 @@
         1,
         2
       ],
-      "explanation": "Góc nội tiếp bằng nửa số đo cung bị chắn."
+      "explanation": "Góc nội tiếp bằng nửa số đo cung bị chắn.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_073",
@@ -6682,7 +7242,8 @@
         2,
         3
       ],
-      "explanation": "Diện tích hình thang cần chia cho 2."
+      "explanation": "Diện tích hình thang cần chia cho 2.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_074",
@@ -6700,7 +7261,8 @@
         1,
         2
       ],
-      "explanation": "Cạnh tương ứng tỉ lệ 3/4 chứ không nhất thiết bằng nhau."
+      "explanation": "Cạnh tương ứng tỉ lệ 3/4 chứ không nhất thiết bằng nhau.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_075",
@@ -6719,7 +7281,8 @@
         2,
         3
       ],
-      "explanation": "Có 10 thẻ; xác suất tương ứng là 2/10, 3/10, 5/10 và 5/10."
+      "explanation": "Có 10 thẻ; xác suất tương ứng là 2/10, 3/10, 5/10 và 5/10.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_076",
@@ -6737,7 +7300,8 @@
         1,
         2
       ],
-      "explanation": "Ba bộ đầu có tổng 24; bộ cuối có tổng 22."
+      "explanation": "Ba bộ đầu có tổng 24; bộ cuối có tổng 22.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_077",
@@ -6755,7 +7319,8 @@
         1,
         2
       ],
-      "explanation": "250 000·12%=30 000; tổng mới là 280 000 đồng."
+      "explanation": "250 000·12%=30 000; tổng mới là 280 000 đồng.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_078",
@@ -6773,7 +7338,8 @@
         2,
         3
       ],
-      "explanation": "Các số nguyên phù hợp trong lựa chọn là −2, 0 và 2."
+      "explanation": "Các số nguyên phù hợp trong lựa chọn là −2, 0 và 2.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_079",
@@ -6791,7 +7357,8 @@
         1,
         3
       ],
-      "explanation": "Các mẫu ở lựa chọn 1, 2, 4 luôn dương."
+      "explanation": "Các mẫu ở lựa chọn 1, 2, 4 luôn dương.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_080",
@@ -6809,7 +7376,8 @@
         1,
         2
       ],
-      "explanation": "Cộng/trừ giữ chiều; nhân số âm đổi chiều; nhân số dương giữ chiều."
+      "explanation": "Cộng/trừ giữ chiều; nhân số âm đổi chiều; nhân số dương giữ chiều.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_dt_091",
@@ -6817,7 +7385,11 @@
       "type": "dt",
       "question": "Tìm điều kiện xác định của √(4x+12): x ≥ ?",
       "answer": "-3",
-      "explanation": "4x+12≥0 nên x≥−3."
+      "explanation": "4x+12≥0 nên x≥−3.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "-3"
+      ]
     },
     {
       "id": "l9_c1_t_dt_092",
@@ -6825,7 +7397,11 @@
       "type": "dt",
       "question": "Tính ∛(−343).",
       "answer": "-7",
-      "explanation": "Vì (−7)³=−343."
+      "explanation": "Vì (−7)³=−343.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "-7"
+      ]
     },
     {
       "id": "l9_c1_t_dt_093",
@@ -6833,7 +7409,11 @@
       "type": "dt",
       "question": "Rút gọn √(675) dưới dạng a√3. Tìm a.",
       "answer": "15",
-      "explanation": "675=225·3 nên √675=15√3."
+      "explanation": "675=225·3 nên √675=15√3.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "15"
+      ]
     },
     {
       "id": "l9_c1_t_dt_094",
@@ -6841,7 +7421,11 @@
       "type": "dt",
       "question": "Tính √(6,25).",
       "answer": "2,5",
-      "explanation": "2,5²=6,25."
+      "explanation": "2,5²=6,25.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "2,5"
+      ]
     },
     {
       "id": "l9_c1_t_dt_095",
@@ -6849,7 +7433,11 @@
       "type": "dt",
       "question": "Với t=−11, tính √(t²)+t.",
       "answer": "0",
-      "explanation": "√(t²)=|t|=11; 11+(−11)=0."
+      "explanation": "√(t²)=|t|=11; 11+(−11)=0.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "0"
+      ]
     },
     {
       "id": "l9_c1_t_dt_096",
@@ -6857,7 +7445,11 @@
       "type": "dt",
       "question": "Giải 12x−17=43. Nghiệm x là:",
       "answer": "5",
-      "explanation": "12x=60 nên x=5."
+      "explanation": "12x=60 nên x=5.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "5"
+      ]
     },
     {
       "id": "l9_c1_t_dt_097",
@@ -6865,7 +7457,11 @@
       "type": "dt",
       "question": "Giải 7(x+2)=4x+29. Nghiệm x là:",
       "answer": "5",
-      "explanation": "7x+14=4x+29 nên 3x=15."
+      "explanation": "7x+14=4x+29 nên 3x=15.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "5"
+      ]
     },
     {
       "id": "l9_c1_t_dt_098",
@@ -6873,7 +7469,11 @@
       "type": "dt",
       "question": "Giải 13−5x>−2. Giá trị nguyên lớn nhất của x thỏa mãn là:",
       "answer": "2",
-      "explanation": "−5x>−15 nên x<3; không tồn tại giá trị nguyên nhỏ nhất. Sửa câu hỏi thành giá trị nguyên lớn nhất."
+      "explanation": "−5x>−15 nên x<3; không tồn tại giá trị nguyên nhỏ nhất. Sửa câu hỏi thành giá trị nguyên lớn nhất.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "2"
+      ]
     },
     {
       "id": "l9_c1_t_dt_099",
@@ -6881,7 +7481,11 @@
       "type": "dt",
       "question": "Giải 6x+5≤23. Giá trị nguyên lớn nhất của x là:",
       "answer": "3",
-      "explanation": "6x≤18 nên x≤3."
+      "explanation": "6x≤18 nên x≤3.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "3"
+      ]
     },
     {
       "id": "l9_c1_t_dt_100",
@@ -6889,7 +7493,11 @@
       "type": "dt",
       "question": "Giải phương trình (5x−3)/4=8. Nghiệm x là:",
       "answer": "7",
-      "explanation": "5x−3=32 nên 5x=35, x=7."
+      "explanation": "5x−3=32 nên 5x=35, x=7.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "7"
+      ]
     },
     {
       "id": "l9_c1_t_dt_101",
@@ -6897,7 +7505,11 @@
       "type": "dt",
       "question": "Hệ x+y=19, x−y=5 có x bằng:",
       "answer": "12",
-      "explanation": "Cộng hai phương trình được 2x=24."
+      "explanation": "Cộng hai phương trình được 2x=24.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "12"
+      ]
     },
     {
       "id": "l9_c1_t_dt_102",
@@ -6905,7 +7517,11 @@
       "type": "dt",
       "question": "Hệ x+y=19, x−y=5 có y bằng:",
       "answer": "7",
-      "explanation": "x=12 nên y=7."
+      "explanation": "x=12 nên y=7.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "7"
+      ]
     },
     {
       "id": "l9_c1_t_dt_103",
@@ -6913,7 +7529,11 @@
       "type": "dt",
       "question": "Hai số có tổng 91 và hiệu 27. Số lớn là:",
       "answer": "59",
-      "explanation": "Số lớn=(91+27)/2=59."
+      "explanation": "Số lớn=(91+27)/2=59.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "59"
+      ]
     },
     {
       "id": "l9_c1_t_dt_104",
@@ -6921,7 +7541,11 @@
       "type": "dt",
       "question": "Một số có hai chữ số, tổng hai chữ số bằng 10; chữ số hàng chục hơn hàng đơn vị 2. Số đó là:",
       "answer": "64",
-      "explanation": "Hai chữ số là 6 và 4, số cần tìm là 64."
+      "explanation": "Hai chữ số là 6 và 4, số cần tìm là 64.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "64"
+      ]
     },
     {
       "id": "l9_c1_t_dt_105",
@@ -6929,7 +7553,11 @@
       "type": "dt",
       "question": "Với y=−4x+7, tính y khi x=−3.",
       "answer": "19",
-      "explanation": "y=12+7=19."
+      "explanation": "y=12+7=19.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "19"
+      ]
     },
     {
       "id": "l9_c1_t_dt_106",
@@ -6937,7 +7565,11 @@
       "type": "dt",
       "question": "Hệ số góc của đường thẳng y=8−11x là:",
       "answer": "-11",
-      "explanation": "Viết lại y=−11x+8 nên a=−11."
+      "explanation": "Viết lại y=−11x+8 nên a=−11.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "-11"
+      ]
     },
     {
       "id": "l9_c1_t_dt_107",
@@ -6945,7 +7577,11 @@
       "type": "dt",
       "question": "Đường thẳng y=7x+21 cắt trục hoành tại hoành độ:",
       "answer": "-3",
-      "explanation": "Cho y=0: 7x+21=0 nên x=−3."
+      "explanation": "Cho y=0: 7x+21=0 nên x=−3.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "-3"
+      ]
     },
     {
       "id": "l9_c1_t_dt_108",
@@ -6953,7 +7589,11 @@
       "type": "dt",
       "question": "Đường thẳng y=−2x−14 cắt trục tung tại tung độ:",
       "answer": "-14",
-      "explanation": "Cho x=0 thì y=−14."
+      "explanation": "Cho x=0 thì y=−14.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "-14"
+      ]
     },
     {
       "id": "l9_c1_t_dt_109",
@@ -6961,7 +7601,11 @@
       "type": "dt",
       "question": "Tam giác vuông có hai cạnh góc vuông 11 cm và 60 cm. Cạnh huyền dài bao nhiêu cm?",
       "answer": "61",
-      "explanation": "√(11²+60²)=√3721=61."
+      "explanation": "√(11²+60²)=√3721=61.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "61"
+      ]
     },
     {
       "id": "l9_c1_t_dt_110",
@@ -6969,7 +7613,11 @@
       "type": "dt",
       "question": "Tam giác vuông có cạnh huyền 37 cm và một cạnh góc vuông 12 cm. Cạnh còn lại dài bao nhiêu cm?",
       "answer": "35",
-      "explanation": "√(37²−12²)=√1225=35."
+      "explanation": "√(37²−12²)=√1225=35.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "35"
+      ]
     },
     {
       "id": "l9_c1_t_dt_111",
@@ -6977,7 +7625,11 @@
       "type": "dt",
       "question": "Nếu sin α=8/17 với α nhọn thì cos α bằng:",
       "answer": "15/17",
-      "explanation": "cos α=√(1−64/289)=15/17."
+      "explanation": "cos α=√(1−64/289)=15/17.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "15/17"
+      ]
     },
     {
       "id": "l9_c1_t_dt_112",
@@ -6985,7 +7637,11 @@
       "type": "dt",
       "question": "Nếu tan α=1 và α là góc nhọn thì α bằng bao nhiêu độ?",
       "answer": "45",
-      "explanation": "tan 45°=1."
+      "explanation": "tan 45°=1.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "45"
+      ]
     },
     {
       "id": "l9_c1_t_dt_113",
@@ -6993,7 +7649,11 @@
       "type": "dt",
       "question": "Góc nội tiếp chắn cung 134° có số đo bao nhiêu độ?",
       "answer": "67",
-      "explanation": "Góc nội tiếp bằng nửa số đo cung bị chắn."
+      "explanation": "Góc nội tiếp bằng nửa số đo cung bị chắn.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "67"
+      ]
     },
     {
       "id": "l9_c1_t_dt_114",
@@ -7001,7 +7661,11 @@
       "type": "dt",
       "question": "Một góc ở tâm có số đo 118°. Số đo cung nhỏ tương ứng là bao nhiêu độ?",
       "answer": "118",
-      "explanation": "Số đo cung nhỏ bằng số đo góc ở tâm."
+      "explanation": "Số đo cung nhỏ bằng số đo góc ở tâm.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "118"
+      ]
     },
     {
       "id": "l9_c1_t_dt_115",
@@ -7009,7 +7673,11 @@
       "type": "dt",
       "question": "Hình tam giác có đáy 24 cm và chiều cao 9 cm. Diện tích là bao nhiêu cm²?",
       "answer": "108",
-      "explanation": "S=24·9/2=108."
+      "explanation": "S=24·9/2=108.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "108"
+      ]
     },
     {
       "id": "l9_c1_t_dt_116",
@@ -7017,7 +7685,11 @@
       "type": "dt",
       "question": "Hai tam giác đồng dạng có tỉ số cạnh tương ứng 5:8. Tỉ số diện tích là:",
       "answer": "25/64",
-      "explanation": "Bình phương tỉ số đồng dạng: 5²/8²."
+      "explanation": "Bình phương tỉ số đồng dạng: 5²/8².",
+      "level": "VD",
+      "acceptedAnswers": [
+        "25/64"
+      ]
     },
     {
       "id": "l9_c1_t_dt_117",
@@ -7025,7 +7697,11 @@
       "type": "dt",
       "question": "Dãy số 5, 7, 7, 9, 12 có trung bình cộng là:",
       "answer": "8",
-      "explanation": "Tổng 40 chia 5 bằng 8."
+      "explanation": "Tổng 40 chia 5 bằng 8.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "8"
+      ]
     },
     {
       "id": "l9_c1_t_dt_118",
@@ -7033,7 +7709,11 @@
       "type": "dt",
       "question": "Gieo xúc xắc cân đối. Xác suất xuất hiện số chấm không vượt quá 2 là:",
       "answer": "1/3",
-      "explanation": "Có hai kết quả thuận lợi là 1 và 2 trong 6 mặt."
+      "explanation": "Có hai kết quả thuận lợi là 1 và 2 trong 6 mặt.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "1/3"
+      ]
     },
     {
       "id": "l9_c1_t_dt_119",
@@ -7041,7 +7721,11 @@
       "type": "dt",
       "question": "Một chiếc áo giá 640 000 đồng giảm 12,5%. Giá sau giảm là bao nhiêu nghìn đồng?",
       "answer": "560",
-      "explanation": "12,5% của 640 000 là 80 000; còn 560 000 đồng."
+      "explanation": "12,5% của 640 000 là 80 000; còn 560 000 đồng.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "560"
+      ]
     },
     {
       "id": "l9_c1_t_dt_120",
@@ -7049,7 +7733,11 @@
       "type": "dt",
       "question": "Chữ số tận cùng của 4^9 là:",
       "answer": "4",
-      "explanation": "Lũy thừa của 4 có chữ số tận cùng luân phiên 4,6; số mũ lẻ nên tận cùng là 4."
+      "explanation": "Lũy thừa của 4 có chữ số tận cùng luân phiên 4,6; số mũ lẻ nên tận cùng là 4.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "4"
+      ]
     },
     {
       "id": "l9_c1_t_noi_031",
@@ -7092,7 +7780,8 @@
           "right": "Mọi x ∈ ℝ"
         }
       ],
-      "explanation": "Điều kiện căn thức là biểu thức dưới căn không âm; nếu ở mẫu thì phải dương."
+      "explanation": "Điều kiện căn thức là biểu thức dưới căn không âm; nếu ở mẫu thì phải dương.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_noi_032",
@@ -7135,7 +7824,8 @@
           "right": "11√3"
         }
       ],
-      "explanation": "Tách thừa số chính phương lớn nhất ra ngoài dấu căn."
+      "explanation": "Tách thừa số chính phương lớn nhất ra ngoài dấu căn.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_noi_033",
@@ -7178,7 +7868,8 @@
           "right": "x > −12"
         }
       ],
-      "explanation": "Giải từng bất phương trình và đổi chiều khi chia cho số âm."
+      "explanation": "Giải từng bất phương trình và đổi chiều khi chia cho số âm.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_noi_034",
@@ -7221,7 +7912,8 @@
           "right": "(2;5)"
         }
       ],
-      "explanation": "Sử dụng phép cộng đại số hoặc thế để tìm nghiệm."
+      "explanation": "Sử dụng phép cộng đại số hoặc thế để tìm nghiệm.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_035",
@@ -7264,7 +7956,8 @@
           "right": "−8"
         }
       ],
-      "explanation": "Tung độ gốc là hệ số b trong biểu thức y=ax+b."
+      "explanation": "Tung độ gốc là hệ số b trong biểu thức y=ax+b.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_036",
@@ -7307,7 +8000,8 @@
           "right": "Cạnh kề / cạnh đối"
         }
       ],
-      "explanation": "Dùng định nghĩa bốn tỉ số lượng giác của góc nhọn."
+      "explanation": "Dùng định nghĩa bốn tỉ số lượng giác của góc nhọn.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_037",
@@ -7350,7 +8044,8 @@
           "right": "Cạnh huyền 20"
         }
       ],
-      "explanation": "Áp dụng định lý Pythagore."
+      "explanation": "Áp dụng định lý Pythagore.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_038",
@@ -7393,7 +8088,8 @@
           "right": "Góc có đỉnh nằm trên đường tròn"
         }
       ],
-      "explanation": "Nhận diện các khái niệm cơ bản của đường tròn."
+      "explanation": "Nhận diện các khái niệm cơ bản của đường tròn.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_noi_039",
@@ -7436,7 +8132,8 @@
           "right": "3/10"
         }
       ],
-      "explanation": "Xác suất bằng số kết quả thuận lợi chia tổng số kết quả đồng khả năng."
+      "explanation": "Xác suất bằng số kết quả thuận lợi chia tổng số kết quả đồng khả năng.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_noi_040",
@@ -7479,7 +8176,8 @@
           "right": "0,60"
         }
       ],
-      "explanation": "Tăng p% ứng với 1+p%; giảm p% ứng với 1−p%."
+      "explanation": "Tăng p% ứng với 1+p%; giảm p% ứng với 1−p%.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_sx_031",
@@ -7492,13 +8190,9 @@
         "Chia hai vế cho 5",
         "Kết luận x=7"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Cô lập 5x rồi chia hai vế cho 5."
+      "answer": "Cộng 8 ở hai vế; Thu được 5x=35; Chia hai vế cho 5; Kết luận x=7",
+      "explanation": "Cô lập 5x rồi chia hai vế cho 5.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_sx_032",
@@ -7511,13 +8205,9 @@
         "Chia hai vế cho −3 và đổi chiều",
         "Kết luận x≤−3"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Chia cho số âm phải đổi chiều bất đẳng thức."
+      "answer": "Trừ 7 ở hai vế; Thu được −3x≥9; Chia hai vế cho −3 và đổi chiều; Kết luận x≤−3",
+      "explanation": "Chia cho số âm phải đổi chiều bất đẳng thức.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_sx_033",
@@ -7530,13 +8220,9 @@
         "Kiểm tra mẫu x+4≠0",
         "Kết luận x≥3"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Với x≥3 thì x+4 luôn khác 0, nên điều kiện cuối cùng là x≥3."
+      "answer": "Yêu cầu 2x−6≥0; Suy ra x≥3; Kiểm tra mẫu x+4≠0; Kết luận x≥3",
+      "explanation": "Với x≥3 thì x+4 luôn khác 0, nên điều kiện cuối cùng là x≥3.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_sx_034",
@@ -7549,13 +8235,9 @@
         "Tính √144=12",
         "Kết quả 12√3"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Đưa thừa số chính phương 144 ra ngoài dấu căn."
+      "answer": "Phân tích 432=144·3; Viết √432=√144·√3; Tính √144=12; Kết quả 12√3",
+      "explanation": "Đưa thừa số chính phương 144 ra ngoài dấu căn.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_035",
@@ -7568,13 +8250,9 @@
         "Thay vào x+y=21 được y=8",
         "Kết luận (x;y)=(13;8)"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Khử y bằng phép cộng, sau đó thế tìm y."
+      "answer": "Cộng hai phương trình được 2x=26; Suy ra x=13; Thay vào x+y=21 được y=8; Kết luận (x;y)=(13;8)",
+      "explanation": "Khử y bằng phép cộng, sau đó thế tìm y.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_036",
@@ -7587,13 +8265,9 @@
         "Suy ra x=5",
         "Giao điểm là (5;0)"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Trên trục hoành, tung độ bằng 0."
+      "answer": "Đặt y=0; Giải −4x+20=0; Suy ra x=5; Giao điểm là (5;0)",
+      "explanation": "Trên trục hoành, tung độ bằng 0.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_037",
@@ -7606,13 +8280,9 @@
         "Kiểm tra phân số đã tối giản",
         "Kết quả sin α=8/17"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Sin của góc nhọn bằng cạnh đối chia cạnh huyền."
+      "answer": "Viết sin α=cạnh đối/cạnh huyền; Thay số sin α=8/17; Kiểm tra phân số đã tối giản; Kết quả sin α=8/17",
+      "explanation": "Sin của góc nhọn bằng cạnh đối chia cạnh huyền.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_038",
@@ -7625,13 +8295,9 @@
         "Tính S=26·7/2",
         "Kết luận S=91 cm²"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Áp dụng công thức diện tích hình thang."
+      "answer": "Viết S=(đáy lớn+đáy nhỏ)·h/2; Thay số S=(16+10)·7/2; Tính S=26·7/2; Kết luận S=91 cm²",
+      "explanation": "Áp dụng công thức diện tích hình thang.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_sx_039",
@@ -7644,13 +8310,9 @@
         "Có 3 kết quả thuận lợi",
         "Xác suất bằng 3/9=1/3"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Đếm ba kết quả thuận lợi trong chín kết quả."
+      "answer": "Có 9 kết quả đồng khả năng; Các số chia hết cho 3 là 3, 6, 9; Có 3 kết quả thuận lợi; Xác suất bằng 3/9=1/3",
+      "explanation": "Đếm ba kết quả thuận lợi trong chín kết quả.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_sx_040",
@@ -7663,13 +8325,9 @@
         "Cộng số tiền tăng vào giá ban đầu",
         "Giá mới là 810 000 đồng"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Giá mới bằng 750 000+60 000."
+      "answer": "Tính số tiền tăng: 750 000·8%; Số tiền tăng là 60 000 đồng; Cộng số tiền tăng vào giá ban đầu; Giá mới là 810 000 đồng",
+      "explanation": "Giá mới bằng 750 000+60 000.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_201",
@@ -7683,7 +8341,8 @@
         "x ≠ −2"
       ],
       "answer": 0,
-      "explanation": "3x+6≥0 nên x≥−2."
+      "explanation": "3x+6≥0 nên x≥−2.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_202",
@@ -7697,7 +8356,8 @@
         "x ≠ 2"
       ],
       "answer": 1,
-      "explanation": "10−5x≥0 nên x≤2."
+      "explanation": "10−5x≥0 nên x≤2.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_203",
@@ -7711,7 +8371,8 @@
         "−81"
       ],
       "answer": 1,
-      "explanation": "√(a²)=|a|=9."
+      "explanation": "√(a²)=|a|=9.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_204",
@@ -7725,7 +8386,8 @@
         "14√3"
       ],
       "answer": 0,
-      "explanation": "252=36·7 nên căn bằng 6√7."
+      "explanation": "252=36·7 nên căn bằng 6√7.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_205",
@@ -7739,7 +8401,8 @@
         "√39"
       ],
       "answer": 0,
-      "explanation": "2√12=4√3 và √27=3√3."
+      "explanation": "2√12=4√3 và √27=3√3.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_206",
@@ -7753,7 +8416,8 @@
         "5√3/3"
       ],
       "answer": 0,
-      "explanation": "Nhân cả tử và mẫu với √5."
+      "explanation": "Nhân cả tử và mẫu với √5.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_207",
@@ -7767,7 +8431,8 @@
         "0,9"
       ],
       "answer": 1,
-      "explanation": "0,9−0,4=0,5. Đáp án đúng là B."
+      "explanation": "0,9−0,4=0,5. Đáp án đúng là B.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_208",
@@ -7781,7 +8446,8 @@
         "2,9"
       ],
       "answer": 2,
-      "explanation": "√8≈2,828 nhỏ hơn 2,9; √10≈3,162 và 3,1."
+      "explanation": "√8≈2,828 nhỏ hơn 2,9; √10≈3,162 và 3,1.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_209",
@@ -7795,7 +8461,8 @@
         "9"
       ],
       "answer": 2,
-      "explanation": "8³=512."
+      "explanation": "8³=512.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_210",
@@ -7809,7 +8476,8 @@
         "8"
       ],
       "answer": 1,
-      "explanation": "8x=48 nên x=6."
+      "explanation": "8x=48 nên x=6.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_211",
@@ -7823,7 +8491,8 @@
         "8"
       ],
       "answer": 2,
-      "explanation": "4x−8=2x+6 nên 2x=14, x=7."
+      "explanation": "4x−8=2x+6 nên 2x=14, x=7.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_212",
@@ -7837,7 +8506,8 @@
         "x≥−3"
       ],
       "answer": 0,
-      "explanation": "6x≤18 nên x≤3."
+      "explanation": "6x≤18 nên x≤3.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_213",
@@ -7851,7 +8521,8 @@
         "x<3"
       ],
       "answer": 1,
-      "explanation": "Chia cho −5 phải đổi chiều."
+      "explanation": "Chia cho −5 phải đổi chiều.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_214",
@@ -7865,7 +8536,8 @@
         "x≤3"
       ],
       "answer": 1,
-      "explanation": "−7x≥21 nên x≤−3."
+      "explanation": "−7x≥21 nên x≤−3.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_215",
@@ -7879,21 +8551,8 @@
         "(7;8)"
       ],
       "answer": 0,
-      "explanation": "Cộng hai phương trình: 2x=18; x=9, y=6."
-    },
-    {
-      "id": "l9_c1_t_tn_216",
-      "subject": "t",
-      "type": "tn",
-      "question": "Hệ 2x+y=13; x+y=8 có nghiệm:",
-      "options": [
-        "(4;4)",
-        "(5;3)",
-        "(6;2)",
-        "(3;5)"
-      ],
-      "answer": 1,
-      "explanation": "Trừ hai phương trình được x=5, y=3."
+      "explanation": "Cộng hai phương trình: 2x=18; x=9, y=6.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_217",
@@ -7907,7 +8566,8 @@
         "52"
       ],
       "answer": 1,
-      "explanation": "Số bé=(84−16)/2=34."
+      "explanation": "Số bé=(84−16)/2=34.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_218",
@@ -7921,7 +8581,8 @@
         "55 km/h"
       ],
       "answer": 2,
-      "explanation": "v=s/t=150/3=50 km/h."
+      "explanation": "v=s/t=150/3=50 km/h.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_219",
@@ -7935,7 +8596,8 @@
         "740 000"
       ],
       "answer": 2,
-      "explanation": "Giảm 80 000 đồng, còn 720 000 đồng."
+      "explanation": "Giảm 80 000 đồng, còn 720 000 đồng.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_220",
@@ -7949,7 +8611,8 @@
         "300 000"
       ],
       "answer": 2,
-      "explanation": "250 000×1,1=275 000 đồng."
+      "explanation": "250 000×1,1=275 000 đồng.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_221",
@@ -7963,7 +8626,8 @@
         "−9"
       ],
       "answer": 2,
-      "explanation": "Hệ số góc là hệ số của x."
+      "explanation": "Hệ số góc là hệ số của x.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_222",
@@ -7977,7 +8641,8 @@
         "(−12;0)"
       ],
       "answer": 1,
-      "explanation": "Cho x=0 thì y=−12."
+      "explanation": "Cho x=0 thì y=−12.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_223",
@@ -7991,7 +8656,8 @@
         "10"
       ],
       "answer": 0,
-      "explanation": "Cho y=0: 5x+10=0 nên x=−2."
+      "explanation": "Cho y=0: 5x+10=0 nên x=−2.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_224",
@@ -8005,7 +8671,8 @@
         "y=−4x+6"
       ],
       "answer": 1,
-      "explanation": "Hai đường thẳng song song phân biệt có cùng hệ số góc."
+      "explanation": "Hai đường thẳng song song phân biệt có cùng hệ số góc.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_225",
@@ -8019,7 +8686,8 @@
         "5/4"
       ],
       "answer": 2,
-      "explanation": "sin α=√(1−9/25)=4/5."
+      "explanation": "sin α=√(1−9/25)=4/5.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_226",
@@ -8033,7 +8701,8 @@
         "12/5"
       ],
       "answer": 1,
-      "explanation": "Tam giác tỉ lệ 5−12−13 nên cos=12/13."
+      "explanation": "Tam giác tỉ lệ 5−12−13 nên cos=12/13.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_227",
@@ -8047,7 +8716,8 @@
         "90°"
       ],
       "answer": 0,
-      "explanation": "Trong góc nhọn, sin 30°=1/2."
+      "explanation": "Trong góc nhọn, sin 30°=1/2.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_228",
@@ -8061,7 +8731,8 @@
         "35 cm"
       ],
       "answer": 1,
-      "explanation": "√(15²+20²)=25."
+      "explanation": "√(15²+20²)=25.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_229",
@@ -8075,7 +8746,8 @@
         "26 cm"
       ],
       "answer": 2,
-      "explanation": "√(25²−7²)=24."
+      "explanation": "√(25²−7²)=24.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_230",
@@ -8089,7 +8761,8 @@
         "84°"
       ],
       "answer": 0,
-      "explanation": "Góc nội tiếp bằng nửa cung bị chắn."
+      "explanation": "Góc nội tiếp bằng nửa cung bị chắn.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_231",
@@ -8103,7 +8776,8 @@
         "144°"
       ],
       "answer": 1,
-      "explanation": "Góc ở tâm bằng số đo cung bị chắn."
+      "explanation": "Góc ở tâm bằng số đo cung bị chắn.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_232",
@@ -8117,7 +8791,8 @@
         "Không cắt dây"
       ],
       "answer": 1,
-      "explanation": "Đường vuông góc từ tâm đến dây đi qua trung điểm dây."
+      "explanation": "Đường vuông góc từ tâm đến dây đi qua trung điểm dây.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_233",
@@ -8131,7 +8806,8 @@
         "44 cm²"
       ],
       "answer": 0,
-      "explanation": "S=16×11/2=88 cm²."
+      "explanation": "S=16×11/2=88 cm².",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_234",
@@ -8145,7 +8821,8 @@
         "60 cm²"
       ],
       "answer": 2,
-      "explanation": "S=(8+14)×5/2=55 cm²."
+      "explanation": "S=(8+14)×5/2=55 cm².",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_235",
@@ -8159,7 +8836,8 @@
         "25:4"
       ],
       "answer": 1,
-      "explanation": "Tỉ số diện tích là bình phương tỉ số đồng dạng."
+      "explanation": "Tỉ số diện tích là bình phương tỉ số đồng dạng.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_236",
@@ -8173,7 +8851,8 @@
         "24 cm"
       ],
       "answer": 1,
-      "explanation": "(9+15)/2=12 cm."
+      "explanation": "(9+15)/2=12 cm.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_237",
@@ -8187,7 +8866,8 @@
         "9"
       ],
       "answer": 1,
-      "explanation": "Tổng 28 chia 4 bằng 7."
+      "explanation": "Tổng 28 chia 4 bằng 7.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_238",
@@ -8201,7 +8881,8 @@
         "16"
       ],
       "answer": 2,
-      "explanation": "Tổng tần số 4+6+5=15."
+      "explanation": "Tổng tần số 4+6+5=15.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_239",
@@ -8215,7 +8896,8 @@
         "2/3"
       ],
       "answer": 2,
-      "explanation": "Có 3 mặt chẵn trong 6 mặt."
+      "explanation": "Có 3 mặt chẵn trong 6 mặt.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_240",
@@ -8229,7 +8911,8 @@
         "4/5"
       ],
       "answer": 1,
-      "explanation": "4/10=2/5."
+      "explanation": "4/10=2/5.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_241",
@@ -8243,7 +8926,8 @@
         "2,6 triệu"
       ],
       "answer": 1,
-      "explanation": "2 000 000×1,06=2 120 000. Đáp án đúng là B."
+      "explanation": "2 000 000×1,06=2 120 000. Đáp án đúng là B.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_242",
@@ -8257,7 +8941,8 @@
         "9"
       ],
       "answer": 0,
-      "explanation": "Chu kỳ chữ số tận cùng 7,9,3,1; số mũ 4 cho tận cùng 1."
+      "explanation": "Chu kỳ chữ số tận cùng 7,9,3,1; số mũ 4 cho tận cùng 1.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_243",
@@ -8271,7 +8956,8 @@
         "12"
       ],
       "answer": 2,
-      "explanation": "Hàng chục có 3 lựa chọn; hàng đơn vị có 3 lựa chọn: 9. Đáp án C."
+      "explanation": "Hàng chục có 3 lựa chọn; hàng đơn vị có 3 lựa chọn: 9. Đáp án C.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_tn_244",
@@ -8285,7 +8971,8 @@
         "2a>2b"
       ],
       "answer": 1,
-      "explanation": "Nhân hai vế với số âm −3 thì đổi chiều."
+      "explanation": "Nhân hai vế với số âm −3 thì đổi chiều.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_245",
@@ -8299,7 +8986,8 @@
         "√3"
       ],
       "answer": 1,
-      "explanation": "√((5−2)²)=|3|=3."
+      "explanation": "√((5−2)²)=|3|=3.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_246",
@@ -8313,7 +9001,8 @@
         "Vô nghiệm"
       ],
       "answer": 3,
-      "explanation": "0 không thể bằng 5 nên vô nghiệm."
+      "explanation": "0 không thể bằng 5 nên vô nghiệm.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_247",
@@ -8327,7 +9016,8 @@
         "Hai nghiệm"
       ],
       "answer": 2,
-      "explanation": "Phương trình thứ hai là bội của phương trình thứ nhất."
+      "explanation": "Phương trình thứ hai là bội của phương trình thứ nhất.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_tn_248",
@@ -8341,7 +9031,8 @@
         "9"
       ],
       "answer": 1,
-      "explanation": "3×4−8+1=5."
+      "explanation": "3×4−8+1=5.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_249",
@@ -8355,7 +9046,8 @@
         "220°"
       ],
       "answer": 1,
-      "explanation": "Góc nội tiếp bằng nửa số đo cung."
+      "explanation": "Góc nội tiếp bằng nửa số đo cung.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_tn_250",
@@ -8369,7 +9061,8 @@
         "9"
       ],
       "answer": 1,
-      "explanation": "Chu vi tỉ lệ với cạnh tương ứng."
+      "explanation": "Chu vi tỉ lệ với cạnh tương ứng.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_081",
@@ -8386,7 +9079,8 @@
         2,
         3
       ],
-      "explanation": "5x−10≥0 nên x≥2."
+      "explanation": "5x−10≥0 nên x≥2.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_082",
@@ -8404,7 +9098,8 @@
         1,
         3
       ],
-      "explanation": "Các biểu thức dưới căn/mẫu luôn dương."
+      "explanation": "Các biểu thức dưới căn/mẫu luôn dương.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_083",
@@ -8422,7 +9117,8 @@
         2,
         3
       ],
-      "explanation": "Căn bậc hai chính luôn không âm; căn bậc ba giữ dấu."
+      "explanation": "Căn bậc hai chính luôn không âm; căn bậc ba giữ dấu.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_084",
@@ -8441,7 +9137,8 @@
         2,
         3
       ],
-      "explanation": "3x≤9 nên x≤3."
+      "explanation": "3x≤9 nên x≤3.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_085",
@@ -8459,7 +9156,8 @@
         1,
         2
       ],
-      "explanation": "Chia bất đẳng thức cuối cho −3 phải đổi chiều thành x>−2."
+      "explanation": "Chia bất đẳng thức cuối cho −3 phải đổi chiều thành x>−2.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_086",
@@ -8477,7 +9175,8 @@
         1,
         2
       ],
-      "explanation": "Thay từng cặp vào biểu thức; ba cặp đầu cho 10."
+      "explanation": "Thay từng cặp vào biểu thức; ba cặp đầu cho 10.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_087",
@@ -8494,25 +9193,8 @@
         0,
         2
       ],
-      "explanation": "Hệ số góc cùng bằng −1, tung độ gốc khác nhau."
-    },
-    {
-      "id": "l9_c1_t_chon_088",
-      "subject": "t",
-      "type": "chon",
-      "question": "Chọn các điểm thuộc đồ thị y=2x−3.",
-      "options": [
-        "(0;−3)",
-        "(1;−1)",
-        "(2;1)",
-        "(3;2)"
-      ],
-      "answers": [
-        0,
-        1,
-        2
-      ],
-      "explanation": "Thay x vào hàm số; ba điểm đầu thỏa mãn."
+      "explanation": "Hệ số góc cùng bằng −1, tung độ gốc khác nhau.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_089",
@@ -8530,7 +9212,8 @@
         1,
         2
       ],
-      "explanation": "cot α=kề/đối."
+      "explanation": "cot α=kề/đối.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_090",
@@ -8548,7 +9231,8 @@
         1,
         3
       ],
-      "explanation": "Các bộ thỏa mãn định lý Pythagore."
+      "explanation": "Các bộ thỏa mãn định lý Pythagore.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_091",
@@ -8566,7 +9250,8 @@
         1,
         2
       ],
-      "explanation": "Dây chỉ đi qua tâm khi là đường kính."
+      "explanation": "Dây chỉ đi qua tâm khi là đường kính.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_092",
@@ -8584,7 +9269,8 @@
         1,
         2
       ],
-      "explanation": "Góc nội tiếp bằng nửa góc ở tâm cùng chắn một cung."
+      "explanation": "Góc nội tiếp bằng nửa góc ở tâm cùng chắn một cung.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_093",
@@ -8602,7 +9288,8 @@
         1,
         2
       ],
-      "explanation": "Diện tích hình chữ nhật bằng dài nhân rộng."
+      "explanation": "Diện tích hình chữ nhật bằng dài nhân rộng.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_chon_094",
@@ -8620,7 +9307,8 @@
         1,
         2
       ],
-      "explanation": "Cạnh tương ứng tỉ lệ, không nhất thiết bằng nhau."
+      "explanation": "Cạnh tương ứng tỉ lệ, không nhất thiết bằng nhau.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_095",
@@ -8639,7 +9327,8 @@
         2,
         3
       ],
-      "explanation": "Tổng 10 viên; các xác suất lần lượt 4/10,4/10,2/10,8/10."
+      "explanation": "Tổng 10 viên; các xác suất lần lượt 4/10,4/10,2/10,8/10.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_096",
@@ -8657,7 +9346,8 @@
         1,
         2
       ],
-      "explanation": "Ba bộ đầu có tổng 18."
+      "explanation": "Ba bộ đầu có tổng 18.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_097",
@@ -8675,7 +9365,8 @@
         1,
         2
       ],
-      "explanation": "400 000×15%=60 000; còn 340 000."
+      "explanation": "400 000×15%=60 000; còn 340 000.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_chon_098",
@@ -8693,7 +9384,8 @@
         1,
         2
       ],
-      "explanation": "Các số phù hợp là −2, −1, 0, 1, 2; trong các lựa chọn có −2,−1,2."
+      "explanation": "Các số phù hợp là −2, −1, 0, 1, 2; trong các lựa chọn có −2,−1,2.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_099",
@@ -8711,7 +9403,8 @@
         1,
         3
       ],
-      "explanation": "Các mẫu x²+2, |x|+4, x²+0,5 luôn dương."
+      "explanation": "Các mẫu x²+2, |x|+4, x²+0,5 luôn dương.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_chon_100",
@@ -8729,7 +9422,8 @@
         1,
         2
       ],
-      "explanation": "Cộng/trừ giữ chiều; nhân số âm đổi chiều."
+      "explanation": "Cộng/trừ giữ chiều; nhân số âm đổi chiều.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_dt_121",
@@ -8737,7 +9431,11 @@
       "type": "dt",
       "question": "Tìm điều kiện xác định của √(7x−21): x ≥ ?",
       "answer": "3",
-      "explanation": "7x−21≥0 nên x≥3."
+      "explanation": "7x−21≥0 nên x≥3.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "3"
+      ]
     },
     {
       "id": "l9_c1_t_dt_122",
@@ -8745,7 +9443,11 @@
       "type": "dt",
       "question": "Tính ∛(−729).",
       "answer": "-9",
-      "explanation": "(−9)³=−729."
+      "explanation": "(−9)³=−729.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "-9"
+      ]
     },
     {
       "id": "l9_c1_t_dt_123",
@@ -8753,7 +9455,11 @@
       "type": "dt",
       "question": "Rút gọn √(972)=a√3. Tìm a.",
       "answer": "18",
-      "explanation": "972=324×3."
+      "explanation": "972=324×3.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "18"
+      ]
     },
     {
       "id": "l9_c1_t_dt_124",
@@ -8761,7 +9467,11 @@
       "type": "dt",
       "question": "Tính √1,44.",
       "answer": "1,2",
-      "explanation": "1,2²=1,44."
+      "explanation": "1,2²=1,44.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "1,2"
+      ]
     },
     {
       "id": "l9_c1_t_dt_125",
@@ -8769,7 +9479,11 @@
       "type": "dt",
       "question": "Với x=−8, tính √(x²)−|x|.",
       "answer": "0",
-      "explanation": "Hai biểu thức đều bằng 8."
+      "explanation": "Hai biểu thức đều bằng 8.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "0"
+      ]
     },
     {
       "id": "l9_c1_t_dt_126",
@@ -8777,7 +9491,11 @@
       "type": "dt",
       "question": "Giải 9x+4=67. Tìm x.",
       "answer": "7",
-      "explanation": "9x=63 nên x=7."
+      "explanation": "9x=63 nên x=7.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "7"
+      ]
     },
     {
       "id": "l9_c1_t_dt_127",
@@ -8785,7 +9503,11 @@
       "type": "dt",
       "question": "Giải 5(x−3)=2x+6. Tìm x.",
       "answer": "7",
-      "explanation": "5x−15=2x+6 nên 3x=21."
+      "explanation": "5x−15=2x+6 nên 3x=21.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "7"
+      ]
     },
     {
       "id": "l9_c1_t_dt_128",
@@ -8793,7 +9515,11 @@
       "type": "dt",
       "question": "Giải 18−4x<2. Giá trị nguyên nhỏ nhất thỏa mãn là:",
       "answer": "5",
-      "explanation": "−4x<−16 nên x>4; số nguyên nhỏ nhất là 5."
+      "explanation": "−4x<−16 nên x>4; số nguyên nhỏ nhất là 5.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "5"
+      ]
     },
     {
       "id": "l9_c1_t_dt_129",
@@ -8801,7 +9527,11 @@
       "type": "dt",
       "question": "Giải 7x−9≥26. Giá trị nguyên nhỏ nhất của x là:",
       "answer": "5",
-      "explanation": "7x≥35 nên x≥5."
+      "explanation": "7x≥35 nên x≥5.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "5"
+      ]
     },
     {
       "id": "l9_c1_t_dt_130",
@@ -8809,7 +9539,11 @@
       "type": "dt",
       "question": "Giải (3x+2)/5=7. Tìm x.",
       "answer": "11",
-      "explanation": "3x+2=35 nên x=11."
+      "explanation": "3x+2=35 nên x=11.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "11"
+      ]
     },
     {
       "id": "l9_c1_t_dt_131",
@@ -8817,7 +9551,11 @@
       "type": "dt",
       "question": "Hệ x+y=26; x−y=8 có x bằng:",
       "answer": "17",
-      "explanation": "Cộng hai phương trình được 2x=34."
+      "explanation": "Cộng hai phương trình được 2x=34.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "17"
+      ]
     },
     {
       "id": "l9_c1_t_dt_132",
@@ -8825,7 +9563,11 @@
       "type": "dt",
       "question": "Hệ x+y=26; x−y=8 có y bằng:",
       "answer": "9",
-      "explanation": "x=17 nên y=9."
+      "explanation": "x=17 nên y=9.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "9"
+      ]
     },
     {
       "id": "l9_c1_t_dt_133",
@@ -8833,7 +9575,11 @@
       "type": "dt",
       "question": "Hai số có tổng 108, hiệu 22. Số lớn là:",
       "answer": "65",
-      "explanation": "(108+22)/2=65."
+      "explanation": "(108+22)/2=65.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "65"
+      ]
     },
     {
       "id": "l9_c1_t_dt_134",
@@ -8841,7 +9587,11 @@
       "type": "dt",
       "question": "Một số có hai chữ số, tổng chữ số 11; chữ số hàng chục hơn hàng đơn vị 3. Số đó là:",
       "answer": "74",
-      "explanation": "Hai chữ số là 7 và 4."
+      "explanation": "Hai chữ số là 7 và 4.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "74"
+      ]
     },
     {
       "id": "l9_c1_t_dt_135",
@@ -8849,7 +9599,11 @@
       "type": "dt",
       "question": "Với y=6x−5, tính y khi x=−2.",
       "answer": "-17",
-      "explanation": "y=−12−5=−17."
+      "explanation": "y=−12−5=−17.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "-17"
+      ]
     },
     {
       "id": "l9_c1_t_dt_136",
@@ -8857,7 +9611,11 @@
       "type": "dt",
       "question": "Hệ số góc của y=13−4x là:",
       "answer": "-4",
-      "explanation": "Viết thành y=−4x+13."
+      "explanation": "Viết thành y=−4x+13.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "-4"
+      ]
     },
     {
       "id": "l9_c1_t_dt_137",
@@ -8865,7 +9623,11 @@
       "type": "dt",
       "question": "Đường thẳng y=9x−36 cắt trục hoành tại hoành độ:",
       "answer": "4",
-      "explanation": "Cho y=0 được x=4."
+      "explanation": "Cho y=0 được x=4.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "4"
+      ]
     },
     {
       "id": "l9_c1_t_dt_138",
@@ -8873,15 +9635,11 @@
       "type": "dt",
       "question": "Đường thẳng y=5x+17 cắt trục tung tại tung độ:",
       "answer": "17",
-      "explanation": "Cho x=0 thì y=17."
-    },
-    {
-      "id": "l9_c1_t_dt_139",
-      "subject": "t",
-      "type": "dt",
-      "question": "Tam giác vuông có hai cạnh góc vuông 20 cm và 21 cm. Cạnh huyền dài bao nhiêu cm?",
-      "answer": "29",
-      "explanation": "√(400+441)=29."
+      "explanation": "Cho x=0 thì y=17.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "17"
+      ]
     },
     {
       "id": "l9_c1_t_dt_140",
@@ -8889,7 +9647,11 @@
       "type": "dt",
       "question": "Tam giác vuông có cạnh huyền 41 cm và một cạnh góc vuông 9 cm. Cạnh còn lại dài bao nhiêu cm?",
       "answer": "40",
-      "explanation": "√(1681−81)=40."
+      "explanation": "√(1681−81)=40.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "40"
+      ]
     },
     {
       "id": "l9_c1_t_dt_141",
@@ -8897,7 +9659,11 @@
       "type": "dt",
       "question": "Nếu cos α=5/13 và α nhọn thì sin α bằng:",
       "answer": "12/13",
-      "explanation": "sin α=√(1−25/169)=12/13."
+      "explanation": "sin α=√(1−25/169)=12/13.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "12/13"
+      ]
     },
     {
       "id": "l9_c1_t_dt_142",
@@ -8905,7 +9671,11 @@
       "type": "dt",
       "question": "Nếu tan α=√3 và α nhọn thì α bằng bao nhiêu độ?",
       "answer": "60",
-      "explanation": "tan 60°=√3."
+      "explanation": "tan 60°=√3.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "60"
+      ]
     },
     {
       "id": "l9_c1_t_dt_143",
@@ -8913,7 +9683,11 @@
       "type": "dt",
       "question": "Góc nội tiếp chắn cung 154° có số đo bao nhiêu độ?",
       "answer": "77",
-      "explanation": "154°/2=77°."
+      "explanation": "154°/2=77°.",
+      "level": "NB-TH",
+      "acceptedAnswers": [
+        "77"
+      ]
     },
     {
       "id": "l9_c1_t_dt_144",
@@ -8921,7 +9695,11 @@
       "type": "dt",
       "question": "Góc ở tâm 136° chắn cung nhỏ có số đo bao nhiêu độ?",
       "answer": "136",
-      "explanation": "Góc ở tâm bằng số đo cung nhỏ."
+      "explanation": "Góc ở tâm bằng số đo cung nhỏ.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "136"
+      ]
     },
     {
       "id": "l9_c1_t_dt_145",
@@ -8929,7 +9707,11 @@
       "type": "dt",
       "question": "Tam giác có đáy 30 cm và chiều cao 12 cm. Diện tích là bao nhiêu cm²?",
       "answer": "180",
-      "explanation": "30×12/2=180."
+      "explanation": "30×12/2=180.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "180"
+      ]
     },
     {
       "id": "l9_c1_t_dt_146",
@@ -8937,7 +9719,11 @@
       "type": "dt",
       "question": "Hai tam giác đồng dạng có tỉ số cạnh 4:7. Tỉ số diện tích là:",
       "answer": "16/49",
-      "explanation": "Bình phương tỉ số cạnh."
+      "explanation": "Bình phương tỉ số cạnh.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "16/49"
+      ]
     },
     {
       "id": "l9_c1_t_dt_147",
@@ -8945,7 +9731,11 @@
       "type": "dt",
       "question": "Dữ liệu 3, 5, 7, 9, 11 có trung bình cộng là:",
       "answer": "7",
-      "explanation": "Tổng 35 chia 5 bằng 7."
+      "explanation": "Tổng 35 chia 5 bằng 7.",
+      "level": "VD",
+      "acceptedAnswers": [
+        "7"
+      ]
     },
     {
       "id": "l9_c1_t_dt_148",
@@ -8953,7 +9743,11 @@
       "type": "dt",
       "question": "Gieo xúc xắc cân đối. Xác suất xuất hiện số lớn hơn 4 là:",
       "answer": "1/3",
-      "explanation": "Các mặt thuận lợi 5 và 6: 2/6."
+      "explanation": "Các mặt thuận lợi 5 và 6: 2/6.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "1/3"
+      ]
     },
     {
       "id": "l9_c1_t_dt_149",
@@ -8961,7 +9755,11 @@
       "type": "dt",
       "question": "Một món hàng 960 000 đồng giảm 25%. Giá sau giảm là bao nhiêu nghìn đồng?",
       "answer": "720",
-      "explanation": "Giảm 240 000, còn 720 000 đồng."
+      "explanation": "Giảm 240 000, còn 720 000 đồng.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "720"
+      ]
     },
     {
       "id": "l9_c1_t_dt_150",
@@ -8969,7 +9767,11 @@
       "type": "dt",
       "question": "Chữ số tận cùng của 3^8 là:",
       "answer": "1",
-      "explanation": "Chu kỳ tận cùng 3,9,7,1; số mũ chia hết cho 4."
+      "explanation": "Chu kỳ tận cùng 3,9,7,1; số mũ chia hết cho 4.",
+      "level": "VDC",
+      "acceptedAnswers": [
+        "1"
+      ]
     },
     {
       "id": "l9_c1_t_noi_041",
@@ -9012,7 +9814,8 @@
           "right": "Mọi x ∈ ℝ"
         }
       ],
-      "explanation": "Xét biểu thức dưới căn không âm; nếu căn ở mẫu thì phải dương."
+      "explanation": "Xét biểu thức dưới căn không âm; nếu căn ở mẫu thì phải dương.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_noi_042",
@@ -9055,7 +9858,8 @@
           "right": "15√3"
         }
       ],
-      "explanation": "Tách thừa số chính phương lớn nhất khỏi dấu căn."
+      "explanation": "Tách thừa số chính phương lớn nhất khỏi dấu căn.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_noi_043",
@@ -9098,7 +9902,8 @@
           "right": "x ≥ 12"
         }
       ],
-      "explanation": "Giải từng bất phương trình, chú ý đổi chiều khi chia số âm."
+      "explanation": "Giải từng bất phương trình, chú ý đổi chiều khi chia số âm.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_noi_044",
@@ -9141,7 +9946,8 @@
           "right": "(3;5)"
         }
       ],
-      "explanation": "Giải bằng cộng đại số hoặc thế."
+      "explanation": "Giải bằng cộng đại số hoặc thế.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_045",
@@ -9184,7 +9990,8 @@
           "right": "0,5"
         }
       ],
-      "explanation": "Hệ số góc là hệ số của x."
+      "explanation": "Hệ số góc là hệ số của x.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_046",
@@ -9227,7 +10034,8 @@
           "right": "Kề / đối"
         }
       ],
-      "explanation": "Nhớ định nghĩa các tỉ số lượng giác của góc nhọn."
+      "explanation": "Nhớ định nghĩa các tỉ số lượng giác của góc nhọn.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_047",
@@ -9270,7 +10078,8 @@
           "right": "Cạnh huyền 29"
         }
       ],
-      "explanation": "Áp dụng định lý Pythagore."
+      "explanation": "Áp dụng định lý Pythagore.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_noi_048",
@@ -9313,7 +10122,8 @@
           "right": "Dùng các cột để biểu diễn số liệu"
         }
       ],
-      "explanation": "Phân biệt tần số, tổng tần số và số trung bình."
+      "explanation": "Phân biệt tần số, tổng tần số và số trung bình.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_noi_049",
@@ -9356,7 +10166,8 @@
           "right": "1/4"
         }
       ],
-      "explanation": "Xác suất bằng số kết quả thuận lợi chia tổng số kết quả đồng khả năng."
+      "explanation": "Xác suất bằng số kết quả thuận lợi chia tổng số kết quả đồng khả năng.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_noi_050",
@@ -9399,7 +10210,8 @@
           "right": "0,93"
         }
       ],
-      "explanation": "Tăng p% nhân 1+p%; giảm p% nhân 1−p%."
+      "explanation": "Tăng p% nhân 1+p%; giảm p% nhân 1−p%.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_sx_041",
@@ -9412,13 +10224,9 @@
         "Chia hai vế cho 6",
         "Kết luận x=6"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Cô lập 6x rồi chia cho 6."
+      "answer": "Cộng 11 hai vế; Thu được 6x=36; Chia hai vế cho 6; Kết luận x=6",
+      "explanation": "Cô lập 6x rồi chia cho 6.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_sx_042",
@@ -9431,13 +10239,9 @@
         "Chia cho −4 và đổi chiều",
         "Kết luận x<−4"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Chia bất đẳng thức cho số âm phải đổi chiều."
+      "answer": "Trừ 3 hai vế; Thu được −4x>16; Chia cho −4 và đổi chiều; Kết luận x<−4",
+      "explanation": "Chia bất đẳng thức cho số âm phải đổi chiều.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_sx_043",
@@ -9450,13 +10254,9 @@
         "Chia cho 5 được x≥−2",
         "Kết luận điều kiện x≥−2"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Biểu thức dưới căn phải không âm."
+      "answer": "Yêu cầu 5x+10≥0; Chuyển vế 5x≥−10; Chia cho 5 được x≥−2; Kết luận điều kiện x≥−2",
+      "explanation": "Biểu thức dưới căn phải không âm.",
+      "level": "NB-TH"
     },
     {
       "id": "l9_c1_t_sx_044",
@@ -9469,13 +10269,9 @@
         "Tính √196=14",
         "Kết quả 14√3"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Đưa thừa số chính phương ra ngoài căn."
+      "answer": "Phân tích 588=196×3; Viết √588=√196×√3; Tính √196=14; Kết quả 14√3",
+      "explanation": "Đưa thừa số chính phương ra ngoài căn.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_045",
@@ -9488,13 +10284,9 @@
         "Thay vào x+y=23 được y=8",
         "Kết luận nghiệm (15;8)"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Khử y bằng phép cộng rồi thế tìm y."
+      "answer": "Cộng hai phương trình được 2x=30; Suy ra x=15; Thay vào x+y=23 được y=8; Kết luận nghiệm (15;8)",
+      "explanation": "Khử y bằng phép cộng rồi thế tìm y.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_046",
@@ -9507,13 +10299,9 @@
         "Suy ra x=6",
         "Giao điểm (6;0)"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Trên trục hoành, tung độ bằng 0."
+      "answer": "Đặt y=0; Giải 3x−18=0; Suy ra x=6; Giao điểm (6;0)",
+      "explanation": "Trên trục hoành, tung độ bằng 0.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_047",
@@ -9526,13 +10314,9 @@
         "Rút gọn nếu cần",
         "Kết quả cos α=12/13"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Cosin bằng cạnh kề chia cạnh huyền."
+      "answer": "Viết cos α=kề/huyền; Thay số cos α=12/13; Rút gọn nếu cần; Kết quả cos α=12/13",
+      "explanation": "Cosin bằng cạnh kề chia cạnh huyền.",
+      "level": "VD"
     },
     {
       "id": "l9_c1_t_sx_048",
@@ -9545,13 +10329,9 @@
         "Tính 180/2",
         "Kết quả 90 cm²"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Áp dụng công thức diện tích tam giác."
+      "answer": "Viết S=đáy×cao/2; Thay số S=18×10/2; Tính 180/2; Kết quả 90 cm²",
+      "explanation": "Áp dụng công thức diện tích tam giác.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_sx_049",
@@ -9564,13 +10344,9 @@
         "Có 5 kết quả thuận lợi",
         "Xác suất 5/10=1/2"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Đếm số kết quả thuận lợi trên tổng số kết quả."
+      "answer": "Có 10 kết quả đồng khả năng; Các số chẵn là 2, 4, 6, 8, 10; Có 5 kết quả thuận lợi; Xác suất 5/10=1/2",
+      "explanation": "Đếm số kết quả thuận lợi trên tổng số kết quả.",
+      "level": "VDC"
     },
     {
       "id": "l9_c1_t_sx_050",
@@ -9583,13 +10359,9 @@
         "Lấy 600 000−90 000",
         "Giá sau giảm là 510 000 đồng"
       ],
-      "answer": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "explanation": "Giá sau giảm bằng giá ban đầu trừ số tiền giảm."
+      "answer": "Tính số tiền giảm 600 000×15%; Số tiền giảm là 90 000 đồng; Lấy 600 000−90 000; Giá sau giảm là 510 000 đồng",
+      "explanation": "Giá sau giảm bằng giá ban đầu trừ số tiền giảm.",
+      "level": "VDC"
     }
   ]
 }

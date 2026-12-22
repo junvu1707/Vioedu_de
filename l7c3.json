@@ -1,0 +1,3880 @@
+{
+  "file": "l7c3",
+  "grade": 7,
+  "round": "c3",
+  "roundName": "Vòng cấp Xã/Phường (bám chủ điểm VioEdu L7)",
+  "totalQuestions": 236,
+  "summary": {
+    "bySubject": {
+      "t": 48,
+      "v": 39,
+      "tta": 32,
+      "a": 117
+    },
+    "byType": {
+      "tn": 94,
+      "chon": 35,
+      "dt": 51,
+      "noi": 28,
+      "sx": 28
+    },
+    "byLevel": {
+      "NB-TH": 67,
+      "VD": 93,
+      "VDC": 76
+    }
+  },
+  "questions": [
+    {
+      "id": "l7_c3_t_tn_001",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tính giá trị biểu thức: -3,2 + 4,75 = ?",
+      "options": [
+        "1,35",
+        "1,55",
+        "-1,55",
+        "7,95"
+      ],
+      "answer": 1,
+      "explanation": "-3,2 + 4,75 = 1,55."
+    },
+    {
+      "id": "l7_c3_t_tn_002",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Căn bậc hai số học của 256 là:",
+      "options": [
+        "16",
+        "-16",
+        "128",
+        "256"
+      ],
+      "answer": 0,
+      "explanation": "16² = 256 và 16 > 0."
+    },
+    {
+      "id": "l7_c3_t_tn_003",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số nào sau đây là SỐ VÔ TỈ?",
+      "options": [
+        "-9/10",
+        "0,6",
+        "√7",
+        "2,5"
+      ],
+      "answer": 2,
+      "explanation": "√7 không viết được dưới dạng số thập phân hữu hạn hoặc tuần hoàn."
+    },
+    {
+      "id": "l7_c3_t_tn_004",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Giá trị biểu thức: 48 - 30 : 5 + 2⁴ = ?",
+      "options": [
+        "42",
+        "36",
+        "48",
+        "58"
+      ],
+      "answer": 3,
+      "explanation": "48 - 6 + 16 = 58."
+    },
+    {
+      "id": "l7_c3_t_tn_005",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm x biết: |x - 5| = 7.",
+      "options": [
+        "x = 12 hoặc x = -2",
+        "x = 12",
+        "x = -2",
+        "x = 2 hoặc x = -12"
+      ],
+      "answer": 0,
+      "explanation": "x - 5 = 7 ⇒ x = 12; x - 5 = -7 ⇒ x = -2."
+    },
+    {
+      "id": "l7_c3_t_tn_006",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Hai đường thẳng song song bị một cát tuyến cắt, hai góc trong cùng phía có tính chất gì?",
+      "options": [
+        "Bằng nhau",
+        "Bù nhau (tổng 180°)",
+        "Phụ nhau",
+        "Đối đỉnh"
+      ],
+      "answer": 1,
+      "explanation": "Hai góc trong cùng phía bù nhau."
+    },
+    {
+      "id": "l7_c3_t_tn_007",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính: (0,7)² × 4 + 1,04 = ?",
+      "options": [
+        "3,92",
+        "2,04",
+        "3",
+        "4,04"
+      ],
+      "answer": 2,
+      "explanation": "0,49 × 4 + 1,04 = 1,96 + 1,04 = 3."
+    },
+    {
+      "id": "l7_c3_t_tn_008",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Một tam giác có hai góc bằng 74° và 52°. Số đo góc thứ ba là:",
+      "options": [
+        "64°",
+        "44°",
+        "126°",
+        "54°"
+      ],
+      "answer": 3,
+      "explanation": "180° - 74° - 52° = 54°."
+    },
+    {
+      "id": "l7_c3_t_tn_009",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Giá trị nhỏ nhất của biểu thức C = |x - 7| + 11 là:",
+      "options": [
+        "11",
+        "7",
+        "-7",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "|x - 7| ≥ 0 ⇒ C ≥ 11."
+    },
+    {
+      "id": "l7_c3_t_tn_010",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Tìm x biết: |4x + 3| = 11.",
+      "options": [
+        "x = 2",
+        "x = 2 hoặc x = -7/2",
+        "x = -7/2",
+        "x = 7/2 hoặc x = -2"
+      ],
+      "answer": 1,
+      "explanation": "4x + 3 = 11 ⇒ x = 2; 4x + 3 = -11 ⇒ x = -7/2."
+    },
+    {
+      "id": "l7_c3_t_tn_011",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tính giá trị biểu thức: -4,1 + 5,65 = ?",
+      "options": [
+        "1,35",
+        "1,55",
+        "-1,55",
+        "9,75"
+      ],
+      "answer": 1,
+      "explanation": "-4,1 + 5,65 = 1,55."
+    },
+    {
+      "id": "l7_c3_t_tn_012",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Căn bậc hai số học của 361 là:",
+      "options": [
+        "19",
+        "-19",
+        "180,5",
+        "361"
+      ],
+      "answer": 0,
+      "explanation": "19² = 361 và 19 > 0."
+    },
+    {
+      "id": "l7_c3_t_tn_013",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số nào sau đây là SỐ VÔ TỈ?",
+      "options": [
+        "-13/14",
+        "0,8",
+        "√13",
+        "3,25"
+      ],
+      "answer": 2,
+      "explanation": "√13 là số vô tỉ."
+    },
+    {
+      "id": "l7_c3_t_tn_014",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Giá trị biểu thức: 64 - 36 : 6 + 2⁴ = ?",
+      "options": [
+        "62",
+        "58",
+        "68",
+        "74"
+      ],
+      "answer": 3,
+      "explanation": "64 - 6 + 16 = 74."
+    },
+    {
+      "id": "l7_c3_t_tn_015",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm x biết: |x - 6| = 8.",
+      "options": [
+        "x = 14 hoặc x = -2",
+        "x = 14",
+        "x = -2",
+        "x = 2 hoặc x = -14"
+      ],
+      "answer": 0,
+      "explanation": "x - 6 = 8 ⇒ x = 14; x - 6 = -8 ⇒ x = -2."
+    },
+    {
+      "id": "l7_c3_t_tn_016",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Hai đường thẳng song song bị một cát tuyến cắt, hai góc so le trong có quan hệ gì?",
+      "options": [
+        "Bù nhau",
+        "Bằng nhau",
+        "Phụ nhau",
+        "Kề bù"
+      ],
+      "answer": 1,
+      "explanation": "Bằng nhau."
+    },
+    {
+      "id": "l7_c3_t_tn_017",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính: (0,8)² × 5 + 1,8 = ?",
+      "options": [
+        "4,2",
+        "3,8",
+        "5",
+        "5,8"
+      ],
+      "answer": 2,
+      "explanation": "0,64 × 5 + 1,8 = 3,2 + 1,8 = 5."
+    },
+    {
+      "id": "l7_c3_t_tn_018",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Một tam giác có hai góc bằng 76° và 58°. Số đo góc thứ ba là:",
+      "options": [
+        "56°",
+        "36°",
+        "134°",
+        "46°"
+      ],
+      "answer": 3,
+      "explanation": "180° - 76° - 58° = 46°."
+    },
+    {
+      "id": "l7_c3_t_tn_019",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Giá trị nhỏ nhất của biểu thức D = |x + 9| + 13 là:",
+      "options": [
+        "13",
+        "9",
+        "-9",
+        "22"
+      ],
+      "answer": 0,
+      "explanation": "|x + 9| ≥ 0 ⇒ D ≥ 13."
+    },
+    {
+      "id": "l7_c3_t_tn_020",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Tìm x biết: |5x - 4| = 16.",
+      "options": [
+        "x = 4",
+        "x = 4 hoặc x = -12/5",
+        "x = -12/5",
+        "x = 12/5 hoặc x = -4"
+      ],
+      "answer": 1,
+      "explanation": "5x - 4 = 16 ⇒ x = 4; 5x - 4 = -16 ⇒ x = -12/5."
+    },
+    {
+      "id": "l7_c3_t_chon_001",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các SỐ HỮU TỈ:",
+      "options": [
+        "-11/12",
+        "1,5",
+        "-8",
+        "√11"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "√11 là số vô tỉ."
+    },
+    {
+      "id": "l7_c3_t_chon_002",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về căn bậc hai số học:",
+      "options": [
+        "√256 = 16.",
+        "√324 = 18.",
+        "√0 = 0.",
+        "√25 = -5."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Căn bậc hai số học không âm."
+    },
+    {
+      "id": "l7_c3_t_chon_003",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về đường thẳng song song:",
+      "options": [
+        "Qua một điểm ở ngoài một đường thẳng chỉ có một đường thẳng song song với nó.",
+        "Hai đường thẳng phân biệt cùng vuông góc với đường thẳng thứ ba thì song song.",
+        "Hai góc so le trong tạo bởi cát tuyến và hai đường thẳng song song thì bằng nhau.",
+        "Hai góc đồng vị luôn phụ nhau."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Tiên đề Ơ-clit và tính chất đường thẳng song song."
+    },
+    {
+      "id": "l7_c3_t_chon_004",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về lũy thừa số hữu tỉ:",
+      "options": [
+        "(x/y)³ = x³/y³ (y ≠ 0).",
+        "x⁴ · x² = x⁶.",
+        "x⁵ : x² = x³ (x ≠ 0).",
+        "x⁰ = 0 (x ≠ 0)."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "x⁰ = 1."
+    },
+    {
+      "id": "l7_c3_t_chon_005",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các SỐ HỮU TỈ:",
+      "options": [
+        "-3/7",
+        "2,4",
+        "-12",
+        "√17"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "√17 là số vô tỉ."
+    },
+    {
+      "id": "l7_c3_t_chon_006",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về căn bậc hai số học:",
+      "options": [
+        "√361 = 19.",
+        "√400 = 20.",
+        "√0 = 0.",
+        "√49 = -7."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Căn bậc hai số học không âm."
+    },
+    {
+      "id": "l7_c3_t_chon_007",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về đường thẳng song song:",
+      "options": [
+        "Hai đường thẳng phân biệt cùng song song với đường thẳng thứ ba thì song song.",
+        "Hai góc đồng vị (a // b) bằng nhau.",
+        "Hai góc trong cùng phía (a // b) bù nhau.",
+        "Hai góc kề bù tổng 90°."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Hai góc kề bù tổng 180°."
+    },
+    {
+      "id": "l7_c3_t_chon_008",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về lũy thừa số hữu tỉ:",
+      "options": [
+        "(a/b)² = a²/b² (b ≠ 0).",
+        "a³ · a⁴ = a⁷.",
+        "a⁶ : a² = a⁴ (a ≠ 0).",
+        "a¹ = 0."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "a¹ = a."
+    },
+    {
+      "id": "l7_c3_t_dt_001",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính căn bậc hai số học của 324. (Chỉ điền số)",
+      "answer": "18",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "explanation": "18² = 324."
+    },
+    {
+      "id": "l7_c3_t_dt_002",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 48 - 30 : 5 + 2⁴ = ? (Chỉ điền số)",
+      "answer": "58",
+      "acceptedAnswers": [
+        "58"
+      ],
+      "explanation": "58."
+    },
+    {
+      "id": "l7_c3_t_dt_003",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính: (0,7)² × 4 + 1,04 = ? (Chỉ điền số)",
+      "answer": "3",
+      "acceptedAnswers": [
+        "3",
+        "3,0"
+      ],
+      "explanation": "3."
+    },
+    {
+      "id": "l7_c3_t_dt_004",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Góc thứ ba của tam giác có hai góc 74° và 52° là bao nhiêu độ? (Chỉ điền số)",
+      "answer": "54",
+      "acceptedAnswers": [
+        "54"
+      ],
+      "explanation": "54."
+    },
+    {
+      "id": "l7_c3_t_dt_005",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Giá trị nhỏ nhất của |x - 7| + 11 là bao nhiêu? (Chỉ điền số)",
+      "answer": "11",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "explanation": "11."
+    },
+    {
+      "id": "l7_c3_t_dt_006",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tìm nghiệm dương của |x - 5| = 7. (Chỉ điền số)",
+      "answer": "12",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "explanation": "12."
+    },
+    {
+      "id": "l7_c3_t_dt_007",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính căn bậc hai số học của 400. (Chỉ điền số)",
+      "answer": "20",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "explanation": "20² = 400."
+    },
+    {
+      "id": "l7_c3_t_dt_008",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 64 - 36 : 6 + 2⁴ = ? (Chỉ điền số)",
+      "answer": "74",
+      "acceptedAnswers": [
+        "74"
+      ],
+      "explanation": "74."
+    },
+    {
+      "id": "l7_c3_t_dt_009",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính: (0,8)² × 5 + 1,8 = ? (Chỉ điền số)",
+      "answer": "5",
+      "acceptedAnswers": [
+        "5",
+        "5,0"
+      ],
+      "explanation": "5."
+    },
+    {
+      "id": "l7_c3_t_dt_010",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Góc thứ ba của tam giác có hai góc 76° và 58° là bao nhiêu độ? (Chỉ điền số)",
+      "answer": "46",
+      "acceptedAnswers": [
+        "46"
+      ],
+      "explanation": "46."
+    },
+    {
+      "id": "l7_c3_t_dt_011",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Giá trị nhỏ nhất của |x + 9| + 13 là bao nhiêu? (Chỉ điền số)",
+      "answer": "13",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "explanation": "13."
+    },
+    {
+      "id": "l7_c3_t_dt_012",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tìm nghiệm dương của |x - 6| = 8. (Chỉ điền số)",
+      "answer": "14",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "explanation": "14."
+    },
+    {
+      "id": "l7_c3_t_noi_001",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối biểu thức ở cột trái với giá trị đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "√256",
+          "right": "16"
+        },
+        {
+          "left": "√324",
+          "right": "18"
+        },
+        {
+          "left": "-3,2 + 4,75",
+          "right": "1,55"
+        },
+        {
+          "left": "48 - 30 : 5 + 2⁴",
+          "right": "58"
+        }
+      ],
+      "explanation": "Số hữu tỉ và căn bậc hai số học."
+    },
+    {
+      "id": "l7_c3_t_noi_002",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối khái niệm hình học ở cột trái với tính chất đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "So le trong (a // b)",
+          "right": "Bằng nhau (so le)"
+        },
+        {
+          "left": "Trong cùng phía (a // b)",
+          "right": "Bù nhau (180°)"
+        },
+        {
+          "left": "Đồng vị (a // b)",
+          "right": "Bằng nhau (đồng vị)"
+        },
+        {
+          "left": "Tổng 3 góc tam giác",
+          "right": "180° (tam giác)"
+        }
+      ],
+      "explanation": "Tính chất góc và song song."
+    },
+    {
+      "id": "l7_c3_t_noi_003",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối biểu thức ở cột trái với giá trị đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "√361",
+          "right": "19"
+        },
+        {
+          "left": "√400",
+          "right": "20"
+        },
+        {
+          "left": "-4,1 + 5,65",
+          "right": "1,55"
+        },
+        {
+          "left": "64 - 36 : 6 + 2⁴",
+          "right": "74"
+        }
+      ],
+      "explanation": "Số hữu tỉ và căn bậc hai số học."
+    },
+    {
+      "id": "l7_c3_t_noi_004",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối khái niệm hình học ở cột trái với tính chất đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "So le trong (a // b)",
+          "right": "Bằng nhau (so le)"
+        },
+        {
+          "left": "Trong cùng phía (a // b)",
+          "right": "Bù nhau (180°)"
+        },
+        {
+          "left": "Đồng vị (a // b)",
+          "right": "Bằng nhau (đồng vị)"
+        },
+        {
+          "left": "Góc kề bù",
+          "right": "Bù nhau (kề bù)"
+        }
+      ],
+      "explanation": "Tính chất góc và song song."
+    },
+    {
+      "id": "l7_c3_t_sx_001",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các số hữu tỉ sau theo thứ tự TĂNG DẦN:",
+      "items": [
+        "2,8",
+        "-4,5",
+        "0",
+        "-1,6"
+      ],
+      "answer": "-4,5; -1,6; 0; 2,8",
+      "explanation": "-4,5 < -1,6 < 0 < 2,8."
+    },
+    {
+      "id": "l7_c3_t_sx_002",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các số hữu tỉ sau theo thứ tự GIẢM DẦN:",
+      "items": [
+        "-0,8",
+        "2,25",
+        "-3,1",
+        "1,1"
+      ],
+      "answer": "2,25; 1,1; -0,8; -3,1",
+      "explanation": "2,25 > 1,1 > -0,8 > -3,1."
+    },
+    {
+      "id": "l7_c3_t_sx_003",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các số hữu tỉ sau theo thứ tự TĂNG DẦN:",
+      "items": [
+        "3,4",
+        "-5,2",
+        "0",
+        "-2,1"
+      ],
+      "answer": "-5,2; -2,1; 0; 3,4",
+      "explanation": "-5,2 < -2,1 < 0 < 3,4."
+    },
+    {
+      "id": "l7_c3_t_sx_004",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các số hữu tỉ sau theo thứ tự GIẢM DẦN:",
+      "items": [
+        "-1,5",
+        "3,1",
+        "-4,2",
+        "0,9"
+      ],
+      "answer": "3,1; 0,9; -1,5; -4,2",
+      "explanation": "3,1 > 0,9 > -1,5 > -4,2."
+    },
+    {
+      "id": "l7_c3_v_tn_001",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ Hán Việt \"dân tộc\" có nghĩa là gì?",
+      "options": [
+        "Cộng đồng người gắn bó lâu đời về ngôn ngữ, văn hóa",
+        "Một vùng đất hẹp",
+        "Tập hợp các tỉnh thành",
+        "Khái niệm chỉ thời tiết"
+      ],
+      "answer": 0,
+      "explanation": "Cộng đồng người có chung lịch sử, văn hóa, ngôn ngữ."
+    },
+    {
+      "id": "l7_c3_v_tn_002",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Phó từ nào dưới đây biểu thị ý NGHĨA PHỦ ĐỊNH / TIẾP DIỄN?",
+      "options": [
+        "rất",
+        "chưa",
+        "khá",
+        "hơi"
+      ],
+      "answer": 1,
+      "explanation": "\"chưa\" là phó từ chỉ ý phủ định/chưa xảy ra."
+    },
+    {
+      "id": "l7_c3_v_tn_003",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trong câu: \"Tiếng trống trường rộn rã như giục giã bước chân.\", biện pháp tu từ là:",
+      "options": [
+        "Nhân hóa",
+        "Điệp ngữ",
+        "So sánh",
+        "Hoán dụ"
+      ],
+      "answer": 2,
+      "explanation": "Có từ so sánh \"như\"."
+    },
+    {
+      "id": "l7_c3_v_tn_004",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào sau đây là TỪ ĐA NGHĨA?",
+      "options": [
+        "xe buýt",
+        "bút chì",
+        "thước kẻ",
+        "mũi"
+      ],
+      "answer": 3,
+      "explanation": "\"mũi\" có nghĩa gốc (bộ phận cơ thể) và nghĩa chuyển (mũi đất, mũi thuyền)."
+    },
+    {
+      "id": "l7_c3_v_tn_005",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Dấu gạch ngang trong câu nghị luận thường dùng để:",
+      "options": [
+        "Liệt kê các ý hoặc đánh dấu lời nói trực tiếp",
+        "Kết thúc câu hỏi",
+        "Thay dấu chấm hết",
+        "Tách chủ ngữ khỏi vị ngữ"
+      ],
+      "answer": 0,
+      "explanation": "Dấu gạch ngang dùng liệt kê hoặc đánh dấu lời nói trực tiếp."
+    },
+    {
+      "id": "l7_c3_v_tn_006",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trong văn bản nghị luận, lập luận chặt chẽ thể hiện ở:",
+      "options": [
+        "Nói lạc đề",
+        "Lí lẽ và dẫn chứng liên kết hợp lí để làm sáng tỏ luận điểm",
+        "Chỉ dùng cảm tính",
+        "Lặp lại một câu nhiều lần"
+      ],
+      "answer": 1,
+      "explanation": "Lí lẽ và dẫn chứng phải thống nhất với luận điểm."
+    },
+    {
+      "id": "l7_c3_v_tn_007",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trạng ngữ chỉ mục đích thường trả lời câu hỏi nào?",
+      "options": [
+        "Khi nào?",
+        "Ở đâu?",
+        "Để làm gì?",
+        "Bao nhiêu?"
+      ],
+      "answer": 2,
+      "explanation": "Trạng ngữ mục đích trả lời \"Để làm gì? / Nhằm mục đích gì?\"."
+    },
+    {
+      "id": "l7_c3_v_tn_008",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Từ nào viết ĐÚNG chính tả?",
+      "options": [
+        "kiên cường",
+        "kiên cườn",
+        "khác vọng",
+        "miệt mày"
+      ],
+      "answer": 0,
+      "explanation": "\"kiên cường\" viết đúng chính tả."
+    },
+    {
+      "id": "l7_c3_v_tn_009",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ Hán Việt \"nhân dân\" có nghĩa là gì?",
+      "options": [
+        "Những người sống trong một nước, tham gia xây dựng xã hội",
+        "Một nhóm học sinh",
+        "Cư dân ven biển",
+        "Người làm nông nghiệp"
+      ],
+      "answer": 0,
+      "explanation": "Nhân dân là đông đảo quần chúng nhân dân."
+    },
+    {
+      "id": "l7_c3_v_tn_010",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Phó từ nào dưới đây biểu thị ý KHUYẾN KHÍCH / CẦU KHIẾN?",
+      "options": [
+        "rất",
+        "hãy",
+        "khá",
+        "hơi"
+      ],
+      "answer": 1,
+      "explanation": "\"hãy\" là phó từ cầu khiến."
+    },
+    {
+      "id": "l7_c3_v_tn_011",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trong câu: \"Mây trắng trôi nhẹ như đàn cừu non.\", biện pháp tu từ là:",
+      "options": [
+        "Nhân hóa",
+        "Điệp ngữ",
+        "So sánh",
+        "Hoán dụ"
+      ],
+      "answer": 2,
+      "explanation": "Có từ so sánh \"như\"."
+    },
+    {
+      "id": "l7_c3_v_tn_012",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào sau đây là TỪ ĐA NGHĨA?",
+      "options": [
+        "xe đạp",
+        "bút bi",
+        "thước kẻ",
+        "chân"
+      ],
+      "answer": 3,
+      "explanation": "\"chân\" có nghĩa gốc và nghĩa chuyển (chân núi, chân bàn)."
+    },
+    {
+      "id": "l7_c3_v_tn_013",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Dấu hai chấm trong câu: \"Đoạn trích gợi lên hai phẩm chất: trung thực và dũng cảm.\" có tác dụng gì?",
+      "options": [
+        "Báo hiệu phần liệt kê giải thích",
+        "Kết thúc câu hỏi",
+        "Thay dấu chấm hết",
+        "Tách trạng ngữ"
+      ],
+      "answer": 0,
+      "explanation": "Báo hiệu liệt kê."
+    },
+    {
+      "id": "l7_c3_v_tn_014",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trong đoạn văn nghị luận, câu chủ đề thường đặt ở vị trí nào?",
+      "options": [
+        "Chỉ ở giữa đoạn",
+        "Đầu đoạn hoặc cuối đoạn để khái quát luận điểm",
+        "Không cần có",
+        "Chỉ ở chú thích"
+      ],
+      "answer": 1,
+      "explanation": "Thường ở đầu đoạn (diễn dịch) hoặc cuối đoạn (quy nạp)."
+    },
+    {
+      "id": "l7_c3_v_tn_015",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trạng ngữ chỉ điều kiện/giả thiết thường trả lời câu hỏi nào?",
+      "options": [
+        "Khi nào?",
+        "Ở đâu?",
+        "Trong trường hợp nào?",
+        "Bao nhiêu?"
+      ],
+      "answer": 2,
+      "explanation": "Trả lời điều kiện, giả thiết."
+    },
+    {
+      "id": "l7_c3_v_tn_016",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Từ nào viết ĐÚNG chính tả?",
+      "options": [
+        "sáng tạo",
+        "xáng tạo",
+        "khác vọng",
+        "miệt mày"
+      ],
+      "answer": 0,
+      "explanation": "\"sáng tạo\" viết đúng chính tả."
+    },
+    {
+      "id": "l7_c3_v_chon_001",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ Hán Việt:",
+      "options": [
+        "tổ quốc",
+        "nhân dân",
+        "văn hóa",
+        "cái bàn"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"cái bàn\" là từ thuần Việt."
+    },
+    {
+      "id": "l7_c3_v_chon_002",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các phó từ:",
+      "options": [
+        "chưa",
+        "không",
+        "đừng",
+        "sách"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"sách\" là danh từ."
+    },
+    {
+      "id": "l7_c3_v_chon_004",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu có TRẠNG NGỮ:",
+      "options": [
+        "Để bảo vệ môi trường, mỗi người cần hành động.",
+        "Hôm nay, trường tổ chức ngoại khóa.",
+        "Trong thư viện, học sinh đọc sách.",
+        "Mưa rơi."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"Mưa rơi.\" không có trạng ngữ."
+    },
+    {
+      "id": "l7_c3_v_chon_005",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ Hán Việt:",
+      "options": [
+        "độc lập",
+        "tự do",
+        "hạnh phúc",
+        "cái ghế"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"cái ghế\" là từ thuần Việt."
+    },
+    {
+      "id": "l7_c3_v_chon_006",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các phó từ:",
+      "options": [
+        "hãy",
+        "đừng",
+        "chớ",
+        "bàn"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"bàn\" là danh từ."
+    },
+    {
+      "id": "l7_c3_v_chon_007",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả:",
+      "options": [
+        "sáng tạo",
+        "kiên cường",
+        "khát vọng",
+        "xẻng súc"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Phải viết \"xẻng xúc\"."
+    },
+    {
+      "id": "l7_c3_v_chon_008",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu có TRẠNG NGỮ:",
+      "options": [
+        "Nếu có dịp, em sẽ về thăm quê.",
+        "Hôm qua, trời nắng đẹp.",
+        "Trong lớp, các bạn thảo luận.",
+        "Gió thổi."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"Gió thổi.\" không có trạng ngữ."
+    },
+    {
+      "id": "l7_c3_v_dt_001",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền từ Hán Việt đồng nghĩa với \"nền nếp văn hóa\" (2 tiếng): \"Giữ gìn ___.\"",
+      "answer": "truyền thống",
+      "acceptedAnswers": [
+        "truyền thống",
+        "bản sắc"
+      ],
+      "explanation": "Truyền thống / bản sắc."
+    },
+    {
+      "id": "l7_c3_v_dt_002",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền phó từ phủ định thích hợp: \"Em ___ quên lời thầy cô dặn.\"",
+      "answer": "không",
+      "acceptedAnswers": [
+        "không",
+        "chưa"
+      ],
+      "explanation": "Phó từ phủ định."
+    },
+    {
+      "id": "l7_c3_v_dt_003",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền \"s\" hoặc \"x\" vào chỗ trống: \"___ứng đáng được tôn vinh.\"",
+      "answer": "x",
+      "acceptedAnswers": [
+        "x",
+        "X"
+      ],
+      "explanation": "\"xứng đáng\" viết với x."
+    },
+    {
+      "id": "l7_c3_v_dt_004",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền dấu câu thích hợp vào cuối câu hỏi: \"Chúng ta cần làm gì để bảo vệ rừng___\"",
+      "answer": "?",
+      "acceptedAnswers": [
+        "?"
+      ],
+      "explanation": "Dấu chấm hỏi."
+    },
+    {
+      "id": "l7_c3_v_dt_005",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền từ Hán Việt đồng nghĩa với \"tự lập, không lệ thuộc\" (2 tiếng): \"Độc ___.\"",
+      "answer": "lập",
+      "acceptedAnswers": [
+        "lập",
+        "tự chủ"
+      ],
+      "explanation": "Độc lập / tự chủ."
+    },
+    {
+      "id": "l7_c3_v_dt_006",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền phó từ cầu khiến thích hợp: \"Các em ___ giữ gìn trật tự.\"",
+      "answer": "hãy",
+      "acceptedAnswers": [
+        "hãy",
+        "đừng",
+        "chớ"
+      ],
+      "explanation": "Phó từ cầu khiến."
+    },
+    {
+      "id": "l7_c3_v_dt_007",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền \"s\" hoặc \"x\" vào chỗ trống: \"___ứng đáng được khen thưởng.\"",
+      "answer": "x",
+      "acceptedAnswers": [
+        "x",
+        "X"
+      ],
+      "explanation": "\"xứng đáng\" viết với x."
+    },
+    {
+      "id": "l7_c3_v_dt_008",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền dấu câu thích hợp vào cuối câu hỏi: \"Vì sao cần bảo vệ di sản văn hóa___\"",
+      "answer": "?",
+      "acceptedAnswers": [
+        "?"
+      ],
+      "explanation": "Dấu chấm hỏi."
+    },
+    {
+      "id": "l7_c3_v_noi_001",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối từ/cụm từ ở cột trái với phân loại đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "dân tộc",
+          "right": "Từ Hán Việt"
+        },
+        {
+          "left": "chưa",
+          "right": "Phó từ phủ định"
+        },
+        {
+          "left": "mũi",
+          "right": "Từ đa nghĩa"
+        },
+        {
+          "left": "cái bàn",
+          "right": "Từ thuần Việt"
+        }
+      ],
+      "explanation": "Từ vựng lớp 7."
+    },
+    {
+      "id": "l7_c3_v_noi_002",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối loại trạng ngữ ở cột trái với ví dụ phù hợp ở cột phải:",
+      "pairs": [
+        {
+          "left": "Mục đích",
+          "right": "Để bảo vệ môi trường"
+        },
+        {
+          "left": "Thời gian",
+          "right": "Hôm nay"
+        },
+        {
+          "left": "Địa điểm",
+          "right": "Trong thư viện"
+        },
+        {
+          "left": "Nguyên nhân",
+          "right": "Vì trời mưa"
+        }
+      ],
+      "explanation": "Các loại trạng ngữ."
+    },
+    {
+      "id": "l7_c3_v_noi_003",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối từ/cụm từ ở cột trái với phân loại đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "nhân dân",
+          "right": "Từ Hán Việt"
+        },
+        {
+          "left": "hãy",
+          "right": "Phó từ cầu khiến"
+        },
+        {
+          "left": "chân",
+          "right": "Từ đa nghĩa"
+        },
+        {
+          "left": "cái ghế",
+          "right": "Từ thuần Việt"
+        }
+      ],
+      "explanation": "Từ vựng lớp 7."
+    },
+    {
+      "id": "l7_c3_v_noi_004",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối loại trạng ngữ ở cột trái với ví dụ phù hợp ở cột phải:",
+      "pairs": [
+        {
+          "left": "Điều kiện",
+          "right": "Nếu có dịp"
+        },
+        {
+          "left": "Mục đích",
+          "right": "Để giữ gìn vệ sinh"
+        },
+        {
+          "left": "Thời gian",
+          "right": "Hôm qua"
+        },
+        {
+          "left": "Địa điểm",
+          "right": "Trong lớp"
+        }
+      ],
+      "explanation": "Các loại trạng ngữ."
+    },
+    {
+      "id": "l7_c3_v_sx_001",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "bước chân.",
+        "như giục giã",
+        "rộn rã",
+        "Tiếng trống trường"
+      ],
+      "answer": "Tiếng trống trường rộn rã như giục giã bước chân.",
+      "explanation": "Câu so sánh."
+    },
+    {
+      "id": "l7_c3_v_sx_002",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "môi trường.",
+        "hành động",
+        "Mỗi người",
+        "bảo vệ"
+      ],
+      "answer": "Mỗi người hành động bảo vệ môi trường.",
+      "explanation": "Câu nghị luận ngắn."
+    },
+    {
+      "id": "l7_c3_v_sx_003",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "non.",
+        "như đàn cừu",
+        "trôi nhẹ",
+        "Mây trắng"
+      ],
+      "answer": "Mây trắng trôi nhẹ như đàn cừu non.",
+      "explanation": "Câu so sánh."
+    },
+    {
+      "id": "l7_c3_v_sx_004",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "di sản.",
+        "trân trọng",
+        "Thế hệ trẻ",
+        "gìn giữ"
+      ],
+      "answer": "Thế hệ trẻ trân trọng gìn giữ di sản.",
+      "explanation": "Câu nghị luận ngắn."
+    },
+    {
+      "id": "l7_c3_tta_tn_001",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Calculate: 2⁵ × 3² = ?",
+      "options": [
+        "144",
+        "288",
+        "216",
+        "324"
+      ],
+      "answer": 1,
+      "explanation": "32 × 9 = 288."
+    },
+    {
+      "id": "l7_c3_tta_tn_002",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which real number is SMALLEST?",
+      "options": [
+        "-6.4",
+        "-2.5",
+        "0",
+        "1.8"
+      ],
+      "answer": 0,
+      "explanation": "-6.4 is smallest."
+    },
+    {
+      "id": "l7_c3_tta_tn_003",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Calculate: 3³ + 5² = ?",
+      "options": [
+        "42",
+        "47",
+        "52",
+        "57"
+      ],
+      "answer": 2,
+      "explanation": "27 + 25 = 52."
+    },
+    {
+      "id": "l7_c3_tta_tn_004",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Two angles of a triangle are 68° and 58°. Find the third angle.",
+      "options": [
+        "54°",
+        "64°",
+        "44°",
+        "74°"
+      ],
+      "answer": 0,
+      "explanation": "180° - 68° - 58° = 54°."
+    },
+    {
+      "id": "l7_c3_tta_tn_005",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Calculate: (2⁴) × 5 - 18 = ?",
+      "options": [
+        "60",
+        "62",
+        "64",
+        "66"
+      ],
+      "answer": 1,
+      "explanation": "16 × 5 - 18 = 62."
+    },
+    {
+      "id": "l7_c3_tta_tn_006",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "[ADVANCED] Smallest value of C = |x - 8| + 6 is:",
+      "options": [
+        "8",
+        "14",
+        "-8",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "|x - 8| ≥ 0 ⇒ C ≥ 6."
+    },
+    {
+      "id": "l7_c3_tta_tn_007",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Calculate: 2⁴ × 3³ = ?",
+      "options": [
+        "216",
+        "432",
+        "324",
+        "512"
+      ],
+      "answer": 1,
+      "explanation": "16 × 27 = 432."
+    },
+    {
+      "id": "l7_c3_tta_tn_008",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which real number is LARGEST?",
+      "options": [
+        "6.2",
+        "-3.4",
+        "0",
+        "2.7"
+      ],
+      "answer": 0,
+      "explanation": "6.2 is largest."
+    },
+    {
+      "id": "l7_c3_tta_tn_009",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Calculate: 3³ + 4³ = ?",
+      "options": [
+        "81",
+        "85",
+        "91",
+        "97"
+      ],
+      "answer": 2,
+      "explanation": "27 + 64 = 91."
+    },
+    {
+      "id": "l7_c3_tta_tn_010",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Two angles of a triangle are 75° and 55°. Find the third angle.",
+      "options": [
+        "50°",
+        "60°",
+        "40°",
+        "70°"
+      ],
+      "answer": 0,
+      "explanation": "180° - 75° - 55° = 50°."
+    },
+    {
+      "id": "l7_c3_tta_tn_011",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Calculate: (2⁵) × 3 - 16 = ?",
+      "options": [
+        "78",
+        "80",
+        "82",
+        "84"
+      ],
+      "answer": 1,
+      "explanation": "32 × 3 - 16 = 80."
+    },
+    {
+      "id": "l7_c3_tta_tn_012",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "[ADVANCED] Smallest value of D = |x + 9| + 13 is:",
+      "options": [
+        "9",
+        "22",
+        "-9",
+        "13"
+      ],
+      "answer": 3,
+      "explanation": "|x + 9| ≥ 0 ⇒ D ≥ 13."
+    },
+    {
+      "id": "l7_c3_tta_chon_001",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL TRUE statements about real numbers:",
+      "options": [
+        "-7 < -1.",
+        "√25 = 5.",
+        "3.4 is a real number.",
+        "√36 = -6."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "√36 = 6."
+    },
+    {
+      "id": "l7_c3_tta_chon_002",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL powers equal to 125:",
+      "options": [
+        "5³",
+        "25 × 5",
+        "5¹ × 5²",
+        "5²"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "5² = 25."
+    },
+    {
+      "id": "l7_c3_tta_chon_003",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL TRUE statements about real numbers:",
+      "options": [
+        "-11 < -4.",
+        "√49 = 7.",
+        "4.6 is a real number.",
+        "√64 = -8."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "√64 = 8."
+    },
+    {
+      "id": "l7_c3_tta_chon_004",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL powers equal to 64:",
+      "options": [
+        "4³",
+        "2⁶",
+        "8²",
+        "4²"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "4² = 16."
+    },
+    {
+      "id": "l7_c3_tta_dt_001",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Calculate: 2⁵ × 3² = ? (Number only)",
+      "answer": "288",
+      "acceptedAnswers": [
+        "288"
+      ],
+      "explanation": "288."
+    },
+    {
+      "id": "l7_c3_tta_dt_002",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Calculate: 3³ + 5² = ? (Number only)",
+      "answer": "52",
+      "acceptedAnswers": [
+        "52"
+      ],
+      "explanation": "52."
+    },
+    {
+      "id": "l7_c3_tta_dt_003",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Calculate: (2⁴) × 5 - 18 = ? (Number only)",
+      "answer": "62",
+      "acceptedAnswers": [
+        "62"
+      ],
+      "explanation": "62."
+    },
+    {
+      "id": "l7_c3_tta_dt_004",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Smallest value of |x - 8| + 6 is? (Number only)",
+      "answer": "6",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "explanation": "6."
+    },
+    {
+      "id": "l7_c3_tta_dt_005",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Calculate: 2⁴ × 3³ = ? (Number only)",
+      "answer": "432",
+      "acceptedAnswers": [
+        "432"
+      ],
+      "explanation": "432."
+    },
+    {
+      "id": "l7_c3_tta_dt_006",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Calculate: 3³ + 4³ = ? (Number only)",
+      "answer": "91",
+      "acceptedAnswers": [
+        "91"
+      ],
+      "explanation": "91."
+    },
+    {
+      "id": "l7_c3_tta_dt_007",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Calculate: (2⁵) × 3 - 16 = ? (Number only)",
+      "answer": "80",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "explanation": "80."
+    },
+    {
+      "id": "l7_c3_tta_dt_008",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Smallest value of |x + 9| + 13 is? (Number only)",
+      "answer": "13",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "explanation": "13."
+    },
+    {
+      "id": "l7_c3_tta_noi_001",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each power with its value:",
+      "pairs": [
+        {
+          "left": "2⁵ × 3²",
+          "right": "288"
+        },
+        {
+          "left": "3³ + 5²",
+          "right": "52"
+        },
+        {
+          "left": "5³",
+          "right": "125"
+        },
+        {
+          "left": "5²",
+          "right": "25"
+        }
+      ],
+      "explanation": "Powers."
+    },
+    {
+      "id": "l7_c3_tta_noi_002",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each expression with its result:",
+      "pairs": [
+        {
+          "left": "(2⁴) × 5 - 18",
+          "right": "62"
+        },
+        {
+          "left": "180 - (68 + 58)",
+          "right": "54"
+        },
+        {
+          "left": "|x - 8| + 6 min",
+          "right": "6"
+        },
+        {
+          "left": "√256",
+          "right": "16"
+        }
+      ],
+      "explanation": "Grade 7 TTA."
+    },
+    {
+      "id": "l7_c3_tta_noi_003",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each power with its value:",
+      "pairs": [
+        {
+          "left": "2⁴ × 3³",
+          "right": "432"
+        },
+        {
+          "left": "3³ + 4³",
+          "right": "91"
+        },
+        {
+          "left": "4³",
+          "right": "64"
+        },
+        {
+          "left": "4²",
+          "right": "16"
+        }
+      ],
+      "explanation": "Powers."
+    },
+    {
+      "id": "l7_c3_tta_noi_004",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each expression with its result:",
+      "pairs": [
+        {
+          "left": "(2⁵) × 3 - 16",
+          "right": "80"
+        },
+        {
+          "left": "180 - (75 + 55)",
+          "right": "50"
+        },
+        {
+          "left": "|x + 9| + 13 min",
+          "right": "13"
+        },
+        {
+          "left": "√361",
+          "right": "19"
+        }
+      ],
+      "explanation": "Grade 7 TTA."
+    },
+    {
+      "id": "l7_c3_tta_sx_001",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these real numbers from SMALLEST to LARGEST:",
+      "items": [
+        "3.1",
+        "-6.4",
+        "0",
+        "-2.5"
+      ],
+      "answer": "-6.4; -2.5; 0; 3.1",
+      "explanation": "-6.4 < -2.5 < 0 < 3.1."
+    },
+    {
+      "id": "l7_c3_tta_sx_002",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order these real numbers from LARGEST to SMALLEST:",
+      "items": [
+        "-1.9",
+        "5.2",
+        "-4.1",
+        "1.4"
+      ],
+      "answer": "5.2; 1.4; -1.9; -4.1",
+      "explanation": "5.2 > 1.4 > -1.9 > -4.1."
+    },
+    {
+      "id": "l7_c3_tta_sx_003",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these real numbers from SMALLEST to LARGEST:",
+      "items": [
+        "4.2",
+        "-7.5",
+        "0",
+        "-3.1"
+      ],
+      "answer": "-7.5; -3.1; 0; 4.2",
+      "explanation": "-7.5 < -3.1 < 0 < 4.2."
+    },
+    {
+      "id": "l7_c3_tta_sx_004",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order these real numbers from LARGEST to SMALLEST:",
+      "items": [
+        "-2.4",
+        "6.1",
+        "-5.0",
+        "1.7"
+      ],
+      "answer": "6.1; 1.7; -2.4; -5.0",
+      "explanation": "6.1 > 1.7 > -2.4 > -5.0."
+    },
+    {
+      "id": "l7_c3_a_tn_001",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the /ə/ sound?",
+      "options": [
+        "Banana",
+        "Bird",
+        "Girl",
+        "Turn"
+      ],
+      "answer": 0,
+      "explanation": "Banana has /ə/."
+    },
+    {
+      "id": "l7_c3_a_tn_002",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the /ɜː/ sound?",
+      "options": [
+        "Sofa",
+        "Work",
+        "Ago",
+        "About"
+      ],
+      "answer": 1,
+      "explanation": "Work has /ɜː/."
+    },
+    {
+      "id": "l7_c3_a_tn_003",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which verb ends with /ɪd/ in past simple?",
+      "options": [
+        "Played",
+        "Invited",
+        "Cleaned",
+        "Watched"
+      ],
+      "answer": 1,
+      "explanation": "Invited ends with /ɪd/."
+    },
+    {
+      "id": "l7_c3_a_tn_004",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word relates to music and arts?",
+      "options": [
+        "Brush",
+        "Piano",
+        "Stamp",
+        "Coin"
+      ],
+      "answer": 1,
+      "explanation": "Piano."
+    },
+    {
+      "id": "l7_c3_a_tn_005",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'They enjoy ___ folk dances.'",
+      "options": [
+        "perform",
+        "performing",
+        "performed",
+        "performs"
+      ],
+      "answer": 1,
+      "explanation": "Enjoy + V-ing."
+    },
+    {
+      "id": "l7_c3_a_tn_006",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'She ___ a concert hall last week.'",
+      "options": [
+        "visit",
+        "visits",
+        "visited",
+        "visiting"
+      ],
+      "answer": 2,
+      "explanation": "Last week -> visited."
+    },
+    {
+      "id": "l7_c3_a_tn_007",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'He ___ his room every weekend.'",
+      "options": [
+        "clean",
+        "cleans",
+        "cleaned",
+        "cleaning"
+      ],
+      "answer": 1,
+      "explanation": "Present simple -> cleans."
+    },
+    {
+      "id": "l7_c3_a_tn_008",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which is a simple sentence?",
+      "options": [
+        "We love art.",
+        "Although it rained, we went.",
+        "Because she was busy, she stayed.",
+        "If you try, you'll succeed."
+      ],
+      "answer": 0,
+      "explanation": "Simple sentence."
+    },
+    {
+      "id": "l7_c3_a_tn_009",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right verb: 'They detest ___ noise.'",
+      "options": [
+        "hear",
+        "hearing",
+        "heard",
+        "hears"
+      ],
+      "answer": 1,
+      "explanation": "Detest + V-ing."
+    },
+    {
+      "id": "l7_c3_a_tn_010",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word has /t/ ending in past simple?",
+      "options": [
+        "Washed",
+        "Lived",
+        "Needed",
+        "Played"
+      ],
+      "answer": 0,
+      "explanation": "Washed -> /t/."
+    },
+    {
+      "id": "l7_c3_a_tn_011",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word has /d/ ending in past simple?",
+      "options": [
+        "Played",
+        "Washed",
+        "Started",
+        "Helped"
+      ],
+      "answer": 0,
+      "explanation": "Played -> /d/."
+    },
+    {
+      "id": "l7_c3_a_tn_012",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'We ___ an art exhibition two days ago.'",
+      "options": [
+        "see",
+        "sees",
+        "saw",
+        "seeing"
+      ],
+      "answer": 2,
+      "explanation": "Ago -> saw."
+    },
+    {
+      "id": "l7_c3_a_tn_013",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a hobby?",
+      "options": [
+        "Palette",
+        "Cycling",
+        "Cooking",
+        "Gardening"
+      ],
+      "answer": 0,
+      "explanation": "Palette is an art tool."
+    },
+    {
+      "id": "l7_c3_a_tn_014",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'She dislike loud music.'",
+      "options": [
+        "She",
+        "music",
+        "dislike",
+        "loud"
+      ],
+      "answer": 2,
+      "explanation": "Use 'dislikes'."
+    },
+    {
+      "id": "l7_c3_a_tn_015",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'He buy a violin last year.'",
+      "options": [
+        "He",
+        "a violin",
+        "buy",
+        "last year"
+      ],
+      "answer": 2,
+      "explanation": "Use 'bought'."
+    },
+    {
+      "id": "l7_c3_a_tn_016",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Nam stopped collecting coins last year.' Meaning:",
+      "options": [
+        "He collects now",
+        "Past simple action",
+        "He never collected",
+        "Future plan"
+      ],
+      "answer": 1,
+      "explanation": "Past simple."
+    },
+    {
+      "id": "l7_c3_a_tn_017",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right reply: 'Do you enjoy drawing?'",
+      "options": [
+        "I'm fine.",
+        "It's 7:00.",
+        "Yes, I really enjoy it.",
+        "Yesterday."
+      ],
+      "answer": 2,
+      "explanation": "Hobby reply."
+    },
+    {
+      "id": "l7_c3_a_tn_018",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete: '___ did you watch that play?' — 'Last night.'",
+      "options": [
+        "Who",
+        "Where",
+        "When",
+        "What"
+      ],
+      "answer": 2,
+      "explanation": "When."
+    },
+    {
+      "id": "l7_c3_a_tn_019",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right form: 'They don't mind ___ late.'",
+      "options": [
+        "wait",
+        "waiting",
+        "waited",
+        "waits"
+      ],
+      "answer": 1,
+      "explanation": "Mind + V-ing."
+    },
+    {
+      "id": "l7_c3_a_tn_020",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which word has /ɜː/ sound?",
+      "options": [
+        "Banana",
+        "Doctor",
+        "Turn",
+        "Tomato"
+      ],
+      "answer": 2,
+      "explanation": "Turn has /ɜː/."
+    },
+    {
+      "id": "l7_c3_a_tn_021",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which word has /ə/ sound?",
+      "options": [
+        "Work",
+        "First",
+        "Ago",
+        "Shirt"
+      ],
+      "answer": 2,
+      "explanation": "Ago has /ə/."
+    },
+    {
+      "id": "l7_c3_a_tn_022",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which word is related to arts?",
+      "options": [
+        "Portrait",
+        "Hammer",
+        "Oven",
+        "Tire"
+      ],
+      "answer": 0,
+      "explanation": "Portrait."
+    },
+    {
+      "id": "l7_c3_a_tn_023",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right form: 'She ___ the guitar when she was ten.'",
+      "options": [
+        "played",
+        "plays",
+        "play",
+        "playing"
+      ],
+      "answer": 0,
+      "explanation": "Past simple."
+    },
+    {
+      "id": "l7_c3_a_tn_024",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right form: 'We ___ visiting galleries.'",
+      "options": [
+        "love",
+        "loves",
+        "loved",
+        "loving"
+      ],
+      "answer": 0,
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l7_c3_a_tn_025",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the /ə/ sound?",
+      "options": [
+        "Sofa",
+        "Bird",
+        "Girl",
+        "Turn"
+      ],
+      "answer": 0,
+      "explanation": "Sofa has /ə/."
+    },
+    {
+      "id": "l7_c3_a_tn_026",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the /ɜː/ sound?",
+      "options": [
+        "Ago",
+        "First",
+        "Banana",
+        "Doctor"
+      ],
+      "answer": 1,
+      "explanation": "First has /ɜː/."
+    },
+    {
+      "id": "l7_c3_a_tn_027",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which verb ends with /ɪd/ in past simple?",
+      "options": [
+        "Played",
+        "Started",
+        "Cleaned",
+        "Watched"
+      ],
+      "answer": 1,
+      "explanation": "Started ends with /ɪd/."
+    },
+    {
+      "id": "l7_c3_a_tn_028",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word relates to music and arts?",
+      "options": [
+        "Brush",
+        "Drum",
+        "Stamp",
+        "Coin"
+      ],
+      "answer": 1,
+      "explanation": "Drum."
+    },
+    {
+      "id": "l7_c3_a_tn_029",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'They love ___ folk songs.'",
+      "options": [
+        "sing",
+        "singing",
+        "sang",
+        "sings"
+      ],
+      "answer": 1,
+      "explanation": "Love + V-ing."
+    },
+    {
+      "id": "l7_c3_a_tn_030",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'He ___ a museum last month.'",
+      "options": [
+        "visit",
+        "visits",
+        "visited",
+        "visiting"
+      ],
+      "answer": 2,
+      "explanation": "Last month -> visited."
+    },
+    {
+      "id": "l7_c3_a_tn_031",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'She ___ books every evening.'",
+      "options": [
+        "reads",
+        "read",
+        "reading",
+        "readed"
+      ],
+      "answer": 0,
+      "explanation": "Present simple -> reads."
+    },
+    {
+      "id": "l7_c3_a_tn_032",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which is a simple sentence?",
+      "options": [
+        "He paints pictures.",
+        "When it rained, we stayed.",
+        "Although she was tired, she worked.",
+        "If you try, you'll pass."
+      ],
+      "answer": 0,
+      "explanation": "Simple sentence."
+    },
+    {
+      "id": "l7_c3_a_tn_033",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right verb: 'She hates ___ traffic jams.'",
+      "options": [
+        "face",
+        "facing",
+        "faced",
+        "faces"
+      ],
+      "answer": 1,
+      "explanation": "Hate + V-ing."
+    },
+    {
+      "id": "l7_c3_a_tn_034",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word has /t/ ending in past simple?",
+      "options": [
+        "Cooked",
+        "Lived",
+        "Needed",
+        "Played"
+      ],
+      "answer": 0,
+      "explanation": "Cooked -> /t/."
+    },
+    {
+      "id": "l7_c3_a_tn_035",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word has /d/ ending in past simple?",
+      "options": [
+        "Lived",
+        "Cooked",
+        "Started",
+        "Helped"
+      ],
+      "answer": 0,
+      "explanation": "Lived -> /d/."
+    },
+    {
+      "id": "l7_c3_a_tn_036",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'We ___ a concert three days ago.'",
+      "options": [
+        "attend",
+        "attends",
+        "attended",
+        "attending"
+      ],
+      "answer": 2,
+      "explanation": "Ago -> attended."
+    },
+    {
+      "id": "l7_c3_a_tn_038",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'He hate doing puzzles.'",
+      "options": [
+        "He",
+        "puzzles",
+        "hate",
+        "doing"
+      ],
+      "answer": 2,
+      "explanation": "Use 'hates'."
+    },
+    {
+      "id": "l7_c3_a_tn_039",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'She go to the gallery last week.'",
+      "options": [
+        "She",
+        "the gallery",
+        "go",
+        "last week"
+      ],
+      "answer": 2,
+      "explanation": "Use 'went'."
+    },
+    {
+      "id": "l7_c3_a_tn_040",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Mai stopped taking photos 2 years ago.' Meaning:",
+      "options": [
+        "She takes now",
+        "Past simple action",
+        "She never took",
+        "Future plan"
+      ],
+      "answer": 1,
+      "explanation": "Past simple."
+    },
+    {
+      "id": "l7_c3_a_tn_041",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right reply: 'What's your favourite art?'",
+      "options": [
+        "I'm fine.",
+        "It's 8:00.",
+        "I like oil painting.",
+        "Yes, I did."
+      ],
+      "answer": 2,
+      "explanation": "Art reply."
+    },
+    {
+      "id": "l7_c3_a_tn_042",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete: '___ did you buy that drum?' — 'Last Sunday.'",
+      "options": [
+        "Who",
+        "Where",
+        "When",
+        "What"
+      ],
+      "answer": 2,
+      "explanation": "When."
+    },
+    {
+      "id": "l7_c3_a_tn_043",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right form: 'He doesn't mind ___ the dishes.'",
+      "options": [
+        "wash",
+        "washing",
+        "washed",
+        "washes"
+      ],
+      "answer": 1,
+      "explanation": "Mind + V-ing."
+    },
+    {
+      "id": "l7_c3_a_tn_044",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which word has /ɜː/ sound?",
+      "options": [
+        "Banana",
+        "Doctor",
+        "Bird",
+        "Tomato"
+      ],
+      "answer": 2,
+      "explanation": "Bird has /ɜː/."
+    },
+    {
+      "id": "l7_c3_a_tn_045",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which word has /ə/ sound?",
+      "options": [
+        "Work",
+        "First",
+        "Teacher",
+        "Shirt"
+      ],
+      "answer": 2,
+      "explanation": "Teacher has /ə/."
+    },
+    {
+      "id": "l7_c3_a_tn_047",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right form: 'They ___ the violin last year.'",
+      "options": [
+        "played",
+        "plays",
+        "play",
+        "playing"
+      ],
+      "answer": 0,
+      "explanation": "Past simple."
+    },
+    {
+      "id": "l7_c3_a_tn_048",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right form: 'She ___ gardening on Sundays.'",
+      "options": [
+        "enjoys",
+        "enjoy",
+        "enjoyed",
+        "enjoying"
+      ],
+      "answer": 0,
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l7_c3_a_chon_001",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL verbs of liking/disliking:",
+      "options": [
+        "enjoy",
+        "hate",
+        "dislike",
+        "piano"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Piano is a noun."
+    },
+    {
+      "id": "l7_c3_a_chon_002",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words with /ɜː/ sound:",
+      "options": [
+        "work",
+        "bird",
+        "turn",
+        "banana"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Banana has /ə/."
+    },
+    {
+      "id": "l7_c3_a_chon_003",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL words with /ə/ sound:",
+      "options": [
+        "banana",
+        "ago",
+        "teacher",
+        "work"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Work has /ɜː/."
+    },
+    {
+      "id": "l7_c3_a_chon_004",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL past simple verbs ending in /ɪd/:",
+      "options": [
+        "invited",
+        "started",
+        "needed",
+        "played"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Played ends with /d/."
+    },
+    {
+      "id": "l7_c3_a_chon_005",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL music/arts words:",
+      "options": [
+        "piano",
+        "portrait",
+        "palette",
+        "hammer"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Hammer is a tool."
+    },
+    {
+      "id": "l7_c3_a_chon_006",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL simple sentences:",
+      "options": [
+        "We love art.",
+        "He cleans his room.",
+        "She saw a play.",
+        "Although it rained, we went."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Complex sentence."
+    },
+    {
+      "id": "l7_c3_a_chon_007",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL CORRECT past simple sentences:",
+      "options": [
+        "She visited a hall.",
+        "We saw an exhibition.",
+        "She played the guitar.",
+        "He buy a violin."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Use 'bought'."
+    },
+    {
+      "id": "l7_c3_a_chon_008",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL CORRECT V-ing sentences:",
+      "options": [
+        "They enjoy performing.",
+        "They detest noise.",
+        "They don't mind waiting.",
+        "She dislike music."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Use 'dislikes'."
+    },
+    {
+      "id": "l7_c3_a_chon_009",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL verbs of liking/disliking:",
+      "options": [
+        "love",
+        "prefer",
+        "detest",
+        "drum"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Drum is a noun."
+    },
+    {
+      "id": "l7_c3_a_chon_010",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words with /ɜː/ sound:",
+      "options": [
+        "first",
+        "learn",
+        "nurse",
+        "sofa"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Sofa has /ə/."
+    },
+    {
+      "id": "l7_c3_a_chon_011",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL words with /ə/ sound:",
+      "options": [
+        "sofa",
+        "doctor",
+        "about",
+        "bird"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Bird has /ɜː/."
+    },
+    {
+      "id": "l7_c3_a_chon_012",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL past simple verbs ending in /ɪd/:",
+      "options": [
+        "wanted",
+        "invited",
+        "started",
+        "lived"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Lived ends with /d/."
+    },
+    {
+      "id": "l7_c3_a_chon_013",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL music/arts words:",
+      "options": [
+        "drum",
+        "gallery",
+        "portrait",
+        "hammer"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Hammer is a tool."
+    },
+    {
+      "id": "l7_c3_a_chon_014",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL simple sentences:",
+      "options": [
+        "He paints pictures.",
+        "She reads books.",
+        "We attended a concert.",
+        "Because it rained, we stayed."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Complex sentence."
+    },
+    {
+      "id": "l7_c3_a_chon_015",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL CORRECT past simple sentences:",
+      "options": [
+        "He visited a museum.",
+        "We attended a concert.",
+        "She played the violin.",
+        "She go there last week."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Use 'went'."
+    },
+    {
+      "id": "l7_c3_a_chon_016",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL CORRECT V-ing sentences:",
+      "options": [
+        "They love singing.",
+        "She hates traffic jams.",
+        "He doesn't mind washing.",
+        "He hate puzzles."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Use 'hates'."
+    },
+    {
+      "id": "l7_c3_a_dt_001",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'đàn dương cầm':",
+      "answer": "piano",
+      "acceptedAnswers": [
+        "piano",
+        "Piano"
+      ],
+      "explanation": "Piano."
+    },
+    {
+      "id": "l7_c3_a_dt_002",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'chân dung':",
+      "answer": "portrait",
+      "acceptedAnswers": [
+        "portrait",
+        "Portrait"
+      ],
+      "explanation": "Portrait."
+    },
+    {
+      "id": "l7_c3_a_dt_004",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (performing / perform): They enjoy ___ folk dances.",
+      "answer": "performing",
+      "acceptedAnswers": [
+        "performing"
+      ],
+      "explanation": "Enjoy + V-ing."
+    },
+    {
+      "id": "l7_c3_a_dt_005",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (visited / visit): She ___ a concert hall last week.",
+      "answer": "visited",
+      "acceptedAnswers": [
+        "visited"
+      ],
+      "explanation": "Past simple."
+    },
+    {
+      "id": "l7_c3_a_dt_006",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (cleans / clean): He ___ his room every weekend.",
+      "answer": "cleans",
+      "acceptedAnswers": [
+        "cleans"
+      ],
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l7_c3_a_dt_007",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (hearing / hear): They detest ___ noise.",
+      "answer": "hearing",
+      "acceptedAnswers": [
+        "hearing"
+      ],
+      "explanation": "Detest + V-ing."
+    },
+    {
+      "id": "l7_c3_a_dt_008",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (saw / see): We ___ an exhibition two days ago.",
+      "answer": "saw",
+      "acceptedAnswers": [
+        "saw"
+      ],
+      "explanation": "Past simple."
+    },
+    {
+      "id": "l7_c3_a_dt_009",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (waiting / wait): They don't mind ___ late.",
+      "answer": "waiting",
+      "acceptedAnswers": [
+        "waiting"
+      ],
+      "explanation": "Mind + V-ing."
+    },
+    {
+      "id": "l7_c3_a_dt_010",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (When / Who): ___ did you watch that play?",
+      "answer": "When",
+      "acceptedAnswers": [
+        "When",
+        "when"
+      ],
+      "explanation": "When."
+    },
+    {
+      "id": "l7_c3_a_dt_011",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (dislikes / dislike): She ___ loud music.",
+      "answer": "dislikes",
+      "acceptedAnswers": [
+        "dislikes"
+      ],
+      "explanation": "Dislikes."
+    },
+    {
+      "id": "l7_c3_a_dt_012",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (played / play): She ___ the guitar when ten.",
+      "answer": "played",
+      "acceptedAnswers": [
+        "played"
+      ],
+      "explanation": "Played."
+    },
+    {
+      "id": "l7_c3_a_dt_013",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'cái trống':",
+      "answer": "drum",
+      "acceptedAnswers": [
+        "drum",
+        "Drum"
+      ],
+      "explanation": "Drum."
+    },
+    {
+      "id": "l7_c3_a_dt_014",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'phòng trưng bày':",
+      "answer": "gallery",
+      "acceptedAnswers": [
+        "gallery",
+        "Gallery"
+      ],
+      "explanation": "Gallery."
+    },
+    {
+      "id": "l7_c3_a_dt_015",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'yêu thích':",
+      "answer": "love",
+      "acceptedAnswers": [
+        "love",
+        "Love"
+      ],
+      "explanation": "Love."
+    },
+    {
+      "id": "l7_c3_a_dt_016",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (singing / sing): They love ___ folk songs.",
+      "answer": "singing",
+      "acceptedAnswers": [
+        "singing"
+      ],
+      "explanation": "Love + V-ing."
+    },
+    {
+      "id": "l7_c3_a_dt_017",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (visited / visit): He ___ a museum last month.",
+      "answer": "visited",
+      "acceptedAnswers": [
+        "visited"
+      ],
+      "explanation": "Past simple."
+    },
+    {
+      "id": "l7_c3_a_dt_018",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (reads / read): She ___ books every evening.",
+      "answer": "reads",
+      "acceptedAnswers": [
+        "reads"
+      ],
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l7_c3_a_dt_019",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (facing / face): She hates ___ traffic jams.",
+      "answer": "facing",
+      "acceptedAnswers": [
+        "facing"
+      ],
+      "explanation": "Hate + V-ing."
+    },
+    {
+      "id": "l7_c3_a_dt_020",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (attended / attend): We ___ a concert three days ago.",
+      "answer": "attended",
+      "acceptedAnswers": [
+        "attended"
+      ],
+      "explanation": "Past simple."
+    },
+    {
+      "id": "l7_c3_a_dt_021",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (washing / wash): He doesn't mind ___ the dishes.",
+      "answer": "washing",
+      "acceptedAnswers": [
+        "washing"
+      ],
+      "explanation": "Mind + V-ing."
+    },
+    {
+      "id": "l7_c3_a_dt_022",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (When / Who): ___ did you buy that drum?",
+      "answer": "When",
+      "acceptedAnswers": [
+        "When",
+        "when"
+      ],
+      "explanation": "When."
+    },
+    {
+      "id": "l7_c3_a_dt_023",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (hates / hate): He ___ doing puzzles.",
+      "answer": "hates",
+      "acceptedAnswers": [
+        "hates"
+      ],
+      "explanation": "Hates."
+    },
+    {
+      "id": "l7_c3_a_dt_024",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (played / play): They ___ the violin last year.",
+      "answer": "played",
+      "acceptedAnswers": [
+        "played"
+      ],
+      "explanation": "Played."
+    },
+    {
+      "id": "l7_c3_a_noi_001",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match vowels with example words:",
+      "pairs": [
+        {
+          "left": "/ə/",
+          "right": "banana"
+        },
+        {
+          "left": "/ɜː/",
+          "right": "work"
+        },
+        {
+          "left": "/ɪd/ ending",
+          "right": "invited"
+        },
+        {
+          "left": "/t/ ending",
+          "right": "washed"
+        }
+      ],
+      "explanation": "Pronunciation."
+    },
+    {
+      "id": "l7_c3_a_noi_002",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match music/arts words with meanings:",
+      "pairs": [
+        {
+          "left": "piano",
+          "right": "đàn dương cầm"
+        },
+        {
+          "left": "portrait",
+          "right": "chân dung"
+        },
+        {
+          "left": "palette",
+          "right": "bảng pha màu"
+        },
+        {
+          "left": "stage",
+          "right": "sân khấu"
+        }
+      ],
+      "explanation": "Music & arts."
+    },
+    {
+      "id": "l7_c3_a_noi_003",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match liking/disliking verbs with meanings:",
+      "pairs": [
+        {
+          "left": "enjoy",
+          "right": "thích thú"
+        },
+        {
+          "left": "detest",
+          "right": "ghét"
+        },
+        {
+          "left": "adore",
+          "right": "yêu mến"
+        },
+        {
+          "left": "dislike",
+          "right": "không thích"
+        }
+      ],
+      "explanation": "Verbs."
+    },
+    {
+      "id": "l7_c3_a_noi_004",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match tenses with time clues:",
+      "pairs": [
+        {
+          "left": "Present simple",
+          "right": "every weekend"
+        },
+        {
+          "left": "Past simple",
+          "right": "last week"
+        },
+        {
+          "left": "Past simple (2)",
+          "right": "two days ago"
+        },
+        {
+          "left": "Present simple (2)",
+          "right": "on Sundays"
+        }
+      ],
+      "explanation": "Tenses."
+    },
+    {
+      "id": "l7_c3_a_noi_005",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match past endings with verbs:",
+      "pairs": [
+        {
+          "left": "/ɪd/",
+          "right": "started"
+        },
+        {
+          "left": "/d/",
+          "right": "played"
+        },
+        {
+          "left": "/t/",
+          "right": "washed"
+        },
+        {
+          "left": "/ɪd/ (2)",
+          "right": "needed"
+        }
+      ],
+      "explanation": "Endings."
+    },
+    {
+      "id": "l7_c3_a_noi_006",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match questions with answers:",
+      "pairs": [
+        {
+          "left": "Enjoy drawing?",
+          "right": "Yes, I do."
+        },
+        {
+          "left": "When play?",
+          "right": "Last night."
+        },
+        {
+          "left": "Does he clean?",
+          "right": "Yes, he does."
+        },
+        {
+          "left": "Did she visit?",
+          "right": "Yes, she did."
+        }
+      ],
+      "explanation": "Q&A."
+    },
+    {
+      "id": "l7_c3_a_noi_007",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match hobbies with verbs:",
+      "pairs": [
+        {
+          "left": "folk dances",
+          "right": "perform"
+        },
+        {
+          "left": "coins",
+          "right": "collect"
+        },
+        {
+          "left": "a play",
+          "right": "watch"
+        },
+        {
+          "left": "the guitar",
+          "right": "play"
+        }
+      ],
+      "explanation": "Collocations."
+    },
+    {
+      "id": "l7_c3_a_noi_008",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match sentence types with examples:",
+      "pairs": [
+        {
+          "left": "Simple sentence",
+          "right": "We love art."
+        },
+        {
+          "left": "Past simple",
+          "right": "We saw a play."
+        },
+        {
+          "left": "V-ing after verb",
+          "right": "They detest noise."
+        },
+        {
+          "left": "Wh-question",
+          "right": "When did you watch?"
+        }
+      ],
+      "explanation": "Grammar."
+    },
+    {
+      "id": "l7_c3_a_noi_009",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match vowels with example words:",
+      "pairs": [
+        {
+          "left": "/ə/",
+          "right": "sofa"
+        },
+        {
+          "left": "/ɜː/",
+          "right": "first"
+        },
+        {
+          "left": "/ɪd/ ending",
+          "right": "started"
+        },
+        {
+          "left": "/t/ ending",
+          "right": "cooked"
+        }
+      ],
+      "explanation": "Pronunciation."
+    },
+    {
+      "id": "l7_c3_a_noi_010",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match music/arts words with meanings:",
+      "pairs": [
+        {
+          "left": "drum",
+          "right": "cái trống"
+        },
+        {
+          "left": "gallery",
+          "right": "phòng trưng bày"
+        },
+        {
+          "left": "portrait",
+          "right": "chân dung"
+        },
+        {
+          "left": "canvas",
+          "right": "vải bố vẽ"
+        }
+      ],
+      "explanation": "Music & arts."
+    },
+    {
+      "id": "l7_c3_a_noi_011",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match liking/disliking verbs with meanings:",
+      "pairs": [
+        {
+          "left": "love",
+          "right": "yêu thích"
+        },
+        {
+          "left": "hate",
+          "right": "ghét"
+        },
+        {
+          "left": "prefer",
+          "right": "ưa thích"
+        },
+        {
+          "left": "mind",
+          "right": "ngại"
+        }
+      ],
+      "explanation": "Verbs."
+    },
+    {
+      "id": "l7_c3_a_noi_012",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match tenses with time clues:",
+      "pairs": [
+        {
+          "left": "Present simple",
+          "right": "every evening"
+        },
+        {
+          "left": "Past simple",
+          "right": "last month"
+        },
+        {
+          "left": "Past simple (2)",
+          "right": "three days ago"
+        },
+        {
+          "left": "Present simple (2)",
+          "right": "on Sundays"
+        }
+      ],
+      "explanation": "Tenses."
+    },
+    {
+      "id": "l7_c3_a_noi_013",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match past endings with verbs:",
+      "pairs": [
+        {
+          "left": "/ɪd/",
+          "right": "wanted"
+        },
+        {
+          "left": "/d/",
+          "right": "lived"
+        },
+        {
+          "left": "/t/",
+          "right": "cooked"
+        },
+        {
+          "left": "/ɪd/ (2)",
+          "right": "invited"
+        }
+      ],
+      "explanation": "Endings."
+    },
+    {
+      "id": "l7_c3_a_noi_014",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match questions with answers:",
+      "pairs": [
+        {
+          "left": "Favourite art?",
+          "right": "Oil painting."
+        },
+        {
+          "left": "When buy drum?",
+          "right": "Last Sunday."
+        },
+        {
+          "left": "Does she read?",
+          "right": "Yes, she does."
+        },
+        {
+          "left": "Did he visit?",
+          "right": "Yes, he did."
+        }
+      ],
+      "explanation": "Q&A."
+    },
+    {
+      "id": "l7_c3_a_noi_015",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match hobbies with verbs:",
+      "pairs": [
+        {
+          "left": "folk songs",
+          "right": "sing"
+        },
+        {
+          "left": "photos",
+          "right": "take"
+        },
+        {
+          "left": "gardening",
+          "right": "do"
+        },
+        {
+          "left": "the violin",
+          "right": "play"
+        }
+      ],
+      "explanation": "Collocations."
+    },
+    {
+      "id": "l7_c3_a_noi_016",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match sentence types with examples:",
+      "pairs": [
+        {
+          "left": "Simple sentence",
+          "right": "He paints pictures."
+        },
+        {
+          "left": "Past simple",
+          "right": "We attended a concert."
+        },
+        {
+          "left": "V-ing after verb",
+          "right": "She hates waiting."
+        },
+        {
+          "left": "Wh-question",
+          "right": "When did you buy?"
+        }
+      ],
+      "explanation": "Grammar."
+    },
+    {
+      "id": "l7_c3_a_sx_001",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "enjoy",
+        "They",
+        "folk dances.",
+        "performing"
+      ],
+      "answer": "They enjoy performing folk dances.",
+      "explanation": "V-ing."
+    },
+    {
+      "id": "l7_c3_a_sx_002",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "visited",
+        "She",
+        "last week.",
+        "a concert hall"
+      ],
+      "answer": "She visited a concert hall last week.",
+      "explanation": "Past simple."
+    },
+    {
+      "id": "l7_c3_a_sx_003",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "cleans",
+        "He",
+        "every weekend.",
+        "his room"
+      ],
+      "answer": "He cleans his room every weekend.",
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l7_c3_a_sx_004",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "detest",
+        "They",
+        "noise.",
+        "hearing"
+      ],
+      "answer": "They detest hearing noise.",
+      "explanation": "Disliking."
+    },
+    {
+      "id": "l7_c3_a_sx_005",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a question:",
+      "items": [
+        "did",
+        "When",
+        "that play?",
+        "you watch"
+      ],
+      "answer": "When did you watch that play?",
+      "explanation": "Past question."
+    },
+    {
+      "id": "l7_c3_a_sx_006",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "don't mind",
+        "They",
+        "late.",
+        "waiting"
+      ],
+      "answer": "They don't mind waiting late.",
+      "explanation": "Grammar."
+    },
+    {
+      "id": "l7_c3_a_sx_007",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "saw",
+        "We",
+        "two days ago.",
+        "an exhibition"
+      ],
+      "answer": "We saw an exhibition two days ago.",
+      "explanation": "Past simple."
+    },
+    {
+      "id": "l7_c3_a_sx_008",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "love",
+        "We",
+        "galleries.",
+        "visiting"
+      ],
+      "answer": "We love visiting galleries.",
+      "explanation": "Hobby."
+    },
+    {
+      "id": "l7_c3_a_sx_009",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "love",
+        "They",
+        "folk songs.",
+        "singing"
+      ],
+      "answer": "They love singing folk songs.",
+      "explanation": "V-ing."
+    },
+    {
+      "id": "l7_c3_a_sx_010",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "visited",
+        "He",
+        "last month.",
+        "a museum"
+      ],
+      "answer": "He visited a museum last month.",
+      "explanation": "Past simple."
+    },
+    {
+      "id": "l7_c3_a_sx_011",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "reads",
+        "She",
+        "every evening.",
+        "books"
+      ],
+      "answer": "She reads books every evening.",
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l7_c3_a_sx_012",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "hates",
+        "She",
+        "traffic jams.",
+        "facing"
+      ],
+      "answer": "She hates facing traffic jams.",
+      "explanation": "Disliking."
+    },
+    {
+      "id": "l7_c3_a_sx_013",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a question:",
+      "items": [
+        "did",
+        "When",
+        "that drum?",
+        "you buy"
+      ],
+      "answer": "When did you buy that drum?",
+      "explanation": "Past question."
+    },
+    {
+      "id": "l7_c3_a_sx_014",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "doesn't mind",
+        "He",
+        "the dishes.",
+        "washing"
+      ],
+      "answer": "He doesn't mind washing the dishes.",
+      "explanation": "Grammar."
+    },
+    {
+      "id": "l7_c3_a_sx_015",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "attended",
+        "We",
+        "three days ago.",
+        "a concert"
+      ],
+      "answer": "We attended a concert three days ago.",
+      "explanation": "Past simple."
+    },
+    {
+      "id": "l7_c3_a_sx_016",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "enjoys",
+        "She",
+        "on Sundays.",
+        "gardening"
+      ],
+      "answer": "She enjoys gardening on Sundays.",
+      "explanation": "Hobby."
+    }
+  ]
+}

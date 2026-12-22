@@ -1,0 +1,3911 @@
+{
+  "file": "l6c1",
+  "grade": 6,
+  "round": "c1",
+  "roundName": "Vòng Sơ loại (bám chủ điểm VioEdu L6)",
+  "totalQuestions": 238,
+  "summary": {
+    "bySubject": {
+      "t": 48,
+      "v": 39,
+      "tta": 32,
+      "a": 119
+    },
+    "byType": {
+      "tn": 96,
+      "chon": 35,
+      "dt": 51,
+      "noi": 28,
+      "sx": 28
+    },
+    "byLevel": {
+      "NB-TH": 68,
+      "VD": 92,
+      "VDC": 78
+    }
+  },
+  "questions": [
+    {
+      "id": "l6_c1_t_tn_001",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trong đoạn từ 100 đến 150 có bao nhiêu số chia hết cho cả 2 và 5?",
+      "options": [
+        "5 số",
+        "6 số",
+        "7 số",
+        "4 số"
+      ],
+      "answer": 1,
+      "explanation": "Chia hết cho cả 2 và 5 là số tròn chục: 100, 110, 120, 130, 140, 150 (6 số)."
+    },
+    {
+      "id": "l6_c1_t_tn_002",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số đối của -18 là:",
+      "options": [
+        "18",
+        "-18",
+        "0",
+        "81"
+      ],
+      "answer": 0,
+      "explanation": "Số đối của -18 là 18."
+    },
+    {
+      "id": "l6_c1_t_tn_003",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Phân tích 180 ra thừa số nguyên tố ta được:",
+      "options": [
+        "2 × 3² × 5",
+        "2² × 3 × 5",
+        "2² × 3² × 5",
+        "2³ × 3 × 5"
+      ],
+      "answer": 2,
+      "explanation": "180 = 4 × 9 × 5 = 2² × 3² × 5."
+    },
+    {
+      "id": "l6_c1_t_tn_004",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Số dư khi chia 125 cho 9 là:",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "Tổng các chữ số của 125 là 8 ⇒ 125 chia 9 dư 8."
+    },
+    {
+      "id": "l6_c1_t_tn_005",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "ƯCLN(60, 90) bằng:",
+      "options": [
+        "30",
+        "15",
+        "60",
+        "180"
+      ],
+      "answer": 0,
+      "explanation": "60 = 2² × 3 × 5; 90 = 2 × 3² × 5 ⇒ ƯCLN = 30."
+    },
+    {
+      "id": "l6_c1_t_tn_006",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "BCNN(12, 18) bằng:",
+      "options": [
+        "6",
+        "36",
+        "72",
+        "216"
+      ],
+      "answer": 1,
+      "explanation": "12 = 2² × 3; 18 = 2 × 3² ⇒ BCNN = 36."
+    },
+    {
+      "id": "l6_c1_t_tn_007",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính giá trị biểu thức: -15 + 8 = ?",
+      "options": [
+        "-23",
+        "23",
+        "-7",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "-15 + 8 = -7."
+    },
+    {
+      "id": "l6_c1_t_tn_008",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Hai xe buýt cùng khởi hành từ bến: xe A chạy cứ 15 phút có 1 chuyến, xe B cứ 20 phút có 1 chuyến. Sau ít nhất bao nhiêu phút hai xe lại cùng xuất phát?",
+      "options": [
+        "35 phút",
+        "45 phút",
+        "120 phút",
+        "60 phút"
+      ],
+      "answer": 3,
+      "explanation": "BCNN(15, 20) = 60 phút."
+    },
+    {
+      "id": "l6_c1_t_tn_009",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Tính: -12 - (-5) = ?",
+      "options": [
+        "-7",
+        "-17",
+        "7",
+        "17"
+      ],
+      "answer": 0,
+      "explanation": "-12 - (-5) = -12 + 5 = -7."
+    },
+    {
+      "id": "l6_c1_t_tn_010",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Tính: (-36) : 6 = ?",
+      "options": [
+        "6",
+        "-6",
+        "-30",
+        "30"
+      ],
+      "answer": 1,
+      "explanation": "(-36) : 6 = -6."
+    },
+    {
+      "id": "l6_c1_t_tn_011",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trong đoạn từ 200 đến 260 có bao nhiêu số chia hết cho cả 2 và 5?",
+      "options": [
+        "6 số",
+        "7 số",
+        "8 số",
+        "5 số"
+      ],
+      "answer": 1,
+      "explanation": "200, 210, 220, 230, 240, 250, 260 (7 số)."
+    },
+    {
+      "id": "l6_c1_t_tn_012",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số đối của -35 là:",
+      "options": [
+        "35",
+        "-35",
+        "0",
+        "53"
+      ],
+      "answer": 0,
+      "explanation": "Số đối của -35 là 35."
+    },
+    {
+      "id": "l6_c1_t_tn_013",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Phân tích 360 ra thừa số nguyên tố ta được:",
+      "options": [
+        "2² × 3² × 5",
+        "2³ × 3 × 5",
+        "2³ × 3² × 5",
+        "2⁴ × 3 × 5"
+      ],
+      "answer": 2,
+      "explanation": "360 = 8 × 9 × 5 = 2³ × 3² × 5."
+    },
+    {
+      "id": "l6_c1_t_tn_014",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Số dư khi chia 319 cho 9 là:",
+      "options": [
+        "2",
+        "5",
+        "3",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "3 + 1 + 9 = 13; 13 chia 9 dư 4."
+    },
+    {
+      "id": "l6_c1_t_tn_015",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "ƯCLN(48, 72) bằng:",
+      "options": [
+        "24",
+        "12",
+        "48",
+        "144"
+      ],
+      "answer": 0,
+      "explanation": "48 = 24 × 2; 72 = 24 × 3 ⇒ ƯCLN = 24."
+    },
+    {
+      "id": "l6_c1_t_tn_016",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "BCNN(18, 24) bằng:",
+      "options": [
+        "6",
+        "72",
+        "96",
+        "432"
+      ],
+      "answer": 1,
+      "explanation": "18 = 2 × 3²; 24 = 2³ × 3 ⇒ BCNN = 72."
+    },
+    {
+      "id": "l6_c1_t_tn_017",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính giá trị biểu thức: -24 + 15 = ?",
+      "options": [
+        "-39",
+        "39",
+        "-9",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "-24 + 15 = -9."
+    },
+    {
+      "id": "l6_c1_t_tn_018",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Hai bạn cùng trực nhật: An trực cứ 10 ngày/lần, Bình cứ 15 ngày/lần. Sau ít nhất bao nhiêu ngày hai bạn lại trực chung?",
+      "options": [
+        "25 ngày",
+        "45 ngày",
+        "60 ngày",
+        "30 ngày"
+      ],
+      "answer": 3,
+      "explanation": "BCNN(10, 15) = 30 ngày."
+    },
+    {
+      "id": "l6_c1_t_tn_019",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Tính: -18 - (-7) = ?",
+      "options": [
+        "-11",
+        "-25",
+        "11",
+        "25"
+      ],
+      "answer": 0,
+      "explanation": "-18 - (-7) = -18 + 7 = -11."
+    },
+    {
+      "id": "l6_c1_t_tn_020",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Tính: (-48) : 8 = ?",
+      "options": [
+        "6",
+        "-6",
+        "-40",
+        "40"
+      ],
+      "answer": 1,
+      "explanation": "(-48) : 8 = -6."
+    },
+    {
+      "id": "l6_c1_t_chon_001",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các số chia hết cho cả 2 và 5 trong [100; 150]:",
+      "options": [
+        "100",
+        "120",
+        "150",
+        "125"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "125 không chia hết cho 2."
+    },
+    {
+      "id": "l6_c1_t_chon_002",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về số nguyên:",
+      "options": [
+        "Số đối của -7 là 7.",
+        "0 là số nguyên.",
+        "-5 < 2.",
+        "-8 > -3."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Trên trục số, -8 nằm bên trái -3 nên -8 < -3."
+    },
+    {
+      "id": "l6_c1_t_chon_003",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các ước chung của 60 và 90:",
+      "options": [
+        "10",
+        "15",
+        "30",
+        "45"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "45 không là ước của 60."
+    },
+    {
+      "id": "l6_c1_t_chon_004",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về phân tích thừa số nguyên tố:",
+      "options": [
+        "240 = 2⁴ × 3 × 5.",
+        "180 = 2² × 3² × 5.",
+        "ƯCLN(84, 126) = 42.",
+        "9 là số nguyên tố."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "9 là hợp số (9 = 3²)."
+    },
+    {
+      "id": "l6_c1_t_chon_005",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các số chia hết cho cả 2 và 5 trong [200; 260]:",
+      "options": [
+        "200",
+        "230",
+        "260",
+        "235"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "235 không chia hết cho 2."
+    },
+    {
+      "id": "l6_c1_t_chon_006",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về số nguyên:",
+      "options": [
+        "Số đối của -14 là 14.",
+        "-9 < -2.",
+        "0 > -4.",
+        "-10 > -5."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "-10 < -5."
+    },
+    {
+      "id": "l6_c1_t_chon_007",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các ước chung của 48 và 72:",
+      "options": [
+        "8",
+        "12",
+        "24",
+        "36"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "36 không là ước của 48."
+    },
+    {
+      "id": "l6_c1_t_chon_008",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về phân tích thừa số nguyên tố:",
+      "options": [
+        "360 = 2³ × 3² × 5.",
+        "126 = 2 × 3² × 7.",
+        "ƯCLN(96, 144) = 48.",
+        "15 là số nguyên tố."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "15 là hợp số."
+    },
+    {
+      "id": "l6_c1_t_dt_001",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Số dư khi chia 247 cho 9 là bao nhiêu? (Chỉ điền số)",
+      "answer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "explanation": "2 + 4 + 7 = 13; 13 chia 9 dư 4."
+    },
+    {
+      "id": "l6_c1_t_dt_002",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tìm số đối của -42. (Chỉ điền số)",
+      "answer": "42",
+      "acceptedAnswers": [
+        "42"
+      ],
+      "explanation": "Số đối của -42 là 42."
+    },
+    {
+      "id": "l6_c1_t_dt_003",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính ƯCLN(84, 126). (Chỉ điền số)",
+      "answer": "42",
+      "acceptedAnswers": [
+        "42"
+      ],
+      "explanation": "84 = 42 × 2; 126 = 42 × 3 ⇒ ƯCLN = 42."
+    },
+    {
+      "id": "l6_c1_t_dt_004",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính BCNN(15, 20). (Chỉ điền số)",
+      "answer": "60",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "explanation": "BCNN(15, 20) = 60."
+    },
+    {
+      "id": "l6_c1_t_dt_005",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tính: (-6) × 4 = ? (Chỉ điền số)",
+      "answer": "-24",
+      "acceptedAnswers": [
+        "-24"
+      ],
+      "explanation": "(-6) × 4 = -24."
+    },
+    {
+      "id": "l6_c1_t_dt_006",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Có 60 bút bi và 90 vở cần chia đều thành các phần quà nhiều nhất. Số phần quà nhiều nhất là bao nhiêu? (Chỉ điền số)",
+      "answer": "30",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "explanation": "ƯCLN(60, 90) = 30."
+    },
+    {
+      "id": "l6_c1_t_dt_007",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Số dư khi chia 173 cho 9 là bao nhiêu? (Chỉ điền số)",
+      "answer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "explanation": "1 + 7 + 3 = 11; 11 chia 9 dư 2."
+    },
+    {
+      "id": "l6_c1_t_dt_008",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tìm số đối của -64. (Chỉ điền số)",
+      "answer": "64",
+      "acceptedAnswers": [
+        "64"
+      ],
+      "explanation": "64."
+    },
+    {
+      "id": "l6_c1_t_dt_009",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính ƯCLN(96, 144). (Chỉ điền số)",
+      "answer": "48",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "explanation": "48."
+    },
+    {
+      "id": "l6_c1_t_dt_010",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính BCNN(18, 24). (Chỉ điền số)",
+      "answer": "72",
+      "acceptedAnswers": [
+        "72"
+      ],
+      "explanation": "72."
+    },
+    {
+      "id": "l6_c1_t_dt_011",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tính: (-8) × 5 = ? (Chỉ điền số)",
+      "answer": "-40",
+      "acceptedAnswers": [
+        "-40"
+      ],
+      "explanation": "-40."
+    },
+    {
+      "id": "l6_c1_t_dt_012",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Có 48 quyển vở và 72 bút chì chia đều vào các túi quà nhiều nhất. Số túi quà nhiều nhất là? (Chỉ điền số)",
+      "answer": "24",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "explanation": "ƯCLN(48, 72) = 24."
+    },
+    {
+      "id": "l6_c1_t_noi_001",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi số nguyên ở cột trái với số đối của nó ở cột phải:",
+      "pairs": [
+        {
+          "left": "-18",
+          "right": "18"
+        },
+        {
+          "left": "25",
+          "right": "-25"
+        },
+        {
+          "left": "-42",
+          "right": "42"
+        },
+        {
+          "left": "0",
+          "right": "0"
+        }
+      ],
+      "explanation": "Khái niệm số đối trong tập hợp số nguyên."
+    },
+    {
+      "id": "l6_c1_t_noi_002",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi cặp số ở cột trái với giá trị ƯCLN/BCNN đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "ƯCLN(60, 90)",
+          "right": "30"
+        },
+        {
+          "left": "ƯCLN(84, 126)",
+          "right": "42"
+        },
+        {
+          "left": "BCNN(12, 18)",
+          "right": "36"
+        },
+        {
+          "left": "BCNN(15, 20)",
+          "right": "60"
+        }
+      ],
+      "explanation": "Ước chung lớn nhất và bội chung nhỏ nhất."
+    },
+    {
+      "id": "l6_c1_t_noi_003",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi số nguyên ở cột trái với số đối của nó ở cột phải:",
+      "pairs": [
+        {
+          "left": "-35",
+          "right": "35"
+        },
+        {
+          "left": "19",
+          "right": "-19"
+        },
+        {
+          "left": "-64",
+          "right": "64"
+        },
+        {
+          "left": "-100",
+          "right": "100"
+        }
+      ],
+      "explanation": "Số đối số nguyên."
+    },
+    {
+      "id": "l6_c1_t_noi_004",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi cặp số ở cột trái với giá trị ƯCLN/BCNN đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "ƯCLN(48, 72)",
+          "right": "24"
+        },
+        {
+          "left": "ƯCLN(96, 144)",
+          "right": "48"
+        },
+        {
+          "left": "BCNN(18, 24)",
+          "right": "72"
+        },
+        {
+          "left": "BCNN(10, 15)",
+          "right": "30"
+        }
+      ],
+      "explanation": "ƯCLN và BCNN."
+    },
+    {
+      "id": "l6_c1_t_sx_001",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các số nguyên sau theo thứ tự TĂNG DẦN trên trục số:",
+      "items": [
+        "5",
+        "-12",
+        "0",
+        "-3"
+      ],
+      "answer": "-12; -3; 0; 5",
+      "explanation": "-12 < -3 < 0 < 5."
+    },
+    {
+      "id": "l6_c1_t_sx_002",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các số nguyên sau theo thứ tự GIẢM DẦN:",
+      "items": [
+        "-8",
+        "14",
+        "-2",
+        "9"
+      ],
+      "answer": "14; 9; -2; -8",
+      "explanation": "14 > 9 > -2 > -8."
+    },
+    {
+      "id": "l6_c1_t_sx_003",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các số nguyên sau theo thứ tự TĂNG DẦN trên trục số:",
+      "items": [
+        "9",
+        "-20",
+        "1",
+        "-7"
+      ],
+      "answer": "-20; -7; 1; 9",
+      "explanation": "-20 < -7 < 1 < 9."
+    },
+    {
+      "id": "l6_c1_t_sx_004",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các số nguyên sau theo thứ tự GIẢM DẦN:",
+      "items": [
+        "-15",
+        "22",
+        "-4",
+        "11"
+      ],
+      "answer": "22; 11; -4; -15",
+      "explanation": "22 > 11 > -4 > -15."
+    },
+    {
+      "id": "l6_c1_v_tn_001",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ láy là từ có đặc điểm gì?",
+      "options": [
+        "Lặp lại hoàn toàn hai tiếng",
+        "Có sự hài hòa âm thanh giữa các tiếng (láy âm/vần)",
+        "Ghép hai tiếng có nghĩa độc lập",
+        "Chỉ dùng trong thơ"
+      ],
+      "answer": 1,
+      "explanation": "Từ láy có quan hệ láy âm hoặc láy vần giữa các tiếng."
+    },
+    {
+      "id": "l6_c1_v_tn_002",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào sau đây là TỪ LÁY?",
+      "options": [
+        "lấp lánh",
+        "xe đạp",
+        "học sinh",
+        "bàn ghế"
+      ],
+      "answer": 0,
+      "explanation": "\"lấp lánh\" là từ láy âm đầu l."
+    },
+    {
+      "id": "l6_c1_v_tn_003",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trong câu: \"Dòng sông quê hương hiền hòa như dải lụa mềm.\", biện pháp tu từ là:",
+      "options": [
+        "Nhân hóa",
+        "Điệp ngữ",
+        "So sánh",
+        "Hoán dụ"
+      ],
+      "answer": 2,
+      "explanation": "Có từ so sánh \"như\"."
+    },
+    {
+      "id": "l6_c1_v_tn_004",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào sau đây là TỪ GHÉP PHÂN LOẠI?",
+      "options": [
+        "quần áo",
+        "núi non",
+        "tươi tốt",
+        "bút chì"
+      ],
+      "answer": 3,
+      "explanation": "\"bút chì\" là từ ghép phân loại (chỉ một loại bút cụ thể)."
+    },
+    {
+      "id": "l6_c1_v_tn_005",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Nghĩa của từ \"đẹp\" trong \"bức tranh đẹp\" là:",
+      "options": [
+        "Nghĩa gốc",
+        "Nghĩa chuyển",
+        "Từ đồng âm",
+        "Từ mượn"
+      ],
+      "answer": 0,
+      "explanation": "Chỉ vẻ đẹp trực quan của sự vật."
+    },
+    {
+      "id": "l6_c1_v_tn_006",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc đoạn: \"Tre xanh xanh tự bao giờ / Chuyện ngày xưa đã có bờ tre xanh.\" Biện pháp nghệ thuật nổi bật là:",
+      "options": [
+        "Ẩn dụ",
+        "Điệp từ / nhân hóa",
+        "Nói quá",
+        "Chơi chữ"
+      ],
+      "answer": 1,
+      "explanation": "Điệp từ \"tre xanh\" nhấn mạnh vẻ đẹp bền bỉ, gắn bó."
+    },
+    {
+      "id": "l6_c1_v_tn_007",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trạng ngữ trong câu: \"Trong buổi chào cờ đầu tuần, thầy hiệu trưởng dặn dò học sinh.\" là:",
+      "options": [
+        "thầy hiệu trưởng",
+        "dặn dò học sinh",
+        "Trong buổi chào cờ đầu tuần",
+        "học sinh"
+      ],
+      "answer": 2,
+      "explanation": "Chỉ thời gian diễn ra sự việc."
+    },
+    {
+      "id": "l6_c1_v_tn_008",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Khi tóm tắt văn bản tự sự lớp 6, yêu cầu quan trọng nhất là:",
+      "options": [
+        "Sao chép nguyên văn cả đoạn",
+        "Thêm chi tiết tưởng tượng mới",
+        "Thay đổi kết thúc truyện",
+        "Giữ đúng sự việc chính và trình tự cốt truyện"
+      ],
+      "answer": 3,
+      "explanation": "Tóm tắt cần ngắn gọn, trung thành với cốt truyện."
+    },
+    {
+      "id": "l6_c1_v_tn_009",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào sau đây là TỪ LÁY TOÀN BỘ?",
+      "options": [
+        "xanh xao",
+        "ha hả",
+        "lấp lánh",
+        "mênh mông"
+      ],
+      "answer": 1,
+      "explanation": "\"ha hả\" là từ láy toàn bộ (lặp lại nguyên vẹn tiếng)."
+    },
+    {
+      "id": "l6_c1_v_tn_010",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào sau đây là TỪ LÁY ÂM ĐẦU?",
+      "options": [
+        "nhỏ nhắn",
+        "chập chờn",
+        "khúc khuỷu",
+        "rì rào"
+      ],
+      "answer": 0,
+      "explanation": "\"nhỏ nhắn\" láy âm đầu nh."
+    },
+    {
+      "id": "l6_c1_v_tn_011",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trong câu: \"Mặt hồ phẳng lặng như chiếc gương khổng lồ.\", biện pháp tu từ là:",
+      "options": [
+        "Nhân hóa",
+        "Điệp ngữ",
+        "So sánh",
+        "Hoán dụ"
+      ],
+      "answer": 2,
+      "explanation": "Có từ so sánh \"như\"."
+    },
+    {
+      "id": "l6_c1_v_tn_012",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào sau đây là TỪ GHÉP ĐẲNG LẬP?",
+      "options": [
+        "sách giáo khoa",
+        "xe buýt",
+        "bút bi",
+        "ruộng vườn"
+      ],
+      "answer": 3,
+      "explanation": "\"ruộng vườn\" là từ ghép đẳng lập."
+    },
+    {
+      "id": "l6_c1_v_tn_013",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Nghĩa của từ \"ngọt\" trong \"lời nói ngọt ngào\" là:",
+      "options": [
+        "Nghĩa chuyển",
+        "Nghĩa gốc",
+        "Từ đồng âm",
+        "Từ mượn"
+      ],
+      "answer": 0,
+      "explanation": "Chuyển từ vị giác sang thái độ, tình cảm."
+    },
+    {
+      "id": "l6_c1_v_tn_014",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trong câu: \"Đêm khuya, tiếng côn trùng rỉ rả gọi trăng lên.\", biện pháp tu từ là:",
+      "options": [
+        "So sánh",
+        "Nhân hóa",
+        "Nói giảm",
+        "Chơi chữ"
+      ],
+      "answer": 1,
+      "explanation": "Côn trùng được nhân hóa qua hành động \"gọi trăng lên\"."
+    },
+    {
+      "id": "l6_c1_v_tn_015",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trạng ngữ trong câu: \"Bên bờ suối, những khóm trúc nghiêng mình soi bóng.\" là:",
+      "options": [
+        "những khóm trúc",
+        "nghiêng mình soi bóng",
+        "Bên bờ suối",
+        "bờ suối"
+      ],
+      "answer": 2,
+      "explanation": "Chỉ địa điểm."
+    },
+    {
+      "id": "l6_c1_v_tn_016",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Câu văn nào dưới đây viết ĐÚNG chính tả?",
+      "options": [
+        "Đội tuyển ôn luyện miệt mài.",
+        "Đội tuyển ôn luyện miệt mày.",
+        "Học sinh khắc cốt ghi tăm.",
+        "Các bạn miệt mài rèn luyên."
+      ],
+      "answer": 0,
+      "explanation": "\"miệt mài\" viết đúng chính tả."
+    },
+    {
+      "id": "l6_c1_v_chon_001",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các TỪ LÁY:",
+      "options": [
+        "lung linh",
+        "rộn ràng",
+        "thướt tha",
+        "sách vở"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"sách vở\" là từ ghép đẳng lập."
+    },
+    {
+      "id": "l6_c1_v_chon_002",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các TỪ GHÉP ĐẲNG LẬP:",
+      "options": [
+        "quần áo",
+        "núi non",
+        "cha mẹ",
+        "xe máy"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"xe máy\" là từ ghép phân loại."
+    },
+    {
+      "id": "l6_c1_v_chon_004",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu có biện pháp NHÂN HÓA:",
+      "options": [
+        "Gió thì thầm kể chuyện.",
+        "Đàn mây thong dong dạo chơi.",
+        "Dòng suối hát ca róc rách.",
+        "Cái bàn làm bằng gỗ."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Ba câu đầu nhân hóa sự vật."
+    },
+    {
+      "id": "l6_c1_v_chon_005",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các TỪ LÁY:",
+      "options": [
+        "lấp lánh",
+        "nhỏ nhắn",
+        "rì rào",
+        "trường học"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"trường học\" là từ ghép."
+    },
+    {
+      "id": "l6_c1_v_chon_006",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các TỪ GHÉP PHÂN LOẠI:",
+      "options": [
+        "bút chì",
+        "xe đạp",
+        "sách giáo khoa",
+        "núi non"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"núi non\" là từ ghép đẳng lập."
+    },
+    {
+      "id": "l6_c1_v_chon_007",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả:",
+      "options": [
+        "miệt mài",
+        "kiên trì",
+        "nhẫn nại",
+        "xẻng súc"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Phải viết \"xẻng xúc\"."
+    },
+    {
+      "id": "l6_c1_v_chon_008",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu có TRẠNG NGỮ:",
+      "options": [
+        "Bên bờ suối, trúc nghiêng bóng.",
+        "Hằng ngày, em đọc sách 30 phút.",
+        "Trong lớp, các bạn thảo luận sôi nổi.",
+        "Mẹ đang nấu cơm."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"Mẹ đang nấu cơm.\" không có trạng ngữ."
+    },
+    {
+      "id": "l6_c1_v_dt_001",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền từ láy thích hợp (2 tiếng) vào câu: \"Ánh trăng ___ trên mặt sông.\"",
+      "answer": "lung linh",
+      "acceptedAnswers": [
+        "lung linh",
+        "lấp lánh"
+      ],
+      "explanation": "Từ láy miêu tả ánh sáng."
+    },
+    {
+      "id": "l6_c1_v_dt_002",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền từ đồng nghĩa với \"đoàn kết\" (2 tiếng): \"Tập thể lớp luôn ___.\"",
+      "answer": "gắn bó",
+      "acceptedAnswers": [
+        "gắn bó",
+        "đồng lòng"
+      ],
+      "explanation": "Đồng nghĩa với đoàn kết."
+    },
+    {
+      "id": "l6_c1_v_dt_003",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền từ trái nghĩa với \"nhút nhát\" (2 tiếng): \"Người anh hùng rất ___.\"",
+      "answer": "dũng cảm",
+      "acceptedAnswers": [
+        "dũng cảm",
+        "gan dạ"
+      ],
+      "explanation": "Trái nghĩa với nhút nhát."
+    },
+    {
+      "id": "l6_c1_v_dt_004",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền dấu câu thích hợp vào cuối câu hỏi: \"Em thích nhân vật nào nhất trong truyện___\"",
+      "answer": "?",
+      "acceptedAnswers": [
+        "?"
+      ],
+      "explanation": "Câu hỏi dùng dấu chấm hỏi."
+    },
+    {
+      "id": "l6_c1_v_dt_005",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền từ láy thích hợp (2 tiếng): \"Đội tuyển ôn tập ___.\"",
+      "answer": "miệt mài",
+      "acceptedAnswers": [
+        "miệt mài",
+        "chăm chỉ"
+      ],
+      "explanation": "Từ láy miêu tả sự bền bỉ."
+    },
+    {
+      "id": "l6_c1_v_dt_006",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền từ trái nghĩa với \"kiêu ngạo\" (2 tiếng): \"Bạn ấy rất ___.\"",
+      "answer": "khiêm tốn",
+      "acceptedAnswers": [
+        "khiêm tốn"
+      ],
+      "explanation": "Trái nghĩa với kiêu ngạo."
+    },
+    {
+      "id": "l6_c1_v_dt_007",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền \"s\" hoặc \"x\" vào chỗ trống: \"___ây dựng quê hương.\"",
+      "answer": "x",
+      "acceptedAnswers": [
+        "x",
+        "X"
+      ],
+      "explanation": "\"xây dựng\" viết với x."
+    },
+    {
+      "id": "l6_c1_v_dt_008",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền dấu câu thích hợp vào cuối câu hỏi: \"Em rút ra bài học gì từ câu chuyện___\"",
+      "answer": "?",
+      "acceptedAnswers": [
+        "?"
+      ],
+      "explanation": "Dấu chấm hỏi."
+    },
+    {
+      "id": "l6_c1_v_noi_001",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối từ ngữ ở cột trái với phân loại đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "lung linh",
+          "right": "Từ láy"
+        },
+        {
+          "left": "quần áo",
+          "right": "Từ ghép đẳng lập"
+        },
+        {
+          "left": "bút chì",
+          "right": "Từ ghép phân loại"
+        },
+        {
+          "left": "chúng tôi",
+          "right": "Đại từ"
+        }
+      ],
+      "explanation": "Phân loại từ vựng lớp 6."
+    },
+    {
+      "id": "l6_c1_v_noi_002",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối biện pháp tu từ ở cột trái với tác dụng chính ở cột phải:",
+      "pairs": [
+        {
+          "left": "So sánh",
+          "right": "Tăng tính gợi hình, cụ thể"
+        },
+        {
+          "left": "Nhân hóa",
+          "right": "Làm sự vật sinh động, gần gũi"
+        },
+        {
+          "left": "Điệp từ",
+          "right": "Nhấn mạnh ý và tạo nhịp điệu"
+        },
+        {
+          "left": "Ẩn dụ",
+          "right": "Gợi nghĩa hàm súc, sâu sắc"
+        }
+      ],
+      "explanation": "Tác dụng các biện pháp tu từ."
+    },
+    {
+      "id": "l6_c1_v_noi_003",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối từ ngữ ở cột trái với phân loại đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "rì rào",
+          "right": "Từ láy vần"
+        },
+        {
+          "left": "ruộng vườn",
+          "right": "Từ ghép đẳng lập"
+        },
+        {
+          "left": "xe buýt",
+          "right": "Từ ghép phân loại"
+        },
+        {
+          "left": "những",
+          "right": "Từ chỉ định/số lượng"
+        }
+      ],
+      "explanation": "Phân loại từ vựng lớp 6."
+    },
+    {
+      "id": "l6_c1_v_noi_004",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối cặp từ ở cột trái với quan hệ nghĩa đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "miệt mài – miệt mày",
+          "right": "Đúng chính tả vs sai"
+        },
+        {
+          "left": "đoàn kết – chia rẽ",
+          "right": "Trái nghĩa"
+        },
+        {
+          "left": "lời ngọt – vị ngọt",
+          "right": "Nghĩa chuyển vs gốc"
+        },
+        {
+          "left": "đá – đá bóng",
+          "right": "Đồng âm"
+        }
+      ],
+      "explanation": "Từ vựng và chính tả lớp 6."
+    },
+    {
+      "id": "l6_c1_v_sx_001",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "rực rỡ.",
+        "mùa xuân",
+        "Hoa đào",
+        "nở"
+      ],
+      "answer": "Hoa đào nở mùa xuân rực rỡ.",
+      "explanation": "Câu kể hoàn chỉnh."
+    },
+    {
+      "id": "l6_c1_v_sx_002",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "dải lụa mềm.",
+        "như",
+        "Dòng sông",
+        "hiền hòa"
+      ],
+      "answer": "Dòng sông hiền hòa như dải lụa mềm.",
+      "explanation": "Câu so sánh hoàn chỉnh."
+    },
+    {
+      "id": "l6_c1_v_sx_003",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "soi bóng.",
+        "Bên bờ suối,",
+        "nghiêng mình",
+        "khóm trúc"
+      ],
+      "answer": "Bên bờ suối, khóm trúc nghiêng mình soi bóng.",
+      "explanation": "Câu nhân hóa hoàn chỉnh."
+    },
+    {
+      "id": "l6_c1_v_sx_004",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "như gương.",
+        "Mặt hồ",
+        "yên ả",
+        "phẳng lặng"
+      ],
+      "answer": "Mặt hồ phẳng lặng yên ả như gương.",
+      "explanation": "Câu so sánh hoàn chỉnh."
+    },
+    {
+      "id": "l6_c1_tta_tn_001",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Perform in the given order: 120 - 15 × 4 + 18 = ?",
+      "options": [
+        "68",
+        "78",
+        "88",
+        "438"
+      ],
+      "answer": 1,
+      "explanation": "120 - 60 + 18 = 78."
+    },
+    {
+      "id": "l6_c1_tta_tn_002",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which number is a PRIME number?",
+      "options": [
+        "17",
+        "15",
+        "21",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "17 only has divisors 1 and 17."
+    },
+    {
+      "id": "l6_c1_tta_tn_003",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Find unknown x in equality: 3x + 15 = 90.",
+      "options": [
+        "20",
+        "30",
+        "25",
+        "35"
+      ],
+      "answer": 2,
+      "explanation": "3x = 75 ⇒ x = 25."
+    },
+    {
+      "id": "l6_c1_tta_tn_004",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Calculate: 2³ × 5 + 16 = ?",
+      "options": [
+        "56",
+        "46",
+        "66",
+        "36"
+      ],
+      "answer": 0,
+      "explanation": "8 × 5 + 16 = 56."
+    },
+    {
+      "id": "l6_c1_tta_tn_005",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find GCD(60, 90).",
+      "options": [
+        "15",
+        "30",
+        "45",
+        "60"
+      ],
+      "answer": 1,
+      "explanation": "GCD(60, 90) = 30."
+    },
+    {
+      "id": "l6_c1_tta_tn_006",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Calculate: (45 + 15) × 3 - 24 = ?",
+      "options": [
+        "136",
+        "146",
+        "166",
+        "156"
+      ],
+      "answer": 3,
+      "explanation": "60 × 3 - 24 = 156."
+    },
+    {
+      "id": "l6_c1_tta_tn_007",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Perform in the given order: 150 - 12 × 5 + 24 = ?",
+      "options": [
+        "104",
+        "114",
+        "124",
+        "714"
+      ],
+      "answer": 1,
+      "explanation": "150 - 60 + 24 = 114."
+    },
+    {
+      "id": "l6_c1_tta_tn_008",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which number is a PRIME number?",
+      "options": [
+        "23",
+        "21",
+        "25",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "23 is prime."
+    },
+    {
+      "id": "l6_c1_tta_tn_009",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Find unknown x in equality: 4x - 25 = 95.",
+      "options": [
+        "25",
+        "35",
+        "30",
+        "40"
+      ],
+      "answer": 2,
+      "explanation": "4x = 120 ⇒ x = 30."
+    },
+    {
+      "id": "l6_c1_tta_tn_010",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Calculate: 3³ × 2 - 14 = ?",
+      "options": [
+        "40",
+        "34",
+        "46",
+        "28"
+      ],
+      "answer": 0,
+      "explanation": "27 × 2 - 14 = 40."
+    },
+    {
+      "id": "l6_c1_tta_tn_011",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find GCD(48, 72).",
+      "options": [
+        "12",
+        "24",
+        "36",
+        "48"
+      ],
+      "answer": 1,
+      "explanation": "GCD(48, 72) = 24."
+    },
+    {
+      "id": "l6_c1_tta_tn_012",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Calculate: (60 - 15) × 4 + 20 = ?",
+      "options": [
+        "180",
+        "190",
+        "210",
+        "200"
+      ],
+      "answer": 3,
+      "explanation": "45 × 4 + 20 = 200."
+    },
+    {
+      "id": "l6_c1_tta_chon_001",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL PRIME numbers:",
+      "options": [
+        "11",
+        "13",
+        "17",
+        "9"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "9 is a composite number."
+    },
+    {
+      "id": "l6_c1_tta_chon_002",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL COMPOSITE numbers:",
+      "options": [
+        "12",
+        "15",
+        "20",
+        "7"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "7 is prime."
+    },
+    {
+      "id": "l6_c1_tta_chon_003",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL PRIME numbers:",
+      "options": [
+        "19",
+        "23",
+        "29",
+        "15"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "15 is composite."
+    },
+    {
+      "id": "l6_c1_tta_chon_004",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL COMPOSITE numbers:",
+      "options": [
+        "18",
+        "21",
+        "24",
+        "13"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "13 is prime."
+    },
+    {
+      "id": "l6_c1_tta_dt_001",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Find x: x + 48 = 140. (Number only)",
+      "answer": "92",
+      "acceptedAnswers": [
+        "92"
+      ],
+      "explanation": "x = 140 - 48 = 92."
+    },
+    {
+      "id": "l6_c1_tta_dt_002",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Calculate: 2³ × 5 + 16 = ? (Number only)",
+      "answer": "56",
+      "acceptedAnswers": [
+        "56"
+      ],
+      "explanation": "56."
+    },
+    {
+      "id": "l6_c1_tta_dt_003",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "GCD of 84 and 126 is? (Number only)",
+      "answer": "42",
+      "acceptedAnswers": [
+        "42"
+      ],
+      "explanation": "42."
+    },
+    {
+      "id": "l6_c1_tta_dt_004",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "LCM of 12 and 18 is? (Number only)",
+      "answer": "36",
+      "acceptedAnswers": [
+        "36"
+      ],
+      "explanation": "36."
+    },
+    {
+      "id": "l6_c1_tta_dt_005",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Find x: x + 36 = 120. (Number only)",
+      "answer": "84",
+      "acceptedAnswers": [
+        "84"
+      ],
+      "explanation": "x = 84."
+    },
+    {
+      "id": "l6_c1_tta_dt_006",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Calculate: 3³ × 2 - 14 = ? (Number only)",
+      "answer": "40",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "explanation": "40."
+    },
+    {
+      "id": "l6_c1_tta_dt_007",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "GCD of 96 and 144 is? (Number only)",
+      "answer": "48",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "explanation": "48."
+    },
+    {
+      "id": "l6_c1_tta_dt_008",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "LCM of 18 and 24 is? (Number only)",
+      "answer": "72",
+      "acceptedAnswers": [
+        "72"
+      ],
+      "explanation": "72."
+    },
+    {
+      "id": "l6_c1_tta_noi_001",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each expression with its result:",
+      "pairs": [
+        {
+          "left": "120 - 15 × 4 + 18",
+          "right": "78"
+        },
+        {
+          "left": "2³ × 5 + 16",
+          "right": "56"
+        },
+        {
+          "left": "(45 + 15) × 3 - 24",
+          "right": "156"
+        },
+        {
+          "left": "140 - 48",
+          "right": "92"
+        }
+      ],
+      "explanation": "Order of operations."
+    },
+    {
+      "id": "l6_c1_tta_noi_002",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each number with its type:",
+      "pairs": [
+        {
+          "left": "17",
+          "right": "Prime number"
+        },
+        {
+          "left": "15",
+          "right": "Composite number"
+        },
+        {
+          "left": "30",
+          "right": "GCD(60, 90)"
+        },
+        {
+          "left": "36",
+          "right": "LCM(12, 18)"
+        }
+      ],
+      "explanation": "Primes, composites, GCD, LCM."
+    },
+    {
+      "id": "l6_c1_tta_noi_003",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each expression with its result:",
+      "pairs": [
+        {
+          "left": "150 - 12 × 5 + 24",
+          "right": "114"
+        },
+        {
+          "left": "3³ × 2 - 14",
+          "right": "40"
+        },
+        {
+          "left": "(60 - 15) × 4 + 20",
+          "right": "200"
+        },
+        {
+          "left": "120 - 36",
+          "right": "84"
+        }
+      ],
+      "explanation": "Order of operations."
+    },
+    {
+      "id": "l6_c1_tta_noi_004",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each number with its type:",
+      "pairs": [
+        {
+          "left": "23",
+          "right": "Prime number"
+        },
+        {
+          "left": "21",
+          "right": "Composite number"
+        },
+        {
+          "left": "24",
+          "right": "GCD(48, 72)"
+        },
+        {
+          "left": "72",
+          "right": "LCM(18, 24)"
+        }
+      ],
+      "explanation": "Primes, composites, GCD, LCM."
+    },
+    {
+      "id": "l6_c1_tta_sx_001",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these prime numbers from SMALLEST to LARGEST:",
+      "items": [
+        "19",
+        "7",
+        "13",
+        "11"
+      ],
+      "answer": "7; 11; 13; 19",
+      "explanation": "7 < 11 < 13 < 19."
+    },
+    {
+      "id": "l6_c1_tta_sx_002",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order operations in standard evaluation order:",
+      "items": [
+        "Addition/Subtraction",
+        "Parentheses",
+        "Exponents",
+        "Multiplication/Division"
+      ],
+      "answer": "Parentheses; Exponents; Multiplication/Division; Addition/Subtraction",
+      "explanation": "PEMDAS/BODMAS."
+    },
+    {
+      "id": "l6_c1_tta_sx_003",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these prime numbers from SMALLEST to LARGEST:",
+      "items": [
+        "29",
+        "17",
+        "23",
+        "19"
+      ],
+      "answer": "17; 19; 23; 29",
+      "explanation": "17 < 19 < 23 < 29."
+    },
+    {
+      "id": "l6_c1_tta_sx_004",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order these composite numbers from LARGEST to SMALLEST:",
+      "items": [
+        "18",
+        "30",
+        "12",
+        "24"
+      ],
+      "answer": "30; 24; 18; 12",
+      "explanation": "30 > 24 > 18 > 12."
+    },
+    {
+      "id": "l6_c1_a_tn_001",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the /ɑː/ sound?",
+      "options": [
+        "Car",
+        "Cup",
+        "Sun",
+        "Bus"
+      ],
+      "answer": 0,
+      "explanation": "Car has /ɑː/."
+    },
+    {
+      "id": "l6_c1_a_tn_002",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the /ʌ/ sound?",
+      "options": [
+        "Father",
+        "Brother",
+        "Park",
+        "Star"
+      ],
+      "answer": 1,
+      "explanation": "Brother has /ʌ/."
+    },
+    {
+      "id": "l6_c1_a_tn_003",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the final /s/ sound?",
+      "options": [
+        "Dogs",
+        "Books",
+        "Pens",
+        "Trees"
+      ],
+      "answer": 1,
+      "explanation": "Books ends with /s/."
+    },
+    {
+      "id": "l6_c1_a_tn_004",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the final /z/ sound?",
+      "options": [
+        "Maps",
+        "Cups",
+        "Bags",
+        "Desks"
+      ],
+      "answer": 2,
+      "explanation": "Bags ends with /z/."
+    },
+    {
+      "id": "l6_c1_a_tn_005",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'She ___ to school every day.'",
+      "options": [
+        "go",
+        "goes",
+        "is going",
+        "going"
+      ],
+      "answer": 1,
+      "explanation": "Present simple -> goes."
+    },
+    {
+      "id": "l6_c1_a_tn_006",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'Look! The students ___ in the playground.'",
+      "options": [
+        "play",
+        "plays",
+        "are playing",
+        "played"
+      ],
+      "answer": 2,
+      "explanation": "Present continuous -> are playing."
+    },
+    {
+      "id": "l6_c1_a_tn_007",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right adverb: 'He is ___ late for class.'",
+      "options": [
+        "never",
+        "yesterday",
+        "tomorrow",
+        "now"
+      ],
+      "answer": 0,
+      "explanation": "Adverb of frequency."
+    },
+    {
+      "id": "l6_c1_a_tn_008",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word describes body/appearance?",
+      "options": [
+        "Tall",
+        "Ruler",
+        "Notebook",
+        "Eraser"
+      ],
+      "answer": 0,
+      "explanation": "Tall describes appearance."
+    },
+    {
+      "id": "l6_c1_a_tn_009",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'We have ___ and Maths on Mondays.'",
+      "options": [
+        "English",
+        "Head",
+        "Nose",
+        "Chin"
+      ],
+      "answer": 0,
+      "explanation": "School subject."
+    },
+    {
+      "id": "l6_c1_a_tn_010",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'They ___ their uniforms right now.'",
+      "options": [
+        "wear",
+        "wears",
+        "are wearing",
+        "wore"
+      ],
+      "answer": 2,
+      "explanation": "Right now -> are wearing."
+    },
+    {
+      "id": "l6_c1_a_tn_011",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word is a school thing?",
+      "options": [
+        "Compass",
+        "Curly",
+        "Slim",
+        "Shoulder"
+      ],
+      "answer": 0,
+      "explanation": "Compass."
+    },
+    {
+      "id": "l6_c1_a_tn_012",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right answer: 'How often do you play badminton?' — '___ a week.'",
+      "options": [
+        "Twice",
+        "Two",
+        "Second",
+        "Now"
+      ],
+      "answer": 0,
+      "explanation": "Twice a week."
+    },
+    {
+      "id": "l6_c1_a_tn_013",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a body part?",
+      "options": [
+        "Ruler",
+        "Shoulder",
+        "Forehead",
+        "Eyebrow"
+      ],
+      "answer": 0,
+      "explanation": "Ruler is a school thing."
+    },
+    {
+      "id": "l6_c1_a_tn_014",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a frequency adverb?",
+      "options": [
+        "Drawing",
+        "Always",
+        "Often",
+        "Sometimes"
+      ],
+      "answer": 0,
+      "explanation": "Drawing is an activity."
+    },
+    {
+      "id": "l6_c1_a_tn_015",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'She is go to the library now.'",
+      "options": [
+        "She",
+        "the library",
+        "is go",
+        "now"
+      ],
+      "answer": 2,
+      "explanation": "Use 'is going'."
+    },
+    {
+      "id": "l6_c1_a_tn_016",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'My brother don't like history.'",
+      "options": [
+        "My brother",
+        "history",
+        "don't",
+        "like"
+      ],
+      "answer": 2,
+      "explanation": "Use 'doesn't'."
+    },
+    {
+      "id": "l6_c1_a_tn_017",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Nam has 3 PE lessons a week.' Meaning:",
+      "options": [
+        "Once a week",
+        "Three times a week",
+        "Twice a week",
+        "Never"
+      ],
+      "answer": 1,
+      "explanation": "3 times a week."
+    },
+    {
+      "id": "l6_c1_a_tn_018",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right reply: 'What does she look like?'",
+      "options": [
+        "I'm fine.",
+        "In the yard.",
+        "She is tall with short hair.",
+        "Yes, she does."
+      ],
+      "answer": 2,
+      "explanation": "Appearance reply."
+    },
+    {
+      "id": "l6_c1_a_tn_019",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete: '___ is your favourite subject?' — 'English.'",
+      "options": [
+        "Who",
+        "Where",
+        "What",
+        "When"
+      ],
+      "answer": 2,
+      "explanation": "What."
+    },
+    {
+      "id": "l6_c1_a_tn_020",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right form: 'Listen! Someone ___ the piano.'",
+      "options": [
+        "is playing",
+        "plays",
+        "play",
+        "played"
+      ],
+      "answer": 0,
+      "explanation": "Listen! -> is playing."
+    },
+    {
+      "id": "l6_c1_a_tn_021",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'She has ___ black hair.'",
+      "options": [
+        "long",
+        "loud",
+        "fast",
+        "heavy"
+      ],
+      "answer": 0,
+      "explanation": "Long hair."
+    },
+    {
+      "id": "l6_c1_a_tn_022",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'We usually ___ experiments in the lab.'",
+      "options": [
+        "do",
+        "does",
+        "are doing",
+        "did"
+      ],
+      "answer": 0,
+      "explanation": "Present simple plural."
+    },
+    {
+      "id": "l6_c1_a_tn_023",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which word has /ʌ/ sound?",
+      "options": [
+        "Art",
+        "Heart",
+        "Uncle",
+        "Farm"
+      ],
+      "answer": 2,
+      "explanation": "Uncle has /ʌ/."
+    },
+    {
+      "id": "l6_c1_a_tn_024",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which word has final /z/ sound?",
+      "options": [
+        "Books",
+        "Cats",
+        "Rulers",
+        "Desks"
+      ],
+      "answer": 2,
+      "explanation": "Rulers ends with /z/."
+    },
+    {
+      "id": "l6_c1_a_tn_025",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the /ɑː/ sound?",
+      "options": [
+        "Farm",
+        "Cup",
+        "Sun",
+        "Bus"
+      ],
+      "answer": 0,
+      "explanation": "Farm has /ɑː/."
+    },
+    {
+      "id": "l6_c1_a_tn_026",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the /ʌ/ sound?",
+      "options": [
+        "Garden",
+        "Uncle",
+        "Park",
+        "Star"
+      ],
+      "answer": 1,
+      "explanation": "Uncle has /ʌ/."
+    },
+    {
+      "id": "l6_c1_a_tn_027",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the final /s/ sound?",
+      "options": [
+        "Bags",
+        "Maps",
+        "Pens",
+        "Trees"
+      ],
+      "answer": 1,
+      "explanation": "Maps ends with /s/."
+    },
+    {
+      "id": "l6_c1_a_tn_028",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the final /z/ sound?",
+      "options": [
+        "Maps",
+        "Cups",
+        "Pens",
+        "Desks"
+      ],
+      "answer": 2,
+      "explanation": "Pens ends with /z/."
+    },
+    {
+      "id": "l6_c1_a_tn_029",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'He ___ his homework every evening.'",
+      "options": [
+        "do",
+        "does",
+        "is doing",
+        "doing"
+      ],
+      "answer": 1,
+      "explanation": "Present simple -> does."
+    },
+    {
+      "id": "l6_c1_a_tn_030",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'Look! They ___ in the garden.'",
+      "options": [
+        "work",
+        "works",
+        "are working",
+        "worked"
+      ],
+      "answer": 2,
+      "explanation": "Present continuous -> are working."
+    },
+    {
+      "id": "l6_c1_a_tn_031",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right adverb: 'She is ___ on time for school.'",
+      "options": [
+        "always",
+        "yesterday",
+        "tomorrow",
+        "now"
+      ],
+      "answer": 0,
+      "explanation": "Adverb of frequency."
+    },
+    {
+      "id": "l6_c1_a_tn_032",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word describes appearance?",
+      "options": [
+        "Slim",
+        "Ruler",
+        "Notebook",
+        "Eraser"
+      ],
+      "answer": 0,
+      "explanation": "Slim."
+    },
+    {
+      "id": "l6_c1_a_tn_033",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'We have ___ and Geography on Tuesdays.'",
+      "options": [
+        "Science",
+        "Head",
+        "Nose",
+        "Chin"
+      ],
+      "answer": 0,
+      "explanation": "Subject."
+    },
+    {
+      "id": "l6_c1_a_tn_034",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'He ___ a new shirt right now.'",
+      "options": [
+        "wear",
+        "wears",
+        "is wearing",
+        "wore"
+      ],
+      "answer": 2,
+      "explanation": "Right now -> is wearing."
+    },
+    {
+      "id": "l6_c1_a_tn_035",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word is a school thing?",
+      "options": [
+        "Calculator",
+        "Curly",
+        "Slim",
+        "Shoulder"
+      ],
+      "answer": 0,
+      "explanation": "Calculator."
+    },
+    {
+      "id": "l6_c1_a_tn_036",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right answer: 'How often do you swim?' — '___ a week.'",
+      "options": [
+        "Once",
+        "One",
+        "First",
+        "Now"
+      ],
+      "answer": 0,
+      "explanation": "Once a week."
+    },
+    {
+      "id": "l6_c1_a_tn_037",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a body part?",
+      "options": [
+        "Pencil",
+        "Forehead",
+        "Eyebrow",
+        "Chin"
+      ],
+      "answer": 0,
+      "explanation": "Pencil is a school thing."
+    },
+    {
+      "id": "l6_c1_a_tn_038",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a frequency adverb?",
+      "options": [
+        "Swimming",
+        "Usually",
+        "Never",
+        "Sometimes"
+      ],
+      "answer": 0,
+      "explanation": "Swimming is an activity."
+    },
+    {
+      "id": "l6_c1_a_tn_039",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'He is read a book now.'",
+      "options": [
+        "He",
+        "a book",
+        "is read",
+        "now"
+      ],
+      "answer": 2,
+      "explanation": "Use 'is reading'."
+    },
+    {
+      "id": "l6_c1_a_tn_040",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'My sister don't like music.'",
+      "options": [
+        "My sister",
+        "music",
+        "don't",
+        "like"
+      ],
+      "answer": 2,
+      "explanation": "Use 'doesn't'."
+    },
+    {
+      "id": "l6_c1_a_tn_041",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Hoa has 2 Art lessons a week.' Meaning:",
+      "options": [
+        "Once a week",
+        "Twice a week",
+        "Three times a week",
+        "Never"
+      ],
+      "answer": 1,
+      "explanation": "Twice a week."
+    },
+    {
+      "id": "l6_c1_a_tn_042",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right reply: 'What does he look like?'",
+      "options": [
+        "I'm fine.",
+        "In the lab.",
+        "He is short with curly hair.",
+        "Yes, he does."
+      ],
+      "answer": 2,
+      "explanation": "Appearance."
+    },
+    {
+      "id": "l6_c1_a_tn_043",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete: '___ is your favourite activity?' — 'Reading.'",
+      "options": [
+        "Who",
+        "Where",
+        "What",
+        "When"
+      ],
+      "answer": 2,
+      "explanation": "What."
+    },
+    {
+      "id": "l6_c1_a_tn_044",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right form: 'Listen! The birds ___.'",
+      "options": [
+        "are singing",
+        "sings",
+        "sing",
+        "sang"
+      ],
+      "answer": 0,
+      "explanation": "Listen! -> are singing."
+    },
+    {
+      "id": "l6_c1_a_tn_045",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'He has ___ curly hair.'",
+      "options": [
+        "short",
+        "loud",
+        "fast",
+        "heavy"
+      ],
+      "answer": 0,
+      "explanation": "Short curly hair."
+    },
+    {
+      "id": "l6_c1_a_tn_046",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'They usually ___ volleyball after school.'",
+      "options": [
+        "play",
+        "plays",
+        "are playing",
+        "played"
+      ],
+      "answer": 0,
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l6_c1_a_tn_047",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which word has /ʌ/ sound?",
+      "options": [
+        "Car",
+        "Park",
+        "Mother",
+        "Farm"
+      ],
+      "answer": 2,
+      "explanation": "Mother has /ʌ/."
+    },
+    {
+      "id": "l6_c1_a_tn_048",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which word has final /z/ sound?",
+      "options": [
+        "Maps",
+        "Cups",
+        "Bags",
+        "Books"
+      ],
+      "answer": 2,
+      "explanation": "Bags ends with /z/."
+    },
+    {
+      "id": "l6_c1_a_chon_001",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words with /ɑː/ sound:",
+      "options": [
+        "Car",
+        "Park",
+        "Star",
+        "Sun"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Sun has /ʌ/."
+    },
+    {
+      "id": "l6_c1_a_chon_002",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words with /ʌ/ sound:",
+      "options": [
+        "Brother",
+        "Uncle",
+        "Cup",
+        "Art"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Art has /ɑː/."
+    },
+    {
+      "id": "l6_c1_a_chon_003",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL CORRECT present simple sentences:",
+      "options": [
+        "She goes to school.",
+        "They usually read books.",
+        "I am never late.",
+        "She are reading."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "She takes 'is'."
+    },
+    {
+      "id": "l6_c1_a_chon_004",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL body/appearance words:",
+      "options": [
+        "Tall",
+        "Slim",
+        "Curly",
+        "Pencil"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Pencil is a school thing."
+    },
+    {
+      "id": "l6_c1_a_chon_005",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL school things:",
+      "options": [
+        "Compass",
+        "Notebook",
+        "Eraser",
+        "Shoulder"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Shoulder is a body part."
+    },
+    {
+      "id": "l6_c1_a_chon_006",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL words with final /z/ sound:",
+      "options": [
+        "Bags",
+        "Rulers",
+        "Pens",
+        "Books"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Books ends with /s/."
+    },
+    {
+      "id": "l6_c1_a_chon_007",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL CORRECT present continuous sentences:",
+      "options": [
+        "They are playing chess.",
+        "She is wearing a hat.",
+        "I am drawing now.",
+        "He playing football."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Missing 'is'."
+    },
+    {
+      "id": "l6_c1_a_chon_008",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL TRUE Q&A pairs:",
+      "options": [
+        "What does she look like? - Tall.",
+        "How often? - Twice a week.",
+        "What is she doing? - Reading.",
+        "How often? - Long hair."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Long hair describes appearance."
+    },
+    {
+      "id": "l6_c1_a_chon_009",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words with /ɑː/ sound:",
+      "options": [
+        "Farm",
+        "Garden",
+        "Park",
+        "Mother"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Mother has /ʌ/."
+    },
+    {
+      "id": "l6_c1_a_chon_010",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words with /ʌ/ sound:",
+      "options": [
+        "Mother",
+        "Sun",
+        "Bus",
+        "Car"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Car has /ɑː/."
+    },
+    {
+      "id": "l6_c1_a_chon_011",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL CORRECT present simple sentences:",
+      "options": [
+        "He does his homework.",
+        "We always study hard.",
+        "I am usually early.",
+        "He are running."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "He takes 'is'."
+    },
+    {
+      "id": "l6_c1_a_chon_012",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL body/appearance words:",
+      "options": [
+        "Short",
+        "Tall",
+        "Straight",
+        "Eraser"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Eraser is a school thing."
+    },
+    {
+      "id": "l6_c1_a_chon_013",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL school things:",
+      "options": [
+        "Calculator",
+        "Compass",
+        "Uniform",
+        "Chin"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Chin is a body part."
+    },
+    {
+      "id": "l6_c1_a_chon_014",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL words with final /z/ sound:",
+      "options": [
+        "Pens",
+        "Trees",
+        "Dogs",
+        "Maps"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Maps ends with /s/."
+    },
+    {
+      "id": "l6_c1_a_chon_015",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL CORRECT present continuous sentences:",
+      "options": [
+        "He is wearing a shirt.",
+        "They are working now.",
+        "She is reading a book.",
+        "We playing chess."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Missing 'are'."
+    },
+    {
+      "id": "l6_c1_a_chon_016",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL TRUE Q&A pairs:",
+      "options": [
+        "What does he look like? - Short.",
+        "How often? - Once a week.",
+        "What is he doing? - Singing.",
+        "How often? - Curly hair."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Curly hair describes appearance."
+    },
+    {
+      "id": "l6_c1_a_dt_001",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'thước đo góc/compa':",
+      "answer": "compass",
+      "acceptedAnswers": [
+        "compass",
+        "Compass"
+      ],
+      "explanation": "Compass."
+    },
+    {
+      "id": "l6_c1_a_dt_002",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'vai':",
+      "answer": "shoulder",
+      "acceptedAnswers": [
+        "shoulder",
+        "Shoulder"
+      ],
+      "explanation": "Shoulder."
+    },
+    {
+      "id": "l6_c1_a_dt_003",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'xoăn (tóc)':",
+      "answer": "curly",
+      "acceptedAnswers": [
+        "curly",
+        "Curly"
+      ],
+      "explanation": "Curly."
+    },
+    {
+      "id": "l6_c1_a_dt_005",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (playing / play): Look! They are ___ football.",
+      "answer": "playing",
+      "acceptedAnswers": [
+        "playing"
+      ],
+      "explanation": "Present continuous."
+    },
+    {
+      "id": "l6_c1_a_dt_006",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (never / yesterday): He is ___ late for class.",
+      "answer": "never",
+      "acceptedAnswers": [
+        "never"
+      ],
+      "explanation": "Frequency adverb."
+    },
+    {
+      "id": "l6_c1_a_dt_007",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the opposite of 'short' (height):",
+      "answer": "tall",
+      "acceptedAnswers": [
+        "tall",
+        "Tall"
+      ],
+      "explanation": "Tall."
+    },
+    {
+      "id": "l6_c1_a_dt_008",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (doesn't / don't): My brother ___ like history.",
+      "answer": "doesn't",
+      "acceptedAnswers": [
+        "doesn't"
+      ],
+      "explanation": "Doesn't."
+    },
+    {
+      "id": "l6_c1_a_dt_009",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (wearing / wear): They are ___ uniforms now.",
+      "answer": "wearing",
+      "acceptedAnswers": [
+        "wearing"
+      ],
+      "explanation": "Wearing."
+    },
+    {
+      "id": "l6_c1_a_dt_010",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (do / does): We usually ___ experiments in the lab.",
+      "answer": "do",
+      "acceptedAnswers": [
+        "do"
+      ],
+      "explanation": "Do."
+    },
+    {
+      "id": "l6_c1_a_dt_011",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (What / Who): ___ does she look like?",
+      "answer": "What",
+      "acceptedAnswers": [
+        "What",
+        "what"
+      ],
+      "explanation": "What."
+    },
+    {
+      "id": "l6_c1_a_dt_012",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (is / are): Listen! Someone ___ playing the piano.",
+      "answer": "is",
+      "acceptedAnswers": [
+        "is"
+      ],
+      "explanation": "Someone -> is."
+    },
+    {
+      "id": "l6_c1_a_dt_013",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'máy tính bỏ túi':",
+      "answer": "calculator",
+      "acceptedAnswers": [
+        "calculator",
+        "Calculator"
+      ],
+      "explanation": "Calculator."
+    },
+    {
+      "id": "l6_c1_a_dt_014",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'cằm':",
+      "answer": "chin",
+      "acceptedAnswers": [
+        "chin",
+        "Chin"
+      ],
+      "explanation": "Chin."
+    },
+    {
+      "id": "l6_c1_a_dt_015",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'mảnh mai':",
+      "answer": "slim",
+      "acceptedAnswers": [
+        "slim",
+        "Slim"
+      ],
+      "explanation": "Slim."
+    },
+    {
+      "id": "l6_c1_a_dt_016",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (does / do): He ___ his homework every evening.",
+      "answer": "does",
+      "acceptedAnswers": [
+        "does"
+      ],
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l6_c1_a_dt_017",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (working / work): Look! They are ___ in the garden.",
+      "answer": "working",
+      "acceptedAnswers": [
+        "working"
+      ],
+      "explanation": "Present continuous."
+    },
+    {
+      "id": "l6_c1_a_dt_018",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (always / now): She is ___ on time for school.",
+      "answer": "always",
+      "acceptedAnswers": [
+        "always"
+      ],
+      "explanation": "Frequency adverb."
+    },
+    {
+      "id": "l6_c1_a_dt_019",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the opposite of 'long' (hair):",
+      "answer": "short",
+      "acceptedAnswers": [
+        "short",
+        "Short"
+      ],
+      "explanation": "Short."
+    },
+    {
+      "id": "l6_c1_a_dt_020",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (doesn't / don't): My sister ___ like music.",
+      "answer": "doesn't",
+      "acceptedAnswers": [
+        "doesn't"
+      ],
+      "explanation": "Doesn't."
+    },
+    {
+      "id": "l6_c1_a_dt_021",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (wearing / wear): He is ___ a new shirt now.",
+      "answer": "wearing",
+      "acceptedAnswers": [
+        "wearing"
+      ],
+      "explanation": "Wearing."
+    },
+    {
+      "id": "l6_c1_a_dt_022",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (play / plays): They usually ___ volleyball after school.",
+      "answer": "play",
+      "acceptedAnswers": [
+        "play"
+      ],
+      "explanation": "Play."
+    },
+    {
+      "id": "l6_c1_a_dt_023",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (What / Who): ___ does he look like?",
+      "answer": "What",
+      "acceptedAnswers": [
+        "What",
+        "what"
+      ],
+      "explanation": "What."
+    },
+    {
+      "id": "l6_c1_a_dt_024",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (are / is): Listen! The birds ___ singing.",
+      "answer": "are",
+      "acceptedAnswers": [
+        "are"
+      ],
+      "explanation": "Birds -> are."
+    },
+    {
+      "id": "l6_c1_a_noi_001",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match vowels with example words:",
+      "pairs": [
+        {
+          "left": "/ɑː/",
+          "right": "car"
+        },
+        {
+          "left": "/ʌ/",
+          "right": "brother"
+        },
+        {
+          "left": "/s/ final",
+          "right": "books"
+        },
+        {
+          "left": "/z/ final",
+          "right": "bags"
+        }
+      ],
+      "explanation": "Pronunciation."
+    },
+    {
+      "id": "l6_c1_a_noi_002",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match school things with meanings:",
+      "pairs": [
+        {
+          "left": "compass",
+          "right": "compa"
+        },
+        {
+          "left": "notebook",
+          "right": "vở ghi"
+        },
+        {
+          "left": "eraser",
+          "right": "tẩy"
+        },
+        {
+          "left": "uniform",
+          "right": "đồng phục"
+        }
+      ],
+      "explanation": "School things."
+    },
+    {
+      "id": "l6_c1_a_noi_003",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match body/appearance words with meanings:",
+      "pairs": [
+        {
+          "left": "shoulder",
+          "right": "vai"
+        },
+        {
+          "left": "curly",
+          "right": "xoăn"
+        },
+        {
+          "left": "slim",
+          "right": "mảnh mai"
+        },
+        {
+          "left": "forehead",
+          "right": "trán"
+        }
+      ],
+      "explanation": "Body & appearance."
+    },
+    {
+      "id": "l6_c1_a_noi_004",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match frequency adverbs with meanings:",
+      "pairs": [
+        {
+          "left": "always",
+          "right": "luôn luôn"
+        },
+        {
+          "left": "usually",
+          "right": "thường xuyên"
+        },
+        {
+          "left": "sometimes",
+          "right": "thỉnh thoảng"
+        },
+        {
+          "left": "never",
+          "right": "không bao giờ"
+        }
+      ],
+      "explanation": "Adverbs."
+    },
+    {
+      "id": "l6_c1_a_noi_005",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match tenses with time clues:",
+      "pairs": [
+        {
+          "left": "Present simple",
+          "right": "every day"
+        },
+        {
+          "left": "Present continuous",
+          "right": "right now"
+        },
+        {
+          "left": "Frequency",
+          "right": "twice a week"
+        },
+        {
+          "left": "Imperative",
+          "right": "Look!"
+        }
+      ],
+      "explanation": "Tenses."
+    },
+    {
+      "id": "l6_c1_a_noi_006",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match questions with answers:",
+      "pairs": [
+        {
+          "left": "What does she look like?",
+          "right": "Tall and slim."
+        },
+        {
+          "left": "What is he doing?",
+          "right": "Drawing."
+        },
+        {
+          "left": "How often?",
+          "right": "Twice a week."
+        },
+        {
+          "left": "What's your favourite subject?",
+          "right": "English."
+        }
+      ],
+      "explanation": "Q&A."
+    },
+    {
+      "id": "l6_c1_a_noi_007",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match verbs with singular -s forms:",
+      "pairs": [
+        {
+          "left": "go",
+          "right": "goes"
+        },
+        {
+          "left": "do",
+          "right": "does"
+        },
+        {
+          "left": "play",
+          "right": "plays"
+        },
+        {
+          "left": "wear",
+          "right": "wears"
+        }
+      ],
+      "explanation": "Verb -s."
+    },
+    {
+      "id": "l6_c1_a_noi_008",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match plurals with final sounds:",
+      "pairs": [
+        {
+          "left": "books",
+          "right": "/s/"
+        },
+        {
+          "left": "rulers",
+          "right": "/z/"
+        },
+        {
+          "left": "maps",
+          "right": "/s/ (short)"
+        },
+        {
+          "left": "pens",
+          "right": "/z/ (voiced)"
+        }
+      ],
+      "explanation": "Final s/z."
+    },
+    {
+      "id": "l6_c1_a_noi_009",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match vowels with example words:",
+      "pairs": [
+        {
+          "left": "/ɑː/",
+          "right": "farm"
+        },
+        {
+          "left": "/ʌ/",
+          "right": "mother"
+        },
+        {
+          "left": "/s/ final",
+          "right": "maps"
+        },
+        {
+          "left": "/z/ final",
+          "right": "pens"
+        }
+      ],
+      "explanation": "Pronunciation."
+    },
+    {
+      "id": "l6_c1_a_noi_010",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match school things with meanings:",
+      "pairs": [
+        {
+          "left": "calculator",
+          "right": "máy tính bỏ túi"
+        },
+        {
+          "left": "ruler",
+          "right": "thước kẻ"
+        },
+        {
+          "left": "pencil case",
+          "right": "hộp bút"
+        },
+        {
+          "left": "schoolbag",
+          "right": "cặp sách"
+        }
+      ],
+      "explanation": "School things."
+    },
+    {
+      "id": "l6_c1_a_noi_011",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match body/appearance words with meanings:",
+      "pairs": [
+        {
+          "left": "chin",
+          "right": "cằm"
+        },
+        {
+          "left": "straight",
+          "right": "thẳng"
+        },
+        {
+          "left": "tall",
+          "right": "cao"
+        },
+        {
+          "left": "eyebrow",
+          "right": "lông mày"
+        }
+      ],
+      "explanation": "Body & appearance."
+    },
+    {
+      "id": "l6_c1_a_noi_012",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match frequency adverbs with meanings:",
+      "pairs": [
+        {
+          "left": "always",
+          "right": "100%"
+        },
+        {
+          "left": "usually",
+          "right": "80%"
+        },
+        {
+          "left": "sometimes",
+          "right": "40%"
+        },
+        {
+          "left": "never",
+          "right": "0%"
+        }
+      ],
+      "explanation": "Frequency scale."
+    },
+    {
+      "id": "l6_c1_a_noi_013",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match tenses with time clues:",
+      "pairs": [
+        {
+          "left": "Present simple",
+          "right": "every evening"
+        },
+        {
+          "left": "Present continuous",
+          "right": "at the moment"
+        },
+        {
+          "left": "Frequency",
+          "right": "once a week"
+        },
+        {
+          "left": "Imperative",
+          "right": "Listen!"
+        }
+      ],
+      "explanation": "Tenses."
+    },
+    {
+      "id": "l6_c1_a_noi_014",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match questions with answers:",
+      "pairs": [
+        {
+          "left": "What does he look like?",
+          "right": "Short, curly hair."
+        },
+        {
+          "left": "What are they doing?",
+          "right": "Working."
+        },
+        {
+          "left": "How often?",
+          "right": "Once a week."
+        },
+        {
+          "left": "What's your favourite activity?",
+          "right": "Reading."
+        }
+      ],
+      "explanation": "Q&A."
+    },
+    {
+      "id": "l6_c1_a_noi_015",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match verbs with singular -s forms:",
+      "pairs": [
+        {
+          "left": "study",
+          "right": "studies"
+        },
+        {
+          "left": "finish",
+          "right": "finishes"
+        },
+        {
+          "left": "work",
+          "right": "works"
+        },
+        {
+          "left": "read",
+          "right": "reads"
+        }
+      ],
+      "explanation": "Verb -s."
+    },
+    {
+      "id": "l6_c1_a_noi_016",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match plurals with final sounds:",
+      "pairs": [
+        {
+          "left": "maps",
+          "right": "/s/"
+        },
+        {
+          "left": "bags",
+          "right": "/z/"
+        },
+        {
+          "left": "cups",
+          "right": "/s/ (voiceless)"
+        },
+        {
+          "left": "trees",
+          "right": "/z/ (voiced)"
+        }
+      ],
+      "explanation": "Final s/z."
+    },
+    {
+      "id": "l6_c1_a_sx_001",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "goes",
+        "She",
+        "every day.",
+        "to school"
+      ],
+      "answer": "She goes to school every day.",
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l6_c1_a_sx_002",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "has",
+        "She",
+        "hair.",
+        "long black"
+      ],
+      "answer": "She has long black hair.",
+      "explanation": "Appearance."
+    },
+    {
+      "id": "l6_c1_a_sx_003",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "are",
+        "The students",
+        "now.",
+        "in the yard",
+        "playing"
+      ],
+      "answer": "The students are playing in the yard now.",
+      "explanation": "Present continuous."
+    },
+    {
+      "id": "l6_c1_a_sx_004",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a question:",
+      "items": [
+        "often",
+        "How",
+        "play badminton?",
+        "do you"
+      ],
+      "answer": "How often do you play badminton?",
+      "explanation": "Frequency."
+    },
+    {
+      "id": "l6_c1_a_sx_005",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "He",
+        "for class.",
+        "never late"
+      ],
+      "answer": "He is never late for class.",
+      "explanation": "Adverb position."
+    },
+    {
+      "id": "l6_c1_a_sx_006",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a question:",
+      "items": [
+        "does",
+        "What",
+        "look like?",
+        "she"
+      ],
+      "answer": "What does she look like?",
+      "explanation": "Appearance."
+    },
+    {
+      "id": "l6_c1_a_sx_007",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "doesn't",
+        "My brother",
+        "history.",
+        "like"
+      ],
+      "answer": "My brother doesn't like history.",
+      "explanation": "Negative."
+    },
+    {
+      "id": "l6_c1_a_sx_008",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "Someone",
+        "the piano.",
+        "playing"
+      ],
+      "answer": "Someone is playing the piano.",
+      "explanation": "Continuous."
+    },
+    {
+      "id": "l6_c1_a_sx_009",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "does",
+        "He",
+        "every evening.",
+        "his homework"
+      ],
+      "answer": "He does his homework every evening.",
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l6_c1_a_sx_010",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "has",
+        "He",
+        "hair.",
+        "short curly"
+      ],
+      "answer": "He has short curly hair.",
+      "explanation": "Appearance."
+    },
+    {
+      "id": "l6_c1_a_sx_011",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "are",
+        "They",
+        "now.",
+        "in the garden",
+        "working"
+      ],
+      "answer": "They are working in the garden now.",
+      "explanation": "Present continuous."
+    },
+    {
+      "id": "l6_c1_a_sx_012",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a question:",
+      "items": [
+        "often",
+        "How",
+        "swim?",
+        "do you"
+      ],
+      "answer": "How often do you swim?",
+      "explanation": "Frequency."
+    },
+    {
+      "id": "l6_c1_a_sx_013",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "She",
+        "for school.",
+        "always on time"
+      ],
+      "answer": "She is always on time for school.",
+      "explanation": "Adverb position."
+    },
+    {
+      "id": "l6_c1_a_sx_014",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a question:",
+      "items": [
+        "does",
+        "What",
+        "look like?",
+        "he"
+      ],
+      "answer": "What does he look like?",
+      "explanation": "Appearance."
+    },
+    {
+      "id": "l6_c1_a_sx_015",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "doesn't",
+        "My sister",
+        "music.",
+        "like"
+      ],
+      "answer": "My sister doesn't like music.",
+      "explanation": "Negative."
+    },
+    {
+      "id": "l6_c1_a_sx_016",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "are",
+        "The birds",
+        "now.",
+        "singing"
+      ],
+      "answer": "The birds are singing now.",
+      "explanation": "Continuous."
+    }
+  ]
+}

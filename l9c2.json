@@ -10471,11 +10471,11 @@
           "right": "bare V"
         },
         {
-          "left": "mind",
-          "right": "V-ing"
+          "left": "advise",
+          "right": "O + to V"
         }
       ],
-      "explanation": "Verb patterns."
+      "explanation": "enjoy + V-ing; decide + to V; can + bare V; advise + O + to V."
     },
     {
       "id": "l9_c2_a_noi_029",
@@ -10653,11 +10653,11 @@
           "right": "bare V"
         },
         {
-          "left": "suggest",
-          "right": "V-ing"
+          "left": "tell",
+          "right": "O + to V"
         }
       ],
-      "explanation": "Patterns."
+      "explanation": "fancy + V-ing; agree + to V; should + bare V; tell + O + to V."
     },
     {
       "id": "l9_c2_a_noi_036",
@@ -10757,11 +10757,11 @@
           "right": "3rd syllable"
         },
         {
-          "left": "volunteer",
-          "right": "3rd syllable"
+          "left": "responsibility",
+          "right": "4th syllable"
         }
       ],
-      "explanation": "Stress."
+      "explanation": "ARtisan (1st), atTRACtion (2nd), demoCRAtic (3rd), responsiBIlity (4th)."
     },
     {
       "id": "l9_c2_a_noi_040",
@@ -10861,11 +10861,11 @@
           "right": "bare V"
         },
         {
-          "left": "mind",
-          "right": "V-ing"
+          "left": "ask",
+          "right": "O + to V"
         }
       ],
-      "explanation": "Patterns."
+      "explanation": "avoid + V-ing; plan + to V; must + bare V; ask + O + to V."
     },
     {
       "id": "l9_c2_a_noi_044",
@@ -10961,15 +10961,15 @@
           "right": "2nd syllable"
         },
         {
-          "left": "confident",
-          "right": "1st syllable"
+          "left": "volunteer",
+          "right": "3rd syllable"
         },
         {
-          "left": "traditional",
-          "right": "2nd syllable"
+          "left": "capability",
+          "right": "4th syllable"
         }
       ],
-      "explanation": "Stress."
+      "explanation": "POttery (1st), polLUtion (2nd), volunTEER (3rd), capaBIlity (4th)."
     },
     {
       "id": "l9_c2_a_noi_048",

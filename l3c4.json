@@ -1,0 +1,3688 @@
+{
+  "file": "l3c4",
+  "grade": 3,
+  "round": "c4",
+  "roundName": "Vòng cấp Tỉnh/Thành phố",
+  "totalQuestions": 226,
+  "summary": {
+    "bySubject": {
+      "t": 47,
+      "v": 29,
+      "tta": 31,
+      "a": 119
+    },
+    "byType": {
+      "tn": 92,
+      "chon": 33,
+      "dt": 50,
+      "noi": 24,
+      "sx": 27
+    },
+    "byLevel": {
+      "NB-TH": 65,
+      "VD": 88,
+      "VDC": 73
+    }
+  },
+  "questions": [
+    {
+      "id": "l3_c4_t_tn_001",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tính kết quả phép cộng có nhớ trong phạm vi 10000: 1485 + 2678 = ?",
+      "options": [
+        "4153",
+        "4163",
+        "4263",
+        "4063"
+      ],
+      "answer": 1,
+      "explanation": "5+8=13 (nhớ 1); 8+7+1=16 (nhớ 1); 4+6+1=11 (nhớ 1); 1+2+1=4 ⇒ 4163."
+    },
+    {
+      "id": "l3_c4_t_tn_002",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tính nhẩm: 1245 × 4 = ?",
+      "options": [
+        "4980",
+        "4880",
+        "4960",
+        "5080"
+      ],
+      "answer": 0,
+      "explanation": "1245 × 4 = 4980."
+    },
+    {
+      "id": "l3_c4_t_tn_003",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Đổi đơn vị: 8 km 350 m bằng bao nhiêu mét?",
+      "options": [
+        "8035 m",
+        "8305 m",
+        "8350 m",
+        "8530 m"
+      ],
+      "answer": 2,
+      "explanation": "8 km = 8000 m; 8000 + 350 = 8350 m."
+    },
+    {
+      "id": "l3_c4_t_tn_004",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Giá trị biểu thức: 2400 + 1800 : 6 = ?",
+      "options": [
+        "700",
+        "2600",
+        "2800",
+        "2700"
+      ],
+      "answer": 3,
+      "explanation": "1800 : 6 = 300; 2400 + 300 = 2700."
+    },
+    {
+      "id": "l3_c4_t_tn_005",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Diện tích hình vuông cạnh 18 cm là:",
+      "options": [
+        "324 cm²",
+        "72 cm²",
+        "180 cm²",
+        "36 cm²"
+      ],
+      "answer": 0,
+      "explanation": "18 × 18 = 324 (cm²)."
+    },
+    {
+      "id": "l3_c4_t_tn_006",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Hình chữ nhật có chu vi 100 cm, chiều rộng 18 cm. Chiều dài là:",
+      "options": [
+        "82 cm",
+        "32 cm",
+        "41 cm",
+        "50 cm"
+      ],
+      "answer": 1,
+      "explanation": "Nửa chu vi = 50 cm; chiều dài = 50 - 18 = 32 cm."
+    },
+    {
+      "id": "l3_c4_t_tn_007",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính giá trị biểu thức: 350 × 4 - 450 = ?",
+      "options": [
+        "850",
+        "1050",
+        "950",
+        "1150"
+      ],
+      "answer": 2,
+      "explanation": "1400 - 450 = 950."
+    },
+    {
+      "id": "l3_c4_t_tn_008",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Hình chữ nhật có chiều dài 32 cm, chiều rộng 15 cm. Diện tích là:",
+      "options": [
+        "94 cm²",
+        "450 cm²",
+        "470 cm²",
+        "480 cm²"
+      ],
+      "answer": 3,
+      "explanation": "32 × 15 = 480 (cm²)."
+    },
+    {
+      "id": "l3_c4_t_tn_009",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "An nghĩ ra một số. Lấy số đó cộng thêm 75, rồi cộng tiếp thêm 85 thì được 320. Số An nghĩ là:",
+      "options": [
+        "160",
+        "150",
+        "170",
+        "180"
+      ],
+      "answer": 0,
+      "explanation": "320 - 85 - 75 = 160."
+    },
+    {
+      "id": "l3_c4_t_tn_010",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Hùng có 84 nhãn vở, Nam có 52 nhãn vở. Hùng phải cho Nam mấy nhãn vở để hai bạn bằng nhau?",
+      "options": [
+        "32 nhãn vở",
+        "16 nhãn vở",
+        "18 nhãn vở",
+        "14 nhãn vở"
+      ],
+      "answer": 1,
+      "explanation": "(84 - 52) : 2 = 16 (nhãn vở)."
+    },
+    {
+      "id": "l3_c4_t_tn_011",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tính kết quả phép cộng có nhớ trong phạm vi 10000: 2385 + 1746 = ?",
+      "options": [
+        "4121",
+        "4131",
+        "4231",
+        "4031"
+      ],
+      "answer": 1,
+      "explanation": "5+6=11 (nhớ 1); 8+4+1=13 (nhớ 1); 3+7+1=11 (nhớ 1); 2+1+1=4 ⇒ 4131."
+    },
+    {
+      "id": "l3_c4_t_tn_012",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tính nhẩm: 1325 × 4 = ?",
+      "options": [
+        "5300",
+        "5200",
+        "5280",
+        "5400"
+      ],
+      "answer": 0,
+      "explanation": "1325 × 4 = 5300."
+    },
+    {
+      "id": "l3_c4_t_tn_013",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Đổi đơn vị: 9 km 250 m bằng bao nhiêu mét?",
+      "options": [
+        "9025 m",
+        "9205 m",
+        "9250 m",
+        "9520 m"
+      ],
+      "answer": 2,
+      "explanation": "9 km = 9000 m; 9000 + 250 = 9250 m."
+    },
+    {
+      "id": "l3_c4_t_tn_014",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Giá trị biểu thức: 3200 + 2400 : 6 = ?",
+      "options": [
+        "933",
+        "3500",
+        "3700",
+        "3600"
+      ],
+      "answer": 3,
+      "explanation": "2400 : 6 = 400; 3200 + 400 = 3600."
+    },
+    {
+      "id": "l3_c4_t_tn_015",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Diện tích hình vuông cạnh 20 cm là:",
+      "options": [
+        "400 cm²",
+        "80 cm²",
+        "200 cm²",
+        "40 cm²"
+      ],
+      "answer": 0,
+      "explanation": "20 × 20 = 400 (cm²)."
+    },
+    {
+      "id": "l3_c4_t_tn_016",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Hình chữ nhật có chu vi 110 cm, chiều rộng 20 cm. Chiều dài là:",
+      "options": [
+        "90 cm",
+        "35 cm",
+        "45 cm",
+        "55 cm"
+      ],
+      "answer": 1,
+      "explanation": "Nửa chu vi = 55 cm; chiều dài = 55 - 20 = 35 cm."
+    },
+    {
+      "id": "l3_c4_t_tn_017",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính giá trị biểu thức: 420 × 3 - 360 = ?",
+      "options": [
+        "800",
+        "1000",
+        "900",
+        "1100"
+      ],
+      "answer": 2,
+      "explanation": "1260 - 360 = 900."
+    },
+    {
+      "id": "l3_c4_t_tn_018",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Hình chữ nhật có chiều dài 36 cm, chiều rộng 15 cm. Diện tích là:",
+      "options": [
+        "102 cm²",
+        "510 cm²",
+        "530 cm²",
+        "540 cm²"
+      ],
+      "answer": 3,
+      "explanation": "36 × 15 = 540 (cm²)."
+    },
+    {
+      "id": "l3_c4_t_tn_019",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Minh nghĩ ra một số. Lấy số đó cộng thêm 105, rồi cộng tiếp thêm 115 thì được 400. Số Minh nghĩ là:",
+      "options": [
+        "180",
+        "170",
+        "190",
+        "200"
+      ],
+      "answer": 0,
+      "explanation": "400 - 115 - 105 = 180."
+    },
+    {
+      "id": "l3_c4_t_tn_020",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Lan có 92 quyển truyện, Mai có 60 quyển truyện. Lan phải cho Mai mấy quyển để hai bạn bằng nhau?",
+      "options": [
+        "32 quyển",
+        "16 quyển",
+        "18 quyển",
+        "14 quyển"
+      ],
+      "answer": 1,
+      "explanation": "(92 - 60) : 2 = 16 (quyển)."
+    },
+    {
+      "id": "l3_c4_t_chon_001",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các phép tính có kết quả bằng 3000:",
+      "options": [
+        "1250 + 1750",
+        "6000 : 2",
+        "1000 × 3",
+        "1500 + 1200"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1500 + 1200 = 2700."
+    },
+    {
+      "id": "l3_c4_t_chon_002",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về đơn vị đo:",
+      "options": [
+        "5 kg 750 g = 5750 g",
+        "6 giờ 45 phút = 405 phút",
+        "8 km 350 m = 8350 m",
+        "1 km = 100 m"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1 km = 1000 m."
+    },
+    {
+      "id": "l3_c4_t_chon_003",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các số chia hết cho 6:",
+      "options": [
+        "4872",
+        "3000",
+        "324",
+        "325"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "325 là số lẻ nên không chia hết cho 6."
+    },
+    {
+      "id": "l3_c4_t_chon_004",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về hình học lớp 3:",
+      "options": [
+        "Chu vi hình vuông cạnh 22 cm là 88 cm.",
+        "Diện tích hình vuông cạnh 18 cm là 324 cm².",
+        "Chu vi tam giác đều cạnh 19 cm là 57 cm.",
+        "Diện tích hình chữ nhật = (dài + rộng) × 2."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "(dài + rộng) × 2 là chu vi."
+    },
+    {
+      "id": "l3_c4_t_chon_005",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các phép tính có kết quả bằng 3500:",
+      "options": [
+        "1650 + 1850",
+        "7000 : 2",
+        "700 × 5",
+        "1800 + 1600"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1800 + 1600 = 3400."
+    },
+    {
+      "id": "l3_c4_t_chon_006",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về đơn vị đo:",
+      "options": [
+        "6 kg 850 g = 6850 g",
+        "7 giờ 20 phút = 440 phút",
+        "9 km 250 m = 9250 m",
+        "1 giờ = 100 phút"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1 giờ = 60 phút."
+    },
+    {
+      "id": "l3_c4_t_chon_007",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các số chia hết cho 6:",
+      "options": [
+        "5472",
+        "3600",
+        "900",
+        "905"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "905 là số lẻ nên không chia hết cho 6."
+    },
+    {
+      "id": "l3_c4_t_chon_008",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về hình học lớp 3:",
+      "options": [
+        "Chu vi hình vuông cạnh 25 cm là 100 cm.",
+        "Diện tích hình vuông cạnh 20 cm là 400 cm².",
+        "Chu vi tam giác đều cạnh 21 cm là 63 cm.",
+        "Chu vi hình vuông = cạnh × cạnh."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Cạnh × cạnh là diện tích hình vuông."
+    },
+    {
+      "id": "l3_c4_t_dt_001",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 5000 - 2368 = ? (Chỉ điền số)",
+      "answer": "2632",
+      "acceptedAnswers": [
+        "2632"
+      ],
+      "explanation": "5000 - 2368 = 2632."
+    },
+    {
+      "id": "l3_c4_t_dt_002",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 4872 : 6 = ? (Chỉ điền số)",
+      "answer": "812",
+      "acceptedAnswers": [
+        "812"
+      ],
+      "explanation": "4872 : 6 = 812."
+    },
+    {
+      "id": "l3_c4_t_dt_003",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính: 4000 - 1550 = ? (Chỉ điền số)",
+      "answer": "2450",
+      "acceptedAnswers": [
+        "2450"
+      ],
+      "explanation": "4000 - 1550 = 2450."
+    },
+    {
+      "id": "l3_c4_t_dt_004",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Chu vi hình vuông cạnh 22 cm là bao nhiêu cm? (Chỉ điền số)",
+      "answer": "88",
+      "acceptedAnswers": [
+        "88"
+      ],
+      "explanation": "22 × 4 = 88 cm."
+    },
+    {
+      "id": "l3_c4_t_dt_005",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền số tiếp theo vào dãy số quy luật: 1, 5, 12, 22, ___ (Chỉ điền số)",
+      "answer": "35",
+      "acceptedAnswers": [
+        "35"
+      ],
+      "explanation": "+4, +7, +10, +13 ⇒ 22 + 13 = 35."
+    },
+    {
+      "id": "l3_c4_t_dt_006",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Chu vi hình tam giác đều cạnh 19 cm là bao nhiêu cm? (Chỉ điền số)",
+      "answer": "57",
+      "acceptedAnswers": [
+        "57"
+      ],
+      "explanation": "19 × 3 = 57 cm."
+    },
+    {
+      "id": "l3_c4_t_dt_007",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 6000 - 2845 = ? (Chỉ điền số)",
+      "answer": "3155",
+      "acceptedAnswers": [
+        "3155"
+      ],
+      "explanation": "6000 - 2845 = 3155."
+    },
+    {
+      "id": "l3_c4_t_dt_008",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 5472 : 6 = ? (Chỉ điền số)",
+      "answer": "912",
+      "acceptedAnswers": [
+        "912"
+      ],
+      "explanation": "5472 : 6 = 912."
+    },
+    {
+      "id": "l3_c4_t_dt_009",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính: 5000 - 2250 = ? (Chỉ điền số)",
+      "answer": "2750",
+      "acceptedAnswers": [
+        "2750"
+      ],
+      "explanation": "5000 - 2250 = 2750."
+    },
+    {
+      "id": "l3_c4_t_dt_010",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Chu vi hình vuông cạnh 25 cm là bao nhiêu cm? (Chỉ điền số)",
+      "answer": "100",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "explanation": "25 × 4 = 100 cm."
+    },
+    {
+      "id": "l3_c4_t_dt_012",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Chu vi hình tam giác đều cạnh 21 cm là bao nhiêu cm? (Chỉ điền số)",
+      "answer": "63",
+      "acceptedAnswers": [
+        "63"
+      ],
+      "explanation": "21 × 3 = 63 cm."
+    },
+    {
+      "id": "l3_c4_t_noi_001",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi phép tính ở cột trái với kết quả đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "1485 + 2678",
+          "right": "4163"
+        },
+        {
+          "left": "5000 - 2368",
+          "right": "2632"
+        },
+        {
+          "left": "1245 × 4",
+          "right": "4980"
+        },
+        {
+          "left": "4872 : 6",
+          "right": "812"
+        }
+      ],
+      "explanation": "Tính toán tổng hợp cấp Tỉnh/Thành phố."
+    },
+    {
+      "id": "l3_c4_t_noi_002",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi bài toán ở cột trái với đáp án đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "2400 + 1800 : 6",
+          "right": "2700"
+        },
+        {
+          "left": "350 × 4 - 450",
+          "right": "950"
+        },
+        {
+          "left": "4000 - 1550",
+          "right": "2450"
+        },
+        {
+          "left": "18 × 18",
+          "right": "324"
+        }
+      ],
+      "explanation": "Biểu thức và diện tích hình vuông."
+    },
+    {
+      "id": "l3_c4_t_noi_003",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi phép tính ở cột trái với kết quả đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "2385 + 1746",
+          "right": "4131"
+        },
+        {
+          "left": "6000 - 2845",
+          "right": "3155"
+        },
+        {
+          "left": "1325 × 4",
+          "right": "5300"
+        },
+        {
+          "left": "5472 : 6",
+          "right": "912"
+        }
+      ],
+      "explanation": "Tính toán tổng hợp cấp Tỉnh/Thành phố."
+    },
+    {
+      "id": "l3_c4_t_noi_004",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi bài toán ở cột trái với đáp án đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "3200 + 2400 : 6",
+          "right": "3600"
+        },
+        {
+          "left": "420 × 3 - 360",
+          "right": "900"
+        },
+        {
+          "left": "5000 - 2250",
+          "right": "2750"
+        },
+        {
+          "left": "20 × 20",
+          "right": "400"
+        }
+      ],
+      "explanation": "Biểu thức và diện tích hình vuông."
+    },
+    {
+      "id": "l3_c4_t_sx_001",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các số sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
+      "items": [
+        "4980",
+        "2632",
+        "4163",
+        "812"
+      ],
+      "answer": "812; 2632; 4163; 4980",
+      "explanation": "812 < 2632 < 4163 < 4980."
+    },
+    {
+      "id": "l3_c4_t_sx_002",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các biểu thức theo giá trị TỪ LỚN ĐẾN BÉ:",
+      "items": [
+        "350 × 4 - 450",
+        "2400 + 1800 : 6",
+        "4000 - 1550",
+        "18 × 18"
+      ],
+      "answer": "2400 + 1800 : 6; 4000 - 1550; 350 × 4 - 450; 18 × 18",
+      "explanation": "2700 > 2450 > 950 > 324."
+    },
+    {
+      "id": "l3_c4_t_sx_003",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các số sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
+      "items": [
+        "5300",
+        "3155",
+        "4131",
+        "912"
+      ],
+      "answer": "912; 3155; 4131; 5300",
+      "explanation": "912 < 3155 < 4131 < 5300."
+    },
+    {
+      "id": "l3_c4_t_sx_004",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các biểu thức theo giá trị TỪ LỚN ĐẾN BÉ:",
+      "items": [
+        "420 × 3 - 360",
+        "3200 + 2400 : 6",
+        "5000 - 2250",
+        "20 × 20"
+      ],
+      "answer": "3200 + 2400 : 6; 5000 - 2250; 420 × 3 - 360; 20 × 20",
+      "explanation": "3600 > 2750 > 900 > 400."
+    },
+    {
+      "id": "l3_c4_v_tn_001",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào sau đây viết SAI chính tả (quy tắc c / k / q)?",
+      "options": [
+        "quả cam",
+        "cái kéo",
+        "con kiến",
+        "cái céo"
+      ],
+      "answer": 3,
+      "explanation": "Trước e phải viết k (\"cái kéo\"), nên \"cái céo\" viết sai."
+    },
+    {
+      "id": "l3_c4_v_tn_002",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trong câu: \"Mùa xuân, hoa đào nở hồng rực rỡ trên sườn đồi.\", bộ phận trả lời \"Ở đâu?\" là:",
+      "options": [
+        "trên sườn đồi",
+        "Mùa xuân",
+        "hoa đào",
+        "hồng rực rỡ"
+      ],
+      "answer": 0,
+      "explanation": "\"trên sườn đồi\" chỉ địa điểm."
+    },
+    {
+      "id": "l3_c4_v_tn_003",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Câu nào dưới đây sử dụng biện pháp NHÂN HÓA?",
+      "options": [
+        "Bông hoa màu vàng.",
+        "Bàn học rất sạch.",
+        "Bác trống trường gọi học sinh vào lớp.",
+        "Em đang viết bài."
+      ],
+      "answer": 2,
+      "explanation": "Trống trường được nhân hóa qua từ \"bác\" và \"gọi\"."
+    },
+    {
+      "id": "l3_c4_v_tn_004",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào TRÁI NGHĨA với từ \"đoàn kết\"?",
+      "options": [
+        "gắn bó",
+        "yêu thương",
+        "chia sẻ",
+        "mâu thuẫn"
+      ],
+      "answer": 3,
+      "explanation": "\"mâu thuẫn\" trái nghĩa với \"đoàn kết\"."
+    },
+    {
+      "id": "l3_c4_v_tn_006",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc đoạn văn: \"Sau cơn mưa, cầu vồng hiện lên như chiếc cầu nối liền trời và đất.\" Hình ảnh so sánh giúp người đọc cảm nhận điều gì?",
+      "options": [
+        "Sự ảm đạm của bầu trời",
+        "Vẻ đẹp rực rỡ, kì ảo và gắn kết của thiên nhiên",
+        "Cơn bão đang tới",
+        "Sự khô hạn kéo dài"
+      ],
+      "answer": 1,
+      "explanation": "Cầu vồng nối trời và đất gợi vẻ đẹp tươi sáng, kì diệu."
+    },
+    {
+      "id": "l3_c4_v_tn_007",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc đoạn ngắn: \"Thấy cụ già qua đường, Minh dắt cụ sang bên kia an toàn.\" Chi tiết ấy cho thấy Minh là người như thế nào?",
+      "options": [
+        "Mải chơi",
+        "Ích kỉ",
+        "Biết kính trọng người lớn và giúp đỡ kịp thời",
+        "Hay phàn nàn"
+      ],
+      "answer": 2,
+      "explanation": "Kính già, giúp đỡ người gặp khó khăn."
+    },
+    {
+      "id": "l3_c4_v_tn_008",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trong câu: \"Mẹ dặn: - Con nhớ đội mũ khi ra nắng nhé!\", dấu gạch ngang dùng để làm gì?",
+      "options": [
+        "Ngăn cách hai tính từ",
+        "Thay dấu chấm hỏi",
+        "Đánh dấu phép trừ",
+        "Đánh dấu lời nói trực tiếp của nhân vật"
+      ],
+      "answer": 3,
+      "explanation": "Gạch đầu dòng sau dấu hai chấm đánh dấu lời nói trực tiếp."
+    },
+    {
+      "id": "l3_c4_v_tn_010",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trong câu: \"Trên cành cây, đàn chim hót vang chào đón bình minh.\", bộ phận trả lời \"Ở đâu?\" là:",
+      "options": [
+        "Trên cành cây",
+        "đàn chim",
+        "hót vang",
+        "chào đón bình minh"
+      ],
+      "answer": 0,
+      "explanation": "\"Trên cành cây\" chỉ địa điểm."
+    },
+    {
+      "id": "l3_c4_v_tn_011",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Câu nào dưới đây sử dụng biện pháp NHÂN HÓA?",
+      "options": [
+        "Cái bàn màu nâu.",
+        "Trời có mây trắng.",
+        "Những bông hoa vẫy tay chào nắng sớm.",
+        "Bé đang gấp hạc."
+      ],
+      "answer": 2,
+      "explanation": "Hoa được nhân hóa qua \"vẫy tay chào\"."
+    },
+    {
+      "id": "l3_c4_v_tn_014",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc đoạn văn: \"Cây đa đầu làng như người bạn già kiên nhẫn che chở cho lũ trẻ.\" Hình ảnh so sánh nêu bật điều gì?",
+      "options": [
+        "Sự yếu ớt của cây",
+        "Sự gần gũi, bền bỉ và che chở của cây đa",
+        "Sự nguy hiểm",
+        "Không có ý nghĩa"
+      ],
+      "answer": 1,
+      "explanation": "Người bạn già gợi sự thân thuộc, che chở."
+    },
+    {
+      "id": "l3_c4_v_tn_015",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc đoạn ngắn: \"Nhặt được chiếc ví rơi, Lan liền mang gửi lại cô bảo vệ.\" Hành động của Lan thể hiện phẩm chất gì?",
+      "options": [
+        "Tham lam",
+        "Ích kỉ",
+        "Trung thực, thật thà",
+        "Nhút nhát"
+      ],
+      "answer": 2,
+      "explanation": "Trả lại đồ nhặt được là trung thực."
+    },
+    {
+      "id": "l3_c4_v_tn_016",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trong câu: \"Cô giáo mỉm cười hỏi: - Em đã sẵn sàng chưa?\", dấu chấm hỏi dùng để làm gì?",
+      "options": [
+        "Kết thúc câu kể",
+        "Bộc lộ cảm xúc",
+        "Tách trạng ngữ",
+        "Kết thúc câu hỏi của cô giáo"
+      ],
+      "answer": 3,
+      "explanation": "Đặt cuối câu nghi vấn."
+    },
+    {
+      "id": "l3_c4_v_chon_001",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ chỉ ĐỨC TÍNH TỐT:",
+      "options": [
+        "khiêm tốn",
+        "thật thà",
+        "nhân hậu",
+        "kiêu ngạo"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"kiêu ngạo\" là tính xấu."
+    },
+    {
+      "id": "l3_c4_v_chon_005",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ chỉ PHẨM CHẤT ĐÁNG QUÝ:",
+      "options": [
+        "gan dạ",
+        "trung thực",
+        "nhân ái",
+        "ích kỉ"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"ích kỉ\" là tính xấu."
+    },
+    {
+      "id": "l3_c4_v_chon_006",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các câu có biện pháp NHÂN HÓA:",
+      "options": [
+        "Bác giun cần mẫn xới đất.",
+        "Chị gió ru cây ngủ.",
+        "Anh trăng treo đèn trên cao.",
+        "Quyển vở có bìa xanh."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Ba câu đầu nhân hóa sự vật."
+    },
+    {
+      "id": "l3_c4_v_chon_007",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả:",
+      "options": [
+        "nghỉ ngơi",
+        "kể chuyện",
+        "lễ phép",
+        "cái gế"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Phải viết \"cái ghế\"."
+    },
+    {
+      "id": "l3_c4_v_chon_008",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Đọc đoạn văn: \"Sáng nay, lớp 3B dọn sạch vườn hoa. Ai cũng vui vẻ.\" Chọn TẤT CẢ các ý ĐÚNG:",
+      "options": [
+        "Lớp 3B dọn sạch vườn hoa.",
+        "Thời gian là sáng nay.",
+        "Các bạn rất vui vẻ.",
+        "Các bạn xả rác bừa bãi."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Ba ý đầu đúng theo đoạn văn."
+    },
+    {
+      "id": "l3_c4_v_dt_001",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền từ nhân hóa thích hợp (1 tiếng): \"Ông mặt trời ___ dậy, tỏa nắng ấm.\"",
+      "answer": "thức",
+      "acceptedAnswers": [
+        "thức",
+        "Thức"
+      ],
+      "explanation": "\"thức dậy\" nhân hóa mặt trời."
+    },
+    {
+      "id": "l3_c4_v_dt_002",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền \"s\" hoặc \"x\" vào chỗ trống: \"___áng suốt, bình tĩnh.\"",
+      "answer": "s",
+      "acceptedAnswers": [
+        "s",
+        "S"
+      ],
+      "explanation": "\"sáng suốt\" viết với âm s."
+    },
+    {
+      "id": "l3_c4_v_dt_003",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền từ TRÁI NGHĨA với \"mâu thuẫn\" (gồm 2 tiếng): \"Cả lớp luôn ___ và yêu thương nhau.\"",
+      "answer": "đoàn kết",
+      "acceptedAnswers": [
+        "đoàn kết"
+      ],
+      "explanation": "Trái nghĩa với \"mâu thuẫn\" là \"đoàn kết\"."
+    },
+    {
+      "id": "l3_c4_v_dt_004",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền từ GẦN NGHĨA với \"thông minh\" (gồm 2 tiếng): \"Bạn ấy rất ___ nên giải toán nhanh.\"",
+      "answer": "sáng dạ",
+      "acceptedAnswers": [
+        "sáng dạ",
+        "nhanh trí"
+      ],
+      "explanation": "\"sáng dạ\" / \"nhanh trí\" gần nghĩa với \"thông minh\"."
+    },
+    {
+      "id": "l3_c4_v_dt_005",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền từ nhân hóa thích hợp (1 tiếng): \"Chị gió ___ ru cây ngủ.\"",
+      "answer": "khẽ",
+      "acceptedAnswers": [
+        "khẽ",
+        "Khẽ",
+        "nhẹ",
+        "Nhẹ"
+      ],
+      "explanation": "Gió khẽ/nhẹ ru cây."
+    },
+    {
+      "id": "l3_c4_v_dt_006",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền \"ng\" hoặc \"ngh\" vào chỗ trống: \"___ỉ ngơi sau giờ học.\"",
+      "answer": "ngh",
+      "acceptedAnswers": [
+        "ngh",
+        "Ngh"
+      ],
+      "explanation": "\"nghỉ ngơi\" viết với ngh."
+    },
+    {
+      "id": "l3_c4_v_dt_007",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền từ TRÁI NGHĨA với \"thật thà\" (gồm 2 tiếng): \"Không nên ___ với bạn bè.\"",
+      "answer": "gian dối",
+      "acceptedAnswers": [
+        "gian dối"
+      ],
+      "explanation": "Trái nghĩa với \"thật thà\" là \"gian dối\"."
+    },
+    {
+      "id": "l3_c4_v_dt_008",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền từ GẦN NGHĨA với \"dũng cảm\" (gồm 2 tiếng): \"Chú bộ đội rất ___.\"",
+      "answer": "gan dạ",
+      "acceptedAnswers": [
+        "gan dạ"
+      ],
+      "explanation": "\"gan dạ\" gần nghĩa với \"dũng cảm\"."
+    },
+    {
+      "id": "l3_c4_v_noi_003",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối sự vật ở cột trái với hình ảnh nhân hóa phù hợp ở cột phải:",
+      "pairs": [
+        {
+          "left": "Bác giun",
+          "right": "cần mẫn xới đất"
+        },
+        {
+          "left": "Chị gió",
+          "right": "ru cây ngủ"
+        },
+        {
+          "left": "Hoa",
+          "right": "vẫy tay chào nắng"
+        },
+        {
+          "left": "Trăng",
+          "right": "treo đèn trên cao"
+        }
+      ],
+      "explanation": "Nhân hóa sinh động."
+    },
+    {
+      "id": "l3_c4_v_sx_001",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "thức dậy,",
+        "Ông mặt trời",
+        "tỏa nắng ấm.",
+        "mỉm cười"
+      ],
+      "answer": "Ông mặt trời thức dậy, mỉm cười tỏa nắng ấm.",
+      "explanation": "Câu nhân hóa hoàn chỉnh."
+    },
+    {
+      "id": "l3_c4_v_sx_003",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "vẫy tay",
+        "Những bông hoa",
+        "nắng sớm.",
+        "chào"
+      ],
+      "answer": "Những bông hoa vẫy tay chào nắng sớm.",
+      "explanation": "Câu nhân hóa hoàn chỉnh."
+    },
+    {
+      "id": "l3_c4_v_sx_004",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "vườn hoa.",
+        "Sáng nay,",
+        "dọn sạch",
+        "lớp 3B"
+      ],
+      "answer": "Sáng nay, lớp 3B dọn sạch vườn hoa.",
+      "explanation": "Câu kể hoàn chỉnh."
+    },
+    {
+      "id": "l3_c4_tta_tn_001",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is 1485 + 2678?",
+      "options": [
+        "4153",
+        "4163",
+        "4263",
+        "4063"
+      ],
+      "answer": 1,
+      "explanation": "1485 + 2678 = 4163."
+    },
+    {
+      "id": "l3_c4_tta_tn_002",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "8 km 350 m equals how many m?",
+      "options": [
+        "8035 m",
+        "8305 m",
+        "8350 m",
+        "8530 m"
+      ],
+      "answer": 2,
+      "explanation": "8000 + 350 = 8350 m."
+    },
+    {
+      "id": "l3_c4_tta_tn_003",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "A rectangle has perimeter 100 cm and width 18 cm. Find its length.",
+      "options": [
+        "82 cm",
+        "41 cm",
+        "50 cm",
+        "32 cm"
+      ],
+      "answer": 3,
+      "explanation": "50 - 18 = 32 cm."
+    },
+    {
+      "id": "l3_c4_tta_tn_004",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "An thinks of a number. Add 75, then add 85 -> 320. Find the number.",
+      "options": [
+        "160",
+        "150",
+        "170",
+        "180"
+      ],
+      "answer": 0,
+      "explanation": "320 - 85 - 75 = 160."
+    },
+    {
+      "id": "l3_c4_tta_tn_005",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Hung has 84 stickers, Nam has 52. How many should Hung give Nam so both have the SAME?",
+      "options": [
+        "32",
+        "16",
+        "18",
+        "14"
+      ],
+      "answer": 1,
+      "explanation": "84 - 16 = 68 and 52 + 16 = 68."
+    },
+    {
+      "id": "l3_c4_tta_tn_006",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the area of a rectangle 32 cm long and 15 cm wide.",
+      "options": [
+        "94 cm²",
+        "450 cm²",
+        "470 cm²",
+        "480 cm²"
+      ],
+      "answer": 3,
+      "explanation": "32 × 15 = 480 cm²."
+    },
+    {
+      "id": "l3_c4_tta_tn_007",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is 2385 + 1746?",
+      "options": [
+        "4121",
+        "4131",
+        "4231",
+        "4031"
+      ],
+      "answer": 1,
+      "explanation": "2385 + 1746 = 4131."
+    },
+    {
+      "id": "l3_c4_tta_tn_008",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "9 km 250 m equals how many m?",
+      "options": [
+        "9025 m",
+        "9205 m",
+        "9250 m",
+        "9520 m"
+      ],
+      "answer": 2,
+      "explanation": "9000 + 250 = 9250 m."
+    },
+    {
+      "id": "l3_c4_tta_tn_009",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "A rectangle has perimeter 110 cm and width 20 cm. Find its length.",
+      "options": [
+        "90 cm",
+        "45 cm",
+        "55 cm",
+        "35 cm"
+      ],
+      "answer": 3,
+      "explanation": "55 - 20 = 35 cm."
+    },
+    {
+      "id": "l3_c4_tta_tn_010",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Minh thinks of a number. Add 105, then add 115 -> 400. Find the number.",
+      "options": [
+        "180",
+        "170",
+        "190",
+        "200"
+      ],
+      "answer": 0,
+      "explanation": "400 - 115 - 105 = 180."
+    },
+    {
+      "id": "l3_c4_tta_tn_011",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Lan has 92 books, Mai has 60. How many should Lan give Mai so both have the SAME?",
+      "options": [
+        "32",
+        "16",
+        "18",
+        "14"
+      ],
+      "answer": 1,
+      "explanation": "92 - 16 = 76 and 60 + 16 = 76."
+    },
+    {
+      "id": "l3_c4_tta_tn_012",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the area of a rectangle 36 cm long and 15 cm wide.",
+      "options": [
+        "102 cm²",
+        "510 cm²",
+        "530 cm²",
+        "540 cm²"
+      ],
+      "answer": 3,
+      "explanation": "36 × 15 = 540 cm²."
+    },
+    {
+      "id": "l3_c4_tta_chon_001",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL calculations equal to 3000:",
+      "options": [
+        "1250 + 1750",
+        "6000 : 2",
+        "1000 × 3",
+        "1500 + 1200"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1500 + 1200 = 2700."
+    },
+    {
+      "id": "l3_c4_tta_chon_002",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL TRUE facts:",
+      "options": [
+        "5 kg 750 g = 5750 g",
+        "6 h 45 min = 405 min",
+        "8 km 350 m = 8350 m",
+        "1 km = 100 m"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1 km = 1000 m."
+    },
+    {
+      "id": "l3_c4_tta_chon_003",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL calculations equal to 3500:",
+      "options": [
+        "1650 + 1850",
+        "7000 : 2",
+        "700 × 5",
+        "1800 + 1600"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1800 + 1600 = 3400."
+    },
+    {
+      "id": "l3_c4_tta_chon_004",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL TRUE facts:",
+      "options": [
+        "6 kg 850 g = 6850 g",
+        "7 h 20 min = 440 min",
+        "9 km 250 m = 9250 m",
+        "1 hour = 100 minutes"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1 hour = 60 minutes."
+    },
+    {
+      "id": "l3_c4_tta_dt_001",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Calculate: 5000 - 2368 = ? (Number only)",
+      "answer": "2632",
+      "acceptedAnswers": [
+        "2632"
+      ],
+      "explanation": "5000 - 2368 = 2632."
+    },
+    {
+      "id": "l3_c4_tta_dt_002",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Calculate: 4872 : 6 = ? (Number only)",
+      "answer": "812",
+      "acceptedAnswers": [
+        "812"
+      ],
+      "explanation": "4872 : 6 = 812."
+    },
+    {
+      "id": "l3_c4_tta_dt_003",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Next number in the pattern: 1, 5, 12, 22, ___ (Number only)",
+      "answer": "35",
+      "acceptedAnswers": [
+        "35"
+      ],
+      "explanation": "+4, +7, +10, +13 -> 35."
+    },
+    {
+      "id": "l3_c4_tta_dt_004",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Square side 22 cm. Find its perimeter in cm. (Number only)",
+      "answer": "88",
+      "acceptedAnswers": [
+        "88"
+      ],
+      "explanation": "22 × 4 = 88 cm."
+    },
+    {
+      "id": "l3_c4_tta_dt_005",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Calculate: 6000 - 2845 = ? (Number only)",
+      "answer": "3155",
+      "acceptedAnswers": [
+        "3155"
+      ],
+      "explanation": "6000 - 2845 = 3155."
+    },
+    {
+      "id": "l3_c4_tta_dt_006",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Calculate: 5472 : 6 = ? (Number only)",
+      "answer": "912",
+      "acceptedAnswers": [
+        "912"
+      ],
+      "explanation": "5472 : 6 = 912."
+    },
+    {
+      "id": "l3_c4_tta_dt_008",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Square side 25 cm. Find its perimeter in cm. (Number only)",
+      "answer": "100",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "explanation": "25 × 4 = 100 cm."
+    },
+    {
+      "id": "l3_c4_tta_noi_001",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each calculation with its answer:",
+      "pairs": [
+        {
+          "left": "1485 + 2678",
+          "right": "4163"
+        },
+        {
+          "left": "5000 - 2368",
+          "right": "2632"
+        },
+        {
+          "left": "1245 × 4",
+          "right": "4980"
+        },
+        {
+          "left": "4872 : 6",
+          "right": "812"
+        }
+      ],
+      "explanation": "Provincial math."
+    },
+    {
+      "id": "l3_c4_tta_noi_002",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each expression with its value:",
+      "pairs": [
+        {
+          "left": "2400 + 1800 : 6",
+          "right": "2700"
+        },
+        {
+          "left": "350 × 4 - 450",
+          "right": "950"
+        },
+        {
+          "left": "4000 - 1550",
+          "right": "2450"
+        },
+        {
+          "left": "18 × 18",
+          "right": "324"
+        }
+      ],
+      "explanation": "Expressions and area."
+    },
+    {
+      "id": "l3_c4_tta_noi_003",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each calculation with its answer:",
+      "pairs": [
+        {
+          "left": "2385 + 1746",
+          "right": "4131"
+        },
+        {
+          "left": "6000 - 2845",
+          "right": "3155"
+        },
+        {
+          "left": "1325 × 4",
+          "right": "5300"
+        },
+        {
+          "left": "5472 : 6",
+          "right": "912"
+        }
+      ],
+      "explanation": "Provincial math."
+    },
+    {
+      "id": "l3_c4_tta_noi_004",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each expression with its value:",
+      "pairs": [
+        {
+          "left": "3200 + 2400 : 6",
+          "right": "3600"
+        },
+        {
+          "left": "420 × 3 - 360",
+          "right": "900"
+        },
+        {
+          "left": "5000 - 2250",
+          "right": "2750"
+        },
+        {
+          "left": "20 × 20",
+          "right": "400"
+        }
+      ],
+      "explanation": "Expressions and area."
+    },
+    {
+      "id": "l3_c4_tta_sx_001",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these numbers from SMALLEST to LARGEST:",
+      "items": [
+        "4980",
+        "2632",
+        "4163",
+        "812"
+      ],
+      "answer": "812; 2632; 4163; 4980",
+      "explanation": "812 < 2632 < 4163 < 4980."
+    },
+    {
+      "id": "l3_c4_tta_sx_002",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order these expressions from LARGEST to SMALLEST:",
+      "items": [
+        "350 × 4 - 450",
+        "2400 + 1800 : 6",
+        "4000 - 1550",
+        "18 × 18"
+      ],
+      "answer": "2400 + 1800 : 6; 4000 - 1550; 350 × 4 - 450; 18 × 18",
+      "explanation": "2700 > 2450 > 950 > 324."
+    },
+    {
+      "id": "l3_c4_tta_sx_003",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these numbers from SMALLEST to LARGEST:",
+      "items": [
+        "5300",
+        "3155",
+        "4131",
+        "912"
+      ],
+      "answer": "912; 3155; 4131; 5300",
+      "explanation": "912 < 3155 < 4131 < 5300."
+    },
+    {
+      "id": "l3_c4_tta_sx_004",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order these expressions from LARGEST to SMALLEST:",
+      "items": [
+        "420 × 3 - 360",
+        "3200 + 2400 : 6",
+        "5000 - 2250",
+        "20 × 20"
+      ],
+      "answer": "3200 + 2400 : 6; 5000 - 2250; 420 × 3 - 360; 20 × 20",
+      "explanation": "3600 > 2750 > 900 > 400."
+    },
+    {
+      "id": "l3_c4_a_tn_001",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What number is 'one hundred and fifty'?",
+      "options": [
+        "105",
+        "150",
+        "250",
+        "115"
+      ],
+      "answer": 1,
+      "explanation": "150."
+    },
+    {
+      "id": "l3_c4_a_tn_002",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'sân vận động'?",
+      "options": [
+        "Stadium",
+        "Bank",
+        "Library",
+        "Cinema"
+      ],
+      "answer": 0,
+      "explanation": "Stadium."
+    },
+    {
+      "id": "l3_c4_a_tn_003",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What month comes before November?",
+      "options": [
+        "December",
+        "September",
+        "October",
+        "August"
+      ],
+      "answer": 2,
+      "explanation": "October."
+    },
+    {
+      "id": "l3_c4_a_tn_004",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'môn Địa lí'?",
+      "options": [
+        "Maths",
+        "English",
+        "History",
+        "Geography"
+      ],
+      "answer": 3,
+      "explanation": "Geography."
+    },
+    {
+      "id": "l3_c4_a_tn_005",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'What ___ you do last weekend?'",
+      "options": [
+        "did",
+        "do",
+        "does",
+        "were"
+      ],
+      "answer": 0,
+      "explanation": "Last weekend -> did."
+    },
+    {
+      "id": "l3_c4_a_tn_006",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'I am going to ___ my grandparents.'",
+      "options": [
+        "visit",
+        "visited",
+        "visits",
+        "visiting"
+      ],
+      "answer": 0,
+      "explanation": "Going to + base verb."
+    },
+    {
+      "id": "l3_c4_a_tn_007",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'She is ___ than her sister.'",
+      "options": [
+        "taller",
+        "tall",
+        "tallest",
+        "more tall"
+      ],
+      "answer": 0,
+      "explanation": "Comparative -> taller."
+    },
+    {
+      "id": "l3_c4_a_tn_008",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'The cinema is ___ the left.'",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "answer": 2,
+      "explanation": "On the left."
+    },
+    {
+      "id": "l3_c4_a_tn_009",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "What is the opposite of 'strong'?",
+      "options": [
+        "Weak",
+        "Tall",
+        "Fast",
+        "Old"
+      ],
+      "answer": 0,
+      "explanation": "Strong <-> weak."
+    },
+    {
+      "id": "l3_c4_a_tn_010",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Count: seventy-five and forty-five make ___.",
+      "options": [
+        "one hundred ten",
+        "one hundred twenty",
+        "one hundred",
+        "ninety"
+      ],
+      "answer": 1,
+      "explanation": "75 + 45 = 120."
+    },
+    {
+      "id": "l3_c4_a_tn_011",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word has a DIFFERENT starting sound?",
+      "options": [
+        "Photo",
+        "Phone",
+        "Cat",
+        "Fish"
+      ],
+      "answer": 2,
+      "explanation": "Cat starts with /k/."
+    },
+    {
+      "id": "l3_c4_a_tn_012",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'How ___ water do you drink every day?'",
+      "options": [
+        "many",
+        "a",
+        "an",
+        "much"
+      ],
+      "answer": 3,
+      "explanation": "Uncountable -> much."
+    },
+    {
+      "id": "l3_c4_a_tn_013",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right answer: 'Are you going to swim?' — 'Yes, I ___.'",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "do"
+      ],
+      "answer": 0,
+      "explanation": "Yes, I am."
+    },
+    {
+      "id": "l3_c4_a_tn_014",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right answer: 'Did they watch TV?' — 'No, they ___.'",
+      "options": [
+        "wasn't",
+        "didn't",
+        "don't",
+        "aren't"
+      ],
+      "answer": 1,
+      "explanation": "No, they didn't."
+    },
+    {
+      "id": "l3_c4_a_tn_015",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a place in town?",
+      "options": [
+        "Banana",
+        "Stadium",
+        "Cinema",
+        "Museum"
+      ],
+      "answer": 0,
+      "explanation": "Banana is a fruit."
+    },
+    {
+      "id": "l3_c4_a_tn_016",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a comparative adjective?",
+      "options": [
+        "Tall",
+        "Bigger",
+        "Faster",
+        "Shorter"
+      ],
+      "answer": 0,
+      "explanation": "Tall is base form."
+    },
+    {
+      "id": "l3_c4_a_tn_017",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'He is tallest than me.'",
+      "options": [
+        "He",
+        "me",
+        "tallest",
+        "is"
+      ],
+      "answer": 2,
+      "explanation": "Use 'taller' with 'than'."
+    },
+    {
+      "id": "l3_c4_a_tn_018",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'How much books do you have?'",
+      "options": [
+        "How",
+        "books",
+        "do you have",
+        "much"
+      ],
+      "answer": 3,
+      "explanation": "Use 'many' with countable 'books'."
+    },
+    {
+      "id": "l3_c4_a_tn_019",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Tom has 120 stickers. He shares them equally with 3 friends (4 kids total).' Each gets:",
+      "options": [
+        "Thirty",
+        "Forty",
+        "Twenty",
+        "Sixty"
+      ],
+      "answer": 0,
+      "explanation": "120 : 4 = 30."
+    },
+    {
+      "id": "l3_c4_a_tn_020",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'A concert starts at 7:00 and lasts 1 hour 30 minutes.' Ends at:",
+      "options": [
+        "8:00",
+        "8:30",
+        "9:00",
+        "8:15"
+      ],
+      "answer": 1,
+      "explanation": "7:00 + 1h30m = 8:30."
+    },
+    {
+      "id": "l3_c4_a_tn_021",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right reply: 'What are you going to do tomorrow?'",
+      "options": [
+        "I'm fine.",
+        "It's red.",
+        "I'm going to visit my uncle.",
+        "Yes, I did."
+      ],
+      "answer": 2,
+      "explanation": "Future plan reply."
+    },
+    {
+      "id": "l3_c4_a_tn_022",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete: '___ is the museum?' — 'Go straight and turn right.'",
+      "options": [
+        "Who",
+        "When",
+        "What",
+        "Where"
+      ],
+      "answer": 3,
+      "explanation": "Where asks for location/directions."
+    },
+    {
+      "id": "l3_c4_a_tn_023",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'We ___ a great time at the party yesterday.'",
+      "options": [
+        "had",
+        "have",
+        "has",
+        "having"
+      ],
+      "answer": 0,
+      "explanation": "Yesterday -> had."
+    },
+    {
+      "id": "l3_c4_a_tn_024",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'This bag is ___ than that bag.'",
+      "options": [
+        "big",
+        "more big",
+        "bigger",
+        "biggest"
+      ],
+      "answer": 2,
+      "explanation": "Comparative -> bigger."
+    },
+    {
+      "id": "l3_c4_a_tn_025",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What number is 'one hundred and eighty'?",
+      "options": [
+        "108",
+        "180",
+        "280",
+        "118"
+      ],
+      "answer": 1,
+      "explanation": "180."
+    },
+    {
+      "id": "l3_c4_a_tn_026",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'rạp chiếu phim'?",
+      "options": [
+        "Cinema",
+        "Stadium",
+        "Museum",
+        "Bank"
+      ],
+      "answer": 0,
+      "explanation": "Cinema."
+    },
+    {
+      "id": "l3_c4_a_tn_027",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What month comes after November?",
+      "options": [
+        "October",
+        "September",
+        "December",
+        "August"
+      ],
+      "answer": 2,
+      "explanation": "December."
+    },
+    {
+      "id": "l3_c4_a_tn_028",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'môn Mĩ thuật'?",
+      "options": [
+        "Maths",
+        "English",
+        "History",
+        "Art"
+      ],
+      "answer": 3,
+      "explanation": "Art."
+    },
+    {
+      "id": "l3_c4_a_tn_029",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'What ___ she do yesterday?'",
+      "options": [
+        "did",
+        "do",
+        "does",
+        "was"
+      ],
+      "answer": 0,
+      "explanation": "Yesterday -> did."
+    },
+    {
+      "id": "l3_c4_a_tn_030",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'They are going to ___ football.'",
+      "options": [
+        "play",
+        "played",
+        "plays",
+        "playing"
+      ],
+      "answer": 0,
+      "explanation": "Going to + base verb."
+    },
+    {
+      "id": "l3_c4_a_tn_031",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'He is ___ than his brother.'",
+      "options": [
+        "shorter",
+        "short",
+        "shortest",
+        "more short"
+      ],
+      "answer": 0,
+      "explanation": "Comparative -> shorter."
+    },
+    {
+      "id": "l3_c4_a_tn_032",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'The bank is ___ the right.'",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "answer": 2,
+      "explanation": "On the right."
+    },
+    {
+      "id": "l3_c4_a_tn_033",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "What is the opposite of 'weak'?",
+      "options": [
+        "Strong",
+        "Tall",
+        "Fast",
+        "Old"
+      ],
+      "answer": 0,
+      "explanation": "Weak <-> strong."
+    },
+    {
+      "id": "l3_c4_a_tn_034",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Count: eighty-five and thirty-five make ___.",
+      "options": [
+        "one hundred ten",
+        "one hundred twenty",
+        "one hundred",
+        "ninety"
+      ],
+      "answer": 1,
+      "explanation": "85 + 35 = 120."
+    },
+    {
+      "id": "l3_c4_a_tn_035",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word has a DIFFERENT starting sound?",
+      "options": [
+        "Elephant",
+        "Phone",
+        "Cat",
+        "Photo"
+      ],
+      "answer": 2,
+      "explanation": "Cat starts with /k/."
+    },
+    {
+      "id": "l3_c4_a_tn_036",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'How ___ milk do you drink every day?'",
+      "options": [
+        "many",
+        "a",
+        "an",
+        "much"
+      ],
+      "answer": 3,
+      "explanation": "Uncountable -> much."
+    },
+    {
+      "id": "l3_c4_a_tn_037",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right answer: 'Are you going to read?' — 'No, I'm ___.'",
+      "options": [
+        "not",
+        "no",
+        "don't",
+        "isn't"
+      ],
+      "answer": 0,
+      "explanation": "No, I'm not."
+    },
+    {
+      "id": "l3_c4_a_tn_038",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right answer: 'Did he play chess?' — 'Yes, he ___.'",
+      "options": [
+        "was",
+        "did",
+        "do",
+        "does"
+      ],
+      "answer": 1,
+      "explanation": "Yes, he did."
+    },
+    {
+      "id": "l3_c4_a_tn_039",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a place in town?",
+      "options": [
+        "Orange",
+        "Cinema",
+        "Museum",
+        "Stadium"
+      ],
+      "answer": 0,
+      "explanation": "Orange is a fruit."
+    },
+    {
+      "id": "l3_c4_a_tn_040",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a comparative adjective?",
+      "options": [
+        "Short",
+        "Smaller",
+        "Faster",
+        "Longer"
+      ],
+      "answer": 0,
+      "explanation": "Short is base form."
+    },
+    {
+      "id": "l3_c4_a_tn_041",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'They has two cats.'",
+      "options": [
+        "They",
+        "cats",
+        "has",
+        "two"
+      ],
+      "answer": 2,
+      "explanation": "Use 'have' with 'They'."
+    },
+    {
+      "id": "l3_c4_a_tn_042",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'How much pens do you have?'",
+      "options": [
+        "How",
+        "pens",
+        "do you have",
+        "much"
+      ],
+      "answer": 3,
+      "explanation": "Use 'many' with countable 'pens'."
+    },
+    {
+      "id": "l3_c4_a_tn_043",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Mai has 100 cards. She shares them equally with 4 friends (5 kids total).' Each gets:",
+      "options": [
+        "Twenty",
+        "Twenty-five",
+        "Thirty",
+        "Fifteen"
+      ],
+      "answer": 0,
+      "explanation": "100 : 5 = 20."
+    },
+    {
+      "id": "l3_c4_a_tn_044",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'A show starts at 6:00 and lasts 1 hour 45 minutes.' Ends at:",
+      "options": [
+        "7:15",
+        "7:45",
+        "8:00",
+        "7:30"
+      ],
+      "answer": 1,
+      "explanation": "6:00 + 1h45m = 7:45."
+    },
+    {
+      "id": "l3_c4_a_tn_045",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right reply: 'What is he going to do tomorrow?'",
+      "options": [
+        "I'm fine.",
+        "It's red.",
+        "He's going to play football.",
+        "Yes, he did."
+      ],
+      "answer": 2,
+      "explanation": "Future plan reply."
+    },
+    {
+      "id": "l3_c4_a_tn_046",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete: '___ is the stadium?' — 'Turn left at the corner.'",
+      "options": [
+        "Who",
+        "When",
+        "What",
+        "Where"
+      ],
+      "answer": 3,
+      "explanation": "Where."
+    },
+    {
+      "id": "l3_c4_a_tn_047",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'She ___ a good book yesterday.'",
+      "options": [
+        "read",
+        "reads",
+        "reading",
+        "readed"
+      ],
+      "answer": 0,
+      "explanation": "Past of read is read."
+    },
+    {
+      "id": "l3_c4_a_tn_048",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'This ruler is ___ than that ruler.'",
+      "options": [
+        "long",
+        "more long",
+        "longer",
+        "longest"
+      ],
+      "answer": 2,
+      "explanation": "Comparative -> longer."
+    },
+    {
+      "id": "l3_c4_a_chon_001",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL PLACES in town:",
+      "options": [
+        "Stadium",
+        "Cinema",
+        "Museum",
+        "Apple"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Apple is a fruit."
+    },
+    {
+      "id": "l3_c4_a_chon_002",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL SCHOOL SUBJECTS:",
+      "options": [
+        "Geography",
+        "History",
+        "Science",
+        "Chair"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Chair is furniture."
+    },
+    {
+      "id": "l3_c4_a_chon_003",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL CORRECT sentences:",
+      "options": [
+        "She is taller than me.",
+        "I am going to visit Grandma.",
+        "How much water do you drink?",
+        "He is tallest than me."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Use 'taller' with 'than'."
+    },
+    {
+      "id": "l3_c4_a_chon_004",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL OPPOSITE pairs:",
+      "options": [
+        "Strong - Weak",
+        "Safe - Dangerous",
+        "Cheap - Expensive",
+        "Pen - Ruler"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Pen and ruler are school things."
+    },
+    {
+      "id": "l3_c4_a_chon_005",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL COMPARATIVE adjectives:",
+      "options": [
+        "Taller",
+        "Bigger",
+        "Faster",
+        "Tall"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Tall is base form."
+    },
+    {
+      "id": "l3_c4_a_chon_006",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL WORDS starting with /f/:",
+      "options": [
+        "Photo",
+        "Phone",
+        "Fish",
+        "Cat"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Cat starts with /k/."
+    },
+    {
+      "id": "l3_c4_a_chon_007",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL TRUE Q&A pairs:",
+      "options": [
+        "What are you going to do? - Visit my uncle.",
+        "Are you going to swim? - Yes, I am.",
+        "Did they watch TV? - No, they didn't.",
+        "How much water? - Blue."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Blue is a colour."
+    },
+    {
+      "id": "l3_c4_a_chon_008",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Read: 'A shop sells 5 toys at 20,000 dong each.' Choose ALL TRUE statements:",
+      "options": [
+        "Total is 100,000 dong.",
+        "Each toy costs 20,000 dong.",
+        "3 toys cost 60,000 dong.",
+        "Total is 80,000 dong."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "5 × 20,000 = 100,000."
+    },
+    {
+      "id": "l3_c4_a_chon_009",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL PLACES in town:",
+      "options": [
+        "Cinema",
+        "Museum",
+        "Stadium",
+        "Banana"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Banana is a fruit."
+    },
+    {
+      "id": "l3_c4_a_chon_010",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL SCHOOL SUBJECTS:",
+      "options": [
+        "Art",
+        "Music",
+        "Geography",
+        "Desk"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Desk is furniture."
+    },
+    {
+      "id": "l3_c4_a_chon_011",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL CORRECT sentences:",
+      "options": [
+        "He is shorter than me.",
+        "They are going to play.",
+        "How much milk do you drink?",
+        "She is shortest than me."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Use 'shorter' with 'than'."
+    },
+    {
+      "id": "l3_c4_a_chon_012",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL OPPOSITE pairs:",
+      "options": [
+        "Weak - Strong",
+        "Clean - Dirty",
+        "Safe - Dangerous",
+        "Book - Bag"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Book and bag are school things."
+    },
+    {
+      "id": "l3_c4_a_chon_013",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL COMPARATIVE adjectives:",
+      "options": [
+        "Shorter",
+        "Smaller",
+        "Longer",
+        "Short"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Short is base form."
+    },
+    {
+      "id": "l3_c4_a_chon_014",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL WORDS with /f/ sound:",
+      "options": [
+        "Phone",
+        "Photo",
+        "Fish",
+        "Cat"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Cat starts with /k/."
+    },
+    {
+      "id": "l3_c4_a_chon_015",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL TRUE Q&A pairs:",
+      "options": [
+        "What is he going to do? - Play football.",
+        "Are you going to read? - No, I'm not.",
+        "Did he play chess? - Yes, he did.",
+        "Where is the stadium? - Green."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Green is a colour."
+    },
+    {
+      "id": "l3_c4_a_chon_016",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Read: 'A shop sells 4 bags at 30,000 dong each.' Choose ALL TRUE statements:",
+      "options": [
+        "Total is 120,000 dong.",
+        "Each bag costs 30,000 dong.",
+        "2 bags cost 60,000 dong.",
+        "Total is 100,000 dong."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "4 × 30,000 = 120,000."
+    },
+    {
+      "id": "l3_c4_a_dt_001",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'sân vận động':",
+      "answer": "stadium",
+      "acceptedAnswers": [
+        "stadium",
+        "Stadium"
+      ],
+      "explanation": "Stadium."
+    },
+    {
+      "id": "l3_c4_a_dt_002",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'môn Địa lí':",
+      "answer": "geography",
+      "acceptedAnswers": [
+        "geography",
+        "Geography"
+      ],
+      "explanation": "Geography."
+    },
+    {
+      "id": "l3_c4_a_dt_003",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'yếu':",
+      "answer": "weak",
+      "acceptedAnswers": [
+        "weak",
+        "Weak"
+      ],
+      "explanation": "Weak."
+    },
+    {
+      "id": "l3_c4_a_dt_004",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (taller / tall): She is ___ than her sister.",
+      "answer": "taller",
+      "acceptedAnswers": [
+        "taller"
+      ],
+      "explanation": "Taller."
+    },
+    {
+      "id": "l3_c4_a_dt_005",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (much / many): How ___ water do you drink?",
+      "answer": "much",
+      "acceptedAnswers": [
+        "much"
+      ],
+      "explanation": "Much."
+    },
+    {
+      "id": "l3_c4_a_dt_006",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (visit / visited): I am going to ___ my uncle.",
+      "answer": "visit",
+      "acceptedAnswers": [
+        "visit"
+      ],
+      "explanation": "Visit."
+    },
+    {
+      "id": "l3_c4_a_dt_007",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the opposite of 'strong':",
+      "answer": "weak",
+      "acceptedAnswers": [
+        "weak",
+        "Weak"
+      ],
+      "explanation": "Weak."
+    },
+    {
+      "id": "l3_c4_a_dt_008",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the comparative of 'big':",
+      "answer": "bigger",
+      "acceptedAnswers": [
+        "bigger"
+      ],
+      "explanation": "Bigger."
+    },
+    {
+      "id": "l3_c4_a_dt_009",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (did / do): What ___ you do last weekend?",
+      "answer": "did",
+      "acceptedAnswers": [
+        "did"
+      ],
+      "explanation": "Did."
+    },
+    {
+      "id": "l3_c4_a_dt_010",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (had / have): We ___ a great time yesterday.",
+      "answer": "had",
+      "acceptedAnswers": [
+        "had"
+      ],
+      "explanation": "Had."
+    },
+    {
+      "id": "l3_c4_a_dt_011",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (on / in): The cinema is ___ the left.",
+      "answer": "on",
+      "acceptedAnswers": [
+        "on"
+      ],
+      "explanation": "On."
+    },
+    {
+      "id": "l3_c4_a_dt_012",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (didn't / don't): Did they watch TV? — No, they ___.",
+      "answer": "didn't",
+      "acceptedAnswers": [
+        "didn't"
+      ],
+      "explanation": "Didn't."
+    },
+    {
+      "id": "l3_c4_a_dt_013",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'rạp chiếu phim':",
+      "answer": "cinema",
+      "acceptedAnswers": [
+        "cinema",
+        "Cinema"
+      ],
+      "explanation": "Cinema."
+    },
+    {
+      "id": "l3_c4_a_dt_014",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'bảo tàng':",
+      "answer": "museum",
+      "acceptedAnswers": [
+        "museum",
+        "Museum"
+      ],
+      "explanation": "Museum."
+    },
+    {
+      "id": "l3_c4_a_dt_015",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'mạnh mẽ':",
+      "answer": "strong",
+      "acceptedAnswers": [
+        "strong",
+        "Strong"
+      ],
+      "explanation": "Strong."
+    },
+    {
+      "id": "l3_c4_a_dt_016",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (shorter / short): He is ___ than his brother.",
+      "answer": "shorter",
+      "acceptedAnswers": [
+        "shorter"
+      ],
+      "explanation": "Shorter."
+    },
+    {
+      "id": "l3_c4_a_dt_017",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (much / many): How ___ milk do you drink?",
+      "answer": "much",
+      "acceptedAnswers": [
+        "much"
+      ],
+      "explanation": "Much."
+    },
+    {
+      "id": "l3_c4_a_dt_018",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (play / played): They are going to ___ football.",
+      "answer": "play",
+      "acceptedAnswers": [
+        "play"
+      ],
+      "explanation": "Play."
+    },
+    {
+      "id": "l3_c4_a_dt_019",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the opposite of 'weak':",
+      "answer": "strong",
+      "acceptedAnswers": [
+        "strong",
+        "Strong"
+      ],
+      "explanation": "Strong."
+    },
+    {
+      "id": "l3_c4_a_dt_020",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the comparative of 'long':",
+      "answer": "longer",
+      "acceptedAnswers": [
+        "longer"
+      ],
+      "explanation": "Longer."
+    },
+    {
+      "id": "l3_c4_a_dt_021",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (did / do): What ___ she do yesterday?",
+      "answer": "did",
+      "acceptedAnswers": [
+        "did"
+      ],
+      "explanation": "Did."
+    },
+    {
+      "id": "l3_c4_a_dt_022",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (read / reads): She ___ a good book yesterday.",
+      "answer": "read",
+      "acceptedAnswers": [
+        "read"
+      ],
+      "explanation": "Read."
+    },
+    {
+      "id": "l3_c4_a_dt_023",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (on / in): The bank is ___ the right.",
+      "answer": "on",
+      "acceptedAnswers": [
+        "on"
+      ],
+      "explanation": "On."
+    },
+    {
+      "id": "l3_c4_a_dt_024",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (did / do): Did he play chess? — Yes, he ___.",
+      "answer": "did",
+      "acceptedAnswers": [
+        "did"
+      ],
+      "explanation": "Did."
+    },
+    {
+      "id": "l3_c4_a_noi_001",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match places with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Stadium",
+          "right": "Sân vận động"
+        },
+        {
+          "left": "Cinema",
+          "right": "Rạp chiếu phim"
+        },
+        {
+          "left": "Museum",
+          "right": "Bảo tàng"
+        },
+        {
+          "left": "Library",
+          "right": "Thư viện"
+        }
+      ],
+      "explanation": "Places."
+    },
+    {
+      "id": "l3_c4_a_noi_002",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match subjects with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Geography",
+          "right": "Địa lí"
+        },
+        {
+          "left": "History",
+          "right": "Lịch sử"
+        },
+        {
+          "left": "Science",
+          "right": "Khoa học"
+        },
+        {
+          "left": "IT",
+          "right": "Tin học"
+        }
+      ],
+      "explanation": "Subjects."
+    },
+    {
+      "id": "l3_c4_a_noi_003",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match directions with meanings:",
+      "pairs": [
+        {
+          "left": "Go straight",
+          "right": "Đi thẳng"
+        },
+        {
+          "left": "Turn left",
+          "right": "Rẽ trái"
+        },
+        {
+          "left": "Turn right",
+          "right": "Rẽ phải"
+        },
+        {
+          "left": "On the left",
+          "right": "Ở bên trái"
+        }
+      ],
+      "explanation": "Directions."
+    },
+    {
+      "id": "l3_c4_a_noi_004",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match adjectives with comparatives:",
+      "pairs": [
+        {
+          "left": "tall",
+          "right": "taller"
+        },
+        {
+          "left": "big",
+          "right": "bigger"
+        },
+        {
+          "left": "fast",
+          "right": "faster"
+        },
+        {
+          "left": "short",
+          "right": "shorter"
+        }
+      ],
+      "explanation": "Comparatives."
+    },
+    {
+      "id": "l3_c4_a_noi_005",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match opposites:",
+      "pairs": [
+        {
+          "left": "Strong",
+          "right": "Weak"
+        },
+        {
+          "left": "Safe",
+          "right": "Dangerous"
+        },
+        {
+          "left": "Easy",
+          "right": "Difficult"
+        },
+        {
+          "left": "Cheap",
+          "right": "Expensive"
+        }
+      ],
+      "explanation": "Opposites."
+    },
+    {
+      "id": "l3_c4_a_noi_006",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match questions with answers:",
+      "pairs": [
+        {
+          "left": "What did you do?",
+          "right": "Visited Grandma."
+        },
+        {
+          "left": "Where is the museum?",
+          "right": "On the left."
+        },
+        {
+          "left": "Are you going to swim?",
+          "right": "Yes, I am."
+        },
+        {
+          "left": "Did they watch TV?",
+          "right": "No, they didn't."
+        }
+      ],
+      "explanation": "Q&A."
+    },
+    {
+      "id": "l3_c4_a_noi_007",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match quantifiers with nouns:",
+      "pairs": [
+        {
+          "left": "How much",
+          "right": "water"
+        },
+        {
+          "left": "How many",
+          "right": "books"
+        },
+        {
+          "left": "some",
+          "right": "milk"
+        },
+        {
+          "left": "any",
+          "right": "apples?"
+        }
+      ],
+      "explanation": "Quantifiers."
+    },
+    {
+      "id": "l3_c4_a_noi_008",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match starting sounds with words:",
+      "pairs": [
+        {
+          "left": "Photo",
+          "right": "/f/"
+        },
+        {
+          "left": "This",
+          "right": "/ð/"
+        },
+        {
+          "left": "Think",
+          "right": "/θ/"
+        },
+        {
+          "left": "Ship",
+          "right": "/ʃ/"
+        }
+      ],
+      "explanation": "Phonics."
+    },
+    {
+      "id": "l3_c4_a_noi_009",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match places with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Park",
+          "right": "Công viên"
+        },
+        {
+          "left": "Zoo",
+          "right": "Sở thú"
+        },
+        {
+          "left": "Hospital",
+          "right": "Bệnh viện"
+        },
+        {
+          "left": "Post office",
+          "right": "Bưu điện"
+        }
+      ],
+      "explanation": "Places."
+    },
+    {
+      "id": "l3_c4_a_noi_011",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match directions with meanings:",
+      "pairs": [
+        {
+          "left": "On the right",
+          "right": "Ở bên phải"
+        },
+        {
+          "left": "At the corner",
+          "right": "Ở góc phố"
+        },
+        {
+          "left": "Opposite",
+          "right": "Đối diện"
+        },
+        {
+          "left": "Next to",
+          "right": "Bên cạnh"
+        }
+      ],
+      "explanation": "Directions."
+    },
+    {
+      "id": "l3_c4_a_noi_012",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match adjectives with comparatives:",
+      "pairs": [
+        {
+          "left": "small",
+          "right": "smaller"
+        },
+        {
+          "left": "long",
+          "right": "longer"
+        },
+        {
+          "left": "hot",
+          "right": "hotter"
+        },
+        {
+          "left": "cold",
+          "right": "colder"
+        }
+      ],
+      "explanation": "Comparatives."
+    },
+    {
+      "id": "l3_c4_a_noi_013",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match opposites:",
+      "pairs": [
+        {
+          "left": "Weak",
+          "right": "Strong"
+        },
+        {
+          "left": "Old",
+          "right": "New"
+        },
+        {
+          "left": "Noisy",
+          "right": "Quiet"
+        },
+        {
+          "left": "Heavy",
+          "right": "Light"
+        }
+      ],
+      "explanation": "Opposites."
+    },
+    {
+      "id": "l3_c4_a_noi_014",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match questions with answers:",
+      "pairs": [
+        {
+          "left": "What did she do?",
+          "right": "Read a book."
+        },
+        {
+          "left": "Where is the stadium?",
+          "right": "At the corner."
+        },
+        {
+          "left": "Are you going to read?",
+          "right": "No, I'm not."
+        },
+        {
+          "left": "Did he play chess?",
+          "right": "Yes, he did."
+        }
+      ],
+      "explanation": "Q&A."
+    },
+    {
+      "id": "l3_c4_a_noi_015",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match quantifiers with nouns:",
+      "pairs": [
+        {
+          "left": "How much",
+          "right": "milk"
+        },
+        {
+          "left": "How many",
+          "right": "pens"
+        },
+        {
+          "left": "some",
+          "right": "juice"
+        },
+        {
+          "left": "any",
+          "right": "pears?"
+        }
+      ],
+      "explanation": "Quantifiers."
+    },
+    {
+      "id": "l3_c4_a_noi_016",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match words with sounds:",
+      "pairs": [
+        {
+          "left": "Phone",
+          "right": "/f/"
+        },
+        {
+          "left": "There",
+          "right": "/ð/"
+        },
+        {
+          "left": "Thirty",
+          "right": "/θ/"
+        },
+        {
+          "left": "Chair",
+          "right": "/tʃ/"
+        }
+      ],
+      "explanation": "Phonics."
+    },
+    {
+      "id": "l3_c4_a_sx_001",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "She",
+        "her sister.",
+        "taller",
+        "than"
+      ],
+      "answer": "She is taller than her sister.",
+      "explanation": "Comparative."
+    },
+    {
+      "id": "l3_c4_a_sx_002",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "The cinema",
+        "left.",
+        "on the"
+      ],
+      "answer": "The cinema is on the left.",
+      "explanation": "Direction."
+    },
+    {
+      "id": "l3_c4_a_sx_003",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a question:",
+      "items": [
+        "do",
+        "What",
+        "last weekend?",
+        "did you"
+      ],
+      "answer": "What did you do last weekend?",
+      "explanation": "Past question."
+    },
+    {
+      "id": "l3_c4_a_sx_004",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "am",
+        "I",
+        "visit",
+        "going to",
+        "my uncle."
+      ],
+      "answer": "I am going to visit my uncle.",
+      "explanation": "Going to."
+    },
+    {
+      "id": "l3_c4_a_sx_005",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a question:",
+      "items": [
+        "water",
+        "How much",
+        "every day?",
+        "do you drink"
+      ],
+      "answer": "How much water do you drink every day?",
+      "explanation": "How much."
+    },
+    {
+      "id": "l3_c4_a_sx_006",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "had",
+        "We",
+        "yesterday.",
+        "at the party",
+        "a great time"
+      ],
+      "answer": "We had a great time at the party yesterday.",
+      "explanation": "Past simple."
+    },
+    {
+      "id": "l3_c4_a_sx_007",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "This bag",
+        "that bag.",
+        "bigger",
+        "than"
+      ],
+      "answer": "This bag is bigger than that bag.",
+      "explanation": "Comparative."
+    },
+    {
+      "id": "l3_c4_a_sx_008",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a question:",
+      "items": [
+        "going to",
+        "Are",
+        "swim?",
+        "you"
+      ],
+      "answer": "Are you going to swim?",
+      "explanation": "Future question."
+    },
+    {
+      "id": "l3_c4_a_sx_009",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "He",
+        "his brother.",
+        "shorter",
+        "than"
+      ],
+      "answer": "He is shorter than his brother.",
+      "explanation": "Comparative."
+    },
+    {
+      "id": "l3_c4_a_sx_010",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "The bank",
+        "right.",
+        "on the"
+      ],
+      "answer": "The bank is on the right.",
+      "explanation": "Direction."
+    },
+    {
+      "id": "l3_c4_a_sx_011",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a question:",
+      "items": [
+        "do",
+        "What",
+        "yesterday?",
+        "did she"
+      ],
+      "answer": "What did she do yesterday?",
+      "explanation": "Past question."
+    },
+    {
+      "id": "l3_c4_a_sx_012",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "are",
+        "They",
+        "play",
+        "going to",
+        "football."
+      ],
+      "answer": "They are going to play football.",
+      "explanation": "Going to."
+    },
+    {
+      "id": "l3_c4_a_sx_013",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a question:",
+      "items": [
+        "milk",
+        "How much",
+        "every day?",
+        "do you drink"
+      ],
+      "answer": "How much milk do you drink every day?",
+      "explanation": "How much."
+    },
+    {
+      "id": "l3_c4_a_sx_014",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "read",
+        "She",
+        "yesterday.",
+        "a good",
+        "book"
+      ],
+      "answer": "She read a good book yesterday.",
+      "explanation": "Past simple."
+    },
+    {
+      "id": "l3_c4_a_sx_015",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "This ruler",
+        "that ruler.",
+        "longer",
+        "than"
+      ],
+      "answer": "This ruler is longer than that ruler.",
+      "explanation": "Comparative."
+    },
+    {
+      "id": "l3_c4_a_sx_016",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a question:",
+      "items": [
+        "going to",
+        "Are",
+        "read?",
+        "you"
+      ],
+      "answer": "Are you going to read?",
+      "explanation": "Future question."
+    }
+  ]
+}

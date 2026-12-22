@@ -3,25 +3,25 @@
   "grade": 9,
   "round": "c3",
   "roundName": "Vòng cấp Xã/Phường",
-  "totalQuestions": 360,
+  "totalQuestions": 351,
   "summary": {
     "bySubject": {
       "t": 72,
       "v": 60,
       "tta": 48,
-      "a": 180
+      "a": 171
     },
     "byType": {
       "tn": 144,
-      "chon": 54,
-      "dt": 78,
-      "noi": 42,
+      "chon": 51,
+      "dt": 76,
+      "noi": 38,
       "sx": 42
     },
     "byLevel": {
-      "NB-TH": 114,
-      "VD": 156,
-      "VDC": 90
+      "NB-TH": 113,
+      "VD": 151,
+      "VDC": 87
     }
   },
   "questions": [
@@ -786,7 +786,7 @@
       "acceptedAnswers": [
         "3"
       ],
-      "explanation": "d = |15| / √(3² + (-4)²) = 15 / 5 = 3."
+      "explanation": "Đường thẳng cắt Ox tại B(-5; 0) và Oy tại A(0; 15/4). Áp dụng hệ thức lượng trong tam giác vuông OAB: 1/OH² = 1/OA² + 1/OB² = 16/225 + 1/25 = 25/225 = 1/9 ⇒ OH = 3."
     },
     {
       "id": "l9_c3_t_dt_008",
@@ -2005,26 +2005,26 @@
       "subject": "v",
       "type": "noi",
       "level": "NB-TH",
-      "question": "Nối tác phẩm với thời kì sáng tác:",
+      "question": "Nối tác phẩm văn học với tác giả tương ứng:",
       "pairs": [
         {
           "left": "Truyện Kiều",
-          "right": "Trung đại"
+          "right": "Nguyễn Du"
         },
         {
-          "left": "Nam Xương",
-          "right": "Trung đại"
+          "left": "Chuyện người con gái Nam Xương",
+          "right": "Nguyễn Dữ"
         },
         {
-          "left": "Bí ẩn của làn nước",
-          "right": "Hiện đại"
+          "left": "Bếp lửa",
+          "right": "Bằng Việt"
         },
         {
-          "left": "Từ Thằng quỷ nhỏ...",
-          "right": "Hiện đại"
+          "left": "Lặng lẽ Sa Pa",
+          "right": "Nguyễn Thành Long"
         }
       ],
-      "explanation": "Phân kì văn học."
+      "explanation": "Tác giả tương ứng: Truyện Kiều (Nguyễn Du), Chuyện người con gái Nam Xương (Nguyễn Dữ), Bếp lửa (Bằng Việt), Lặng lẽ Sa Pa (Nguyễn Thành Long)."
     },
     {
       "id": "l9_c3_v_noi_006",
@@ -4015,25 +4015,6 @@
       "explanation": "Helpers."
     },
     {
-      "id": "l9_c3_a_chon_002",
-      "subject": "a",
-      "type": "chon",
-      "level": "NB-TH",
-      "question": "Choose ALL verbs taking V-ing:",
-      "options": [
-        "enjoy",
-        "avoid",
-        "mind",
-        "decide"
-      ],
-      "answers": [
-        0,
-        1,
-        2
-      ],
-      "explanation": "Gerunds."
-    },
-    {
       "id": "l9_c3_a_chon_003",
       "subject": "a",
       "type": "chon",
@@ -4091,25 +4072,6 @@
       "explanation": "Wish."
     },
     {
-      "id": "l9_c3_a_chon_006",
-      "subject": "a",
-      "type": "chon",
-      "level": "VD",
-      "question": "Choose ALL positive adjectives:",
-      "options": [
-        "memorable",
-        "liveable",
-        "optimistic",
-        "embarrassing"
-      ],
-      "answers": [
-        0,
-        1,
-        2
-      ],
-      "explanation": "Positive."
-    },
-    {
       "id": "l9_c3_a_chon_007",
       "subject": "a",
       "type": "chon",
@@ -4127,25 +4089,6 @@
         2
       ],
       "explanation": "Conditionals."
-    },
-    {
-      "id": "l9_c3_a_chon_008",
-      "subject": "a",
-      "type": "chon",
-      "level": "VDC",
-      "question": "Choose ALL correct phrasal verbs:",
-      "options": [
-        "cut down on",
-        "pass down",
-        "carry out",
-        "hang off with"
-      ],
-      "answers": [
-        0,
-        1,
-        2
-      ],
-      "explanation": "Phrasal verbs."
     },
     {
       "id": "l9_c3_a_chon_009",
@@ -4548,18 +4491,6 @@
       "explanation": "Keep on."
     },
     {
-      "id": "l9_c3_a_dt_009",
-      "subject": "a",
-      "type": "dt",
-      "level": "VDC",
-      "question": "Noun of 'preserve':",
-      "answer": "preservation",
-      "acceptedAnswers": [
-        "preservation"
-      ],
-      "explanation": "Preservation."
-    },
-    {
       "id": "l9_c3_a_dt_010",
       "subject": "a",
       "type": "dt",
@@ -4848,19 +4779,6 @@
       "explanation": "Independence."
     },
     {
-      "id": "l9_c3_a_dt_034",
-      "subject": "a",
-      "type": "dt",
-      "level": "VDC",
-      "question": "Adjective of 'live':",
-      "answer": "liveable",
-      "acceptedAnswers": [
-        "liveable",
-        "livable"
-      ],
-      "explanation": "Liveable."
-    },
-    {
       "id": "l9_c3_a_dt_035",
       "subject": "a",
       "type": "dt",
@@ -4935,32 +4853,6 @@
         }
       ],
       "explanation": "Vocab."
-    },
-    {
-      "id": "l9_c3_a_noi_003",
-      "subject": "a",
-      "type": "noi",
-      "level": "VD",
-      "question": "Match verbs with patterns:",
-      "pairs": [
-        {
-          "left": "enjoy",
-          "right": "V-ing"
-        },
-        {
-          "left": "decide",
-          "right": "to V"
-        },
-        {
-          "left": "should",
-          "right": "bare V"
-        },
-        {
-          "left": "mind",
-          "right": "V-ing"
-        }
-      ],
-      "explanation": "Patterns."
     },
     {
       "id": "l9_c3_a_noi_004",
@@ -5039,32 +4931,6 @@
         }
       ],
       "explanation": "City life."
-    },
-    {
-      "id": "l9_c3_a_noi_007",
-      "subject": "a",
-      "type": "noi",
-      "level": "VD",
-      "question": "Match stress patterns:",
-      "pairs": [
-        {
-          "left": "artisan",
-          "right": "1st syllable"
-        },
-        {
-          "left": "attraction",
-          "right": "2nd syllable"
-        },
-        {
-          "left": "democratic",
-          "right": "3rd syllable"
-        },
-        {
-          "left": "volunteer",
-          "right": "3rd syllable"
-        }
-      ],
-      "explanation": "Stress."
     },
     {
       "id": "l9_c3_a_noi_008",
@@ -5152,7 +5018,7 @@
       "question": "Match verbs with patterns:",
       "pairs": [
         {
-          "left": "fancy",
+          "left": "mind",
           "right": "V-ing"
         },
         {
@@ -5160,15 +5026,15 @@
           "right": "to V"
         },
         {
-          "left": "can",
+          "left": "might",
           "right": "bare V"
         },
         {
-          "left": "avoid",
-          "right": "V-ing"
+          "left": "encourage",
+          "right": "O + to V"
         }
       ],
-      "explanation": "Patterns."
+      "explanation": "mind + V-ing; promise + to V; might + bare V; encourage + O + to V."
     },
     {
       "id": "l9_c3_a_noi_012",
@@ -5264,15 +5130,15 @@
           "right": "2nd syllable"
         },
         {
-          "left": "memory",
-          "right": "1st syllable"
+          "left": "engineer",
+          "right": "3rd syllable"
         },
         {
-          "left": "pollution",
-          "right": "2nd syllable"
+          "left": "personality",
+          "right": "4th syllable"
         }
       ],
-      "explanation": "Stress."
+      "explanation": "HANdicraft (1st), comMUnity (2nd), engiNEER (3rd), persoNAlity (4th)."
     },
     {
       "id": "l9_c3_a_noi_016",
@@ -5353,32 +5219,6 @@
       "explanation": "Vocab."
     },
     {
-      "id": "l9_c3_a_noi_019",
-      "subject": "a",
-      "type": "noi",
-      "level": "VD",
-      "question": "Match verbs with patterns:",
-      "pairs": [
-        {
-          "left": "mind",
-          "right": "V-ing"
-        },
-        {
-          "left": "agree",
-          "right": "to V"
-        },
-        {
-          "left": "must",
-          "right": "bare V"
-        },
-        {
-          "left": "enjoy",
-          "right": "V-ing"
-        }
-      ],
-      "explanation": "Patterns."
-    },
-    {
       "id": "l9_c3_a_noi_020",
       "subject": "a",
       "type": "noi",
@@ -5455,32 +5295,6 @@
         }
       ],
       "explanation": "City life."
-    },
-    {
-      "id": "l9_c3_a_noi_023",
-      "subject": "a",
-      "type": "noi",
-      "level": "VD",
-      "question": "Match stress patterns:",
-      "pairs": [
-        {
-          "left": "pottery",
-          "right": "1st syllable"
-        },
-        {
-          "left": "attraction",
-          "right": "2nd syllable"
-        },
-        {
-          "left": "democratic",
-          "right": "3rd syllable"
-        },
-        {
-          "left": "volunteer",
-          "right": "3rd syllable"
-        }
-      ],
-      "explanation": "Stress."
     },
     {
       "id": "l9_c3_a_noi_024",

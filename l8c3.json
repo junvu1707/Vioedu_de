@@ -1,0 +1,3597 @@
+{
+  "file": "l8c3",
+  "grade": 8,
+  "round": "c3",
+  "roundName": "Vòng cấp Xã/Phường (bám chủ điểm VioEdu L8)",
+  "totalQuestions": 219,
+  "summary": {
+    "bySubject": {
+      "t": 48,
+      "v": 33,
+      "tta": 32,
+      "a": 106
+    },
+    "byType": {
+      "tn": 90,
+      "chon": 31,
+      "dt": 44,
+      "noi": 27,
+      "sx": 27
+    },
+    "byLevel": {
+      "NB-TH": 60,
+      "VD": 90,
+      "VDC": 69
+    }
+  },
+  "questions": [
+    {
+      "id": "l8_c3_t_tn_001",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Phân tích đa thức x² + 9x + 20 thành nhân tử ta được:",
+      "options": [
+        "(x + 1)(x + 20)",
+        "(x + 4)(x + 5)",
+        "(x - 4)(x - 5)",
+        "(x + 2)(x + 10)"
+      ],
+      "answer": 1,
+      "explanation": "x² + 9x + 20 = (x + 4)(x + 5)."
+    },
+    {
+      "id": "l8_c3_t_tn_002",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Phân tích đa thức 16x² - 25 thành nhân tử ta được:",
+      "options": [
+        "(4x - 5)(4x + 5)",
+        "(16x - 25)(x + 1)",
+        "(4x - 5)²",
+        "(16x - 5)(x + 5)"
+      ],
+      "answer": 0,
+      "explanation": "(4x)² - 5² = (4x - 5)(4x + 5)."
+    },
+    {
+      "id": "l8_c3_t_tn_003",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Đoạn thẳng nối trung điểm hai cạnh bên của hình thang gọi là:",
+      "options": [
+        "Đường cao",
+        "Đường chéo",
+        "Đường trung bình",
+        "Phân giác"
+      ],
+      "answer": 2,
+      "explanation": "Đường trung bình của hình thang."
+    },
+    {
+      "id": "l8_c3_t_tn_004",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Giải phương trình: 6x - 18 = 36.",
+      "options": [
+        "x = 3",
+        "x = 5",
+        "x = 54",
+        "x = 9"
+      ],
+      "answer": 3,
+      "explanation": "6x = 54 ⇒ x = 9."
+    },
+    {
+      "id": "l8_c3_t_tn_005",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trong tam giác ABC, AD là phân giác góc A (D ∈ BC), AB = 9, AC = 15. Tỉ số DB/DC là:",
+      "options": [
+        "3/5",
+        "5/3",
+        "9/25",
+        "1/2"
+      ],
+      "answer": 0,
+      "explanation": "DB/DC = AB/AC = 9/15 = 3/5."
+    },
+    {
+      "id": "l8_c3_t_tn_006",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Dữ liệu nào sau đây là DỮ LIỆU ĐỊNH LƯỢNG?",
+      "options": [
+        "Tên môn học",
+        "Số km chạy bộ mỗi tuần",
+        "Loại nhạc cụ",
+        "Tỉnh/thành"
+      ],
+      "answer": 1,
+      "explanation": "Số km đo bằng số là dữ liệu định lượng."
+    },
+    {
+      "id": "l8_c3_t_tn_007",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Biểu đồ cột kép thường dùng để:",
+      "options": [
+        "Chỉ hiện 1 chuỗi số liệu",
+        "Tính tỉ lệ phần trăm tổng thể",
+        "So sánh 2 bộ dữ liệu theo cùng tiêu chí",
+        "Vẽ hình học"
+      ],
+      "answer": 2,
+      "explanation": "So sánh hai nhóm số liệu."
+    },
+    {
+      "id": "l8_c3_t_tn_008",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Hình thang có hai đáy 22 cm và 34 cm. Độ dài đường trung bình là:",
+      "options": [
+        "12 cm",
+        "56 cm",
+        "24 cm",
+        "28 cm"
+      ],
+      "answer": 3,
+      "explanation": "(22 + 34) : 2 = 28 cm."
+    },
+    {
+      "id": "l8_c3_t_tn_009",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Giá trị của (x + y)² tại x = 7, y = 9 là:",
+      "options": [
+        "256",
+        "130",
+        "32",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "(7 + 9)² = 256."
+    },
+    {
+      "id": "l8_c3_t_tn_010",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Giá trị của 2(7x + 5y) tại x = 4, y = 3 là:",
+      "options": [
+        "82",
+        "86",
+        "84",
+        "88"
+      ],
+      "answer": 1,
+      "explanation": "2(28 + 15) = 86."
+    },
+    {
+      "id": "l8_c3_t_tn_011",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Phân tích đa thức x² + 11x + 28 thành nhân tử ta được:",
+      "options": [
+        "(x + 1)(x + 28)",
+        "(x + 4)(x + 7)",
+        "(x - 4)(x - 7)",
+        "(x + 2)(x + 14)"
+      ],
+      "answer": 1,
+      "explanation": "x² + 11x + 28 = (x + 4)(x + 7)."
+    },
+    {
+      "id": "l8_c3_t_tn_012",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Phân tích đa thức 25x² - 36 thành nhân tử ta được:",
+      "options": [
+        "(5x - 6)(5x + 6)",
+        "(25x - 36)(x + 1)",
+        "(5x - 6)²",
+        "(25x - 6)(x + 6)"
+      ],
+      "answer": 0,
+      "explanation": "(5x)² - 6² = (5x - 6)(5x + 6)."
+    },
+    {
+      "id": "l8_c3_t_tn_013",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Đường trung bình của tam giác luôn có tính chất:",
+      "options": [
+        "Vuông góc cạnh thứ ba",
+        "Bằng hai lần cạnh thứ ba",
+        "Song song và bằng nửa cạnh thứ ba",
+        "Bằng cạnh thứ ba"
+      ],
+      "answer": 2,
+      "explanation": "Đường trung bình tam giác."
+    },
+    {
+      "id": "l8_c3_t_tn_014",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Giải phương trình: 7x - 21 = 35.",
+      "options": [
+        "x = 2",
+        "x = 4",
+        "x = 56",
+        "x = 8"
+      ],
+      "answer": 3,
+      "explanation": "7x = 56 ⇒ x = 8."
+    },
+    {
+      "id": "l8_c3_t_tn_015",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trong tam giác ABC, AD là phân giác góc A (D ∈ BC), AB = 10, AC = 15. Tỉ số DB/DC là:",
+      "options": [
+        "2/3",
+        "3/2",
+        "4/9",
+        "1/2"
+      ],
+      "answer": 0,
+      "explanation": "DB/DC = AB/AC = 10/15 = 2/3."
+    },
+    {
+      "id": "l8_c3_t_tn_016",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Dữ liệu nào sau đây là DỮ LIỆU ĐỊNH LƯỢNG?",
+      "options": [
+        "Quê quán",
+        "Số giờ đọc sách mỗi tuần",
+        "Loại nhạc cụ",
+        "Xếp loại hạnh kiểm"
+      ],
+      "answer": 1,
+      "explanation": "Số giờ là dữ liệu định lượng."
+    },
+    {
+      "id": "l8_c3_t_tn_017",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Biểu đồ quạt tròn phù hợp để biểu diễn:",
+      "options": [
+        "Biến đổi theo thời gian",
+        "Tần số rời rạc",
+        "Cơ cấu phần trăm trong tổng thể",
+        "Khoảng cách hình học"
+      ],
+      "answer": 2,
+      "explanation": "Cơ cấu phần trăm."
+    },
+    {
+      "id": "l8_c3_t_tn_018",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Hình thang có hai đáy 24 cm và 38 cm. Độ dài đường trung bình là:",
+      "options": [
+        "14 cm",
+        "62 cm",
+        "26 cm",
+        "31 cm"
+      ],
+      "answer": 3,
+      "explanation": "(24 + 38) : 2 = 31 cm."
+    },
+    {
+      "id": "l8_c3_t_tn_019",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Giá trị của (x + y)² tại x = 8, y = 10 là:",
+      "options": [
+        "324",
+        "164",
+        "36",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "(8 + 10)² = 324."
+    },
+    {
+      "id": "l8_c3_t_tn_020",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Giá trị của 2(8x + 6y) tại x = 3, y = 5 là:",
+      "options": [
+        "104",
+        "108",
+        "106",
+        "112"
+      ],
+      "answer": 1,
+      "explanation": "2(24 + 30) = 108."
+    },
+    {
+      "id": "l8_c3_t_chon_001",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các biểu thức bằng 9x² - 16:",
+      "options": [
+        "(3x - 4)(3x + 4)",
+        "(3x)² - 4²",
+        "(3x + 4)(3x - 4)",
+        "(3x - 4)²"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "(3x - 4)² ≠ 9x² - 16."
+    },
+    {
+      "id": "l8_c3_t_chon_002",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các dữ liệu ĐỊNH TÍNH:",
+      "options": [
+        "Xếp loại học lực",
+        "Màu sắc",
+        "Nghề nghiệp",
+        "Chiều cao (cm)"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Chiều cao là định lượng."
+    },
+    {
+      "id": "l8_c3_t_chon_003",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về đường trung bình tam giác:",
+      "options": [
+        "Song song với cạnh thứ ba.",
+        "Bằng nửa cạnh thứ ba.",
+        "Nối trung điểm hai cạnh.",
+        "Vuông góc cạnh thứ ba."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Song song, không vuông góc."
+    },
+    {
+      "id": "l8_c3_t_chon_004",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các nguyên tắc kiểm tra dữ liệu thống kê:",
+      "options": [
+        "Kiểm tra tính hợp lí.",
+        "Thống nhất đơn vị đo.",
+        "Đối chiếu nguồn thu thập.",
+        "Bỏ qua số liệu bất thường không kiểm tra."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Cần kiểm tra trước khi loại."
+    },
+    {
+      "id": "l8_c3_t_chon_005",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các biểu thức bằng 25x² - 36:",
+      "options": [
+        "(5x - 6)(5x + 6)",
+        "(5x)² - 6²",
+        "(5x + 6)(5x - 6)",
+        "(5x - 6)²"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "(5x - 6)² ≠ 25x² - 36."
+    },
+    {
+      "id": "l8_c3_t_chon_006",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các dữ liệu ĐỊNH TÍNH:",
+      "options": [
+        "Màu áo",
+        "Nghề nghiệp",
+        "Thể loại phim",
+        "Chiều cao (cm)"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Chiều cao là định lượng."
+    },
+    {
+      "id": "l8_c3_t_chon_007",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về đường trung bình hình thang:",
+      "options": [
+        "Song song với hai đáy.",
+        "Bằng nửa tổng hai đáy.",
+        "Nối trung điểm hai cạnh bên.",
+        "Bằng tổng hai đáy."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Bằng nửa tổng hai đáy."
+    },
+    {
+      "id": "l8_c3_t_chon_008",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các thao tác chuẩn khi xử lí số liệu:",
+      "options": [
+        "Kiểm tra tính hợp lí.",
+        "Chuẩn hóa đơn vị.",
+        "Đối chiếu nguồn.",
+        "Tùy ý xóa số liệu không thích."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Không tự ý xóa."
+    },
+    {
+      "id": "l8_c3_t_dt_001",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính giá trị 16x² - 25 tại x = 3. (Chỉ điền số)",
+      "answer": "119",
+      "acceptedAnswers": [
+        "119"
+      ],
+      "explanation": "16·9 - 25 = 119."
+    },
+    {
+      "id": "l8_c3_t_dt_002",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính (8 + 3) × (8 + 4). (Chỉ điền số)",
+      "answer": "132",
+      "acceptedAnswers": [
+        "132"
+      ],
+      "explanation": "11 × 12 = 132."
+    },
+    {
+      "id": "l8_c3_t_dt_003",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Giải phương trình: 6x - 18 = 36. Tìm x. (Chỉ điền số)",
+      "answer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "x = 9."
+    },
+    {
+      "id": "l8_c3_t_dt_004",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Đường trung bình hình thang có đáy 22 cm và 34 cm là bao nhiêu cm? (Chỉ điền số)",
+      "answer": "28",
+      "acceptedAnswers": [
+        "28"
+      ],
+      "explanation": "28 cm."
+    },
+    {
+      "id": "l8_c3_t_dt_005",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tính (x + y)² tại x = 7, y = 9. (Chỉ điền số)",
+      "answer": "256",
+      "acceptedAnswers": [
+        "256"
+      ],
+      "explanation": "256."
+    },
+    {
+      "id": "l8_c3_t_dt_006",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tính 2(7x + 5y) tại x = 4, y = 3. (Chỉ điền số)",
+      "answer": "86",
+      "acceptedAnswers": [
+        "86"
+      ],
+      "explanation": "86."
+    },
+    {
+      "id": "l8_c3_t_dt_007",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính giá trị 25x² - 36 tại x = 3. (Chỉ điền số)",
+      "answer": "189",
+      "acceptedAnswers": [
+        "189"
+      ],
+      "explanation": "25·9 - 36 = 189."
+    },
+    {
+      "id": "l8_c3_t_dt_008",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính (10 + 4) × (10 + 5). (Chỉ điền số)",
+      "answer": "210",
+      "acceptedAnswers": [
+        "210"
+      ],
+      "explanation": "14 × 15 = 210."
+    },
+    {
+      "id": "l8_c3_t_dt_009",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Giải phương trình: 7x - 21 = 35. Tìm x. (Chỉ điền số)",
+      "answer": "8",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "x = 8."
+    },
+    {
+      "id": "l8_c3_t_dt_010",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Đường trung bình hình thang có đáy 24 cm và 38 cm là bao nhiêu cm? (Chỉ điền số)",
+      "answer": "31",
+      "acceptedAnswers": [
+        "31"
+      ],
+      "explanation": "31 cm."
+    },
+    {
+      "id": "l8_c3_t_dt_011",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tính (x + y)² tại x = 8, y = 10. (Chỉ điền số)",
+      "answer": "324",
+      "acceptedAnswers": [
+        "324"
+      ],
+      "explanation": "324."
+    },
+    {
+      "id": "l8_c3_t_dt_012",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tính 2(8x + 6y) tại x = 3, y = 5. (Chỉ điền số)",
+      "answer": "108",
+      "acceptedAnswers": [
+        "108"
+      ],
+      "explanation": "108."
+    },
+    {
+      "id": "l8_c3_t_noi_001",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối đa thức ở cột trái với dạng nhân tử đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "x² + 9x + 20",
+          "right": "(x + 4)(x + 5)"
+        },
+        {
+          "left": "16x² - 25",
+          "right": "(4x - 5)(4x + 5)"
+        },
+        {
+          "left": "9x² - 16",
+          "right": "(3x - 4)(3x + 4)"
+        },
+        {
+          "left": "x² + 10x + 25",
+          "right": "(x + 5)²"
+        }
+      ],
+      "explanation": "Phân tích đa thức."
+    },
+    {
+      "id": "l8_c3_t_noi_002",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối khái niệm ở cột trái với kết quả đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "DB/DC (AB=9, AC=15)",
+          "right": "3/5"
+        },
+        {
+          "left": "Trung bình đáy (22, 34)",
+          "right": "28 cm"
+        },
+        {
+          "left": "6x - 18 = 36",
+          "right": "x = 9"
+        },
+        {
+          "left": "(7 + 9)²",
+          "right": "256"
+        }
+      ],
+      "explanation": "Đại số và hình học lớp 8."
+    },
+    {
+      "id": "l8_c3_t_noi_003",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối đa thức với dạng nhân tử (bộ 2):",
+      "pairs": [
+        {
+          "left": "x² + 11x + 28",
+          "right": "(x + 4)(x + 7)"
+        },
+        {
+          "left": "25x² - 36",
+          "right": "(5x - 6)(5x + 6)"
+        },
+        {
+          "left": "16x² - 25",
+          "right": "(4x - 5)(4x + 5)"
+        },
+        {
+          "left": "x² + 12x + 36",
+          "right": "(x + 6)²"
+        }
+      ],
+      "explanation": "Phân tích đa thức."
+    },
+    {
+      "id": "l8_c3_t_noi_004",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối khái niệm với kết quả (bộ 2):",
+      "pairs": [
+        {
+          "left": "DB/DC (AB=10, AC=15)",
+          "right": "2/3"
+        },
+        {
+          "left": "Trung bình đáy (24, 38)",
+          "right": "31 cm"
+        },
+        {
+          "left": "7x - 21 = 35",
+          "right": "x = 8"
+        },
+        {
+          "left": "(8 + 10)²",
+          "right": "324"
+        }
+      ],
+      "explanation": "Đại số và hình học."
+    },
+    {
+      "id": "l8_c3_t_sx_001",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các bước phân tích đa thức x² + 9x + 20 bằng nhóm hạng tử:",
+      "items": [
+        "Đặt nhân tử chung",
+        "Tách 9x = 4x + 5x",
+        "Viết (x + 4)(x + 5)"
+      ],
+      "answer": "Tách 9x = 4x + 5x; Đặt nhân tử chung; Viết (x + 4)(x + 5)",
+      "explanation": "Nhóm hạng tử."
+    },
+    {
+      "id": "l8_c3_t_sx_002",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các giá trị sau theo thứ tự TĂNG DẦN:",
+      "items": [
+        "256",
+        "86",
+        "119",
+        "132"
+      ],
+      "answer": "86; 119; 132; 256",
+      "explanation": "86 < 119 < 132 < 256."
+    },
+    {
+      "id": "l8_c3_t_sx_003",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các bước phân tích x² + 11x + 28:",
+      "items": [
+        "Đặt nhân tử chung",
+        "Tách 11x = 4x + 7x",
+        "Viết (x + 4)(x + 7)"
+      ],
+      "answer": "Tách 11x = 4x + 7x; Đặt nhân tử chung; Viết (x + 4)(x + 7)",
+      "explanation": "Nhóm hạng tử."
+    },
+    {
+      "id": "l8_c3_t_sx_004",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các giá trị sau theo thứ tự TĂNG DẦN (bộ 2):",
+      "items": [
+        "324",
+        "108",
+        "189",
+        "210"
+      ],
+      "answer": "108; 189; 210; 324",
+      "explanation": "108 < 189 < 210 < 324."
+    },
+    {
+      "id": "l8_c3_v_tn_002",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào sau đây là TỪ TƯỢNG THANH?",
+      "options": [
+        "lách tách",
+        "khúc khuỷu",
+        "ngoằn ngoèo",
+        "gập ghềnh"
+      ],
+      "answer": 0,
+      "explanation": "Âm thanh lách tách."
+    },
+    {
+      "id": "l8_c3_v_tn_003",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trong câu: \"Than ôi, cảnh đẹp sao quên được!\", từ \"Than ôi\" là:",
+      "options": [
+        "Trợ từ",
+        "Thán từ",
+        "Danh từ",
+        "Động từ"
+      ],
+      "answer": 1,
+      "explanation": "Thán từ bộc lộ cảm xúc."
+    },
+    {
+      "id": "l8_c3_v_tn_004",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Dấu ngoặc kép trong văn bản nghị luận có thể dùng để:",
+      "options": [
+        "Trích dẫn lời nói hoặc tên tác phẩm",
+        "Kết thúc câu hỏi",
+        "Thay dấu phẩy",
+        "Tách trạng ngữ"
+      ],
+      "answer": 0,
+      "explanation": "Trích dẫn/tên tác phẩm."
+    },
+    {
+      "id": "l8_c3_v_tn_005",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Khi đọc hiểu văn bản thông tin cấp Xã/Phường, cần chú ý:",
+      "options": [
+        "Mục đích, cách triển khai ý và bảng/biểu đồ minh họa",
+        "Bỏ qua bảng biểu",
+        "Tưởng tượng thêm kết thúc",
+        "Dùng từ lóng"
+      ],
+      "answer": 0,
+      "explanation": "Văn bản thông tin."
+    },
+    {
+      "id": "l8_c3_v_tn_006",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Biện pháp nói quá có tác dụng gì trong văn bản?",
+      "options": [
+        "Giảm nhẹ cảm giác",
+        "Nhấn mạnh mức độ, tạo ấn tượng mạnh",
+        "Tạo câu hỏi",
+        "Thay dấu chấm"
+      ],
+      "answer": 1,
+      "explanation": "Nhấn mạnh mức độ."
+    },
+    {
+      "id": "l8_c3_v_tn_008",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đoạn văn diễn dịch có câu chủ đề ở đâu?",
+      "options": [
+        "Cuối đoạn",
+        "Đầu đoạn",
+        "Không có",
+        "Giữa đoạn"
+      ],
+      "answer": 1,
+      "explanation": "Đầu đoạn."
+    },
+    {
+      "id": "l8_c3_v_tn_009",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Câu ghép nối bằng quan hệ từ \"tuy ... nhưng ...\" biểu thị quan hệ gì (bộ 2)?",
+      "options": [
+        "Tương phản",
+        "Nguyên nhân",
+        "Điều kiện",
+        "Tăng tiến"
+      ],
+      "answer": 0,
+      "explanation": "Tương phản."
+    },
+    {
+      "id": "l8_c3_v_tn_010",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào sau đây là TỪ TƯỢNG HÌNH (bộ 2)?",
+      "options": [
+        "ngoằn ngoèo",
+        "lách tách",
+        "róc rách",
+        "xào xạc"
+      ],
+      "answer": 0,
+      "explanation": "Tượng hình."
+    },
+    {
+      "id": "l8_c3_v_tn_011",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trong câu: \"Ôi, mùa xuân quê hương đẹp quá!\", từ \"Ôi\" là:",
+      "options": [
+        "Trợ từ",
+        "Thán từ",
+        "Danh từ",
+        "Động từ"
+      ],
+      "answer": 1,
+      "explanation": "Thán từ."
+    },
+    {
+      "id": "l8_c3_v_tn_012",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Dấu ngoặc kép trong văn bản thông tin có thể dùng để:",
+      "options": [
+        "Nêu tên tác phẩm hoặc trích dẫn",
+        "Kết thúc câu hỏi",
+        "Thay dấu phẩy",
+        "Tách trạng ngữ"
+      ],
+      "answer": 0,
+      "explanation": "Trích dẫn/tên tác phẩm."
+    },
+    {
+      "id": "l8_c3_v_tn_013",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Khi đọc biểu đồ trong văn bản thông tin, cần chú ý:",
+      "options": [
+        "Đơn vị, chú thích và xu hướng chính",
+        "Bỏ qua đơn vị",
+        "Đoán mò số liệu",
+        "Chỉ đọc nhan đề"
+      ],
+      "answer": 0,
+      "explanation": "Đọc biểu đồ."
+    },
+    {
+      "id": "l8_c3_v_tn_014",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Biện pháp nói quá trong câu: \"Khóc cạn nước mắt.\" có tác dụng:",
+      "options": [
+        "Giảm nhẹ nỗi buồn",
+        "Nhấn mạnh mức độ đau buồn tột cùng",
+        "Tạo câu hỏi",
+        "Thay dấu chấm"
+      ],
+      "answer": 1,
+      "explanation": "Nhấn mạnh."
+    },
+    {
+      "id": "l8_c3_v_tn_016",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đoạn văn quy nạp có câu chủ đề ở đâu?",
+      "options": [
+        "Đầu đoạn",
+        "Cuối đoạn",
+        "Không có",
+        "Giữa đoạn"
+      ],
+      "answer": 1,
+      "explanation": "Cuối đoạn."
+    },
+    {
+      "id": "l8_c3_v_chon_001",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ TƯỢNG THANH:",
+      "options": [
+        "lách tách",
+        "róc rách",
+        "xào xạc",
+        "khúc khuỷu"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Khúc khuỷu là tượng hình."
+    },
+    {
+      "id": "l8_c3_v_chon_002",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả:",
+      "options": [
+        "truyền thống",
+        "thông tin",
+        "bản sắc",
+        "xẻng súc"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Phải viết xẻng xúc."
+    },
+    {
+      "id": "l8_c3_v_chon_003",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các yếu tố văn bản thông tin:",
+      "options": [
+        "nhan đề",
+        "sa-pô",
+        "cước chú",
+        "vần thơ"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Đặc trưng văn bản thông tin."
+    },
+    {
+      "id": "l8_c3_v_chon_004",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu có TRỢ TỪ / THÁN TỪ:",
+      "options": [
+        "Chính em đã làm được.",
+        "Than ôi, đẹp quá!",
+        "Ngay hôm nay, lớp phát động.",
+        "Gió nhẹ."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Gió nhẹ không có."
+    },
+    {
+      "id": "l8_c3_v_chon_005",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ TƯỢNG HÌNH (bộ 2):",
+      "options": [
+        "ngoằn ngoèo",
+        "khúc khuỷu",
+        "gập ghềnh",
+        "lách tách"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Lách tách là tượng thanh."
+    },
+    {
+      "id": "l8_c3_v_chon_006",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả (bộ 2):",
+      "options": [
+        "bản sắc",
+        "truyền thống",
+        "thông tin",
+        "xẻng súc"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Phải viết xẻng xúc."
+    },
+    {
+      "id": "l8_c3_v_chon_008",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu có TRỢ TỪ / THÁN TỪ (bộ 2):",
+      "options": [
+        "Chính cô ấy đã giúp.",
+        "Ôi, đẹp quá!",
+        "Ngay lúc này, lớp bắt đầu.",
+        "Trời xanh."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Trời xanh không có."
+    },
+    {
+      "id": "l8_c3_v_dt_002",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền thán từ bộc lộ cảm xúc (2 tiếng): \"___, đẹp làm sao!\"",
+      "answer": "Chao ôi",
+      "acceptedAnswers": [
+        "Chao ôi"
+      ],
+      "explanation": "Thán từ."
+    },
+    {
+      "id": "l8_c3_v_dt_004",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền dấu câu thích hợp vào cuối câu cảm thán: \"Quê hương đẹp biết bao___\"",
+      "answer": "!",
+      "acceptedAnswers": [
+        "!"
+      ],
+      "explanation": "Dấu chấm than."
+    },
+    {
+      "id": "l8_c3_v_dt_006",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền thán từ bộc lộ cảm xúc (1 tiếng): \"___, đẹp thật!\"",
+      "answer": "Ôi",
+      "acceptedAnswers": [
+        "Ôi"
+      ],
+      "explanation": "Thán từ."
+    },
+    {
+      "id": "l8_c3_v_dt_007",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền \"s\" hoặc \"x\" vào chỗ trống (bộ 2): \"___ứng đáng được vinh danh.\"",
+      "answer": "x",
+      "acceptedAnswers": [
+        "x"
+      ],
+      "explanation": "Xứng đáng."
+    },
+    {
+      "id": "l8_c3_v_dt_008",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền dấu câu thích hợp vào cuối câu cảm thán (bộ 2): \"Đẹp làm sao quê nhà___\"",
+      "answer": "!",
+      "acceptedAnswers": [
+        "!"
+      ],
+      "explanation": "Dấu chấm than."
+    },
+    {
+      "id": "l8_c3_v_noi_001",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối yếu tố văn bản với chức năng:",
+      "pairs": [
+        {
+          "left": "Sa-pô",
+          "right": "Tóm tắt mở đầu"
+        },
+        {
+          "left": "Cước chú",
+          "right": "Giải thích nguồn/từ"
+        },
+        {
+          "left": "Nhan đề",
+          "right": "Tên đề tài"
+        },
+        {
+          "left": "Dấu ngoặc kép",
+          "right": "Trích dẫn"
+        }
+      ],
+      "explanation": "Văn bản thông tin."
+    },
+    {
+      "id": "l8_c3_v_noi_002",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối từ ngữ với phân loại:",
+      "pairs": [
+        {
+          "left": "lách tách",
+          "right": "Từ tượng thanh"
+        },
+        {
+          "left": "ngoằn ngoèo",
+          "right": "Từ tượng hình"
+        },
+        {
+          "left": "Than ôi",
+          "right": "Thán từ"
+        },
+        {
+          "left": "chính",
+          "right": "Trợ từ"
+        }
+      ],
+      "explanation": "Từ loại lớp 8."
+    },
+    {
+      "id": "l8_c3_v_noi_003",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối yếu tố văn bản với chức năng (bộ 2):",
+      "pairs": [
+        {
+          "left": "Nhan đề",
+          "right": "Khái quát đề tài"
+        },
+        {
+          "left": "Sa-pô",
+          "right": "Mở đầu tóm tắt"
+        },
+        {
+          "left": "Biểu đồ",
+          "right": "Trực quan số liệu"
+        },
+        {
+          "left": "Cước chú",
+          "right": "Chú giải thuật ngữ"
+        }
+      ],
+      "explanation": "Văn bản thông tin."
+    },
+    {
+      "id": "l8_c3_v_noi_004",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối từ ngữ với phân loại (bộ 2):",
+      "pairs": [
+        {
+          "left": "xào xạc",
+          "right": "Từ tượng thanh"
+        },
+        {
+          "left": "gập ghềnh",
+          "right": "Từ tượng hình"
+        },
+        {
+          "left": "Ôi",
+          "right": "Thán từ"
+        },
+        {
+          "left": "ngay",
+          "right": "Trợ từ"
+        }
+      ],
+      "explanation": "Từ loại lớp 8."
+    },
+    {
+      "id": "l8_c3_v_sx_001",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "suối.",
+        "róc rách",
+        "Nước",
+        "chảy"
+      ],
+      "answer": "Nước chảy róc rách suối.",
+      "explanation": "Câu đơn."
+    },
+    {
+      "id": "l8_c3_v_sx_002",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "truyền thống.",
+        "giữ gìn",
+        "Chúng ta",
+        "bản sắc"
+      ],
+      "answer": "Chúng ta giữ gìn bản sắc truyền thống.",
+      "explanation": "Câu nghị luận."
+    },
+    {
+      "id": "l8_c3_v_sx_003",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh (bộ 2):",
+      "items": [
+        "lá khô.",
+        "xào xạc",
+        "Gió thổi",
+        "qua"
+      ],
+      "answer": "Gió thổi xào xạc qua lá khô.",
+      "explanation": "Câu đơn."
+    },
+    {
+      "id": "l8_c3_v_sx_004",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh (bộ 2):",
+      "items": [
+        "số liệu.",
+        "Biểu đồ",
+        "trực quan",
+        "giúp"
+      ],
+      "answer": "Biểu đồ giúp trực quan số liệu.",
+      "explanation": "Câu thông tin."
+    },
+    {
+      "id": "l8_c3_tta_tn_001",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Factor x² + 9x + 20:",
+      "options": [
+        "(x + 1)(x + 20)",
+        "(x + 4)(x + 5)",
+        "(x - 4)(x - 5)",
+        "(x + 2)(x + 10)"
+      ],
+      "answer": 1,
+      "explanation": "(x + 4)(x + 5)."
+    },
+    {
+      "id": "l8_c3_tta_tn_002",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Factor 16x² - 25:",
+      "options": [
+        "(4x - 5)(4x + 5)",
+        "(4x - 5)²",
+        "(16x - 25)(x + 1)",
+        "(16x - 5)(x + 5)"
+      ],
+      "answer": 0,
+      "explanation": "(4x - 5)(4x + 5)."
+    },
+    {
+      "id": "l8_c3_tta_tn_003",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "In triangle ABC, AD bisects angle A, AB = 9, AC = 15. Find DB/DC.",
+      "options": [
+        "5/3",
+        "9/25",
+        "3/5",
+        "1/2"
+      ],
+      "answer": 2,
+      "explanation": "9/15 = 3/5."
+    },
+    {
+      "id": "l8_c3_tta_tn_004",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Solve for x: 6x - 18 = 36.",
+      "options": [
+        "9",
+        "6",
+        "3",
+        "54"
+      ],
+      "answer": 0,
+      "explanation": "x = 9."
+    },
+    {
+      "id": "l8_c3_tta_tn_005",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Evaluate 2(7x + 5y) at x = 4, y = 3.",
+      "options": [
+        "82",
+        "86",
+        "88",
+        "90"
+      ],
+      "answer": 1,
+      "explanation": "2(28 + 15) = 86."
+    },
+    {
+      "id": "l8_c3_tta_tn_006",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Midsegment of trapezoid with bases 22 cm and 34 cm is:",
+      "options": [
+        "12 cm",
+        "56 cm",
+        "24 cm",
+        "28 cm"
+      ],
+      "answer": 3,
+      "explanation": "28 cm."
+    },
+    {
+      "id": "l8_c3_tta_tn_007",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Factor x² + 11x + 28:",
+      "options": [
+        "(x + 1)(x + 28)",
+        "(x + 4)(x + 7)",
+        "(x - 4)(x - 7)",
+        "(x + 2)(x + 14)"
+      ],
+      "answer": 1,
+      "explanation": "(x + 4)(x + 7)."
+    },
+    {
+      "id": "l8_c3_tta_tn_008",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Factor 25x² - 36:",
+      "options": [
+        "(5x - 6)(5x + 6)",
+        "(5x - 6)²",
+        "(25x - 36)(x + 1)",
+        "(25x - 6)(x + 6)"
+      ],
+      "answer": 0,
+      "explanation": "(5x - 6)(5x + 6)."
+    },
+    {
+      "id": "l8_c3_tta_tn_009",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "In triangle ABC, AD bisects angle A, AB = 10, AC = 15. Find DB/DC.",
+      "options": [
+        "3/2",
+        "4/9",
+        "2/3",
+        "1/2"
+      ],
+      "answer": 2,
+      "explanation": "10/15 = 2/3."
+    },
+    {
+      "id": "l8_c3_tta_tn_010",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Solve for x: 7x - 21 = 35.",
+      "options": [
+        "8",
+        "6",
+        "4",
+        "56"
+      ],
+      "answer": 0,
+      "explanation": "x = 8."
+    },
+    {
+      "id": "l8_c3_tta_tn_011",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Evaluate 2(8x + 6y) at x = 3, y = 5.",
+      "options": [
+        "104",
+        "108",
+        "110",
+        "112"
+      ],
+      "answer": 1,
+      "explanation": "2(24 + 30) = 108."
+    },
+    {
+      "id": "l8_c3_tta_tn_012",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Midsegment of trapezoid with bases 24 cm and 38 cm is:",
+      "options": [
+        "14 cm",
+        "62 cm",
+        "26 cm",
+        "31 cm"
+      ],
+      "answer": 3,
+      "explanation": "31 cm."
+    },
+    {
+      "id": "l8_c3_tta_chon_001",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL expressions equal to 9x² - 16:",
+      "options": [
+        "(3x - 4)(3x + 4)",
+        "(3x)² - 4²",
+        "(3x + 4)(3x - 4)",
+        "(3x - 4)²"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "(3x - 4)² ≠ 9x² - 16."
+    },
+    {
+      "id": "l8_c3_tta_chon_002",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL qualitative data items:",
+      "options": [
+        "Grade level",
+        "Colour",
+        "Occupation",
+        "Weekly km"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Weekly km is quantitative."
+    },
+    {
+      "id": "l8_c3_tta_chon_003",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL expressions equal to 25x² - 36:",
+      "options": [
+        "(5x - 6)(5x + 6)",
+        "(5x)² - 6²",
+        "(5x + 6)(5x - 6)",
+        "(5x - 6)²"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "(5x - 6)² ≠ 25x² - 36."
+    },
+    {
+      "id": "l8_c3_tta_chon_004",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL qualitative data items (set 2):",
+      "options": [
+        "Shirt colour",
+        "Occupation",
+        "Film genre",
+        "Weekly hours"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Weekly hours is quantitative."
+    },
+    {
+      "id": "l8_c3_tta_dt_001",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Evaluate 16x² - 25 at x = 3. (Number only)",
+      "answer": "119",
+      "acceptedAnswers": [
+        "119"
+      ],
+      "explanation": "119."
+    },
+    {
+      "id": "l8_c3_tta_dt_002",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Calculate (8 + 3) × (8 + 4). (Number only)",
+      "answer": "132",
+      "acceptedAnswers": [
+        "132"
+      ],
+      "explanation": "132."
+    },
+    {
+      "id": "l8_c3_tta_dt_003",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Evaluate (x + y)² at x = 7, y = 9. (Number only)",
+      "answer": "256",
+      "acceptedAnswers": [
+        "256"
+      ],
+      "explanation": "256."
+    },
+    {
+      "id": "l8_c3_tta_dt_004",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Evaluate 2(7x + 5y) at x = 4, y = 3. (Number only)",
+      "answer": "86",
+      "acceptedAnswers": [
+        "86"
+      ],
+      "explanation": "86."
+    },
+    {
+      "id": "l8_c3_tta_dt_005",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Evaluate 25x² - 36 at x = 3. (Number only)",
+      "answer": "189",
+      "acceptedAnswers": [
+        "189"
+      ],
+      "explanation": "189."
+    },
+    {
+      "id": "l8_c3_tta_dt_006",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Calculate (10 + 4) × (10 + 5). (Number only)",
+      "answer": "210",
+      "acceptedAnswers": [
+        "210"
+      ],
+      "explanation": "210."
+    },
+    {
+      "id": "l8_c3_tta_dt_007",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Evaluate (x + y)² at x = 8, y = 10. (Number only)",
+      "answer": "324",
+      "acceptedAnswers": [
+        "324"
+      ],
+      "explanation": "324."
+    },
+    {
+      "id": "l8_c3_tta_dt_008",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Evaluate 2(8x + 6y) at x = 3, y = 5. (Number only)",
+      "answer": "108",
+      "acceptedAnswers": [
+        "108"
+      ],
+      "explanation": "108."
+    },
+    {
+      "id": "l8_c3_tta_noi_001",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each polynomial with its factored form:",
+      "pairs": [
+        {
+          "left": "x² + 9x + 20",
+          "right": "(x + 4)(x + 5)"
+        },
+        {
+          "left": "16x² - 25",
+          "right": "(4x - 5)(4x + 5)"
+        },
+        {
+          "left": "9x² - 16",
+          "right": "(3x - 4)(3x + 4)"
+        },
+        {
+          "left": "x² + 10x + 25",
+          "right": "(x + 5)²"
+        }
+      ],
+      "explanation": "Factorization."
+    },
+    {
+      "id": "l8_c3_tta_noi_002",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each concept with its result:",
+      "pairs": [
+        {
+          "left": "DB/DC (AB=9, AC=15)",
+          "right": "3/5"
+        },
+        {
+          "left": "Midsegment (22, 34)",
+          "right": "28 cm"
+        },
+        {
+          "left": "6x - 18 = 36",
+          "right": "x = 9"
+        },
+        {
+          "left": "(7 + 9)²",
+          "right": "256"
+        }
+      ],
+      "explanation": "Grade 8 TTA."
+    },
+    {
+      "id": "l8_c3_tta_noi_003",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each polynomial with its factored form (set 2):",
+      "pairs": [
+        {
+          "left": "x² + 11x + 28",
+          "right": "(x + 4)(x + 7)"
+        },
+        {
+          "left": "25x² - 36",
+          "right": "(5x - 6)(5x + 6)"
+        },
+        {
+          "left": "16x² - 25",
+          "right": "(4x - 5)(4x + 5)"
+        },
+        {
+          "left": "x² + 12x + 36",
+          "right": "(x + 6)²"
+        }
+      ],
+      "explanation": "Factorization."
+    },
+    {
+      "id": "l8_c3_tta_noi_004",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each concept with its result (set 2):",
+      "pairs": [
+        {
+          "left": "DB/DC (AB=10, AC=15)",
+          "right": "2/3"
+        },
+        {
+          "left": "Midsegment (24, 38)",
+          "right": "31 cm"
+        },
+        {
+          "left": "7x - 21 = 35",
+          "right": "x = 8"
+        },
+        {
+          "left": "(8 + 10)²",
+          "right": "324"
+        }
+      ],
+      "explanation": "Grade 8 TTA."
+    },
+    {
+      "id": "l8_c3_tta_sx_001",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these values from SMALLEST to LARGEST:",
+      "items": [
+        "256",
+        "86",
+        "119",
+        "132"
+      ],
+      "answer": "86; 119; 132; 256",
+      "explanation": "Ascending."
+    },
+    {
+      "id": "l8_c3_tta_sx_002",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order steps to group x² + 9x + 20:",
+      "items": [
+        "Factor common term",
+        "Split 9x = 4x + 5x",
+        "Write (x + 4)(x + 5)"
+      ],
+      "answer": "Split 9x = 4x + 5x; Factor common term; Write (x + 4)(x + 5)",
+      "explanation": "Grouping."
+    },
+    {
+      "id": "l8_c3_tta_sx_003",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these values from SMALLEST to LARGEST (set 2):",
+      "items": [
+        "324",
+        "108",
+        "189",
+        "210"
+      ],
+      "answer": "108; 189; 210; 324",
+      "explanation": "Ascending."
+    },
+    {
+      "id": "l8_c3_tta_sx_004",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order steps to group x² + 11x + 28:",
+      "items": [
+        "Factor common term",
+        "Split 11x = 4x + 7x",
+        "Write (x + 4)(x + 7)"
+      ],
+      "answer": "Split 11x = 4x + 7x; Factor common term; Write (x + 4)(x + 7)",
+      "explanation": "Grouping."
+    },
+    {
+      "id": "l8_c3_a_tn_001",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the /ʊ/ sound?",
+      "options": [
+        "Cook",
+        "Food",
+        "Pool",
+        "Moon"
+      ],
+      "answer": 0,
+      "explanation": "Cook has /ʊ/."
+    },
+    {
+      "id": "l8_c3_a_tn_002",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the /uː/ sound?",
+      "options": [
+        "Book",
+        "School",
+        "Good",
+        "Pull"
+      ],
+      "answer": 1,
+      "explanation": "School has /uː/."
+    },
+    {
+      "id": "l8_c3_a_tn_003",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the /θ/ sound?",
+      "options": [
+        "Three",
+        "This",
+        "That",
+        "They"
+      ],
+      "answer": 0,
+      "explanation": "Three has /θ/."
+    },
+    {
+      "id": "l8_c3_a_tn_005",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'He enjoys ___ photos.'",
+      "options": [
+        "taking",
+        "to take",
+        "take",
+        "took"
+      ],
+      "answer": 0,
+      "explanation": "Enjoy + V-ing."
+    },
+    {
+      "id": "l8_c3_a_tn_006",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'They plan ___ Ha Long Bay.'",
+      "options": [
+        "to visit",
+        "visiting",
+        "visit",
+        "visited"
+      ],
+      "answer": 0,
+      "explanation": "Plan + to-infinitive."
+    },
+    {
+      "id": "l8_c3_a_tn_007",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'She works ___ than me.'",
+      "options": [
+        "harder",
+        "hard",
+        "hardest",
+        "more hard"
+      ],
+      "answer": 0,
+      "explanation": "Comparative adverb."
+    },
+    {
+      "id": "l8_c3_a_tn_008",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which is a compound sentence?",
+      "options": [
+        "I stayed home, so I read books.",
+        "Although it rained, we went.",
+        "If you study, you pass.",
+        "He sings."
+      ],
+      "answer": 0,
+      "explanation": "Compound."
+    },
+    {
+      "id": "l8_c3_a_tn_009",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'Ceremony is a ___ event.'",
+      "options": [
+        "traditional",
+        "skyscraper",
+        "subway",
+        "highway"
+      ],
+      "answer": 0,
+      "explanation": "Traditional."
+    },
+    {
+      "id": "l8_c3_a_tn_010",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right reply: 'I don't like crowds.'",
+      "options": [
+        "Neither do I.",
+        "So do I.",
+        "Yesterday.",
+        "In Hue."
+      ],
+      "answer": 0,
+      "explanation": "Negative agreement."
+    },
+    {
+      "id": "l8_c3_a_tn_011",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'He speaks ___ than before.'",
+      "options": [
+        "more clearly",
+        "clear",
+        "most clearly",
+        "more clear"
+      ],
+      "answer": 0,
+      "explanation": "Adverb."
+    },
+    {
+      "id": "l8_c3_a_tn_012",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Complete: '___ do people hold the festival?'",
+      "options": [
+        "When",
+        "Who",
+        "Where",
+        "Which"
+      ],
+      "answer": 0,
+      "explanation": "When."
+    },
+    {
+      "id": "l8_c3_a_tn_013",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a custom?",
+      "options": [
+        "Mouse",
+        "Offering",
+        "Lantern",
+        "Reunion"
+      ],
+      "answer": 0,
+      "explanation": "Mouse is a device."
+    },
+    {
+      "id": "l8_c3_a_tn_015",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'He enjoys to paint.'",
+      "options": [
+        "He",
+        "paint",
+        "to paint",
+        "enjoys"
+      ],
+      "answer": 2,
+      "explanation": "Enjoy + V-ing."
+    },
+    {
+      "id": "l8_c3_a_tn_016",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'She was tired, yet she worked.' Type:",
+      "options": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Fragment"
+      ],
+      "answer": 1,
+      "explanation": "Compound."
+    },
+    {
+      "id": "l8_c3_a_tn_017",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right form: 'They hate ___ noise.'",
+      "options": [
+        "hear",
+        "hearing",
+        "heard",
+        "hears"
+      ],
+      "answer": 1,
+      "explanation": "Hate + V-ing."
+    },
+    {
+      "id": "l8_c3_a_tn_018",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete: '___ do families meet?' — 'At home.'",
+      "options": [
+        "Who",
+        "When",
+        "Where",
+        "What"
+      ],
+      "answer": 2,
+      "explanation": "Where."
+    },
+    {
+      "id": "l8_c3_a_tn_019",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'She behaves ___ than last year.'",
+      "options": [
+        "more politely",
+        "polite",
+        "most politely",
+        "more polite"
+      ],
+      "answer": 0,
+      "explanation": "Adverb."
+    },
+    {
+      "id": "l8_c3_a_tn_020",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which word has /θ/ sound?",
+      "options": [
+        "Mother",
+        "Father",
+        "Thank",
+        "There"
+      ],
+      "answer": 2,
+      "explanation": "Thank has /θ/."
+    },
+    {
+      "id": "l8_c3_a_tn_022",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right conjunction: 'We tried hard, ___ we won.'",
+      "options": [
+        "so",
+        "because",
+        "yet",
+        "since"
+      ],
+      "answer": 0,
+      "explanation": "So."
+    },
+    {
+      "id": "l8_c3_a_tn_023",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right form: 'They ___ lanterns every year.'",
+      "options": [
+        "make",
+        "makes",
+        "making",
+        "made"
+      ],
+      "answer": 0,
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l8_c3_a_tn_024",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right form: 'He ___ to join the team.'",
+      "options": [
+        "decides",
+        "decide",
+        "deciding",
+        "decided"
+      ],
+      "answer": 0,
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l8_c3_a_tn_025",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the /ʊ/ sound (set 2)?",
+      "options": [
+        "Pull",
+        "Food",
+        "Pool",
+        "Moon"
+      ],
+      "answer": 0,
+      "explanation": "Pull has /ʊ/."
+    },
+    {
+      "id": "l8_c3_a_tn_026",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the /uː/ sound (set 2)?",
+      "options": [
+        "Book",
+        "Group",
+        "Good",
+        "Cook"
+      ],
+      "answer": 1,
+      "explanation": "Group has /uː/."
+    },
+    {
+      "id": "l8_c3_a_tn_027",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the /θ/ sound (set 2)?",
+      "options": [
+        "Thank",
+        "This",
+        "That",
+        "They"
+      ],
+      "answer": 0,
+      "explanation": "Thank has /θ/."
+    },
+    {
+      "id": "l8_c3_a_tn_028",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word has the /ð/ sound (set 2)?",
+      "options": [
+        "Three",
+        "This",
+        "Think",
+        "Thank"
+      ],
+      "answer": 1,
+      "explanation": "This has /ð/."
+    },
+    {
+      "id": "l8_c3_a_tn_029",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'She enjoys ___ crafts.'",
+      "options": [
+        "making",
+        "to make",
+        "make",
+        "made"
+      ],
+      "answer": 0,
+      "explanation": "Enjoy + V-ing."
+    },
+    {
+      "id": "l8_c3_a_tn_030",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'He plans ___ Hue next month.'",
+      "options": [
+        "to visit",
+        "visiting",
+        "visit",
+        "visited"
+      ],
+      "answer": 0,
+      "explanation": "Plan + to-infinitive."
+    },
+    {
+      "id": "l8_c3_a_tn_031",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'He runs ___ than me.'",
+      "options": [
+        "faster",
+        "fast",
+        "fastest",
+        "more fast"
+      ],
+      "answer": 0,
+      "explanation": "Comparative."
+    },
+    {
+      "id": "l8_c3_a_tn_032",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which is a compound sentence (set 2)?",
+      "options": [
+        "We worked hard, so we succeeded.",
+        "Although it rained, we went.",
+        "If you study, you pass.",
+        "She sings."
+      ],
+      "answer": 0,
+      "explanation": "Compound."
+    },
+    {
+      "id": "l8_c3_a_tn_033",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'Festival is a ___ event.'",
+      "options": [
+        "cultural",
+        "skyscraper",
+        "subway",
+        "highway"
+      ],
+      "answer": 0,
+      "explanation": "Cultural."
+    },
+    {
+      "id": "l8_c3_a_tn_034",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right reply: 'I don't like loud music.'",
+      "options": [
+        "Neither do I.",
+        "So do I.",
+        "Yesterday.",
+        "In Hue."
+      ],
+      "answer": 0,
+      "explanation": "Negative agreement."
+    },
+    {
+      "id": "l8_c3_a_tn_035",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right form: 'She speaks ___ than before.'",
+      "options": [
+        "more fluently",
+        "fluent",
+        "most fluently",
+        "more fluent"
+      ],
+      "answer": 0,
+      "explanation": "Adverb."
+    },
+    {
+      "id": "l8_c3_a_tn_036",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Complete: '___ do people celebrate Tet?'",
+      "options": [
+        "When",
+        "Who",
+        "Where",
+        "Which"
+      ],
+      "answer": 0,
+      "explanation": "When."
+    },
+    {
+      "id": "l8_c3_a_tn_037",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a custom (set 2)?",
+      "options": [
+        "Printer",
+        "Offering",
+        "Lantern",
+        "Reunion"
+      ],
+      "answer": 0,
+      "explanation": "Printer is a device."
+    },
+    {
+      "id": "l8_c3_a_tn_038",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake (set 2): 'She runs more fast than me.'",
+      "options": [
+        "She",
+        "than",
+        "more fast",
+        "me"
+      ],
+      "answer": 2,
+      "explanation": "Use 'faster'."
+    },
+    {
+      "id": "l8_c3_a_tn_039",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake (set 2): 'He enjoys to paint.'",
+      "options": [
+        "He",
+        "paint",
+        "to paint",
+        "enjoys"
+      ],
+      "answer": 2,
+      "explanation": "Enjoy + V-ing."
+    },
+    {
+      "id": "l8_c3_a_tn_040",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'He was tired, yet he finished.' Type:",
+      "options": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Fragment"
+      ],
+      "answer": 1,
+      "explanation": "Compound."
+    },
+    {
+      "id": "l8_c3_a_tn_041",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right form: 'We hate ___ late.'",
+      "options": [
+        "arrive",
+        "arriving",
+        "arrived",
+        "arrives"
+      ],
+      "answer": 1,
+      "explanation": "Hate + V-ing."
+    },
+    {
+      "id": "l8_c3_a_tn_042",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete: '___ do families gather?' — 'At home.'",
+      "options": [
+        "Who",
+        "When",
+        "Where",
+        "What"
+      ],
+      "answer": 2,
+      "explanation": "Where."
+    },
+    {
+      "id": "l8_c3_a_tn_043",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'He listens ___ than last year.'",
+      "options": [
+        "more carefully",
+        "careful",
+        "most carefully",
+        "more careful"
+      ],
+      "answer": 0,
+      "explanation": "Adverb."
+    },
+    {
+      "id": "l8_c3_a_tn_044",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which word has /θ/ sound (set 2)?",
+      "options": [
+        "Mother",
+        "Father",
+        "Theatre",
+        "There"
+      ],
+      "answer": 2,
+      "explanation": "Theatre has /θ/."
+    },
+    {
+      "id": "l8_c3_a_tn_045",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which word has /ð/ sound (set 2)?",
+      "options": [
+        "Think",
+        "Thank",
+        "Weather",
+        "Three"
+      ],
+      "answer": 2,
+      "explanation": "Weather has /ð/."
+    },
+    {
+      "id": "l8_c3_a_tn_046",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right conjunction: 'She was busy, ___ she helped.'",
+      "options": [
+        "so",
+        "because",
+        "yet",
+        "since"
+      ],
+      "answer": 2,
+      "explanation": "Yet."
+    },
+    {
+      "id": "l8_c3_a_tn_047",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right form: 'We ___ cakes every Tet.'",
+      "options": [
+        "make",
+        "makes",
+        "making",
+        "made"
+      ],
+      "answer": 0,
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l8_c3_a_tn_048",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right form: 'She ___ to join the club.'",
+      "options": [
+        "decides",
+        "decide",
+        "deciding",
+        "decided"
+      ],
+      "answer": 0,
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l8_c3_a_chon_005",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL compound sentences:",
+      "options": [
+        "I stayed home, so I read books.",
+        "She was tired, yet she worked.",
+        "We tried hard, so we won.",
+        "Birds fly."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Birds fly is simple."
+    },
+    {
+      "id": "l8_c3_a_chon_006",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL customs/traditions words:",
+      "options": [
+        "traditional",
+        "offering",
+        "reunion",
+        "mouse"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Mouse is a device."
+    },
+    {
+      "id": "l8_c3_a_chon_007",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL CORRECT sentences:",
+      "options": [
+        "She works harder than me.",
+        "They hate hearing noise.",
+        "She behaves more politely.",
+        "He enjoys to paint."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Enjoy + V-ing."
+    },
+    {
+      "id": "l8_c3_a_chon_008",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL TRUE Q&A pairs:",
+      "options": [
+        "Don't like crowds? - Neither do I.",
+        "When festival? - In spring.",
+        "Where meet? - At home.",
+        "When festival? - Mouse."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Mouse is not a time."
+    },
+    {
+      "id": "l8_c3_a_chon_009",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words with /θ/ sound (set 2):",
+      "options": [
+        "thank",
+        "theatre",
+        "three",
+        "this"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "This has /ð/."
+    },
+    {
+      "id": "l8_c3_a_chon_010",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words with /ð/ sound (set 2):",
+      "options": [
+        "this",
+        "weather",
+        "there",
+        "thank"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Thank has /θ/."
+    },
+    {
+      "id": "l8_c3_a_chon_011",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL verbs taking V-ing (set 2):",
+      "options": [
+        "enjoy",
+        "avoid",
+        "hate",
+        "plan"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Plan takes to-infinitive."
+    },
+    {
+      "id": "l8_c3_a_chon_012",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL verbs taking to-infinitive (set 2):",
+      "options": [
+        "plan",
+        "want",
+        "decide",
+        "enjoy"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Enjoy takes V-ing."
+    },
+    {
+      "id": "l8_c3_a_chon_013",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL compound sentences (set 2):",
+      "options": [
+        "We worked hard, so we succeeded.",
+        "He was tired, yet he finished.",
+        "She was busy, yet she helped.",
+        "Birds fly."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Birds fly is simple."
+    },
+    {
+      "id": "l8_c3_a_chon_014",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL customs/traditions words (set 2):",
+      "options": [
+        "cultural",
+        "offering",
+        "reunion",
+        "printer"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Printer is a device."
+    },
+    {
+      "id": "l8_c3_a_chon_015",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL CORRECT sentences (set 2):",
+      "options": [
+        "He runs faster than me.",
+        "We hate arriving late.",
+        "He listens more carefully.",
+        "She enjoys to swim."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Enjoy + V-ing."
+    },
+    {
+      "id": "l8_c3_a_chon_016",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL TRUE Q&A pairs (set 2):",
+      "options": [
+        "Don't like loud music? - Neither do I.",
+        "When Tet? - In spring.",
+        "Where gather? - At home.",
+        "When Tet? - Printer."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Printer is not a time."
+    },
+    {
+      "id": "l8_c3_a_dt_001",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'truyền thống':",
+      "answer": "traditional",
+      "acceptedAnswers": [
+        "traditional"
+      ],
+      "explanation": "Traditional."
+    },
+    {
+      "id": "l8_c3_a_dt_004",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (taking / take): He enjoys ___ photos.",
+      "answer": "taking",
+      "acceptedAnswers": [
+        "taking"
+      ],
+      "explanation": "Enjoy + V-ing."
+    },
+    {
+      "id": "l8_c3_a_dt_005",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (visit / visiting): They plan ___ Ha Long Bay.",
+      "answer": "to visit",
+      "acceptedAnswers": [
+        "to visit"
+      ],
+      "explanation": "Plan + to-infinitive."
+    },
+    {
+      "id": "l8_c3_a_dt_006",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (harder / hard): She works ___ than me.",
+      "answer": "harder",
+      "acceptedAnswers": [
+        "harder"
+      ],
+      "explanation": "Comparative."
+    },
+    {
+      "id": "l8_c3_a_dt_007",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (Neither / So): I don't like crowds. — ___ do I.",
+      "answer": "Neither",
+      "acceptedAnswers": [
+        "Neither"
+      ],
+      "explanation": "Agreement."
+    },
+    {
+      "id": "l8_c3_a_dt_008",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (When / Where): ___ do people hold the festival?",
+      "answer": "When",
+      "acceptedAnswers": [
+        "When"
+      ],
+      "explanation": "When."
+    },
+    {
+      "id": "l8_c3_a_dt_009",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (clearly / clear): He speaks more ___ now.",
+      "answer": "clearly",
+      "acceptedAnswers": [
+        "clearly"
+      ],
+      "explanation": "Adverb."
+    },
+    {
+      "id": "l8_c3_a_dt_010",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (politely / polite): She behaves more ___ now.",
+      "answer": "politely",
+      "acceptedAnswers": [
+        "politely"
+      ],
+      "explanation": "Adverb."
+    },
+    {
+      "id": "l8_c3_a_dt_011",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (make / makes): They ___ lanterns every year.",
+      "answer": "make",
+      "acceptedAnswers": [
+        "make"
+      ],
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l8_c3_a_dt_012",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (decides / decide): He ___ to join the team.",
+      "answer": "decides",
+      "acceptedAnswers": [
+        "decides"
+      ],
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l8_c3_a_dt_013",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'thuộc văn hóa':",
+      "answer": "cultural",
+      "acceptedAnswers": [
+        "cultural"
+      ],
+      "explanation": "Cultural."
+    },
+    {
+      "id": "l8_c3_a_dt_014",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'sum họp (set 2)':",
+      "answer": "reunion",
+      "acceptedAnswers": [
+        "reunion"
+      ],
+      "explanation": "Reunion."
+    },
+    {
+      "id": "l8_c3_a_dt_015",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'lễ vật (set 2)':",
+      "answer": "offering",
+      "acceptedAnswers": [
+        "offering"
+      ],
+      "explanation": "Offering."
+    },
+    {
+      "id": "l8_c3_a_dt_016",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (making / make): She enjoys ___ crafts.",
+      "answer": "making",
+      "acceptedAnswers": [
+        "making"
+      ],
+      "explanation": "Enjoy + V-ing."
+    },
+    {
+      "id": "l8_c3_a_dt_017",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (visit / visiting): He plans ___ Hue next month.",
+      "answer": "to visit",
+      "acceptedAnswers": [
+        "to visit"
+      ],
+      "explanation": "Plan + to-infinitive."
+    },
+    {
+      "id": "l8_c3_a_dt_018",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (faster / fast): He runs ___ than me.",
+      "answer": "faster",
+      "acceptedAnswers": [
+        "faster"
+      ],
+      "explanation": "Comparative."
+    },
+    {
+      "id": "l8_c3_a_dt_019",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (Neither / So): I don't like music. — ___ do I.",
+      "answer": "Neither",
+      "acceptedAnswers": [
+        "Neither"
+      ],
+      "explanation": "Agreement."
+    },
+    {
+      "id": "l8_c3_a_dt_020",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (When / Where): ___ do people celebrate Tet?",
+      "answer": "When",
+      "acceptedAnswers": [
+        "When"
+      ],
+      "explanation": "When."
+    },
+    {
+      "id": "l8_c3_a_dt_024",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (decides / decide): She ___ to join the club.",
+      "answer": "decides",
+      "acceptedAnswers": [
+        "decides"
+      ],
+      "explanation": "Present simple."
+    },
+    {
+      "id": "l8_c3_a_noi_001",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match sounds with words:",
+      "pairs": [
+        {
+          "left": "/θ/",
+          "right": "three"
+        },
+        {
+          "left": "/ð/",
+          "right": "there"
+        },
+        {
+          "left": "/ʊ/",
+          "right": "cook"
+        },
+        {
+          "left": "/uː/",
+          "right": "school"
+        }
+      ],
+      "explanation": "Phonics."
+    },
+    {
+      "id": "l8_c3_a_noi_002",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match traditions words with meanings:",
+      "pairs": [
+        {
+          "left": "traditional",
+          "right": "truyền thống"
+        },
+        {
+          "left": "reunion",
+          "right": "sum họp"
+        },
+        {
+          "left": "offering",
+          "right": "lễ vật"
+        },
+        {
+          "left": "lantern",
+          "right": "lồng đèn"
+        }
+      ],
+      "explanation": "Vocabulary."
+    },
+    {
+      "id": "l8_c3_a_noi_003",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match verb patterns with verbs:",
+      "pairs": [
+        {
+          "left": "V-ing",
+          "right": "enjoy"
+        },
+        {
+          "left": "to-infinitive",
+          "right": "plan"
+        },
+        {
+          "left": "V-ing (2)",
+          "right": "hate"
+        },
+        {
+          "left": "to-infinitive (2)",
+          "right": "decide"
+        }
+      ],
+      "explanation": "Patterns."
+    },
+    {
+      "id": "l8_c3_a_noi_004",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match adverbs with comparatives:",
+      "pairs": [
+        {
+          "left": "hard",
+          "right": "harder"
+        },
+        {
+          "left": "clearly",
+          "right": "more clearly"
+        },
+        {
+          "left": "politely",
+          "right": "more politely"
+        },
+        {
+          "left": "fast",
+          "right": "faster"
+        }
+      ],
+      "explanation": "Comparatives."
+    },
+    {
+      "id": "l8_c3_a_noi_005",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match coordinators with types:",
+      "pairs": [
+        {
+          "left": "so",
+          "right": "result"
+        },
+        {
+          "left": "yet",
+          "right": "contrast"
+        },
+        {
+          "left": "and",
+          "right": "addition"
+        },
+        {
+          "left": "but",
+          "right": "opposition"
+        }
+      ],
+      "explanation": "Sentences."
+    },
+    {
+      "id": "l8_c3_a_noi_006",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match questions with answers:",
+      "pairs": [
+        {
+          "left": "Don't like crowds?",
+          "right": "Neither do I."
+        },
+        {
+          "left": "When festival?",
+          "right": "In spring."
+        },
+        {
+          "left": "Where meet?",
+          "right": "At home."
+        },
+        {
+          "left": "Who works harder?",
+          "right": "She does."
+        }
+      ],
+      "explanation": "Q&A."
+    },
+    {
+      "id": "l8_c3_a_noi_007",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match sounds (2) with words:",
+      "pairs": [
+        {
+          "left": "/θ/ (2)",
+          "right": "thank"
+        },
+        {
+          "left": "/ð/ (2)",
+          "right": "this"
+        },
+        {
+          "left": "/ʊ/ (2)",
+          "right": "book"
+        },
+        {
+          "left": "/uː/ (2)",
+          "right": "moon"
+        }
+      ],
+      "explanation": "Phonics."
+    },
+    {
+      "id": "l8_c3_a_noi_008",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match phrases with meanings:",
+      "pairs": [
+        {
+          "left": "ancestor worship",
+          "right": "thờ cúng tổ tiên"
+        },
+        {
+          "left": "folk dances",
+          "right": "điệu múa dân gian"
+        },
+        {
+          "left": "join the team",
+          "right": "tham gia đội"
+        },
+        {
+          "left": "higher marks",
+          "right": "điểm cao hơn"
+        }
+      ],
+      "explanation": "Collocations."
+    },
+    {
+      "id": "l8_c3_a_noi_009",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match sounds with words (set 2):",
+      "pairs": [
+        {
+          "left": "/θ/",
+          "right": "thank"
+        },
+        {
+          "left": "/ð/",
+          "right": "this"
+        },
+        {
+          "left": "/ʊ/",
+          "right": "pull"
+        },
+        {
+          "left": "/uː/",
+          "right": "group"
+        }
+      ],
+      "explanation": "Phonics."
+    },
+    {
+      "id": "l8_c3_a_noi_010",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match traditions words with meanings (set 2):",
+      "pairs": [
+        {
+          "left": "cultural",
+          "right": "thuộc văn hóa"
+        },
+        {
+          "left": "reunion",
+          "right": "sum họp"
+        },
+        {
+          "left": "offering",
+          "right": "lễ vật"
+        },
+        {
+          "left": "lantern",
+          "right": "lồng đèn"
+        }
+      ],
+      "explanation": "Vocabulary."
+    },
+    {
+      "id": "l8_c3_a_noi_011",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match verb patterns with verbs (set 2):",
+      "pairs": [
+        {
+          "left": "V-ing",
+          "right": "hate"
+        },
+        {
+          "left": "to-infinitive",
+          "right": "want"
+        },
+        {
+          "left": "V-ing (2)",
+          "right": "avoid"
+        },
+        {
+          "left": "to-infinitive (2)",
+          "right": "plan"
+        }
+      ],
+      "explanation": "Patterns."
+    },
+    {
+      "id": "l8_c3_a_noi_013",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match coordinators with types (set 2):",
+      "pairs": [
+        {
+          "left": "and",
+          "right": "addition"
+        },
+        {
+          "left": "but",
+          "right": "opposition"
+        },
+        {
+          "left": "so",
+          "right": "result"
+        },
+        {
+          "left": "yet",
+          "right": "contrast"
+        }
+      ],
+      "explanation": "Sentences."
+    },
+    {
+      "id": "l8_c3_a_noi_014",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match questions with answers (set 2):",
+      "pairs": [
+        {
+          "left": "Don't like music?",
+          "right": "Neither do I."
+        },
+        {
+          "left": "When Tet?",
+          "right": "In spring."
+        },
+        {
+          "left": "Where gather?",
+          "right": "At home."
+        },
+        {
+          "left": "Who works harder?",
+          "right": "She does."
+        }
+      ],
+      "explanation": "Q&A."
+    },
+    {
+      "id": "l8_c3_a_noi_015",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match sounds (3) with words:",
+      "pairs": [
+        {
+          "left": "/θ/ (3)",
+          "right": "theatre"
+        },
+        {
+          "left": "/ð/ (3)",
+          "right": "weather"
+        },
+        {
+          "left": "/ʊ/ (3)",
+          "right": "good"
+        },
+        {
+          "left": "/uː/ (3)",
+          "right": "food"
+        }
+      ],
+      "explanation": "Phonics."
+    },
+    {
+      "id": "l8_c3_a_noi_016",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match phrases with meanings (set 2):",
+      "pairs": [
+        {
+          "left": "ancestor worship",
+          "right": "thờ cúng tổ tiên"
+        },
+        {
+          "left": "folk dances",
+          "right": "điệu múa dân gian"
+        },
+        {
+          "left": "join the team",
+          "right": "tham gia đội"
+        },
+        {
+          "left": "higher marks",
+          "right": "điểm cao hơn"
+        }
+      ],
+      "explanation": "Collocations."
+    },
+    {
+      "id": "l8_c3_a_sx_001",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "enjoys",
+        "He",
+        "photos.",
+        "taking"
+      ],
+      "answer": "He enjoys taking photos.",
+      "explanation": "Gerund."
+    },
+    {
+      "id": "l8_c3_a_sx_002",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "plan",
+        "They",
+        "Bay.",
+        "to visit Ha Long"
+      ],
+      "answer": "They plan to visit Ha Long Bay.",
+      "explanation": "To-infinitive."
+    },
+    {
+      "id": "l8_c3_a_sx_003",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "works",
+        "She",
+        "me.",
+        "harder than"
+      ],
+      "answer": "She works harder than me.",
+      "explanation": "Comparative."
+    },
+    {
+      "id": "l8_c3_a_sx_004",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "I stayed home,",
+        "I read books.",
+        "so"
+      ],
+      "answer": "I stayed home, so I read books.",
+      "explanation": "Compound."
+    },
+    {
+      "id": "l8_c3_a_sx_005",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a question:",
+      "items": [
+        "hold",
+        "When",
+        "the festival?",
+        "do people"
+      ],
+      "answer": "When do people hold the festival?",
+      "explanation": "Question."
+    },
+    {
+      "id": "l8_c3_a_sx_006",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "hate",
+        "They",
+        "noise.",
+        "hearing"
+      ],
+      "answer": "They hate hearing noise.",
+      "explanation": "Gerund."
+    },
+    {
+      "id": "l8_c3_a_sx_008",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "make",
+        "They",
+        "every year.",
+        "lanterns"
+      ],
+      "answer": "They make lanterns every year.",
+      "explanation": "Habit."
+    },
+    {
+      "id": "l8_c3_a_sx_009",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence (set 2):",
+      "items": [
+        "enjoys",
+        "She",
+        "crafts.",
+        "making"
+      ],
+      "answer": "She enjoys making crafts.",
+      "explanation": "Gerund."
+    },
+    {
+      "id": "l8_c3_a_sx_010",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence (set 2):",
+      "items": [
+        "plans",
+        "He",
+        "next month.",
+        "to visit Hue"
+      ],
+      "answer": "He plans to visit Hue next month.",
+      "explanation": "To-infinitive."
+    },
+    {
+      "id": "l8_c3_a_sx_011",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence (set 2):",
+      "items": [
+        "runs",
+        "He",
+        "me.",
+        "faster than"
+      ],
+      "answer": "He runs faster than me.",
+      "explanation": "Comparative."
+    },
+    {
+      "id": "l8_c3_a_sx_012",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence (set 2):",
+      "items": [
+        "We worked hard,",
+        "we succeeded.",
+        "so"
+      ],
+      "answer": "We worked hard, so we succeeded.",
+      "explanation": "Compound."
+    },
+    {
+      "id": "l8_c3_a_sx_013",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a question (set 2):",
+      "items": [
+        "celebrate",
+        "When",
+        "Tet?",
+        "do people"
+      ],
+      "answer": "When do people celebrate Tet?",
+      "explanation": "Question."
+    },
+    {
+      "id": "l8_c3_a_sx_014",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence (set 2):",
+      "items": [
+        "hate",
+        "We",
+        "late.",
+        "arriving"
+      ],
+      "answer": "We hate arriving late.",
+      "explanation": "Gerund."
+    },
+    {
+      "id": "l8_c3_a_sx_015",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence (set 2):",
+      "items": [
+        "listens",
+        "He",
+        "last year.",
+        "more carefully than"
+      ],
+      "answer": "He listens more carefully than last year.",
+      "explanation": "Adverb."
+    },
+    {
+      "id": "l8_c3_a_sx_016",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence (set 2):",
+      "items": [
+        "make",
+        "We",
+        "every Tet.",
+        "cakes"
+      ],
+      "answer": "We make cakes every Tet.",
+      "explanation": "Habit."
+    }
+  ]
+}

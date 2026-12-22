@@ -1,0 +1,3932 @@
+{
+  "file": "l5c1",
+  "grade": 5,
+  "round": "c1",
+  "roundName": "Vòng Sơ loại",
+  "totalQuestions": 238,
+  "summary": {
+    "bySubject": {
+      "t": 48,
+      "v": 39,
+      "tta": 32,
+      "a": 119
+    },
+    "byType": {
+      "tn": 96,
+      "chon": 36,
+      "dt": 50,
+      "noi": 28,
+      "sx": 28
+    },
+    "byLevel": {
+      "NB-TH": 72,
+      "VD": 96,
+      "VDC": 70
+    }
+  },
+  "questions": [
+    {
+      "id": "l5_c1_t_tn_001",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tính nhẩm: 12,5 + 7,8 = ?",
+      "options": [
+        "19,3",
+        "20,3",
+        "20,2",
+        "21,3"
+      ],
+      "answer": 1,
+      "explanation": "12,5 + 7,8 = 20,3."
+    },
+    {
+      "id": "l5_c1_t_tn_002",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Chữ số 7 trong số thập phân 24,578 thuộc hàng nào?",
+      "options": [
+        "Hàng phần trăm",
+        "Hàng phần mười",
+        "Hàng phần nghìn",
+        "Hàng đơn vị"
+      ],
+      "answer": 0,
+      "explanation": "Chữ số 7 đứng ở vị trí thứ hai sau dấu phẩy nên thuộc hàng phần trăm."
+    },
+    {
+      "id": "l5_c1_t_tn_003",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Đổi đơn vị: 3,2 km bằng bao nhiêu mét?",
+      "options": [
+        "32 m",
+        "320 m",
+        "3200 m",
+        "3020 m"
+      ],
+      "answer": 2,
+      "explanation": "3,2 × 1000 = 3200 (m)."
+    },
+    {
+      "id": "l5_c1_t_tn_004",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính: 16,8 : 4 = ?",
+      "options": [
+        "4,1",
+        "4,4",
+        "4,02",
+        "4,2"
+      ],
+      "answer": 3,
+      "explanation": "16,8 : 4 = 4,2."
+    },
+    {
+      "id": "l5_c1_t_tn_005",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm 25% của 200:",
+      "options": [
+        "50",
+        "40",
+        "25",
+        "100"
+      ],
+      "answer": 0,
+      "explanation": "200 × 25 : 100 = 50."
+    },
+    {
+      "id": "l5_c1_t_tn_006",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Một ô tô đi với vận tốc 60 km/giờ trong 2 giờ. Quãng đường đi được là:",
+      "options": [
+        "30 km",
+        "120 km",
+        "100 km",
+        "62 km"
+      ],
+      "answer": 1,
+      "explanation": "s = v × t = 60 × 2 = 120 (km)."
+    },
+    {
+      "id": "l5_c1_t_tn_007",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Phân số 3/4 viết dưới dạng số thập phân là:",
+      "options": [
+        "0,34",
+        "0,5",
+        "0,75",
+        "0,8"
+      ],
+      "answer": 2,
+      "explanation": "3 : 4 = 0,75."
+    },
+    {
+      "id": "l5_c1_t_tn_008",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Hình chữ nhật có chiều dài 15 m, chiều rộng 9 m. Diện tích là:",
+      "options": [
+        "48 m²",
+        "125 m²",
+        "145 m²",
+        "135 m²"
+      ],
+      "answer": 3,
+      "explanation": "15 × 9 = 135 (m²)."
+    },
+    {
+      "id": "l5_c1_t_tn_009",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trung bình cộng của 120, 80 và 100 là:",
+      "options": [
+        "100",
+        "90",
+        "110",
+        "300"
+      ],
+      "answer": 0,
+      "explanation": "(120 + 80 + 100) : 3 = 100."
+    },
+    {
+      "id": "l5_c1_t_tn_010",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Một người đi xe máy đi được quãng đường 150 km trong 3 giờ. Vận tốc là:",
+      "options": [
+        "45 km/giờ",
+        "50 km/giờ",
+        "55 km/giờ",
+        "60 km/giờ"
+      ],
+      "answer": 1,
+      "explanation": "v = s : t = 150 : 3 = 50 (km/giờ)."
+    },
+    {
+      "id": "l5_c1_t_tn_011",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tính nhẩm: 18,6 + 9,7 = ?",
+      "options": [
+        "27,3",
+        "28,3",
+        "28,2",
+        "29,3"
+      ],
+      "answer": 1,
+      "explanation": "18,6 + 9,7 = 28,3."
+    },
+    {
+      "id": "l5_c1_t_tn_012",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Chữ số 6 trong số thập phân 31,469 thuộc hàng nào?",
+      "options": [
+        "Hàng phần trăm",
+        "Hàng phần mười",
+        "Hàng phần nghìn",
+        "Hàng đơn vị"
+      ],
+      "answer": 0,
+      "explanation": "Chữ số 6 đứng ở vị trí thứ hai sau dấu phẩy nên thuộc hàng phần trăm."
+    },
+    {
+      "id": "l5_c1_t_tn_013",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Đổi đơn vị: 4,8 km bằng bao nhiêu mét?",
+      "options": [
+        "48 m",
+        "480 m",
+        "4800 m",
+        "4080 m"
+      ],
+      "answer": 2,
+      "explanation": "4,8 × 1000 = 4800 (m)."
+    },
+    {
+      "id": "l5_c1_t_tn_014",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính: 24,6 : 6 = ?",
+      "options": [
+        "4,01",
+        "4,3",
+        "4,2",
+        "4,1"
+      ],
+      "answer": 3,
+      "explanation": "24,6 : 6 = 4,1."
+    },
+    {
+      "id": "l5_c1_t_tn_015",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm 25% của 300:",
+      "options": [
+        "75",
+        "60",
+        "50",
+        "150"
+      ],
+      "answer": 0,
+      "explanation": "300 × 25 : 100 = 75."
+    },
+    {
+      "id": "l5_c1_t_tn_016",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Một ô tô đi với vận tốc 75 km/giờ trong 2 giờ. Quãng đường đi được là:",
+      "options": [
+        "120 km",
+        "150 km",
+        "130 km",
+        "77 km"
+      ],
+      "answer": 1,
+      "explanation": "s = v × t = 75 × 2 = 150 (km)."
+    },
+    {
+      "id": "l5_c1_t_tn_017",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Phân số 1/4 viết dưới dạng số thập phân là:",
+      "options": [
+        "0,14",
+        "0,5",
+        "0,25",
+        "0,75"
+      ],
+      "answer": 2,
+      "explanation": "1 : 4 = 0,25."
+    },
+    {
+      "id": "l5_c1_t_tn_018",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Hình chữ nhật có chiều dài 18 m, chiều rộng 12 m. Diện tích là:",
+      "options": [
+        "60 m²",
+        "206 m²",
+        "210 m²",
+        "216 m²"
+      ],
+      "answer": 3,
+      "explanation": "18 × 12 = 216 (m²)."
+    },
+    {
+      "id": "l5_c1_t_tn_019",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trung bình cộng của 140, 160 và 120 là:",
+      "options": [
+        "140",
+        "130",
+        "150",
+        "420"
+      ],
+      "answer": 0,
+      "explanation": "(140 + 160 + 120) : 3 = 140."
+    },
+    {
+      "id": "l5_c1_t_tn_020",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Một người đi xe máy đi được quãng đường 180 km trong 3 giờ. Vận tốc là:",
+      "options": [
+        "55 km/giờ",
+        "60 km/giờ",
+        "65 km/giờ",
+        "70 km/giờ"
+      ],
+      "answer": 1,
+      "explanation": "v = s : t = 180 : 3 = 60 (km/giờ)."
+    },
+    {
+      "id": "l5_c1_t_chon_001",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các số thập phân bằng nhau:",
+      "options": [
+        "2,5",
+        "2,50",
+        "2,500",
+        "2,05"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Thêm chữ số 0 vào bên phải phần thập phân không làm thay đổi giá trị; còn 2,05 ≠ 2,5."
+    },
+    {
+      "id": "l5_c1_t_chon_002",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về đơn vị đo:",
+      "options": [
+        "4,5 kg = 4500 g",
+        "2 giờ 45 phút = 165 phút",
+        "1 m² = 100 dm²",
+        "1 km = 100 m"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1 km = 1000 m."
+    },
+    {
+      "id": "l5_c1_t_chon_003",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các phân số bằng 1/2 (50%):",
+      "options": [
+        "2/4",
+        "5/10",
+        "50/100",
+        "3/5"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "3/5 = 0,6 = 60%."
+    },
+    {
+      "id": "l5_c1_t_chon_004",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các phép tính có kết quả bằng 14:",
+      "options": [
+        "3,5 × 4",
+        "28 : 2",
+        "10 + 4",
+        "3,5 × 5"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "3,5 × 5 = 17,5."
+    },
+    {
+      "id": "l5_c1_t_chon_005",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các số thập phân bằng nhau:",
+      "options": [
+        "4,8",
+        "4,80",
+        "4,800",
+        "4,08"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "4,08 ≠ 4,8."
+    },
+    {
+      "id": "l5_c1_t_chon_006",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về đơn vị đo:",
+      "options": [
+        "6,25 kg = 6250 g",
+        "3 giờ 15 phút = 195 phút",
+        "1 ha = 10 000 m²",
+        "1 m² = 10 dm²"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1 m² = 100 dm²."
+    },
+    {
+      "id": "l5_c1_t_chon_007",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các phân số bằng 1/4 (25%):",
+      "options": [
+        "2/8",
+        "25/100",
+        "3/12",
+        "1/2"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1/2 = 50%."
+    },
+    {
+      "id": "l5_c1_t_chon_008",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các phép tính có kết quả bằng 18:",
+      "options": [
+        "4,5 × 4",
+        "36 : 2",
+        "12 + 6",
+        "4,5 × 5"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "4,5 × 5 = 22,5."
+    },
+    {
+      "id": "l5_c1_t_dt_001",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 45,6 - 18,9 = ? (Chỉ điền số)",
+      "answer": "26,7",
+      "acceptedAnswers": [
+        "26,7",
+        "26.7"
+      ],
+      "explanation": "45,6 - 18,9 = 26,7."
+    },
+    {
+      "id": "l5_c1_t_dt_002",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính nhẩm: 2,5 × 100 = ? (Chỉ điền số)",
+      "answer": "250",
+      "acceptedAnswers": [
+        "250"
+      ],
+      "explanation": "Nhân với 100, dịch dấu phẩy sang phải 2 chữ số."
+    },
+    {
+      "id": "l5_c1_t_dt_003",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính nhẩm: 45 : 10 = ? (Chỉ điền số)",
+      "answer": "4,5",
+      "acceptedAnswers": [
+        "4,5",
+        "4.5"
+      ],
+      "explanation": "Chia cho 10, dịch dấu phẩy sang trái 1 chữ số."
+    },
+    {
+      "id": "l5_c1_t_dt_004",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tìm 50% của 80 là bao nhiêu? (Chỉ điền số)",
+      "answer": "40",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "explanation": "80 × 50 : 100 = 40."
+    },
+    {
+      "id": "l5_c1_t_dt_005",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Diện tích hình vuông cạnh 12 cm là bao nhiêu cm²? (Chỉ điền số)",
+      "answer": "144",
+      "acceptedAnswers": [
+        "144"
+      ],
+      "explanation": "12 × 12 = 144 cm²."
+    },
+    {
+      "id": "l5_c1_t_dt_006",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Chu vi hình chữ nhật dài 15 cm, rộng 9 cm là bao nhiêu cm? (Chỉ điền số)",
+      "answer": "48",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "explanation": "(15 + 9) × 2 = 48 cm."
+    },
+    {
+      "id": "l5_c1_t_dt_007",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 62,4 - 27,8 = ? (Chỉ điền số)",
+      "answer": "34,6",
+      "acceptedAnswers": [
+        "34,6",
+        "34.6"
+      ],
+      "explanation": "62,4 - 27,8 = 34,6."
+    },
+    {
+      "id": "l5_c1_t_dt_008",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính nhẩm: 3,8 × 100 = ? (Chỉ điền số)",
+      "answer": "380",
+      "acceptedAnswers": [
+        "380"
+      ],
+      "explanation": "3,8 × 100 = 380."
+    },
+    {
+      "id": "l5_c1_t_dt_009",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính nhẩm: 72 : 10 = ? (Chỉ điền số)",
+      "answer": "7,2",
+      "acceptedAnswers": [
+        "7,2",
+        "7.2"
+      ],
+      "explanation": "72 : 10 = 7,2."
+    },
+    {
+      "id": "l5_c1_t_dt_010",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tìm 50% của 120 là bao nhiêu? (Chỉ điền số)",
+      "answer": "60",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "explanation": "120 × 50 : 100 = 60."
+    },
+    {
+      "id": "l5_c1_t_dt_011",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Diện tích hình vuông cạnh 14 cm là bao nhiêu cm²? (Chỉ điền số)",
+      "answer": "196",
+      "acceptedAnswers": [
+        "196"
+      ],
+      "explanation": "14 × 14 = 196 cm²."
+    },
+    {
+      "id": "l5_c1_t_dt_012",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Chu vi hình chữ nhật dài 18 cm, rộng 12 cm là bao nhiêu cm? (Chỉ điền số)",
+      "answer": "60",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "explanation": "(18 + 12) × 2 = 60 cm."
+    },
+    {
+      "id": "l5_c1_t_noi_001",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi phân số ở cột trái với số thập phân tương ứng ở cột phải:",
+      "pairs": [
+        {
+          "left": "1/2",
+          "right": "0,5"
+        },
+        {
+          "left": "1/4",
+          "right": "0,25"
+        },
+        {
+          "left": "3/4",
+          "right": "0,75"
+        },
+        {
+          "left": "1/5",
+          "right": "0,2"
+        }
+      ],
+      "explanation": "Chuyển đổi phân số và số thập phân."
+    },
+    {
+      "id": "l5_c1_t_noi_002",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi công thức toán chuyển động đều với ý nghĩa đúng:",
+      "pairs": [
+        {
+          "left": "s = v × t",
+          "right": "Quãng đường"
+        },
+        {
+          "left": "v = s : t",
+          "right": "Vận tốc"
+        },
+        {
+          "left": "t = s : v",
+          "right": "Thời gian"
+        },
+        {
+          "left": "S = a × a",
+          "right": "Diện tích hình vuông"
+        }
+      ],
+      "explanation": "Công thức cơ bản lớp 5."
+    },
+    {
+      "id": "l5_c1_t_noi_003",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi phép tính ở cột trái với kết quả đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "18,6 + 9,7",
+          "right": "28,3"
+        },
+        {
+          "left": "62,4 - 27,8",
+          "right": "34,6"
+        },
+        {
+          "left": "24,6 : 6",
+          "right": "4,1"
+        },
+        {
+          "left": "3,8 × 100",
+          "right": "380"
+        }
+      ],
+      "explanation": "Tính toán số thập phân lớp 5."
+    },
+    {
+      "id": "l5_c1_t_noi_004",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi bài toán ở cột trái với đáp án đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "25% của 300",
+          "right": "75"
+        },
+        {
+          "left": "50% của 120",
+          "right": "60"
+        },
+        {
+          "left": "75 km/h × 2 h",
+          "right": "150 km"
+        },
+        {
+          "left": "180 km : 3 h",
+          "right": "60 km/h"
+        }
+      ],
+      "explanation": "Tỉ số phần trăm và chuyển động đều."
+    },
+    {
+      "id": "l5_c1_t_sx_001",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các số thập phân sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
+      "items": [
+        "3,5",
+        "2,8",
+        "4,1",
+        "3,09"
+      ],
+      "answer": "2,8; 3,09; 3,5; 4,1",
+      "explanation": "2,8 < 3,09 < 3,5 < 4,1."
+    },
+    {
+      "id": "l5_c1_t_sx_002",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các số sau theo thứ tự TỪ LỚN ĐẾN BÉ:",
+      "items": [
+        "0,75",
+        "0,5",
+        "0,9",
+        "0,25"
+      ],
+      "answer": "0,9; 0,75; 0,5; 0,25",
+      "explanation": "0,9 > 0,75 > 0,5 > 0,25."
+    },
+    {
+      "id": "l5_c1_t_sx_003",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các số thập phân sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
+      "items": [
+        "5,4",
+        "3,9",
+        "6,2",
+        "4,08"
+      ],
+      "answer": "3,9; 4,08; 5,4; 6,2",
+      "explanation": "3,9 < 4,08 < 5,4 < 6,2."
+    },
+    {
+      "id": "l5_c1_t_sx_004",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các số sau theo thứ tự TỪ LỚN ĐẾN BÉ:",
+      "items": [
+        "0,85",
+        "0,6",
+        "0,95",
+        "0,25"
+      ],
+      "answer": "0,95; 0,85; 0,6; 0,25",
+      "explanation": "0,95 > 0,85 > 0,6 > 0,25."
+    },
+    {
+      "id": "l5_c1_v_tn_001",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào sau đây ĐỒNG NGHĨA với từ \"tổ quốc\"?",
+      "options": [
+        "non sông",
+        "rừng núi",
+        "thành phố",
+        "biển khơi"
+      ],
+      "answer": 0,
+      "explanation": "\"non sông\" / \"đất nước\" đồng nghĩa với \"tổ quốc\"."
+    },
+    {
+      "id": "l5_c1_v_tn_002",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ \"chân\" trong cụm từ nào mang nghĩa GỐC?",
+      "options": [
+        "chân bàn",
+        "chân người",
+        "chân núi",
+        "chân mây"
+      ],
+      "answer": 1,
+      "explanation": "\"chân người\" là nghĩa gốc chỉ bộ phận cơ thể."
+    },
+    {
+      "id": "l5_c1_v_tn_003",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Cặp từ \"sáng – tối\" là cặp từ:",
+      "options": [
+        "Đồng nghĩa",
+        "Đồng âm",
+        "Trái nghĩa",
+        "Nhiều nghĩa"
+      ],
+      "answer": 2,
+      "explanation": "\"sáng\" và \"tối\" trái nghĩa nhau."
+    },
+    {
+      "id": "l5_c1_v_tn_004",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trong câu: \"Vì trời mưa to nên đường trơn trượt.\", cặp quan hệ từ biểu thị quan hệ gì?",
+      "options": [
+        "Tương phản",
+        "Giả thiết – kết quả",
+        "Tăng tiến",
+        "Nguyên nhân – kết quả"
+      ],
+      "answer": 3,
+      "explanation": "\"Vì ... nên ...\" chỉ quan hệ nguyên nhân – kết quả."
+    },
+    {
+      "id": "l5_c1_v_tn_005",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ \"đá\" trong \"quả bóng đá\" và \"hòn đá\" là cặp từ:",
+      "options": [
+        "Đồng âm",
+        "Đồng nghĩa",
+        "Trái nghĩa",
+        "Gần nghĩa"
+      ],
+      "answer": 0,
+      "explanation": "Phát âm giống nhau nhưng nghĩa khác hẳn nhau."
+    },
+    {
+      "id": "l5_c1_v_tn_006",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào viết ĐÚNG chính tả?",
+      "options": [
+        "sáng sủa",
+        "xáng sủa",
+        "sáng xủa",
+        "xáng xủa"
+      ],
+      "answer": 0,
+      "explanation": "\"sáng sủa\" viết đúng chính tả."
+    },
+    {
+      "id": "l5_c1_v_tn_007",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Chủ ngữ trong câu: \"Những tia nắng vàng rực rỡ chiếu qua kẽ lá.\" là:",
+      "options": [
+        "chiếu qua kẽ lá",
+        "kẽ lá",
+        "Những tia nắng vàng rực rỡ",
+        "nắng vàng"
+      ],
+      "answer": 2,
+      "explanation": "\"Những tia nắng vàng rực rỡ\" là chủ ngữ."
+    },
+    {
+      "id": "l5_c1_v_tn_008",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Biện pháp tu từ trong câu: \"Mùa xuân, cây cối khoác lên mình chiếc áo xanh mướt.\" là:",
+      "options": [
+        "So sánh",
+        "Điệp ngữ",
+        "Nói quá",
+        "Nhân hóa"
+      ],
+      "answer": 3,
+      "explanation": "Cây cối được nhân hóa qua hành động \"khoác lên mình chiếc áo\"."
+    },
+    {
+      "id": "l5_c1_v_tn_009",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào sau đây ĐỒNG NGHĨA với từ \"đất nước\"?",
+      "options": [
+        "giang sơn",
+        "đồi núi",
+        "thành phố",
+        "biển cả"
+      ],
+      "answer": 0,
+      "explanation": "\"giang sơn\" đồng nghĩa với \"đất nước\"."
+    },
+    {
+      "id": "l5_c1_v_tn_010",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ \"mắt\" trong cụm từ nào mang nghĩa GỐC?",
+      "options": [
+        "mắt lưới",
+        "mắt người",
+        "mắt dứa",
+        "mắt tre"
+      ],
+      "answer": 1,
+      "explanation": "\"mắt người\" là nghĩa gốc."
+    },
+    {
+      "id": "l5_c1_v_tn_011",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Cặp từ \"cao – thấp\" là cặp từ:",
+      "options": [
+        "Đồng nghĩa",
+        "Đồng âm",
+        "Trái nghĩa",
+        "Nhiều nghĩa"
+      ],
+      "answer": 2,
+      "explanation": "\"cao\" và \"thấp\" trái nghĩa."
+    },
+    {
+      "id": "l5_c1_v_tn_012",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trong câu: \"Tuy trời rét đậm nhưng các bạn vẫn đến lớp đầy đủ.\", cặp quan hệ từ biểu thị quan hệ gì?",
+      "options": [
+        "Nguyên nhân – kết quả",
+        "Giả thiết – kết quả",
+        "Tăng tiến",
+        "Tương phản"
+      ],
+      "answer": 3,
+      "explanation": "\"Tuy ... nhưng ...\" biểu thị quan hệ tương phản."
+    },
+    {
+      "id": "l5_c1_v_tn_013",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ \"bay\" trong \"chim bay\" và \"bay màu\" là cặp từ:",
+      "options": [
+        "Nhiều nghĩa",
+        "Đồng nghĩa",
+        "Trái nghĩa",
+        "Đồng âm"
+      ],
+      "answer": 0,
+      "explanation": "Từ nhiều nghĩa (nghĩa gốc và nghĩa chuyển)."
+    },
+    {
+      "id": "l5_c1_v_tn_014",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào viết ĐÚNG chính tả?",
+      "options": [
+        "trung thực",
+        "chủng thực",
+        "trung xực",
+        "chủng xực"
+      ],
+      "answer": 0,
+      "explanation": "\"trung thực\" viết đúng chính tả."
+    },
+    {
+      "id": "l5_c1_v_tn_015",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Chủ ngữ trong câu: \"Những ngọn gió mát rượi thổi qua cánh đồng.\" là:",
+      "options": [
+        "thổi qua cánh đồng",
+        "cánh đồng",
+        "Những ngọn gió mát rượi",
+        "gió mát"
+      ],
+      "answer": 2,
+      "explanation": "\"Những ngọn gió mát rượi\" là chủ ngữ."
+    },
+    {
+      "id": "l5_c1_v_tn_016",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Biện pháp tu từ trong câu: \"Mùa thu, nắng vàng trải lụa trên mặt hồ.\" là:",
+      "options": [
+        "So sánh",
+        "Điệp ngữ",
+        "Nói quá",
+        "Nhân hóa"
+      ],
+      "answer": 3,
+      "explanation": "Nhân hóa qua hành động trải lụa."
+    },
+    {
+      "id": "l5_c1_v_chon_001",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ ĐỒNG NGHĨA với \"học tập\":",
+      "options": [
+        "học hành",
+        "học hỏi",
+        "rèn luyện",
+        "vui chơi"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"vui chơi\" không đồng nghĩa với học tập."
+    },
+    {
+      "id": "l5_c1_v_chon_002",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các cặp từ TRÁI NGHĨA:",
+      "options": [
+        "cao – thấp",
+        "chăm chỉ – lười biếng",
+        "dũng cảm – nhút nhát",
+        "xinh đẹp – xinh xắn"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"xinh đẹp – xinh xắn\" là đồng nghĩa."
+    },
+    {
+      "id": "l5_c1_v_chon_003",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các cụm từ có từ \"mắt\" mang nghĩa CHUYỂN:",
+      "options": [
+        "mắt lưới",
+        "mắt dứa",
+        "mắt tre",
+        "mắt người"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"mắt người\" mang nghĩa gốc."
+    },
+    {
+      "id": "l5_c1_v_chon_004",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các cặp quan hệ từ biểu thị NGUYÊN NHÂN – KẾT QUẢ:",
+      "options": [
+        "Vì ... nên ...",
+        "Do ... nên ...",
+        "Nhờ ... mà ...",
+        "Tuy ... nhưng ..."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"Tuy ... nhưng ...\" biểu thị quan hệ tương phản."
+    },
+    {
+      "id": "l5_c1_v_chon_005",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ ĐỒNG NGHĨA với \"dũng cảm\":",
+      "options": [
+        "gan dạ",
+        "anh dũng",
+        "quả cảm",
+        "nhút nhát"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"nhút nhát\" trái nghĩa."
+    },
+    {
+      "id": "l5_c1_v_chon_006",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các cặp từ TRÁI NGHĨA:",
+      "options": [
+        "đoàn kết – chia rẽ",
+        "hòa bình – chiến tranh",
+        "giàu – nghèo",
+        "siêng năng – chăm chỉ"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"siêng năng – chăm chỉ\" là đồng nghĩa."
+    },
+    {
+      "id": "l5_c1_v_chon_007",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các cụm từ có từ \"mũi\" mang nghĩa CHUYỂN:",
+      "options": [
+        "mũi thuyền",
+        "mũi đất",
+        "mũi dao",
+        "mũi người"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"mũi người\" mang nghĩa gốc."
+    },
+    {
+      "id": "l5_c1_v_chon_008",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các cặp quan hệ từ biểu thị TƯƠNG PHẢN / TĂNG TIẾN:",
+      "options": [
+        "Tuy ... nhưng ...",
+        "Dù ... nhưng ...",
+        "Không những ... mà còn ...",
+        "Vì ... nên ..."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"Vì ... nên ...\" là nguyên nhân – kết quả."
+    },
+    {
+      "id": "l5_c1_v_dt_001",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền quan hệ từ thích hợp vào câu: \"___ trời mưa nên đường trơn.\"",
+      "answer": "Vì",
+      "acceptedAnswers": [
+        "Vì",
+        "Do",
+        "vì",
+        "do"
+      ],
+      "explanation": "Cặp quan hệ từ \"Vì ... nên ...\"."
+    },
+    {
+      "id": "l5_c1_v_dt_002",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền từ TRÁI NGHĨA với \"hòa bình\" (gồm 2 tiếng): \"Nhân loại luôn yêu hòa bình và ghét ___.\"",
+      "answer": "chiến tranh",
+      "acceptedAnswers": [
+        "chiến tranh"
+      ],
+      "explanation": "Trái nghĩa với \"hòa bình\" là \"chiến tranh\"."
+    },
+    {
+      "id": "l5_c1_v_dt_004",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền \"ch\" hoặc \"tr\" vào chỗ trống: \"___uyền thống hiếu học.\"",
+      "answer": "tr",
+      "acceptedAnswers": [
+        "tr",
+        "Tr"
+      ],
+      "explanation": "\"truyền thống\" viết với tr."
+    },
+    {
+      "id": "l5_c1_v_dt_005",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền quan hệ từ thích hợp vào câu: \"___ trời rét nhưng bé vẫn đi học.\"",
+      "answer": "Tuy",
+      "acceptedAnswers": [
+        "Tuy",
+        "Dù",
+        "tuy",
+        "dù"
+      ],
+      "explanation": "Cặp quan hệ từ \"Tuy ... nhưng ...\"."
+    },
+    {
+      "id": "l5_c1_v_dt_006",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền từ TRÁI NGHĨA với \"chia rẽ\" (gồm 2 tiếng): \"Cả lớp luôn ___.\"",
+      "answer": "đoàn kết",
+      "acceptedAnswers": [
+        "đoàn kết"
+      ],
+      "explanation": "Trái nghĩa với \"chia rẽ\" là \"đoàn kết\"."
+    },
+    {
+      "id": "l5_c1_v_dt_007",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền \"s\" hoặc \"x\" vào chỗ trống: \"___ứng đáng được khen.\"",
+      "answer": "x",
+      "acceptedAnswers": [
+        "x",
+        "X"
+      ],
+      "explanation": "\"xứng đáng\" viết với x."
+    },
+    {
+      "id": "l5_c1_v_dt_008",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền \"ch\" hoặc \"tr\" vào chỗ trống: \"___ân thành giúp đỡ.\"",
+      "answer": "ch",
+      "acceptedAnswers": [
+        "ch",
+        "Ch"
+      ],
+      "explanation": "\"chân thành\" viết với ch."
+    },
+    {
+      "id": "l5_c1_v_noi_001",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối cặp từ ở cột trái với đúng loại quan hệ từ vựng ở cột phải:",
+      "pairs": [
+        {
+          "left": "tổ quốc – đất nước",
+          "right": "Đồng nghĩa (quốc gia)"
+        },
+        {
+          "left": "sáng – tối",
+          "right": "Trái nghĩa (ánh sáng)"
+        },
+        {
+          "left": "đá bóng – hòn đá",
+          "right": "Đồng âm (khác nghĩa)"
+        },
+        {
+          "left": "mũi người – mũi thuyền",
+          "right": "Nhiều nghĩa (nghĩa gốc - chuyển)"
+        }
+      ],
+      "explanation": "Phân loại nghĩa của từ lớp 5."
+    },
+    {
+      "id": "l5_c1_v_noi_002",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối cặp quan hệ từ ở cột trái với ý nghĩa đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "Vì ... nên ...",
+          "right": "Nguyên nhân – kết quả"
+        },
+        {
+          "left": "Tuy ... nhưng ...",
+          "right": "Tương phản"
+        },
+        {
+          "left": "Nếu ... thì ...",
+          "right": "Giả thiết – kết quả"
+        },
+        {
+          "left": "Không những ... mà còn ...",
+          "right": "Tăng tiến"
+        }
+      ],
+      "explanation": "Các cặp quan hệ từ lớp 5."
+    },
+    {
+      "id": "l5_c1_v_noi_003",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối cặp từ ở cột trái với đúng loại quan hệ từ vựng ở cột phải:",
+      "pairs": [
+        {
+          "left": "đất nước – giang sơn",
+          "right": "Đồng nghĩa (đất đai)"
+        },
+        {
+          "left": "cao – thấp",
+          "right": "Trái nghĩa (chiều cao)"
+        },
+        {
+          "left": "đồng – tiền đồng",
+          "right": "Nhiều nghĩa (nghĩa gốc - chuyển)"
+        },
+        {
+          "left": "sao – ngôi sao",
+          "right": "Đồng âm (khác nghĩa)"
+        }
+      ],
+      "explanation": "Phân loại nghĩa của từ lớp 5."
+    },
+    {
+      "id": "l5_c1_v_noi_004",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối cặp quan hệ từ ở cột trái với ý nghĩa đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "Dù ... nhưng ...",
+          "right": "Tương phản"
+        },
+        {
+          "left": "Do ... nên ...",
+          "right": "Nguyên nhân – kết quả"
+        },
+        {
+          "left": "Hễ ... thì ...",
+          "right": "Điều kiện – kết quả"
+        },
+        {
+          "left": "Chẳng những ... mà còn ...",
+          "right": "Tăng tiến"
+        }
+      ],
+      "explanation": "Quan hệ từ lớp 5."
+    },
+    {
+      "id": "l5_c1_v_sx_001",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành một câu ghép hoàn chỉnh:",
+      "items": [
+        "nên",
+        "Vì trời mưa to",
+        "trơn trượt.",
+        "đường"
+      ],
+      "answer": "Vì trời mưa to nên đường trơn trượt.",
+      "explanation": "Câu ghép nguyên nhân – kết quả."
+    },
+    {
+      "id": "l5_c1_v_sx_002",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "chiếc áo xanh mướt.",
+        "khoác",
+        "Cây cối",
+        "mùa xuân"
+      ],
+      "answer": "Cây cối mùa xuân khoác chiếc áo xanh mướt.",
+      "explanation": "Câu nhân hóa hoàn chỉnh."
+    },
+    {
+      "id": "l5_c1_v_sx_003",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành một câu ghép hoàn chỉnh:",
+      "items": [
+        "nhưng",
+        "Tuy trời rét đậm",
+        "đến lớp.",
+        "bé vẫn"
+      ],
+      "answer": "Tuy trời rét đậm nhưng bé vẫn đến lớp.",
+      "explanation": "Câu ghép tương phản."
+    },
+    {
+      "id": "l5_c1_v_sx_004",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "mặt hồ.",
+        "trải lụa",
+        "Nắng vàng",
+        "trên"
+      ],
+      "answer": "Nắng vàng trải lụa trên mặt hồ.",
+      "explanation": "Câu nhân hóa hoàn chỉnh."
+    },
+    {
+      "id": "l5_c1_tta_tn_001",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is 12.5 + 7.8?",
+      "options": [
+        "19.3",
+        "20.3",
+        "20.2",
+        "21.3"
+      ],
+      "answer": 1,
+      "explanation": "12.5 + 7.8 = 20.3."
+    },
+    {
+      "id": "l5_c1_tta_tn_002",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "3.2 km equals how many metres?",
+      "options": [
+        "32 m",
+        "320 m",
+        "3200 m",
+        "3020 m"
+      ],
+      "answer": 2,
+      "explanation": "3.2 × 1000 = 3200 m."
+    },
+    {
+      "id": "l5_c1_tta_tn_003",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "What is 16.8 : 4?",
+      "options": [
+        "4.1",
+        "4.4",
+        "4.02",
+        "4.2"
+      ],
+      "answer": 3,
+      "explanation": "16.8 : 4 = 4.2."
+    },
+    {
+      "id": "l5_c1_tta_tn_004",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "What is 25% of 200?",
+      "options": [
+        "50",
+        "40",
+        "25",
+        "100"
+      ],
+      "answer": 0,
+      "explanation": "200 × 0.25 = 50."
+    },
+    {
+      "id": "l5_c1_tta_tn_005",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "A car goes 60 km/h for 2 hours. Find the distance.",
+      "options": [
+        "30 km",
+        "120 km",
+        "100 km",
+        "62 km"
+      ],
+      "answer": 1,
+      "explanation": "60 × 2 = 120 km."
+    },
+    {
+      "id": "l5_c1_tta_tn_006",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the area of a rectangle 15 m long and 9 m wide.",
+      "options": [
+        "48 m²",
+        "125 m²",
+        "145 m²",
+        "135 m²"
+      ],
+      "answer": 3,
+      "explanation": "15 × 9 = 135 m²."
+    },
+    {
+      "id": "l5_c1_tta_tn_007",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is 18.6 + 9.7?",
+      "options": [
+        "27.3",
+        "28.3",
+        "28.2",
+        "29.3"
+      ],
+      "answer": 1,
+      "explanation": "18.6 + 9.7 = 28.3."
+    },
+    {
+      "id": "l5_c1_tta_tn_008",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "4.8 km equals how many metres?",
+      "options": [
+        "48 m",
+        "480 m",
+        "4800 m",
+        "4080 m"
+      ],
+      "answer": 2,
+      "explanation": "4.8 × 1000 = 4800 m."
+    },
+    {
+      "id": "l5_c1_tta_tn_009",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "What is 24.6 : 6?",
+      "options": [
+        "4.01",
+        "4.3",
+        "4.2",
+        "4.1"
+      ],
+      "answer": 3,
+      "explanation": "24.6 : 6 = 4.1."
+    },
+    {
+      "id": "l5_c1_tta_tn_010",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "What is 25% of 300?",
+      "options": [
+        "75",
+        "60",
+        "50",
+        "150"
+      ],
+      "answer": 0,
+      "explanation": "300 × 0.25 = 75."
+    },
+    {
+      "id": "l5_c1_tta_tn_011",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "A car goes 75 km/h for 2 hours. Find the distance.",
+      "options": [
+        "120 km",
+        "150 km",
+        "130 km",
+        "77 km"
+      ],
+      "answer": 1,
+      "explanation": "75 × 2 = 150 km."
+    },
+    {
+      "id": "l5_c1_tta_tn_012",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the area of a rectangle 18 m long and 12 m wide.",
+      "options": [
+        "60 m²",
+        "206 m²",
+        "210 m²",
+        "216 m²"
+      ],
+      "answer": 3,
+      "explanation": "18 × 12 = 216 m²."
+    },
+    {
+      "id": "l5_c1_tta_chon_001",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL equal decimals:",
+      "options": [
+        "2.5",
+        "2.50",
+        "2.500",
+        "2.05"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "2.05 is not equal to 2.5."
+    },
+    {
+      "id": "l5_c1_tta_chon_002",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL fractions equal to 50%:",
+      "options": [
+        "1/2",
+        "2/4",
+        "5/10",
+        "3/5"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "3/5 = 60%."
+    },
+    {
+      "id": "l5_c1_tta_chon_003",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL equal decimals:",
+      "options": [
+        "4.8",
+        "4.80",
+        "4.800",
+        "4.08"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "4.08 is not equal to 4.8."
+    },
+    {
+      "id": "l5_c1_tta_chon_004",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL fractions equal to 25%:",
+      "options": [
+        "2/8",
+        "25/100",
+        "3/12",
+        "1/2"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1/2 = 50%."
+    },
+    {
+      "id": "l5_c1_tta_dt_001",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Calculate: 45.6 - 18.9 = ? (Number only)",
+      "answer": "26.7",
+      "acceptedAnswers": [
+        "26.7",
+        "26,7"
+      ],
+      "explanation": "45.6 - 18.9 = 26.7."
+    },
+    {
+      "id": "l5_c1_tta_dt_002",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Calculate: 2.5 × 100 = ? (Number only)",
+      "answer": "250",
+      "acceptedAnswers": [
+        "250"
+      ],
+      "explanation": "250."
+    },
+    {
+      "id": "l5_c1_tta_dt_003",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "What is 50% of 80? (Number only)",
+      "answer": "40",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "explanation": "40."
+    },
+    {
+      "id": "l5_c1_tta_dt_004",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Find the area of a square with side 12 cm. (Number only)",
+      "answer": "144",
+      "acceptedAnswers": [
+        "144"
+      ],
+      "explanation": "12 × 12 = 144."
+    },
+    {
+      "id": "l5_c1_tta_dt_005",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Calculate: 62.4 - 27.8 = ? (Number only)",
+      "answer": "34.6",
+      "acceptedAnswers": [
+        "34.6",
+        "34,6"
+      ],
+      "explanation": "62.4 - 27.8 = 34.6."
+    },
+    {
+      "id": "l5_c1_tta_dt_006",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Calculate: 3.8 × 100 = ? (Number only)",
+      "answer": "380",
+      "acceptedAnswers": [
+        "380"
+      ],
+      "explanation": "380."
+    },
+    {
+      "id": "l5_c1_tta_dt_007",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "What is 50% of 120? (Number only)",
+      "answer": "60",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "explanation": "60."
+    },
+    {
+      "id": "l5_c1_tta_dt_008",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Find the area of a square with side 14 cm. (Number only)",
+      "answer": "196",
+      "acceptedAnswers": [
+        "196"
+      ],
+      "explanation": "14 × 14 = 196."
+    },
+    {
+      "id": "l5_c1_tta_noi_001",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each fraction with its decimal:",
+      "pairs": [
+        {
+          "left": "1/2",
+          "right": "0.5"
+        },
+        {
+          "left": "1/4",
+          "right": "0.25"
+        },
+        {
+          "left": "3/4",
+          "right": "0.75"
+        },
+        {
+          "left": "1/5",
+          "right": "0.2"
+        }
+      ],
+      "explanation": "Fractions and decimals."
+    },
+    {
+      "id": "l5_c1_tta_noi_002",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each formula with its meaning:",
+      "pairs": [
+        {
+          "left": "s = v × t",
+          "right": "Distance"
+        },
+        {
+          "left": "v = s : t",
+          "right": "Speed"
+        },
+        {
+          "left": "t = s : v",
+          "right": "Time"
+        },
+        {
+          "left": "S = a × a",
+          "right": "Square area"
+        }
+      ],
+      "explanation": "Formulas."
+    },
+    {
+      "id": "l5_c1_tta_noi_003",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each calculation with its answer:",
+      "pairs": [
+        {
+          "left": "18.6 + 9.7",
+          "right": "28.3"
+        },
+        {
+          "left": "62.4 - 27.8",
+          "right": "34.6"
+        },
+        {
+          "left": "24.6 : 6",
+          "right": "4.1"
+        },
+        {
+          "left": "3.8 × 100",
+          "right": "380"
+        }
+      ],
+      "explanation": "Decimal math."
+    },
+    {
+      "id": "l5_c1_tta_noi_004",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each problem with its answer:",
+      "pairs": [
+        {
+          "left": "25% of 300",
+          "right": "75"
+        },
+        {
+          "left": "50% of 120",
+          "right": "60"
+        },
+        {
+          "left": "75 km/h × 2 h",
+          "right": "150 km"
+        },
+        {
+          "left": "180 km : 3 h",
+          "right": "60 km/h"
+        }
+      ],
+      "explanation": "Percentages and speed."
+    },
+    {
+      "id": "l5_c1_tta_sx_001",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these decimals from SMALLEST to LARGEST:",
+      "items": [
+        "3.5",
+        "2.8",
+        "4.1",
+        "3.09"
+      ],
+      "answer": "2.8; 3.09; 3.5; 4.1",
+      "explanation": "Ascending."
+    },
+    {
+      "id": "l5_c1_tta_sx_002",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order these decimals from LARGEST to SMALLEST:",
+      "items": [
+        "0.75",
+        "0.5",
+        "0.9",
+        "0.25"
+      ],
+      "answer": "0.9; 0.75; 0.5; 0.25",
+      "explanation": "Descending."
+    },
+    {
+      "id": "l5_c1_tta_sx_003",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these decimals from SMALLEST to LARGEST:",
+      "items": [
+        "5.4",
+        "3.9",
+        "6.2",
+        "4.08"
+      ],
+      "answer": "3.9; 4.08; 5.4; 6.2",
+      "explanation": "Ascending."
+    },
+    {
+      "id": "l5_c1_tta_sx_004",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order these decimals from LARGEST to SMALLEST:",
+      "items": [
+        "0.85",
+        "0.6",
+        "0.95",
+        "0.25"
+      ],
+      "answer": "0.95; 0.85; 0.6; 0.25",
+      "explanation": "Descending."
+    },
+    {
+      "id": "l5_c1_a_tn_001",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'địa chỉ'?",
+      "options": [
+        "Address",
+        "Village",
+        "Country",
+        "City"
+      ],
+      "answer": 0,
+      "explanation": "Address."
+    },
+    {
+      "id": "l5_c1_a_tn_002",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is the opposite of 'crowded'?",
+      "options": [
+        "Quiet",
+        "Busy",
+        "Big",
+        "Noisy"
+      ],
+      "answer": 0,
+      "explanation": "Crowded <-> quiet."
+    },
+    {
+      "id": "l5_c1_a_tn_003",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'thành phố'?",
+      "options": [
+        "Town",
+        "Village",
+        "City",
+        "Tower"
+      ],
+      "answer": 2,
+      "explanation": "City."
+    },
+    {
+      "id": "l5_c1_a_tn_004",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'hằng ngày'?",
+      "options": [
+        "Weekly",
+        "Monthly",
+        "Yearly",
+        "Daily"
+      ],
+      "answer": 3,
+      "explanation": "Daily."
+    },
+    {
+      "id": "l5_c1_a_tn_005",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'What ___ your address?'",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "do"
+      ],
+      "answer": 0,
+      "explanation": "What is your address?"
+    },
+    {
+      "id": "l5_c1_a_tn_006",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'I live ___ 15 Nguyen Trai Street.'",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "to"
+      ],
+      "answer": 0,
+      "explanation": "At + house number."
+    },
+    {
+      "id": "l5_c1_a_tn_007",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'How ___ do you brush your teeth?'",
+      "options": [
+        "many",
+        "much",
+        "often",
+        "long"
+      ],
+      "answer": 2,
+      "explanation": "How often."
+    },
+    {
+      "id": "l5_c1_a_tn_008",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'I always ___ breakfast before school.'",
+      "options": [
+        "eats",
+        "eating",
+        "ate",
+        "eat"
+      ],
+      "answer": 3,
+      "explanation": "I eat."
+    },
+    {
+      "id": "l5_c1_a_tn_009",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "What is the opposite of 'modern'?",
+      "options": [
+        "Ancient",
+        "New",
+        "Tall",
+        "Fast"
+      ],
+      "answer": 0,
+      "explanation": "Modern <-> ancient."
+    },
+    {
+      "id": "l5_c1_a_tn_010",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'She lives ___ the second floor.'",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "to"
+      ],
+      "answer": 1,
+      "explanation": "On the second floor."
+    },
+    {
+      "id": "l5_c1_a_tn_011",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word has a different stress?",
+      "options": [
+        "CITY",
+        "VILLAGE",
+        "TOWER",
+        "ADDRESS"
+      ],
+      "answer": 3,
+      "explanation": "adDRESS has stress on 2nd syllable."
+    },
+    {
+      "id": "l5_c1_a_tn_012",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'He ___ goes to the library twice a week.'",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "usually"
+      ],
+      "answer": 3,
+      "explanation": "Adverb of frequency."
+    },
+    {
+      "id": "l5_c1_a_tn_013",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right answer: 'Do you live in a city?' — 'Yes, I ___.'",
+      "options": [
+        "do",
+        "does",
+        "am",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "Yes, I do."
+    },
+    {
+      "id": "l5_c1_a_tn_014",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right answer: 'Does she like her hometown?' — 'No, she ___.'",
+      "options": [
+        "don't",
+        "doesn't",
+        "isn't",
+        "aren't"
+      ],
+      "answer": 1,
+      "explanation": "No, she doesn't."
+    },
+    {
+      "id": "l5_c1_a_tn_015",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a place to live?",
+      "options": [
+        "Banana",
+        "Village",
+        "Town",
+        "City"
+      ],
+      "answer": 0,
+      "explanation": "Banana is a fruit."
+    },
+    {
+      "id": "l5_c1_a_tn_016",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a frequency adverb?",
+      "options": [
+        "Table",
+        "Always",
+        "Often",
+        "Sometimes"
+      ],
+      "answer": 0,
+      "explanation": "Table is a noun."
+    },
+    {
+      "id": "l5_c1_a_tn_017",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'I live at Tran Hung Dao Street.'",
+      "options": [
+        "I",
+        "live",
+        "at",
+        "Street"
+      ],
+      "answer": 2,
+      "explanation": "Use 'on' with street names without house number."
+    },
+    {
+      "id": "l5_c1_a_tn_018",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'She go to school every day.'",
+      "options": [
+        "She",
+        "school",
+        "every day",
+        "go"
+      ],
+      "answer": 3,
+      "explanation": "Use 'goes' with 'She'."
+    },
+    {
+      "id": "l5_c1_a_tn_019",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Nam reads 20 pages a day. In 5 days he reads:'",
+      "options": [
+        "100 pages",
+        "80 pages",
+        "120 pages",
+        "90 pages"
+      ],
+      "answer": 0,
+      "explanation": "20 × 5 = 100."
+    },
+    {
+      "id": "l5_c1_a_tn_020",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Train leaves at 7:15 and takes 45 minutes.' Arrives at:",
+      "options": [
+        "7:45",
+        "8:00",
+        "8:15",
+        "8:30"
+      ],
+      "answer": 1,
+      "explanation": "8:00."
+    },
+    {
+      "id": "l5_c1_a_tn_021",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right reply: 'What is your hometown like?'",
+      "options": [
+        "I'm fine.",
+        "It's 10:00.",
+        "It's small and quiet.",
+        "Yes, I do."
+      ],
+      "answer": 2,
+      "explanation": "Description reply."
+    },
+    {
+      "id": "l5_c1_a_tn_022",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete: '___ do you live with?' — 'My parents.'",
+      "options": [
+        "Where",
+        "When",
+        "What",
+        "Who"
+      ],
+      "answer": 3,
+      "explanation": "Who."
+    },
+    {
+      "id": "l5_c1_a_tn_023",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'We ___ football every afternoon.'",
+      "options": [
+        "play",
+        "plays",
+        "playing",
+        "played"
+      ],
+      "answer": 0,
+      "explanation": "We play."
+    },
+    {
+      "id": "l5_c1_a_tn_024",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'Hanoi is ___ than my village.'",
+      "options": [
+        "big",
+        "more big",
+        "bigger",
+        "biggest"
+      ],
+      "answer": 2,
+      "explanation": "Comparative -> bigger."
+    },
+    {
+      "id": "l5_c1_a_tn_025",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'đồng quê'?",
+      "options": [
+        "Countryside",
+        "City",
+        "Tower",
+        "Address"
+      ],
+      "answer": 0,
+      "explanation": "Countryside."
+    },
+    {
+      "id": "l5_c1_a_tn_026",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is the opposite of 'noisy'?",
+      "options": [
+        "Quiet",
+        "Crowded",
+        "Busy",
+        "Modern"
+      ],
+      "answer": 0,
+      "explanation": "Noisy <-> quiet."
+    },
+    {
+      "id": "l5_c1_a_tn_027",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'tòa tháp'?",
+      "options": [
+        "City",
+        "Village",
+        "Tower",
+        "Street"
+      ],
+      "answer": 2,
+      "explanation": "Tower."
+    },
+    {
+      "id": "l5_c1_a_tn_028",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'hằng tuần'?",
+      "options": [
+        "Daily",
+        "Monthly",
+        "Yearly",
+        "Weekly"
+      ],
+      "answer": 3,
+      "explanation": "Weekly."
+    },
+    {
+      "id": "l5_c1_a_tn_029",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'What ___ her address?'",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "do"
+      ],
+      "answer": 0,
+      "explanation": "What is her address?"
+    },
+    {
+      "id": "l5_c1_a_tn_030",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'She lives ___ 20 Tran Phu Street.'",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "to"
+      ],
+      "answer": 0,
+      "explanation": "At + house number."
+    },
+    {
+      "id": "l5_c1_a_tn_031",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'How ___ do you visit your grandparents?'",
+      "options": [
+        "many",
+        "much",
+        "often",
+        "long"
+      ],
+      "answer": 2,
+      "explanation": "How often."
+    },
+    {
+      "id": "l5_c1_a_tn_032",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'He sometimes ___ to the park.'",
+      "options": [
+        "going",
+        "went",
+        "go",
+        "goes"
+      ],
+      "answer": 3,
+      "explanation": "He goes."
+    },
+    {
+      "id": "l5_c1_a_tn_033",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "What is the opposite of 'small'?",
+      "options": [
+        "Large",
+        "Narrow",
+        "Short",
+        "Low"
+      ],
+      "answer": 0,
+      "explanation": "Small <-> large."
+    },
+    {
+      "id": "l5_c1_a_tn_034",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'They live ___ the third floor.'",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "to"
+      ],
+      "answer": 1,
+      "explanation": "On the third floor."
+    },
+    {
+      "id": "l5_c1_a_tn_035",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word has a different stress?",
+      "options": [
+        "RIVER",
+        "MOUNTAIN",
+        "FOREST",
+        "TODAY"
+      ],
+      "answer": 3,
+      "explanation": "toDAY has stress on 2nd syllable."
+    },
+    {
+      "id": "l5_c1_a_tn_036",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'We ___ go camping in summer.'",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "usually"
+      ],
+      "answer": 3,
+      "explanation": "Frequency adverb."
+    },
+    {
+      "id": "l5_c1_a_tn_037",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right answer: 'Does she live in a village?' — 'Yes, she ___.'",
+      "options": [
+        "does",
+        "do",
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "Yes, she does."
+    },
+    {
+      "id": "l5_c1_a_tn_038",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right answer: 'Do they like their town?' — 'No, they ___.'",
+      "options": [
+        "doesn't",
+        "don't",
+        "isn't",
+        "aren't"
+      ],
+      "answer": 1,
+      "explanation": "No, they don't."
+    },
+    {
+      "id": "l5_c1_a_tn_039",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a time phrase?",
+      "options": [
+        "Apple",
+        "Once a week",
+        "Twice a week",
+        "Every day"
+      ],
+      "answer": 0,
+      "explanation": "Apple is a fruit."
+    },
+    {
+      "id": "l5_c1_a_tn_040",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a place?",
+      "options": [
+        "Pencil",
+        "Countryside",
+        "Tower",
+        "Museum"
+      ],
+      "answer": 0,
+      "explanation": "Pencil is a school thing."
+    },
+    {
+      "id": "l5_c1_a_tn_041",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'She live on Le Loi Street.'",
+      "options": [
+        "She",
+        "on",
+        "live",
+        "Street"
+      ],
+      "answer": 2,
+      "explanation": "Use 'lives' with 'She'."
+    },
+    {
+      "id": "l5_c1_a_tn_042",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'How often you go swimming?'",
+      "options": [
+        "How",
+        "often",
+        "swimming",
+        "you go"
+      ],
+      "answer": 3,
+      "explanation": "Use 'do you go'."
+    },
+    {
+      "id": "l5_c1_a_tn_043",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Mai draws 4 pictures a day. In 6 days she draws:'",
+      "options": [
+        "24 pictures",
+        "20 pictures",
+        "28 pictures",
+        "18 pictures"
+      ],
+      "answer": 0,
+      "explanation": "4 × 6 = 24."
+    },
+    {
+      "id": "l5_c1_a_tn_044",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Bus leaves at 8:10 and takes 35 minutes.' Arrives at:",
+      "options": [
+        "8:35",
+        "8:45",
+        "8:55",
+        "9:00"
+      ],
+      "answer": 1,
+      "explanation": "8:45."
+    },
+    {
+      "id": "l5_c1_a_tn_045",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right reply: 'What is your city like?'",
+      "options": [
+        "I'm fine.",
+        "It's 9:00.",
+        "It's big and modern.",
+        "Yes, she does."
+      ],
+      "answer": 2,
+      "explanation": "Description."
+    },
+    {
+      "id": "l5_c1_a_tn_046",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete: '___ do you go to school with?' — 'My brother.'",
+      "options": [
+        "Where",
+        "When",
+        "What",
+        "Who"
+      ],
+      "answer": 3,
+      "explanation": "Who."
+    },
+    {
+      "id": "l5_c1_a_tn_047",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'They ___ chess every Sunday.'",
+      "options": [
+        "play",
+        "plays",
+        "playing",
+        "played"
+      ],
+      "answer": 0,
+      "explanation": "They play."
+    },
+    {
+      "id": "l5_c1_a_tn_048",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'My school is ___ than hers.'",
+      "options": [
+        "modern",
+        "more",
+        "more modern",
+        "most modern"
+      ],
+      "answer": 2,
+      "explanation": "Comparative -> more modern."
+    },
+    {
+      "id": "l5_c1_a_chon_001",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL PLACES TO LIVE:",
+      "options": [
+        "City",
+        "Town",
+        "Village",
+        "Pencil"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Pencil is a school thing."
+    },
+    {
+      "id": "l5_c1_a_chon_002",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL FREQUENCY ADVERBS:",
+      "options": [
+        "Always",
+        "Usually",
+        "Sometimes",
+        "Apple"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Apple is a fruit."
+    },
+    {
+      "id": "l5_c1_a_chon_003",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL CORRECT sentences:",
+      "options": [
+        "I live at 15 Le Loi Street.",
+        "She lives on the second floor.",
+        "How often do you read?",
+        "She go to school."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "She goes."
+    },
+    {
+      "id": "l5_c1_a_chon_004",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL OPPOSITE pairs:",
+      "options": [
+        "Crowded - Quiet",
+        "Modern - Ancient",
+        "Big - Small",
+        "Pen - Book"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Pen and book are school things."
+    },
+    {
+      "id": "l5_c1_a_chon_005",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL QUESTION WORDS:",
+      "options": [
+        "Who",
+        "Where",
+        "How often",
+        "Desk"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Desk is furniture."
+    },
+    {
+      "id": "l5_c1_a_chon_006",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL 2-SYLLABLE WORDS stressed on 1st syllable:",
+      "options": [
+        "CITY",
+        "VILLAGE",
+        "TOWER",
+        "ADDRESS"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "adDRESS -> 2nd."
+    },
+    {
+      "id": "l5_c1_a_chon_007",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL TRUE Q&A pairs:",
+      "options": [
+        "What's your address? - 15 Le Loi St.",
+        "How often? - Twice a week.",
+        "What's it like? - Small and quiet.",
+        "Who do you live with? - Blue."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Blue is a colour."
+    },
+    {
+      "id": "l5_c1_a_chon_008",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Read: 'Hoa studies 2 hours a day.' Choose ALL TRUE statements:",
+      "options": [
+        "In 5 days she studies 10 hours.",
+        "In 7 days she studies 14 hours.",
+        "In 1 day she studies 120 minutes.",
+        "In 3 days she studies 5 hours."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "3 × 2 = 6 hours."
+    },
+    {
+      "id": "l5_c1_a_chon_009",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL TIME PHRASES:",
+      "options": [
+        "Once a week",
+        "Twice a week",
+        "Every day",
+        "Book"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Book is a noun."
+    },
+    {
+      "id": "l5_c1_a_chon_010",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL PLACES:",
+      "options": [
+        "Countryside",
+        "Tower",
+        "Museum",
+        "Banana"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Banana is a fruit."
+    },
+    {
+      "id": "l5_c1_a_chon_011",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL CORRECT sentences:",
+      "options": [
+        "She lives at 20 Tran Phu Street.",
+        "They live on the third floor.",
+        "How often do you swim?",
+        "She live on Le Loi."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "She lives."
+    },
+    {
+      "id": "l5_c1_a_chon_012",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL OPPOSITE pairs:",
+      "options": [
+        "Noisy - Quiet",
+        "Large - Small",
+        "Modern - Ancient",
+        "Pen - Ruler"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Pen and ruler are school things."
+    },
+    {
+      "id": "l5_c1_a_chon_013",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL FREQUENCY ADVERBS:",
+      "options": [
+        "Always",
+        "Often",
+        "Usually",
+        "Table"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Table is furniture."
+    },
+    {
+      "id": "l5_c1_a_chon_014",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL WORDS stressed on 1st syllable:",
+      "options": [
+        "RIVER",
+        "MOUNTAIN",
+        "FOREST",
+        "TODAY"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "toDAY -> 2nd."
+    },
+    {
+      "id": "l5_c1_a_chon_015",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL TRUE Q&A pairs:",
+      "options": [
+        "What's your city like? - Big and modern.",
+        "Does she live in a village? - Yes, she does.",
+        "Do they like their town? - No, they don't.",
+        "How often? - Hanoi."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Hanoi is a city."
+    },
+    {
+      "id": "l5_c1_a_chon_016",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Read: 'Tom runs 3 km a day.' Choose ALL TRUE statements:",
+      "options": [
+        "In 4 days he runs 12 km.",
+        "In 5 days he runs 15 km.",
+        "In 2 days he runs 6 km.",
+        "In 3 days he runs 12 km."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "3 × 3 = 9 km."
+    },
+    {
+      "id": "l5_c1_a_dt_001",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'địa chỉ':",
+      "answer": "address",
+      "acceptedAnswers": [
+        "address",
+        "Address"
+      ],
+      "explanation": "Address."
+    },
+    {
+      "id": "l5_c1_a_dt_002",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'đông đúc':",
+      "answer": "crowded",
+      "acceptedAnswers": [
+        "crowded",
+        "Crowded"
+      ],
+      "explanation": "Crowded."
+    },
+    {
+      "id": "l5_c1_a_dt_003",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'hằng ngày':",
+      "answer": "daily",
+      "acceptedAnswers": [
+        "daily",
+        "Daily"
+      ],
+      "explanation": "Daily."
+    },
+    {
+      "id": "l5_c1_a_dt_004",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (at / in): I live ___ 15 Le Loi Street.",
+      "answer": "at",
+      "acceptedAnswers": [
+        "at"
+      ],
+      "explanation": "At."
+    },
+    {
+      "id": "l5_c1_a_dt_005",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (on / in): She lives ___ the second floor.",
+      "answer": "on",
+      "acceptedAnswers": [
+        "on"
+      ],
+      "explanation": "On."
+    },
+    {
+      "id": "l5_c1_a_dt_006",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (often / many): How ___ do you swim?",
+      "answer": "often",
+      "acceptedAnswers": [
+        "often"
+      ],
+      "explanation": "Often."
+    },
+    {
+      "id": "l5_c1_a_dt_007",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the opposite of 'modern':",
+      "answer": "ancient",
+      "acceptedAnswers": [
+        "ancient",
+        "Ancient"
+      ],
+      "explanation": "Ancient."
+    },
+    {
+      "id": "l5_c1_a_dt_009",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (goes / go): She ___ to school every day.",
+      "answer": "goes",
+      "acceptedAnswers": [
+        "goes"
+      ],
+      "explanation": "Goes."
+    },
+    {
+      "id": "l5_c1_a_dt_010",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (doesn't / don't): Does she like it? — No, she ___.",
+      "answer": "doesn't",
+      "acceptedAnswers": [
+        "doesn't"
+      ],
+      "explanation": "Doesn't."
+    },
+    {
+      "id": "l5_c1_a_dt_011",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (Who / Where): ___ do you live with?",
+      "answer": "Who",
+      "acceptedAnswers": [
+        "Who",
+        "who"
+      ],
+      "explanation": "Who."
+    },
+    {
+      "id": "l5_c1_a_dt_012",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (play / plays): We ___ football every afternoon.",
+      "answer": "play",
+      "acceptedAnswers": [
+        "play"
+      ],
+      "explanation": "Play."
+    },
+    {
+      "id": "l5_c1_a_dt_013",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'đồng quê':",
+      "answer": "countryside",
+      "acceptedAnswers": [
+        "countryside",
+        "Countryside"
+      ],
+      "explanation": "Countryside."
+    },
+    {
+      "id": "l5_c1_a_dt_014",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'tòa tháp':",
+      "answer": "tower",
+      "acceptedAnswers": [
+        "tower",
+        "Tower"
+      ],
+      "explanation": "Tower."
+    },
+    {
+      "id": "l5_c1_a_dt_015",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'hằng tuần':",
+      "answer": "weekly",
+      "acceptedAnswers": [
+        "weekly",
+        "Weekly"
+      ],
+      "explanation": "Weekly."
+    },
+    {
+      "id": "l5_c1_a_dt_016",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (at / on): She lives ___ 20 Tran Phu Street.",
+      "answer": "at",
+      "acceptedAnswers": [
+        "at"
+      ],
+      "explanation": "At."
+    },
+    {
+      "id": "l5_c1_a_dt_017",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (on / at): They live ___ the third floor.",
+      "answer": "on",
+      "acceptedAnswers": [
+        "on"
+      ],
+      "explanation": "On."
+    },
+    {
+      "id": "l5_c1_a_dt_018",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (often / much): How ___ do you visit Grandma?",
+      "answer": "often",
+      "acceptedAnswers": [
+        "often"
+      ],
+      "explanation": "Often."
+    },
+    {
+      "id": "l5_c1_a_dt_019",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the opposite of 'noisy':",
+      "answer": "quiet",
+      "acceptedAnswers": [
+        "quiet",
+        "Quiet"
+      ],
+      "explanation": "Quiet."
+    },
+    {
+      "id": "l5_c1_a_dt_020",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the comparative of 'modern':",
+      "answer": "more modern",
+      "acceptedAnswers": [
+        "more modern"
+      ],
+      "explanation": "More modern."
+    },
+    {
+      "id": "l5_c1_a_dt_021",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (lives / live): She ___ in a big city.",
+      "answer": "lives",
+      "acceptedAnswers": [
+        "lives"
+      ],
+      "explanation": "Lives."
+    },
+    {
+      "id": "l5_c1_a_dt_022",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (don't / doesn't): Do they like it? — No, they ___.",
+      "answer": "don't",
+      "acceptedAnswers": [
+        "don't"
+      ],
+      "explanation": "Don't."
+    },
+    {
+      "id": "l5_c1_a_dt_023",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (Who / Where): ___ do you go with?",
+      "answer": "Who",
+      "acceptedAnswers": [
+        "Who",
+        "who"
+      ],
+      "explanation": "Who."
+    },
+    {
+      "id": "l5_c1_a_dt_024",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (play / plays): They ___ chess every Sunday.",
+      "answer": "play",
+      "acceptedAnswers": [
+        "play"
+      ],
+      "explanation": "Play."
+    },
+    {
+      "id": "l5_c1_a_noi_001",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match places with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "City",
+          "right": "Thành phố"
+        },
+        {
+          "left": "Town",
+          "right": "Thị trấn"
+        },
+        {
+          "left": "Village",
+          "right": "Làng quê"
+        },
+        {
+          "left": "Tower",
+          "right": "Tòa tháp"
+        }
+      ],
+      "explanation": "Places."
+    },
+    {
+      "id": "l5_c1_a_noi_002",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match frequency words with meanings:",
+      "pairs": [
+        {
+          "left": "Always",
+          "right": "Luôn luôn"
+        },
+        {
+          "left": "Usually",
+          "right": "Thường xuyên"
+        },
+        {
+          "left": "Often",
+          "right": "Thường"
+        },
+        {
+          "left": "Sometimes",
+          "right": "Thỉnh thoảng"
+        }
+      ],
+      "explanation": "Adverbs."
+    },
+    {
+      "id": "l5_c1_a_noi_003",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match prepositions with examples:",
+      "pairs": [
+        {
+          "left": "at",
+          "right": "15 Le Loi Street"
+        },
+        {
+          "left": "on",
+          "right": "the second floor"
+        },
+        {
+          "left": "in",
+          "right": "Hanoi"
+        },
+        {
+          "left": "with",
+          "right": "my parents"
+        }
+      ],
+      "explanation": "Prepositions."
+    },
+    {
+      "id": "l5_c1_a_noi_004",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match opposites:",
+      "pairs": [
+        {
+          "left": "Crowded",
+          "right": "Quiet"
+        },
+        {
+          "left": "Modern",
+          "right": "Ancient"
+        },
+        {
+          "left": "Big",
+          "right": "Small"
+        },
+        {
+          "left": "Busy",
+          "right": "Free"
+        }
+      ],
+      "explanation": "Opposites."
+    },
+    {
+      "id": "l5_c1_a_noi_005",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match questions with answers:",
+      "pairs": [
+        {
+          "left": "What's your address?",
+          "right": "15 Le Loi St."
+        },
+        {
+          "left": "What's it like?",
+          "right": "Small and quiet."
+        },
+        {
+          "left": "How often?",
+          "right": "Twice a week."
+        },
+        {
+          "left": "Who do you live with?",
+          "right": "My parents."
+        }
+      ],
+      "explanation": "Q&A."
+    },
+    {
+      "id": "l5_c1_a_noi_006",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match time phrases with meanings:",
+      "pairs": [
+        {
+          "left": "Once a week",
+          "right": "Một lần/tuần"
+        },
+        {
+          "left": "Twice a week",
+          "right": "Hai lần/tuần"
+        },
+        {
+          "left": "Every day",
+          "right": "Mỗi ngày"
+        },
+        {
+          "left": "Every evening",
+          "right": "Mỗi tối"
+        }
+      ],
+      "explanation": "Time phrases."
+    },
+    {
+      "id": "l5_c1_a_noi_007",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match verbs with singular -s forms:",
+      "pairs": [
+        {
+          "left": "live",
+          "right": "lives"
+        },
+        {
+          "left": "brush",
+          "right": "brushes"
+        },
+        {
+          "left": "watch",
+          "right": "watches"
+        },
+        {
+          "left": "study",
+          "right": "studies"
+        }
+      ],
+      "explanation": "Verb -s."
+    },
+    {
+      "id": "l5_c1_a_noi_008",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match words with stress patterns:",
+      "pairs": [
+        {
+          "left": "CITY",
+          "right": "Oo"
+        },
+        {
+          "left": "ADDRESS",
+          "right": "oO"
+        },
+        {
+          "left": "BEAUTIFUL",
+          "right": "Ooo"
+        },
+        {
+          "left": "TOMORROW",
+          "right": "oOo"
+        }
+      ],
+      "explanation": "CITY (Oo), ADDRESS (oO), BEAUTIFUL (Ooo), TOMORROW (oOo)."
+    },
+    {
+      "id": "l5_c1_a_noi_009",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match places with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Countryside",
+          "right": "Đồng quê"
+        },
+        {
+          "left": "Tower",
+          "right": "Tòa tháp"
+        },
+        {
+          "left": "Museum",
+          "right": "Bảo tàng"
+        },
+        {
+          "left": "Stadium",
+          "right": "Sân vận động"
+        }
+      ],
+      "explanation": "Places."
+    },
+    {
+      "id": "l5_c1_a_noi_010",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match adverbs with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Always",
+          "right": "Luôn luôn"
+        },
+        {
+          "left": "Usually",
+          "right": "Thường xuyên"
+        },
+        {
+          "left": "Sometimes",
+          "right": "Thỉnh thoảng"
+        },
+        {
+          "left": "Never",
+          "right": "Không bao giờ"
+        }
+      ],
+      "explanation": "Adverbs."
+    },
+    {
+      "id": "l5_c1_a_noi_011",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match prepositions with examples:",
+      "pairs": [
+        {
+          "left": "at",
+          "right": "20 Tran Phu Street"
+        },
+        {
+          "left": "on",
+          "right": "the third floor"
+        },
+        {
+          "left": "in",
+          "right": "Da Nang"
+        },
+        {
+          "left": "with",
+          "right": "my sister"
+        }
+      ],
+      "explanation": "Prepositions."
+    },
+    {
+      "id": "l5_c1_a_noi_012",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match opposites:",
+      "pairs": [
+        {
+          "left": "Noisy",
+          "right": "Quiet"
+        },
+        {
+          "left": "Large",
+          "right": "Small"
+        },
+        {
+          "left": "Modern",
+          "right": "Ancient"
+        },
+        {
+          "left": "Busy",
+          "right": "Free"
+        }
+      ],
+      "explanation": "Opposites."
+    },
+    {
+      "id": "l5_c1_a_noi_013",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match questions with answers:",
+      "pairs": [
+        {
+          "left": "What's your city like?",
+          "right": "Big and modern."
+        },
+        {
+          "left": "Does she live in a village?",
+          "right": "Yes, she does."
+        },
+        {
+          "left": "Do they like their town?",
+          "right": "No, they don't."
+        },
+        {
+          "left": "Who do you go with?",
+          "right": "My brother."
+        }
+      ],
+      "explanation": "Q&A."
+    },
+    {
+      "id": "l5_c1_a_noi_014",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match time phrases with meanings:",
+      "pairs": [
+        {
+          "left": "Once a month",
+          "right": "Một lần/tháng"
+        },
+        {
+          "left": "Twice a month",
+          "right": "Hai lần/tháng"
+        },
+        {
+          "left": "Every week",
+          "right": "Mỗi tuần"
+        },
+        {
+          "left": "Every morning",
+          "right": "Mỗi sáng"
+        }
+      ],
+      "explanation": "Time phrases."
+    },
+    {
+      "id": "l5_c1_a_noi_015",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match verbs with singular -s forms:",
+      "pairs": [
+        {
+          "left": "go",
+          "right": "goes"
+        },
+        {
+          "left": "do",
+          "right": "does"
+        },
+        {
+          "left": "fly",
+          "right": "flies"
+        },
+        {
+          "left": "try",
+          "right": "tries"
+        }
+      ],
+      "explanation": "Verb -s."
+    },
+    {
+      "id": "l5_c1_a_noi_016",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match words with stress patterns:",
+      "pairs": [
+        {
+          "left": "RIVER",
+          "right": "Oo"
+        },
+        {
+          "left": "TODAY",
+          "right": "oO"
+        },
+        {
+          "left": "HOLIDAY",
+          "right": "Ooo"
+        },
+        {
+          "left": "UMBRELLA",
+          "right": "oOo"
+        }
+      ],
+      "explanation": "RIVER (Oo), TODAY (oO), HOLIDAY (Ooo), UMBRELLA (oOo)."
+    },
+    {
+      "id": "l5_c1_a_sx_001",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "live",
+        "I",
+        "Street.",
+        "at 15 Le Loi"
+      ],
+      "answer": "I live at 15 Le Loi Street.",
+      "explanation": "Address."
+    },
+    {
+      "id": "l5_c1_a_sx_002",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "Hanoi",
+        "my village.",
+        "bigger",
+        "than"
+      ],
+      "answer": "Hanoi is bigger than my village.",
+      "explanation": "Comparative."
+    },
+    {
+      "id": "l5_c1_a_sx_003",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a question:",
+      "items": [
+        "often",
+        "How",
+        "brush your teeth?",
+        "do you"
+      ],
+      "answer": "How often do you brush your teeth?",
+      "explanation": "How often."
+    },
+    {
+      "id": "l5_c1_a_sx_004",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "lives",
+        "She",
+        "floor.",
+        "on the",
+        "second"
+      ],
+      "answer": "She lives on the second floor.",
+      "explanation": "Preposition on."
+    },
+    {
+      "id": "l5_c1_a_sx_005",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "always",
+        "I",
+        "before school.",
+        "eat breakfast"
+      ],
+      "answer": "I always eat breakfast before school.",
+      "explanation": "Routine."
+    },
+    {
+      "id": "l5_c1_a_sx_006",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a question:",
+      "items": [
+        "like?",
+        "What",
+        "hometown",
+        "is your"
+      ],
+      "answer": "What is your hometown like?",
+      "explanation": "Description."
+    },
+    {
+      "id": "l5_c1_a_sx_007",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a question:",
+      "items": [
+        "live",
+        "Who",
+        "with?",
+        "do you"
+      ],
+      "answer": "Who do you live with?",
+      "explanation": "Who question."
+    },
+    {
+      "id": "l5_c1_a_sx_008",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "goes",
+        "He",
+        "a week.",
+        "to the library",
+        "twice"
+      ],
+      "answer": "He goes to the library twice a week.",
+      "explanation": "Frequency."
+    },
+    {
+      "id": "l5_c1_a_sx_009",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "lives",
+        "She",
+        "Street.",
+        "at 20 Tran Phu"
+      ],
+      "answer": "She lives at 20 Tran Phu Street.",
+      "explanation": "Address."
+    },
+    {
+      "id": "l5_c1_a_sx_010",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "My school",
+        "hers.",
+        "more modern",
+        "than"
+      ],
+      "answer": "My school is more modern than hers.",
+      "explanation": "Comparative."
+    },
+    {
+      "id": "l5_c1_a_sx_011",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a question:",
+      "items": [
+        "often",
+        "How",
+        "visit your grandparents?",
+        "do you"
+      ],
+      "answer": "How often do you visit your grandparents?",
+      "explanation": "How often."
+    },
+    {
+      "id": "l5_c1_a_sx_012",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "live",
+        "They",
+        "floor.",
+        "on the",
+        "third"
+      ],
+      "answer": "They live on the third floor.",
+      "explanation": "Preposition on."
+    },
+    {
+      "id": "l5_c1_a_sx_013",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "sometimes",
+        "He",
+        "to the park.",
+        "goes"
+      ],
+      "answer": "He sometimes goes to the park.",
+      "explanation": "Routine."
+    },
+    {
+      "id": "l5_c1_a_sx_014",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a question:",
+      "items": [
+        "like?",
+        "What",
+        "city",
+        "is your"
+      ],
+      "answer": "What is your city like?",
+      "explanation": "Description."
+    },
+    {
+      "id": "l5_c1_a_sx_015",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a question:",
+      "items": [
+        "go",
+        "Who",
+        "with?",
+        "do you to school"
+      ],
+      "answer": "Who do you go to school with?",
+      "explanation": "Who question."
+    },
+    {
+      "id": "l5_c1_a_sx_016",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "play",
+        "They",
+        "Sunday.",
+        "chess",
+        "every"
+      ],
+      "answer": "They play chess every Sunday.",
+      "explanation": "Frequency."
+    }
+  ]
+}

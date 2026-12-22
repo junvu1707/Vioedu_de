@@ -1,0 +1,1976 @@
+{
+  "file": "l5c3",
+  "grade": 5,
+  "round": "c3",
+  "roundName": "Vòng cấp Xã/Phường",
+  "totalQuestions": 119,
+  "summary": {
+    "bySubject": {
+      "t": 24,
+      "v": 20,
+      "tta": 16,
+      "a": 59
+    },
+    "byType": {
+      "tn": 48,
+      "chon": 18,
+      "dt": 25,
+      "noi": 14,
+      "sx": 14
+    },
+    "byLevel": {
+      "NB-TH": 34,
+      "VD": 48,
+      "VDC": 37
+    }
+  },
+  "questions": [
+    {
+      "id": "l5_c3_t_tn_001",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tính nhẩm: 36,85 + 24,6 = ?",
+      "options": [
+        "60,45",
+        "61,45",
+        "61,55",
+        "62,45"
+      ],
+      "answer": 1,
+      "explanation": "36,85 + 24,60 = 61,45."
+    },
+    {
+      "id": "l5_c3_t_tn_002",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Diện tích hình tam giác có đáy 16 cm, chiều cao 12 cm là:",
+      "options": [
+        "96 cm²",
+        "192 cm²",
+        "28 cm²",
+        "56 cm²"
+      ],
+      "answer": 0,
+      "explanation": "S = (16 × 12) : 2 = 96 cm²."
+    },
+    {
+      "id": "l5_c3_t_tn_003",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Đổi đơn vị: 6,8 tấn bằng bao nhiêu ki-lô-gam?",
+      "options": [
+        "680 kg",
+        "6080 kg",
+        "6800 kg",
+        "68 000 kg"
+      ],
+      "answer": 2,
+      "explanation": "6,8 × 1000 = 6800 kg."
+    },
+    {
+      "id": "l5_c3_t_tn_004",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm 75% của 360:",
+      "options": [
+        "180",
+        "240",
+        "250",
+        "270"
+      ],
+      "answer": 3,
+      "explanation": "360 × 75 : 100 = 270."
+    },
+    {
+      "id": "l5_c3_t_tn_005",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Một ô tô đi với vận tốc 92 km/giờ trong 2 giờ. Quãng đường đi được là:",
+      "options": [
+        "184 km",
+        "174 km",
+        "164 km",
+        "94 km"
+      ],
+      "answer": 0,
+      "explanation": "92 × 2 = 184 km."
+    },
+    {
+      "id": "l5_c3_t_tn_006",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính: 68,4 : 6 = ?",
+      "options": [
+        "11,04",
+        "11,4",
+        "11,2",
+        "10,4"
+      ],
+      "answer": 1,
+      "explanation": "68,4 : 6 = 11,4."
+    },
+    {
+      "id": "l5_c3_t_tn_007",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Diện tích hình thang có hai đáy 14 cm, 10 cm và chiều cao 8 cm là:",
+      "options": [
+        "192 cm²",
+        "88 cm²",
+        "96 cm²",
+        "120 cm²"
+      ],
+      "answer": 2,
+      "explanation": "S = (14 + 10) × 8 : 2 = 96 cm²."
+    },
+    {
+      "id": "l5_c3_t_tn_008",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Một xe máy đi quãng đường 315 km trong 5 giờ. Vận tốc của xe là:",
+      "options": [
+        "55 km/giờ",
+        "60 km/giờ",
+        "65 km/giờ",
+        "63 km/giờ"
+      ],
+      "answer": 3,
+      "explanation": "315 : 5 = 63 km/giờ."
+    },
+    {
+      "id": "l5_c3_t_tn_009",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trung bình cộng của 250, 350 và 300 là:",
+      "options": [
+        "300",
+        "290",
+        "310",
+        "900"
+      ],
+      "answer": 0,
+      "explanation": "(250 + 350 + 300) : 3 = 300."
+    },
+    {
+      "id": "l5_c3_t_tn_010",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Một ô tô đi quãng đường 240 km với vận tốc 80 km/giờ. Thời gian đi là:",
+      "options": [
+        "2 giờ",
+        "3 giờ",
+        "4 giờ",
+        "5 giờ"
+      ],
+      "answer": 1,
+      "explanation": "t = 240 : 80 = 3 giờ."
+    },
+    {
+      "id": "l5_c3_t_chon_001",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các phép tính có kết quả bằng 36:",
+      "options": [
+        "7,2 × 5",
+        "18 × 2",
+        "50 - 14",
+        "7,2 × 4"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "7,2 × 4 = 28,8."
+    },
+    {
+      "id": "l5_c3_t_chon_002",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về đơn vị đo:",
+      "options": [
+        "8,4 kg = 8400 g",
+        "5 giờ 15 phút = 315 phút",
+        "245 : 100 = 2,45",
+        "1 ha = 1000 m²"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1 ha = 10 000 m²; kiểm tra lại vế 4: 1 km² = 100 ha là đúng nên đổi vế 4 thành '1 ha = 1000 m²'."
+    },
+    {
+      "id": "l5_c3_t_chon_003",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các tỉ số phần trăm bằng 0,75:",
+      "options": [
+        "75%",
+        "75/100",
+        "3/4",
+        "25%"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "25% = 0,25."
+    },
+    {
+      "id": "l5_c3_t_chon_004",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về hình học lớp 5:",
+      "options": [
+        "Diện tích hình chữ nhật 28 cm × 18 cm là 504 cm².",
+        "Chu vi hình vuông cạnh 19 cm là 76 cm.",
+        "Diện tích tam giác đáy 16 cm, cao 12 cm là 96 cm².",
+        "Diện tích hình thang = (đáy lớn + đáy bé) × cao."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Diện tích hình thang phải chia 2."
+    },
+    {
+      "id": "l5_c3_t_dt_001",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 95,5 - 48,75 = ? (Chỉ điền số)",
+      "answer": "46,75",
+      "acceptedAnswers": [
+        "46,75",
+        "46.75"
+      ],
+      "explanation": "95,5 - 48,75 = 46,75."
+    },
+    {
+      "id": "l5_c3_t_dt_002",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 5,65 × 100 = ? (Chỉ điền số)",
+      "answer": "565",
+      "acceptedAnswers": [
+        "565"
+      ],
+      "explanation": "5,65 × 100 = 565."
+    },
+    {
+      "id": "l5_c3_t_dt_003",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tìm 25% của 320 là bao nhiêu? (Chỉ điền số)",
+      "answer": "80",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "explanation": "320 × 25 : 100 = 80."
+    },
+    {
+      "id": "l5_c3_t_dt_004",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Diện tích hình vuông cạnh 19 cm là bao nhiêu cm²? (Chỉ điền số)",
+      "answer": "361",
+      "acceptedAnswers": [
+        "361"
+      ],
+      "explanation": "19 × 19 = 361 cm²."
+    },
+    {
+      "id": "l5_c3_t_dt_005",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Chu vi hình chữ nhật dài 28 cm, rộng 18 cm là bao nhiêu cm? (Chỉ điền số)",
+      "answer": "92",
+      "acceptedAnswers": [
+        "92"
+      ],
+      "explanation": "(28 + 18) × 2 = 92 cm."
+    },
+    {
+      "id": "l5_c3_t_dt_006",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Diện tích hình thang có đáy 14 cm, 10 cm và cao 8 cm là bao nhiêu cm²? (Chỉ điền số)",
+      "answer": "96",
+      "acceptedAnswers": [
+        "96"
+      ],
+      "explanation": "(14 + 10) × 8 : 2 = 96 cm²."
+    },
+    {
+      "id": "l5_c3_t_noi_001",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi phép tính ở cột trái với kết quả đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "36,85 + 24,6",
+          "right": "61,45"
+        },
+        {
+          "left": "95,5 - 48,75",
+          "right": "46,75"
+        },
+        {
+          "left": "68,4 : 6",
+          "right": "11,4"
+        },
+        {
+          "left": "5,65 × 100",
+          "right": "565"
+        }
+      ],
+      "explanation": "Tính toán số thập phân lớp 5."
+    },
+    {
+      "id": "l5_c3_t_noi_002",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi bài toán ở cột trái với đáp án đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "75% của 360",
+          "right": "270"
+        },
+        {
+          "left": "25% của 320",
+          "right": "80"
+        },
+        {
+          "left": "92 km/h × 2 h",
+          "right": "184 km"
+        },
+        {
+          "left": "315 km : 5 h",
+          "right": "63 km/h"
+        }
+      ],
+      "explanation": "Tỉ số phần trăm và chuyển động đều."
+    },
+    {
+      "id": "l5_c3_t_sx_001",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các số thập phân sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
+      "items": [
+        "11,4",
+        "5,65",
+        "61,45",
+        "2,45"
+      ],
+      "answer": "2,45; 5,65; 11,4; 61,45",
+      "explanation": "2,45 < 5,65 < 11,4 < 61,45."
+    },
+    {
+      "id": "l5_c3_t_sx_002",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các số thập phân sau theo thứ tự TỪ LỚN ĐẾN BÉ:",
+      "items": [
+        "0,45",
+        "0,82",
+        "0,99",
+        "0,31"
+      ],
+      "answer": "0,99; 0,82; 0,45; 0,31",
+      "explanation": "0,99 > 0,82 > 0,45 > 0,31."
+    },
+    {
+      "id": "l5_c3_v_tn_001",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trong câu: \"Mùa thu, gió heo may se lạnh.\", từ \"se lạnh\" thuộc từ loại nào?",
+      "options": [
+        "Danh từ",
+        "Động từ",
+        "Tính từ",
+        "Kết từ"
+      ],
+      "answer": 2,
+      "explanation": "\"se lạnh\" là tính từ."
+    },
+    {
+      "id": "l5_c3_v_tn_002",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào sau đây là ĐẠI TỪ?",
+      "options": [
+        "tươi đẹp",
+        "họ",
+        "chạy bộ",
+        "quê nhà"
+      ],
+      "answer": 1,
+      "explanation": "\"họ\" là đại từ nhân xưng."
+    },
+    {
+      "id": "l5_c3_v_tn_003",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Câu ghép: \"Càng lên cao, không khí càng loãng.\" biểu thị quan hệ gì?",
+      "options": [
+        "Nguyên nhân – kết quả",
+        "Tương phản",
+        "Điều kiện – kết quả",
+        "Tăng tiến"
+      ],
+      "answer": 3,
+      "explanation": "\"càng ... càng ...\" biểu thị quan hệ tăng tiến."
+    },
+    {
+      "id": "l5_c3_v_tn_004",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ \"đầu\" trong \"đầu nguồn\" và \"đầu người\" là hiện tượng:",
+      "options": [
+        "Từ nhiều nghĩa",
+        "Từ đồng âm",
+        "Từ trái nghĩa",
+        "Quan hệ từ"
+      ],
+      "answer": 0,
+      "explanation": "Mở rộng nghĩa từ bộ phận cơ thể sang vị trí mở đầu."
+    },
+    {
+      "id": "l5_c3_v_tn_005",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào viết ĐÚNG chính tả?",
+      "options": [
+        "trách nhiệm",
+        "chách nhiệm",
+        "trách nhệm",
+        "chách nhệm"
+      ],
+      "answer": 0,
+      "explanation": "\"trách nhiệm\" viết đúng chính tả."
+    },
+    {
+      "id": "l5_c3_v_tn_006",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trong câu: \"Đất nước ta giàu đẹp, nhân dân ta cần cù.\", đây là kiểu câu gì?",
+      "options": [
+        "Câu đơn",
+        "Câu ghép nối trực tiếp",
+        "Câu hỏi",
+        "Câu cảm"
+      ],
+      "answer": 1,
+      "explanation": "Gồm hai vế câu ghép nối trực tiếp bằng dấu phẩy."
+    },
+    {
+      "id": "l5_c3_v_tn_007",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Biện pháp tu từ trong câu: \"Những ngọn sóng bạc đầu vỗ bờ rì rào.\" là:",
+      "options": [
+        "So sánh",
+        "Điệp ngữ",
+        "Nhân hóa",
+        "Nói giảm"
+      ],
+      "answer": 2,
+      "explanation": "Sóng được nhân hóa qua hành động vỗ bờ."
+    },
+    {
+      "id": "l5_c3_v_tn_008",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc câu: \"Thầy cô luôn tận tụy dìu dắt học sinh trưởng thành.\" Từ \"tận tụy\" có nghĩa là:",
+      "options": [
+        "Làm qua loa",
+        "Thiếu kiên nhẫn",
+        "Trì hoãn",
+        "Hết lòng, hết sức vì công việc"
+      ],
+      "answer": 3,
+      "explanation": "Tận tụy là dốc lòng, chu đáo."
+    },
+    {
+      "id": "l5_c3_v_chon_001",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ ĐỒNG NGHĨA với \"tận tụy\":",
+      "options": [
+        "tận tâm",
+        "tận lực",
+        "hết lòng",
+        "hờ hững"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"hờ hững\" trái nghĩa."
+    },
+    {
+      "id": "l5_c3_v_chon_002",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các cặp từ TRÁI NGHĨA:",
+      "options": [
+        "thắng – thua",
+        "đoàn kết – chia rẽ",
+        "giàu – nghèo",
+        "đất nước – tổ quốc"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"đất nước – tổ quốc\" là đồng nghĩa."
+    },
+    {
+      "id": "l5_c3_v_chon_003",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả:",
+      "options": [
+        "trách nhiệm",
+        "khẩn trương",
+        "kiên cường",
+        "xẻng súc"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Phải viết \"xẻng xúc\"."
+    },
+    {
+      "id": "l5_c3_v_chon_004",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu ghép có quan hệ NGUYÊN NHÂN – KẾT QUẢ:",
+      "options": [
+        "Vì chăm chỉ nên Nam đỗ cao.",
+        "Do chủ quan nên đội thua.",
+        "Nhờ đoàn kết nên lớp thắng.",
+        "Tuy mệt nhưng em vẫn học."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"Tuy ... nhưng ...\" là tương phản."
+    },
+    {
+      "id": "l5_c3_v_dt_001",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền quan hệ từ thích hợp: \"___ trời mưa nên đường trơn.\"",
+      "answer": "Vì",
+      "acceptedAnswers": [
+        "Vì",
+        "Do",
+        "vì",
+        "do"
+      ],
+      "explanation": "Quan hệ nguyên nhân – kết quả."
+    },
+    {
+      "id": "l5_c3_v_dt_002",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền từ ĐỒNG NGHĨA với \"hết lòng\" (gồm 2 tiếng): \"Thầy cô luôn ___ vì học sinh.\"",
+      "answer": "tận tụy",
+      "acceptedAnswers": [
+        "tận tụy",
+        "tận tâm"
+      ],
+      "explanation": "Đồng nghĩa với \"hết lòng\"."
+    },
+    {
+      "id": "l5_c3_v_dt_003",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền \"s\" hoặc \"x\" vào chỗ trống: \"___ứng đáng.\" ",
+      "answer": "x",
+      "acceptedAnswers": [
+        "x",
+        "X"
+      ],
+      "explanation": "\"xứng đáng\" viết với x."
+    },
+    {
+      "id": "l5_c3_v_dt_004",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền \"ch\" hoặc \"tr\" vào chỗ trống: \"___ách nhiệm.\"",
+      "answer": "tr",
+      "acceptedAnswers": [
+        "tr",
+        "Tr"
+      ],
+      "explanation": "\"trách nhiệm\" viết với tr."
+    },
+    {
+      "id": "l5_c3_v_noi_001",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối từ ở cột trái với từ loại đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "họ",
+          "right": "Đại từ"
+        },
+        {
+          "left": "dìu dắt",
+          "right": "Động từ"
+        },
+        {
+          "left": "se lạnh",
+          "right": "Tính từ"
+        },
+        {
+          "left": "bờ biển",
+          "right": "Danh từ"
+        }
+      ],
+      "explanation": "Từ loại lớp 5."
+    },
+    {
+      "id": "l5_c3_v_noi_002",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối cặp từ ở cột trái với quan hệ nghĩa đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "tận tụy – tận tâm",
+          "right": "Đồng nghĩa (tận lực)"
+        },
+        {
+          "left": "thắng – thua",
+          "right": "Trái nghĩa (kết quả)"
+        },
+        {
+          "left": "đầu nguồn – đầu người",
+          "right": "Nhiều nghĩa (mở rộng)"
+        },
+        {
+          "left": "đá – đá bóng",
+          "right": "Đồng âm (khác nghĩa)"
+        }
+      ],
+      "explanation": "Nghĩa của từ lớp 5."
+    },
+    {
+      "id": "l5_c3_v_sx_001",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành một câu ghép hoàn chỉnh:",
+      "items": [
+        "nên",
+        "Vì chăm chỉ",
+        "đỗ cao.",
+        "Nam"
+      ],
+      "answer": "Vì chăm chỉ nên Nam đỗ cao.",
+      "explanation": "Câu ghép nguyên nhân – kết quả."
+    },
+    {
+      "id": "l5_c3_v_sx_002",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "rì rào.",
+        "vỗ bờ",
+        "Những ngọn sóng",
+        "bạc đầu"
+      ],
+      "answer": "Những ngọn sóng bạc đầu vỗ bờ rì rào.",
+      "explanation": "Câu nhân hóa hoàn chỉnh."
+    },
+    {
+      "id": "l5_c3_tta_tn_001",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is 36.85 + 24.6?",
+      "options": [
+        "60.45",
+        "61.45",
+        "61.55",
+        "62.45"
+      ],
+      "answer": 1,
+      "explanation": "61.45."
+    },
+    {
+      "id": "l5_c3_tta_tn_002",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Triangle base 16 cm, height 12 cm. Find its area.",
+      "options": [
+        "96 cm²",
+        "192 cm²",
+        "28 cm²",
+        "56 cm²"
+      ],
+      "answer": 0,
+      "explanation": "96 cm²."
+    },
+    {
+      "id": "l5_c3_tta_tn_003",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "6.8 tonnes equals how many kg?",
+      "options": [
+        "680 kg",
+        "6080 kg",
+        "6800 kg",
+        "68,000 kg"
+      ],
+      "answer": 2,
+      "explanation": "6800 kg."
+    },
+    {
+      "id": "l5_c3_tta_tn_004",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "What is 75% of 360?",
+      "options": [
+        "180",
+        "240",
+        "250",
+        "270"
+      ],
+      "answer": 3,
+      "explanation": "270."
+    },
+    {
+      "id": "l5_c3_tta_tn_005",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "A car runs at 92 km/h for 2 hours. Find distance.",
+      "options": [
+        "184 km",
+        "174 km",
+        "164 km",
+        "94 km"
+      ],
+      "answer": 0,
+      "explanation": "184 km."
+    },
+    {
+      "id": "l5_c3_tta_tn_006",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "A motorbike goes 315 km in 5 hours. Find its speed.",
+      "options": [
+        "55 km/h",
+        "60 km/h",
+        "63 km/h",
+        "65 km/h"
+      ],
+      "answer": 2,
+      "explanation": "63 km/h."
+    },
+    {
+      "id": "l5_c3_tta_chon_001",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL calculations equal to 36:",
+      "options": [
+        "7.2 × 5",
+        "18 × 2",
+        "50 - 14",
+        "7.2 × 4"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "7.2 × 4 = 28.8."
+    },
+    {
+      "id": "l5_c3_tta_chon_002",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL values equal to 0.75:",
+      "options": [
+        "75%",
+        "75/100",
+        "3/4",
+        "25%"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "25% = 0.25."
+    },
+    {
+      "id": "l5_c3_tta_dt_001",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Calculate: 95.5 - 48.75 = ? (Number only)",
+      "answer": "46.75",
+      "acceptedAnswers": [
+        "46.75",
+        "46,75"
+      ],
+      "explanation": "46.75."
+    },
+    {
+      "id": "l5_c3_tta_dt_002",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "What is 25% of 320? (Number only)",
+      "answer": "80",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "explanation": "80."
+    },
+    {
+      "id": "l5_c3_tta_dt_003",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Square side 19 cm. Find its area in cm². (Number only)",
+      "answer": "361",
+      "acceptedAnswers": [
+        "361"
+      ],
+      "explanation": "361."
+    },
+    {
+      "id": "l5_c3_tta_dt_004",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Trapezoid bases 14, 10, height 8. Find area. (Number only)",
+      "answer": "96",
+      "acceptedAnswers": [
+        "96"
+      ],
+      "explanation": "96."
+    },
+    {
+      "id": "l5_c3_tta_noi_001",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each calculation with its answer:",
+      "pairs": [
+        {
+          "left": "36.85 + 24.6",
+          "right": "61.45"
+        },
+        {
+          "left": "95.5 - 48.75",
+          "right": "46.75"
+        },
+        {
+          "left": "68.4 : 6",
+          "right": "11.4"
+        },
+        {
+          "left": "5.65 × 100",
+          "right": "565"
+        }
+      ],
+      "explanation": "Decimal math."
+    },
+    {
+      "id": "l5_c3_tta_noi_002",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each problem with its answer:",
+      "pairs": [
+        {
+          "left": "75% of 360",
+          "right": "270"
+        },
+        {
+          "left": "25% of 320",
+          "right": "80"
+        },
+        {
+          "left": "92 km/h × 2 h",
+          "right": "184 km"
+        },
+        {
+          "left": "315 km : 5 h",
+          "right": "63 km/h"
+        }
+      ],
+      "explanation": "Percentages and speed."
+    },
+    {
+      "id": "l5_c3_tta_sx_001",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these decimals from SMALLEST to LARGEST:",
+      "items": [
+        "11.4",
+        "5.65",
+        "61.45",
+        "2.45"
+      ],
+      "answer": "2.45; 5.65; 11.4; 61.45",
+      "explanation": "Ascending."
+    },
+    {
+      "id": "l5_c3_tta_sx_002",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order these decimals from LARGEST to SMALLEST:",
+      "items": [
+        "0.45",
+        "0.82",
+        "0.99",
+        "0.31"
+      ],
+      "answer": "0.99; 0.82; 0.45; 0.31",
+      "explanation": "Descending."
+    },
+    {
+      "id": "l5_c3_a_tn_001",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'đau bụng'?",
+      "options": [
+        "Stomachache",
+        "Toothache",
+        "Fever",
+        "Cough"
+      ],
+      "answer": 0,
+      "explanation": "Stomachache."
+    },
+    {
+      "id": "l5_c3_a_tn_002",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is the opposite of 'fast'?",
+      "options": [
+        "Slow",
+        "Big",
+        "Tall",
+        "High"
+      ],
+      "answer": 0,
+      "explanation": "Fast <-> slow."
+    },
+    {
+      "id": "l5_c3_a_tn_003",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'ho'?",
+      "options": [
+        "Fever",
+        "Cold",
+        "Cough",
+        "Earache"
+      ],
+      "answer": 2,
+      "explanation": "Cough."
+    },
+    {
+      "id": "l5_c3_a_tn_004",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'bảo tàng'?",
+      "options": [
+        "School",
+        "Park",
+        "Bank",
+        "Museum"
+      ],
+      "answer": 3,
+      "explanation": "Museum."
+    },
+    {
+      "id": "l5_c3_a_tn_005",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'What's the matter with him?' — 'He has a ___.'",
+      "options": [
+        "toothache",
+        "toothaches",
+        "tooth",
+        "teeth"
+      ],
+      "answer": 0,
+      "explanation": "Have a toothache."
+    },
+    {
+      "id": "l5_c3_a_tn_006",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'You should ___ a rest.'",
+      "options": [
+        "take",
+        "took",
+        "taking",
+        "taken"
+      ],
+      "answer": 0,
+      "explanation": "Should + take."
+    },
+    {
+      "id": "l5_c3_a_tn_007",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'Why shouldn't we throw litter?' — 'Because it pollutes the ___.'",
+      "options": [
+        "books",
+        "desks",
+        "environment",
+        "chairs"
+      ],
+      "answer": 2,
+      "explanation": "Environment."
+    },
+    {
+      "id": "l5_c3_a_tn_008",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'They are going to ___ Phu Quoc Island.'",
+      "options": [
+        "visited",
+        "visiting",
+        "visits",
+        "visit"
+      ],
+      "answer": 3,
+      "explanation": "Going to + visit."
+    },
+    {
+      "id": "l5_c3_a_tn_009",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "What is the opposite of 'heavy'?",
+      "options": [
+        "Light",
+        "Big",
+        "Fast",
+        "Wide"
+      ],
+      "answer": 0,
+      "explanation": "Heavy <-> light."
+    },
+    {
+      "id": "l5_c3_a_tn_010",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'Don't ___ too much fast food.'",
+      "options": [
+        "eating",
+        "eat",
+        "eats",
+        "ate"
+      ],
+      "answer": 1,
+      "explanation": "Don't + eat."
+    },
+    {
+      "id": "l5_c3_a_tn_011",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word has a different stress?",
+      "options": [
+        "TEACHER",
+        "DOCTOR",
+        "PATIENT",
+        "PROTECT"
+      ],
+      "answer": 3,
+      "explanation": "proTECT -> 2nd syllable."
+    },
+    {
+      "id": "l5_c3_a_tn_012",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'We should ___ the forest.'",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "protect"
+      ],
+      "answer": 3,
+      "explanation": "Protect the forest."
+    },
+    {
+      "id": "l5_c3_a_tn_013",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right answer: 'Should I brush my teeth twice a day?' — 'Yes, you ___.'",
+      "options": [
+        "should",
+        "do",
+        "can",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "Yes, you should."
+    },
+    {
+      "id": "l5_c3_a_tn_014",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right answer: 'Should she stay up late?' — 'No, she ___.'",
+      "options": [
+        "should",
+        "shouldn't",
+        "don't",
+        "can't"
+      ],
+      "answer": 1,
+      "explanation": "No, she shouldn't."
+    },
+    {
+      "id": "l5_c3_a_tn_015",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a health tip?",
+      "options": [
+        "Candy",
+        "Sleep well",
+        "Exercise",
+        "Drink water"
+      ],
+      "answer": 0,
+      "explanation": "Candy is food."
+    },
+    {
+      "id": "l5_c3_a_tn_016",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a natural wonder?",
+      "options": [
+        "Pen",
+        "Ha Long Bay",
+        "Mount Fansipan",
+        "Cuc Phuong Forest"
+      ],
+      "answer": 0,
+      "explanation": "Pen is a school thing."
+    },
+    {
+      "id": "l5_c3_a_tn_017",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'We should protects the environment.'",
+      "options": [
+        "We",
+        "the environment",
+        "protects",
+        "should"
+      ],
+      "answer": 2,
+      "explanation": "Use 'protect' after 'should'."
+    },
+    {
+      "id": "l5_c3_a_tn_018",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'Don't throws rubbish in the river.'",
+      "options": [
+        "Don't",
+        "rubbish",
+        "in the river",
+        "throws"
+      ],
+      "answer": 3,
+      "explanation": "Use 'throw' after 'Don't'."
+    },
+    {
+      "id": "l5_c3_a_tn_019",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Lan saves 50,000 dong a week. In 4 weeks she saves:'",
+      "options": [
+        "200,000 dong",
+        "150,000 dong",
+        "100,000 dong",
+        "250,000 dong"
+      ],
+      "answer": 0,
+      "explanation": "50,000 × 4 = 200,000."
+    },
+    {
+      "id": "l5_c3_a_tn_020",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'The trip starts at 6:00 and ends at 9:30.' Duration:",
+      "options": [
+        "3 hours",
+        "3 hours 30 minutes",
+        "4 hours",
+        "2 hours 30 minutes"
+      ],
+      "answer": 1,
+      "explanation": "3h 30m."
+    },
+    {
+      "id": "l5_c3_a_tn_021",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right reply: 'What happens if we cut down trees?'",
+      "options": [
+        "I'm fine.",
+        "It's 9:00.",
+        "It causes floods.",
+        "Yes, I do."
+      ],
+      "answer": 2,
+      "explanation": "Cause and effect."
+    },
+    {
+      "id": "l5_c3_a_tn_022",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete: '___ are you going to stay there?' — 'For three days.'",
+      "options": [
+        "Who",
+        "Where",
+        "What",
+        "How long"
+      ],
+      "answer": 3,
+      "explanation": "How long."
+    },
+    {
+      "id": "l5_c3_a_tn_023",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'We ___ plant more trees next month.'",
+      "options": [
+        "will",
+        "was",
+        "were",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "Future -> will."
+    },
+    {
+      "id": "l5_c3_a_tn_024",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'Da Nang is ___ than I thought.'",
+      "options": [
+        "clean",
+        "cleaner",
+        "more clean",
+        "cleanest"
+      ],
+      "answer": 1,
+      "explanation": "Comparative -> cleaner."
+    },
+    {
+      "id": "l5_c3_a_chon_001",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL HEALTH TIPS:",
+      "options": [
+        "Sleep well",
+        "Exercise",
+        "Drink water",
+        "Eat lots of candy"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Too much candy is unhealthy."
+    },
+    {
+      "id": "l5_c3_a_chon_002",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL NATURAL PLACES in Vietnam:",
+      "options": [
+        "Ha Long Bay",
+        "Mount Fansipan",
+        "Cuc Phuong Forest",
+        "Desk"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Desk is furniture."
+    },
+    {
+      "id": "l5_c3_a_chon_003",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL CORRECT sentences:",
+      "options": [
+        "You should protect trees.",
+        "Don't throw rubbish.",
+        "She shouldn't stay up late.",
+        "We should protects trees."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Use 'protect' after 'should'."
+    },
+    {
+      "id": "l5_c3_a_chon_004",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL OPPOSITE pairs:",
+      "options": [
+        "Fast - Slow",
+        "Heavy - Light",
+        "Healthy - Sick",
+        "Book - Pen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Book and pen are school things."
+    },
+    {
+      "id": "l5_c3_a_chon_005",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL QUESTION WORDS:",
+      "options": [
+        "How long",
+        "What",
+        "Where",
+        "Table"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Table is furniture."
+    },
+    {
+      "id": "l5_c3_a_chon_006",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL WORDS stressed on 1st syllable:",
+      "options": [
+        "TEACHER",
+        "DOCTOR",
+        "PATIENT",
+        "PROTECT"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "proTECT -> 2nd."
+    },
+    {
+      "id": "l5_c3_a_chon_007",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL TRUE Q&A pairs:",
+      "options": [
+        "How long will you stay? - Three days.",
+        "Should I brush my teeth? - Yes.",
+        "Should she stay up late? - No.",
+        "What's the matter? - Blue."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Blue is a colour."
+    },
+    {
+      "id": "l5_c3_a_chon_008",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Read: 'Hoa rides 6 km a day.' Choose ALL TRUE statements:",
+      "options": [
+        "In 5 days she rides 30 km.",
+        "In 3 days she rides 18 km.",
+        "In 2 days she rides 12 km.",
+        "In 4 days she rides 20 km."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "4 × 6 = 24 km."
+    },
+    {
+      "id": "l5_c3_a_dt_001",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'đau bụng':",
+      "answer": "stomachache",
+      "acceptedAnswers": [
+        "stomachache",
+        "Stomachache"
+      ],
+      "explanation": "Stomachache."
+    },
+    {
+      "id": "l5_c3_a_dt_002",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'ho':",
+      "answer": "cough",
+      "acceptedAnswers": [
+        "cough",
+        "Cough"
+      ],
+      "explanation": "Cough."
+    },
+    {
+      "id": "l5_c3_a_dt_003",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'môi trường':",
+      "answer": "environment",
+      "acceptedAnswers": [
+        "environment",
+        "Environment"
+      ],
+      "explanation": "Environment."
+    },
+    {
+      "id": "l5_c3_a_dt_004",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (should / shouldn't): You ___ protect the forest.",
+      "answer": "should",
+      "acceptedAnswers": [
+        "should"
+      ],
+      "explanation": "Should."
+    },
+    {
+      "id": "l5_c3_a_dt_005",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (shouldn't / should): Don't ___ rubbish in the river.",
+      "answer": "throw",
+      "acceptedAnswers": [
+        "throw"
+      ],
+      "explanation": "Throw."
+    },
+    {
+      "id": "l5_c3_a_dt_006",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (How / Who): ___ long are you going to stay?",
+      "answer": "How",
+      "acceptedAnswers": [
+        "How",
+        "how"
+      ],
+      "explanation": "How long."
+    },
+    {
+      "id": "l5_c3_a_dt_008",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the comparative of 'clean':",
+      "answer": "cleaner",
+      "acceptedAnswers": [
+        "cleaner"
+      ],
+      "explanation": "Cleaner."
+    },
+    {
+      "id": "l5_c3_a_dt_009",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (visit / visited): They are going to ___ Phu Quoc.",
+      "answer": "visit",
+      "acceptedAnswers": [
+        "visit"
+      ],
+      "explanation": "Visit."
+    },
+    {
+      "id": "l5_c3_a_dt_010",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (shouldn't / should): Should she stay up late? — No, she ___.",
+      "answer": "shouldn't",
+      "acceptedAnswers": [
+        "shouldn't"
+      ],
+      "explanation": "Shouldn't."
+    },
+    {
+      "id": "l5_c3_a_dt_011",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (take / takes): You should ___ a rest.",
+      "answer": "take",
+      "acceptedAnswers": [
+        "take"
+      ],
+      "explanation": "Take."
+    },
+    {
+      "id": "l5_c3_a_dt_012",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (will / was): We ___ plant more trees next month.",
+      "answer": "will",
+      "acceptedAnswers": [
+        "will"
+      ],
+      "explanation": "Will."
+    },
+    {
+      "id": "l5_c3_a_noi_001",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match illnesses with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Cough",
+          "right": "Ho"
+        },
+        {
+          "left": "Earache",
+          "right": "Đau tai"
+        },
+        {
+          "left": "Cold",
+          "right": "Cảm lạnh"
+        },
+        {
+          "left": "Headache",
+          "right": "Đau đầu"
+        }
+      ],
+      "explanation": "Health."
+    },
+    {
+      "id": "l5_c3_a_noi_002",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match places with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Mount Fansipan",
+          "right": "Đỉnh Fansipan"
+        },
+        {
+          "left": "Cuc Phuong Forest",
+          "right": "Rừng Cúc Phương"
+        },
+        {
+          "left": "Museum",
+          "right": "Bảo tàng"
+        },
+        {
+          "left": "Stadium",
+          "right": "Sân vận động"
+        }
+      ],
+      "explanation": "Places."
+    },
+    {
+      "id": "l5_c3_a_noi_003",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match actions with effects:",
+      "pairs": [
+        {
+          "left": "Plant trees",
+          "right": "Clean air"
+        },
+        {
+          "left": "Recycle",
+          "right": "Less waste"
+        },
+        {
+          "left": "Save water",
+          "right": "Protect nature"
+        },
+        {
+          "left": "Exercise",
+          "right": "Stay fit"
+        }
+      ],
+      "explanation": "Environment & health."
+    },
+    {
+      "id": "l5_c3_a_noi_004",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match opposites:",
+      "pairs": [
+        {
+          "left": "Fast",
+          "right": "Slow"
+        },
+        {
+          "left": "Heavy",
+          "right": "Light"
+        },
+        {
+          "left": "Safe",
+          "right": "Dangerous"
+        },
+        {
+          "left": "Healthy",
+          "right": "Sick"
+        }
+      ],
+      "explanation": "Opposites."
+    },
+    {
+      "id": "l5_c3_a_noi_005",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match questions with answers:",
+      "pairs": [
+        {
+          "left": "How long will you stay?",
+          "right": "Three days."
+        },
+        {
+          "left": "What happens if we cut trees?",
+          "right": "Floods."
+        },
+        {
+          "left": "Should she stay up late?",
+          "right": "No, she shouldn't."
+        },
+        {
+          "left": "What's the matter?",
+          "right": "A cough."
+        }
+      ],
+      "explanation": "Q&A."
+    },
+    {
+      "id": "l5_c3_a_noi_006",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match adjectives with comparatives:",
+      "pairs": [
+        {
+          "left": "clean",
+          "right": "cleaner"
+        },
+        {
+          "left": "good",
+          "right": "better"
+        },
+        {
+          "left": "bad",
+          "right": "worse"
+        },
+        {
+          "left": "big",
+          "right": "bigger"
+        }
+      ],
+      "explanation": "Comparatives."
+    },
+    {
+      "id": "l5_c3_a_noi_007",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match verbs with objects:",
+      "pairs": [
+        {
+          "left": "protect",
+          "right": "the forest"
+        },
+        {
+          "left": "save",
+          "right": "electricity"
+        },
+        {
+          "left": "take",
+          "right": "a rest"
+        },
+        {
+          "left": "drink",
+          "right": "water"
+        }
+      ],
+      "explanation": "Collocations."
+    },
+    {
+      "id": "l5_c3_a_noi_008",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match words with stress patterns:",
+      "pairs": [
+        {
+          "left": "TEACHER",
+          "right": "Oo"
+        },
+        {
+          "left": "PROTECT",
+          "right": "oO"
+        },
+        {
+          "left": "FAMILY",
+          "right": "Ooo"
+        },
+        {
+          "left": "TOMORROW",
+          "right": "oOo"
+        }
+      ],
+      "explanation": "TEACHER (Oo), PROTECT (oO), FAMILY (Ooo), TOMORROW (oOo)."
+    },
+    {
+      "id": "l5_c3_a_sx_001",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "should",
+        "We",
+        "forest.",
+        "protect the"
+      ],
+      "answer": "We should protect the forest.",
+      "explanation": "Advice."
+    },
+    {
+      "id": "l5_c3_a_sx_002",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "Da Nang",
+        "I thought.",
+        "cleaner than"
+      ],
+      "answer": "Da Nang is cleaner than I thought.",
+      "explanation": "Comparative."
+    },
+    {
+      "id": "l5_c3_a_sx_003",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a question:",
+      "items": [
+        "matter",
+        "What's",
+        "him?",
+        "the with"
+      ],
+      "answer": "What's the matter with him?",
+      "explanation": "Question."
+    },
+    {
+      "id": "l5_c3_a_sx_004",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "shouldn't",
+        "She",
+        "late.",
+        "stay up"
+      ],
+      "answer": "She shouldn't stay up late.",
+      "explanation": "Negative advice."
+    },
+    {
+      "id": "l5_c3_a_sx_005",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "going to",
+        "They're",
+        "Island.",
+        "visit Phu Quoc"
+      ],
+      "answer": "They're going to visit Phu Quoc Island.",
+      "explanation": "Future."
+    },
+    {
+      "id": "l5_c3_a_sx_006",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a question:",
+      "items": [
+        "going to stay?",
+        "How long",
+        "are you"
+      ],
+      "answer": "How long are you going to stay?",
+      "explanation": "How long."
+    },
+    {
+      "id": "l5_c3_a_sx_007",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "throw",
+        "Don't",
+        "the river.",
+        "rubbish in"
+      ],
+      "answer": "Don't throw rubbish in the river.",
+      "explanation": "Imperative."
+    },
+    {
+      "id": "l5_c3_a_sx_008",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "plant",
+        "We",
+        "next month.",
+        "will more trees"
+      ],
+      "answer": "We will plant more trees next month.",
+      "explanation": "Future."
+    }
+  ]
+}

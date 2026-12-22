@@ -1,0 +1,3913 @@
+{
+  "file": "l2c3",
+  "grade": 2,
+  "round": "c3",
+  "roundName": "Vòng cấp Xã/Phường",
+  "totalQuestions": 238,
+  "summary": {
+    "bySubject": {
+      "t": 48,
+      "v": 40,
+      "tta": 32,
+      "a": 118
+    },
+    "byType": {
+      "tn": 96,
+      "chon": 36,
+      "dt": 51,
+      "noi": 27,
+      "sx": 28
+    },
+    "byLevel": {
+      "NB-TH": 67,
+      "VD": 95,
+      "VDC": 76
+    }
+  },
+  "questions": [
+    {
+      "id": "l2_c3_t_tn_001",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tính kết quả phép cộng có nhớ: 64 + 29 = ?",
+      "options": [
+        "83",
+        "93",
+        "103",
+        "91"
+      ],
+      "answer": 1,
+      "explanation": "4 + 9 = 13 (viết 3 nhớ 1); 6 + 2 + 1 = 9 ⇒ 64 + 29 = 93."
+    },
+    {
+      "id": "l2_c3_t_tn_002",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số 705 gồm mấy trăm, mấy chục và mấy đơn vị?",
+      "options": [
+        "7 trăm, 0 chục, 5 đơn vị",
+        "7 trăm, 5 chục, 0 đơn vị",
+        "70 trăm, 5 đơn vị",
+        "7 trăm, 50 đơn vị"
+      ],
+      "answer": 0,
+      "explanation": "705 = 700 + 0 + 5."
+    },
+    {
+      "id": "l2_c3_t_tn_003",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Đổi đơn vị: 3m 25cm bằng bao nhiêu xăng-ti-mét?",
+      "options": [
+        "305 cm",
+        "352 cm",
+        "325 cm",
+        "523 cm"
+      ],
+      "answer": 2,
+      "explanation": "3m = 300cm; 300cm + 25cm = 325cm."
+    },
+    {
+      "id": "l2_c3_t_tn_004",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm số thích hợp điền vào dấu ?: ? + 24 = 90 - 28",
+      "options": [
+        "36",
+        "40",
+        "39",
+        "38"
+      ],
+      "answer": 3,
+      "explanation": "90 - 28 = 62. Ta có ? + 24 = 62 ⇒ ? = 38."
+    },
+    {
+      "id": "l2_c3_t_tn_005",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính giá trị biểu thức: 54 + 28 - 19 = ?",
+      "options": [
+        "63",
+        "61",
+        "73",
+        "53"
+      ],
+      "answer": 0,
+      "explanation": "54 + 28 = 82; 82 - 19 = 63."
+    },
+    {
+      "id": "l2_c3_t_tn_006",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Mỗi rổ có 6 quả xoài. Có 7 rổ như vậy và thêm 5 quả lẻ. Tất cả có bao nhiêu quả xoài?",
+      "options": [
+        "42 quả",
+        "47 quả",
+        "48 quả",
+        "45 quả"
+      ],
+      "answer": 1,
+      "explanation": "6 × 7 + 5 = 42 + 5 = 47 (quả xoài)."
+    },
+    {
+      "id": "l2_c3_t_tn_007",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Một lớp học bắt đầu lúc 7 giờ 30 phút và kết thúc sau 1 giờ 15 phút. Lớp học kết thúc lúc mấy giờ?",
+      "options": [
+        "8 giờ 15 phút",
+        "8 giờ 30 phút",
+        "8 giờ 45 phút",
+        "9 giờ"
+      ],
+      "answer": 2,
+      "explanation": "7 giờ + 1 giờ = 8 giờ; 30 phút + 15 phút = 45 phút ⇒ 8 giờ 45 phút."
+    },
+    {
+      "id": "l2_c3_t_tn_008",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Hình chữ nhật có chiều dài 16 cm và chiều rộng 9 cm. Chu vi hình chữ nhật đó là:",
+      "options": [
+        "25 cm",
+        "41 cm",
+        "34 cm",
+        "50 cm"
+      ],
+      "answer": 3,
+      "explanation": "Chu vi = (16 + 9) × 2 = 50 (cm)."
+    },
+    {
+      "id": "l2_c3_t_tn_009",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Bình có 28 viên bi, Minh có 16 viên bi. Bình phải cho Minh mấy viên bi để hai bạn có số bi bằng nhau?",
+      "options": [
+        "6 viên bi",
+        "12 viên bi",
+        "4 viên bi",
+        "8 viên bi"
+      ],
+      "answer": 0,
+      "explanation": "Hiệu là 28 - 16 = 12; chia đôi phần hơn được 6 viên bi (mỗi bạn có 22)."
+    },
+    {
+      "id": "l2_c3_t_tn_010",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Điền số tiếp theo vào dãy số quy luật: 1, 5, 12, 22, ___",
+      "options": [
+        "32",
+        "35",
+        "34",
+        "36"
+      ],
+      "answer": 1,
+      "explanation": "Hiệu tăng đều: +4, +7, +10, +13 ⇒ 22 + 13 = 35."
+    },
+    {
+      "id": "l2_c3_t_tn_011",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tính kết quả phép cộng có nhớ: 75 + 28 = ?",
+      "options": [
+        "93",
+        "103",
+        "113",
+        "98"
+      ],
+      "answer": 1,
+      "explanation": "5 + 8 = 13 (viết 3 nhớ 1); 7 + 2 + 1 = 10 ⇒ 75 + 28 = 103."
+    },
+    {
+      "id": "l2_c3_t_tn_012",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số 840 gồm mấy trăm, mấy chục và mấy đơn vị?",
+      "options": [
+        "8 trăm, 4 chục, 0 đơn vị",
+        "8 trăm, 0 chục, 4 đơn vị",
+        "84 trăm, 0 đơn vị",
+        "8 trăm, 40 đơn vị"
+      ],
+      "answer": 0,
+      "explanation": "840 = 800 + 40 + 0."
+    },
+    {
+      "id": "l2_c3_t_tn_013",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Đổi đơn vị: 4m 18cm bằng bao nhiêu xăng-ti-mét?",
+      "options": [
+        "408 cm",
+        "481 cm",
+        "418 cm",
+        "814 cm"
+      ],
+      "answer": 2,
+      "explanation": "4m = 400cm; 400cm + 18cm = 418cm."
+    },
+    {
+      "id": "l2_c3_t_tn_014",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm số thích hợp điền vào dấu ?: ? + 27 = 100 - 28",
+      "options": [
+        "43",
+        "47",
+        "46",
+        "45"
+      ],
+      "answer": 3,
+      "explanation": "100 - 28 = 72. Ta có ? + 27 = 72 ⇒ ? = 45."
+    },
+    {
+      "id": "l2_c3_t_tn_015",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính giá trị biểu thức: 63 + 29 - 18 = ?",
+      "options": [
+        "74",
+        "72",
+        "84",
+        "64"
+      ],
+      "answer": 0,
+      "explanation": "63 + 29 = 92; 92 - 18 = 74."
+    },
+    {
+      "id": "l2_c3_t_tn_016",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Mỗi khay có 4 chiếc bánh. Có 9 khay như vậy và thêm 6 chiếc lẻ. Tất cả có bao nhiêu chiếc bánh?",
+      "options": [
+        "36 chiếc",
+        "42 chiếc",
+        "44 chiếc",
+        "40 chiếc"
+      ],
+      "answer": 1,
+      "explanation": "4 × 9 + 6 = 36 + 6 = 42 (chiếc bánh)."
+    },
+    {
+      "id": "l2_c3_t_tn_017",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Một chuyến xe khởi hành lúc 6 giờ 20 phút và chạy hết 2 giờ 25 phút. Xe đến nơi lúc mấy giờ?",
+      "options": [
+        "8 giờ 25 phút",
+        "8 giờ 35 phút",
+        "8 giờ 45 phút",
+        "9 giờ"
+      ],
+      "answer": 2,
+      "explanation": "6 + 2 = 8 giờ; 20 + 25 = 45 phút ⇒ 8 giờ 45 phút."
+    },
+    {
+      "id": "l2_c3_t_tn_018",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Hình chữ nhật có chiều dài 18 cm và chiều rộng 7 cm. Chu vi hình chữ nhật đó là:",
+      "options": [
+        "25 cm",
+        "43 cm",
+        "36 cm",
+        "50 cm"
+      ],
+      "answer": 3,
+      "explanation": "Chu vi = (18 + 7) × 2 = 50 (cm)."
+    },
+    {
+      "id": "l2_c3_t_tn_019",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Hà có 34 nhãn vở, Mai có 20 nhãn vở. Hà phải cho Mai mấy nhãn vở để hai bạn có số nhãn vở bằng nhau?",
+      "options": [
+        "7 nhãn vở",
+        "14 nhãn vở",
+        "5 nhãn vở",
+        "9 nhãn vở"
+      ],
+      "answer": 0,
+      "explanation": "Hiệu là 34 - 20 = 14; chia đôi phần hơn được 7 nhãn vở (mỗi bạn có 27)."
+    },
+    {
+      "id": "l2_c3_t_tn_020",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Điền số tiếp theo vào dãy số quy luật: 2, 7, 15, 26, ___",
+      "options": [
+        "37",
+        "40",
+        "39",
+        "41"
+      ],
+      "answer": 1,
+      "explanation": "Hiệu tăng đều: +5, +8, +11, +14 ⇒ 26 + 14 = 40."
+    },
+    {
+      "id": "l2_c3_t_chon_001",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các phép tính có kết quả bằng 56:",
+      "options": [
+        "7 × 8",
+        "8 × 7",
+        "70 - 14",
+        "6 × 9"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "7×8 = 8×7 = 70 - 14 = 56; còn 6×9 = 54."
+    },
+    {
+      "id": "l2_c3_t_chon_002",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các phép so sánh ĐÚNG:",
+      "options": [
+        "38 + 24 = 90 - 28",
+        "56 : 7 > 7",
+        "8 × 9 > 70",
+        "54 : 6 < 8"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "62=62, 8>7, 72>70 đều đúng; còn 54 : 6 = 9 > 8."
+    },
+    {
+      "id": "l2_c3_t_chon_003",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các số có thể điền vào dấu ? để: 6 × ? < 45",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "6×5=30, 6×6=36, 6×7=42 đều < 45; còn 6×8=48."
+    },
+    {
+      "id": "l2_c3_t_chon_004",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về khối lượng, độ dài và thời gian:",
+      "options": [
+        "1 kg = 1000 g.",
+        "1 km = 1000 m.",
+        "3 giờ 20 phút = 200 phút.",
+        "1 m = 10 dm = 50 cm."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1 m = 10 dm = 100 cm, không phải 50 cm."
+    },
+    {
+      "id": "l2_c3_t_chon_005",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các phép tính có kết quả bằng 64:",
+      "options": [
+        "8 × 8",
+        "80 - 16",
+        "50 + 14",
+        "7 × 9"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "8×8 = 80 - 16 = 50 + 14 = 64; còn 7×9 = 63."
+    },
+    {
+      "id": "l2_c3_t_chon_006",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các phép so sánh ĐÚNG:",
+      "options": [
+        "45 + 27 = 100 - 28",
+        "64 : 8 > 7",
+        "7 × 9 > 60",
+        "48 : 6 < 7"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "72=72, 8>7, 63>60 đều đúng; còn 48 : 6 = 8 > 7."
+    },
+    {
+      "id": "l2_c3_t_chon_007",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các số có thể điền vào dấu ? để: 7 × ? < 52",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "7×5=35, 7×6=42, 7×7=49 đều < 52; còn 7×8=56."
+    },
+    {
+      "id": "l2_c3_t_chon_008",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về đo lường và hình học lớp 2:",
+      "options": [
+        "4 giờ 15 phút = 255 phút.",
+        "Chu vi hình vuông cạnh 10 cm là 40 cm.",
+        "Chu vi hình tam giác cạnh 8 cm là 24 cm.",
+        "1 km = 100 m."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1 km = 1000 m, không phải 100 m."
+    },
+    {
+      "id": "l2_c3_t_dt_001",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính trừ có nhớ: 100 - 37 = ? (Chỉ điền số)",
+      "answer": "63",
+      "acceptedAnswers": [
+        "63"
+      ],
+      "explanation": "100 - 37 = 63."
+    },
+    {
+      "id": "l2_c3_t_dt_002",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 250 + 380 = ? (Chỉ điền số)",
+      "answer": "630",
+      "acceptedAnswers": [
+        "630"
+      ],
+      "explanation": "250 + 380 = 630."
+    },
+    {
+      "id": "l2_c3_t_dt_003",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tìm số còn thiếu: 75 - ? = 26 + 20. (Chỉ điền số)",
+      "answer": "29",
+      "acceptedAnswers": [
+        "29"
+      ],
+      "explanation": "26 + 20 = 46 ⇒ 75 - ? = 46 ⇒ ? = 29."
+    },
+    {
+      "id": "l2_c3_t_dt_004",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính: 54 : 6 = ? (Chỉ điền số)",
+      "answer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "54 : 6 = 9."
+    },
+    {
+      "id": "l2_c3_t_dt_005",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tính: 800 - 245 = ? (Chỉ điền số)",
+      "answer": "555",
+      "acceptedAnswers": [
+        "555"
+      ],
+      "explanation": "800 - 245 = 555."
+    },
+    {
+      "id": "l2_c3_t_dt_006",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Chu vi hình vuông bằng 36 cm. Độ dài một cạnh của hình vuông đó là bao nhiêu cm? (Chỉ điền số)",
+      "answer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "Cạnh hình vuông = 36 : 4 = 9 (cm)."
+    },
+    {
+      "id": "l2_c3_t_dt_007",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính trừ có nhớ: 100 - 46 = ? (Chỉ điền số)",
+      "answer": "54",
+      "acceptedAnswers": [
+        "54"
+      ],
+      "explanation": "100 - 46 = 54."
+    },
+    {
+      "id": "l2_c3_t_dt_008",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 340 + 460 = ? (Chỉ điền số)",
+      "answer": "800",
+      "acceptedAnswers": [
+        "800"
+      ],
+      "explanation": "340 + 460 = 800."
+    },
+    {
+      "id": "l2_c3_t_dt_009",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tìm số còn thiếu: 85 - ? = 30 + 23. (Chỉ điền số)",
+      "answer": "32",
+      "acceptedAnswers": [
+        "32"
+      ],
+      "explanation": "30 + 23 = 53 ⇒ 85 - ? = 53 ⇒ ? = 32."
+    },
+    {
+      "id": "l2_c3_t_dt_010",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính: 64 : 8 = ? (Chỉ điền số)",
+      "answer": "8",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "64 : 8 = 8."
+    },
+    {
+      "id": "l2_c3_t_dt_011",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tính: 900 - 365 = ? (Chỉ điền số)",
+      "answer": "535",
+      "acceptedAnswers": [
+        "535"
+      ],
+      "explanation": "900 - 365 = 535."
+    },
+    {
+      "id": "l2_c3_t_dt_012",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Chu vi hình vuông bằng 40 cm. Độ dài một cạnh của hình vuông đó là bao nhiêu cm? (Chỉ điền số)",
+      "answer": "10",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "explanation": "Cạnh hình vuông = 40 : 4 = 10 (cm)."
+    },
+    {
+      "id": "l2_c3_t_noi_001",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi phép tính ở cột trái với kết quả đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "6 × 7",
+          "right": "42"
+        },
+        {
+          "left": "56 : 7",
+          "right": "8"
+        },
+        {
+          "left": "8 × 9",
+          "right": "72"
+        },
+        {
+          "left": "3 × 7",
+          "right": "21"
+        }
+      ],
+      "explanation": "Bảng nhân chia lớp 2."
+    },
+    {
+      "id": "l2_c3_t_noi_002",
+      "subject": "t",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Nối mỗi bài toán ở cột trái với đáp án đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "Chu vi hình chữ nhật 16 cm và 9 cm",
+          "right": "50 cm"
+        },
+        {
+          "left": "Chu vi hình vuông cạnh 9 cm",
+          "right": "36 cm"
+        },
+        {
+          "left": "800 - 245",
+          "right": "555"
+        },
+        {
+          "left": "3 giờ 20 phút đổi ra phút",
+          "right": "200 phút"
+        }
+      ],
+      "explanation": "Tổng hợp hình học, tính toán và đổi đơn vị cấp Xã/Phường."
+    },
+    {
+      "id": "l2_c3_t_noi_003",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi phép tính ở cột trái với kết quả đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "7 × 9",
+          "right": "63"
+        },
+        {
+          "left": "64 : 8",
+          "right": "8"
+        },
+        {
+          "left": "8 × 8",
+          "right": "64"
+        },
+        {
+          "left": "3 × 8",
+          "right": "24"
+        }
+      ],
+      "explanation": "Bảng nhân chia lớp 2."
+    },
+    {
+      "id": "l2_c3_t_noi_004",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi bài toán ở cột trái với đáp án đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "Chu vi hình chữ nhật 18 cm và 7 cm",
+          "right": "50 cm"
+        },
+        {
+          "left": "Chu vi hình vuông cạnh 10 cm",
+          "right": "40 cm"
+        },
+        {
+          "left": "900 - 365",
+          "right": "535"
+        },
+        {
+          "left": "4 giờ 15 phút đổi ra phút",
+          "right": "255 phút"
+        }
+      ],
+      "explanation": "Tổng hợp hình học, tính toán và đổi đơn vị."
+    },
+    {
+      "id": "l2_c3_t_sx_001",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Tính giá trị rồi sắp xếp các phép tính sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
+      "items": [
+        "8 × 9",
+        "6 × 7",
+        "5 × 5",
+        "3 × 8"
+      ],
+      "answer": "3 × 8; 5 × 5; 6 × 7; 8 × 9",
+      "explanation": "24 < 25 < 42 < 72."
+    },
+    {
+      "id": "l2_c3_t_sx_002",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các số sau theo thứ tự TỪ LỚN ĐẾN BÉ:",
+      "items": [
+        "648",
+        "905",
+        "512",
+        "780"
+      ],
+      "answer": "905; 780; 648; 512",
+      "explanation": "905 > 780 > 648 > 512."
+    },
+    {
+      "id": "l2_c3_t_sx_003",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Tính giá trị rồi sắp xếp các phép tính sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
+      "items": [
+        "7 × 9",
+        "8 × 8",
+        "4 × 6",
+        "5 × 7"
+      ],
+      "answer": "4 × 6; 5 × 7; 7 × 9; 8 × 8",
+      "explanation": "24 < 35 < 63 < 64."
+    },
+    {
+      "id": "l2_c3_t_sx_004",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các số sau theo thứ tự TỪ LỚN ĐẾN BÉ:",
+      "items": [
+        "712",
+        "940",
+        "528",
+        "835"
+      ],
+      "answer": "940; 835; 712; 528",
+      "explanation": "940 > 835 > 712 > 528."
+    },
+    {
+      "id": "l2_c3_v_tn_001",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào sau đây viết ĐÚNG chính tả (phân biệt s / x)?",
+      "options": [
+        "xẻng xúc",
+        "sẻng xúc",
+        "xanh biếc",
+        "xây cất"
+      ],
+      "answer": 0,
+      "explanation": "\"xẻng xúc\" viết đúng chính tả."
+    },
+    {
+      "id": "l2_c3_v_tn_002",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trong câu: \"Mùa xuân, hoa đào nở hồng rực rỡ.\", từ chỉ HOẠT ĐỘNG là:",
+      "options": [
+        "Mùa xuân",
+        "nở",
+        "hoa đào",
+        "rực rỡ"
+      ],
+      "answer": 1,
+      "explanation": "\"nở\" là từ chỉ hoạt động của hoa."
+    },
+    {
+      "id": "l2_c3_v_tn_003",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Câu nào dưới đây sử dụng biện pháp SO SÁNH?",
+      "options": [
+        "Em đi học đúng giờ.",
+        "Trời hôm nay nhiều mây.",
+        "Mặt biển xanh như tấm thảm khổng lồ.",
+        "Lan đang tưới cây ngoài sân."
+      ],
+      "answer": 2,
+      "explanation": "Có từ so sánh \"như\": mặt biển được so sánh với tấm thảm khổng lồ."
+    },
+    {
+      "id": "l2_c3_v_tn_004",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào TRÁI NGHĨA với từ \"khiêm tốn\"?",
+      "options": [
+        "giản dị",
+        "thật thà",
+        "nhã nhặn",
+        "kiêu ngạo"
+      ],
+      "answer": 3,
+      "explanation": "\"kiêu ngạo\" trái nghĩa với \"khiêm tốn\"."
+    },
+    {
+      "id": "l2_c3_v_tn_005",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào GẦN NGHĨA với từ \"quê hương\"?",
+      "options": [
+        "quê nhà",
+        "thành phố",
+        "biển cả",
+        "rừng núi"
+      ],
+      "answer": 0,
+      "explanation": "\"quê nhà\" gần nghĩa với \"quê hương\"."
+    },
+    {
+      "id": "l2_c3_v_tn_006",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc đoạn văn: \"Đàn kiến nhỏ nối nhau thành hàng dài tha mồi về tổ. Dù hạt gạo to gấp mấy lần thân, chúng vẫn kiên trì kéo đi.\" Phẩm chất nổi bật của đàn kiến là:",
+      "options": [
+        "Nhút nhát, bỏ cuộc",
+        "Đoàn kết, chăm chỉ và kiên trì",
+        "Lười biếng, ỷ lại",
+        "Hay tranh giành"
+      ],
+      "answer": 1,
+      "explanation": "Nối hàng dài, kiên trì kéo hạt gạo to thể hiện tinh thần đoàn kết và bền bỉ."
+    },
+    {
+      "id": "l2_c3_v_tn_007",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trong câu: \"Tiếng trống trường vang lên giòn giã như gọi chúng em vào lớp.\", hình ảnh so sánh gợi cảm giác gì?",
+      "options": [
+        "Sự buồn tẻ, im lìm",
+        "Sự khó chịu, mệt mỏi",
+        "Sự rộn ràng, thân thuộc và thôi thúc",
+        "Sự sợ hãi"
+      ],
+      "answer": 2,
+      "explanation": "Tiếng trống giòn giã gọi vào lớp tạo cảm giác vui tươi, thân thuộc."
+    },
+    {
+      "id": "l2_c3_v_tn_008",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Dấu hai chấm (:) kết hợp gạch đầu dòng thường dùng để làm gì trong đoạn văn lớp 2?",
+      "options": [
+        "Kết thúc câu hỏi",
+        "Thay thế dấu phẩy",
+        "Bỏ qua chủ ngữ",
+        "Báo hiệu lời nói của nhân vật hoặc liệt kê"
+      ],
+      "answer": 3,
+      "explanation": "Dùng để mở đầu lời thoại hoặc liệt kê."
+    },
+    {
+      "id": "l2_c3_v_tn_009",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào sau đây viết ĐÚNG chính tả (phân biệt ch / tr)?",
+      "options": [
+        "cây che",
+        "cây tre",
+        "con châu",
+        "cái trổi"
+      ],
+      "answer": 1,
+      "explanation": "\"cây tre\" viết đúng chính tả."
+    },
+    {
+      "id": "l2_c3_v_tn_010",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trong câu: \"Những giọt sương long lanh đọng trên lá.\", từ chỉ ĐẶC ĐIỂM là:",
+      "options": [
+        "long lanh",
+        "giọt sương",
+        "đọng",
+        "lá"
+      ],
+      "answer": 0,
+      "explanation": "\"long lanh\" chỉ đặc điểm."
+    },
+    {
+      "id": "l2_c3_v_tn_011",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Câu nào dưới đây có hình ảnh SO SÁNH?",
+      "options": [
+        "Bé đi học sớm.",
+        "Trời có nhiều mây.",
+        "Tiếng suối chảy róc rách như tiếng hát.",
+        "Nam đang gấp giấy."
+      ],
+      "answer": 2,
+      "explanation": "Có từ so sánh \"như\"."
+    },
+    {
+      "id": "l2_c3_v_tn_012",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào TRÁI NGHĨA với từ \"lười biếng\"?",
+      "options": [
+        "chậm chạp",
+        "hay quên",
+        "vội vàng",
+        "chăm chỉ"
+      ],
+      "answer": 3,
+      "explanation": "\"chăm chỉ\" trái nghĩa với \"lười biếng\"."
+    },
+    {
+      "id": "l2_c3_v_tn_013",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào GẦN NGHĨA với từ \"xinh đẹp\"?",
+      "options": [
+        "xinh xắn",
+        "xấu xí",
+        "buồn bã",
+        "nhạt nhẽo"
+      ],
+      "answer": 0,
+      "explanation": "\"xinh xắn\" gần nghĩa với \"xinh đẹp\"."
+    },
+    {
+      "id": "l2_c3_v_tn_014",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc đoạn văn: \"Cô giáo mỉm cười khen ngợi cả lớp vì đã giữ gìn lớp học sạch sẽ.\" Cảm xúc của các bạn học sinh sẽ là:",
+      "options": [
+        "Buồn bã, lo âu",
+        "Vui mừng, tự hào",
+        "Tức giận",
+        "Ngại ngùng trốn tránh"
+      ],
+      "answer": 1,
+      "explanation": "Được cô khen vì giữ lớp sạch sẽ giúp các bạn vui và tự hào."
+    },
+    {
+      "id": "l2_c3_v_tn_015",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trong câu: \"Dòng sông uốn lượn như dải lụa mềm.\", hình ảnh so sánh làm nổi bật điều gì?",
+      "options": [
+        "Sự khô cằn của mặt đất",
+        "Sự ồn ào của xe cộ",
+        "Vẻ mềm mại, duyên dáng của dòng sông",
+        "Độ sâu nguy hiểm"
+      ],
+      "answer": 2,
+      "explanation": "Dải lụa mềm gợi vẻ đẹp uyển chuyển, êm đềm."
+    },
+    {
+      "id": "l2_c3_v_tn_016",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Dấu phẩy trong câu: \"Sáng nay, bố chở Lan đi học.\" có tác dụng gì?",
+      "options": [
+        "Kết thúc câu hỏi",
+        "Bộc lộ cảm xúc",
+        "Thay thế dấu chấm",
+        "Tách bộ phận chỉ thời gian khỏi phần còn lại của câu"
+      ],
+      "answer": 3,
+      "explanation": "Tách trạng ngữ chỉ thời gian \"Sáng nay\"."
+    },
+    {
+      "id": "l2_c3_v_chon_001",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ chỉ CẢNH ĐẸP thiên nhiên:",
+      "options": [
+        "dòng sông",
+        "ngọn núi",
+        "cánh đồng",
+        "bút mực"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"bút mực\" là đồ dùng học tập."
+    },
+    {
+      "id": "l2_c3_v_chon_002",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các câu có hình ảnh SO SÁNH:",
+      "options": [
+        "Trăng tròn như chiếc đĩa bạc.",
+        "Đàn cò trắng như mây bay.",
+        "Bé ngoan như thiên thần.",
+        "Lan đang đọc sách ở bàn."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Ba câu đầu đều có từ so sánh \"như\"."
+    },
+    {
+      "id": "l2_c3_v_chon_003",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả (r/d/gi, hỏi/ngã):",
+      "options": [
+        "rộn ràng",
+        "giữ gìn",
+        "dịu dàng",
+        "rạng dỡ"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Phải viết \"rạng rỡ\"."
+    },
+    {
+      "id": "l2_c3_v_chon_004",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Đọc đoạn văn: \"Mùa hè, ve kêu râm ran. Hoa phượng đỏ rực cả góc sân trường.\" Chọn TẤT CẢ các ý ĐÚNG:",
+      "options": [
+        "Đoạn văn tả cảnh mùa hè.",
+        "Ve kêu râm ran.",
+        "Hoa phượng đỏ rực góc sân trường.",
+        "Tuyết rơi đầy sân trường."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Ba ý đầu có trong đoạn văn."
+    },
+    {
+      "id": "l2_c3_v_chon_005",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ chỉ ĐỒ VẬT trong lớp học:",
+      "options": [
+        "bảng đen",
+        "bàn ghế",
+        "phấn trắng",
+        "mùa đông"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "\"mùa đông\" là mùa trong năm."
+    },
+    {
+      "id": "l2_c3_v_chon_006",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các câu có hình ảnh SO SÁNH:",
+      "options": [
+        "Mặt trời đỏ như quả cầu lửa.",
+        "Lá cờ đỏ thắm như lửa cháy.",
+        "Đôi mắt bé đen như hạt nhãn.",
+        "Mẹ đang nấu cơm."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Ba câu đầu có từ so sánh \"như\"."
+    },
+    {
+      "id": "l2_c3_v_chon_007",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả (s/x, ch/tr, hỏi/ngã):",
+      "options": [
+        "xinh xắn",
+        "trung thực",
+        "sẵn sàng",
+        "xẻng súc"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Phải viết \"xẻng xúc\"."
+    },
+    {
+      "id": "l2_c3_v_chon_008",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Đọc đoạn văn: \"Mùa thu, gió nhẹ thổi. Lá vàng rơi đầy con đường làng.\" Chọn TẤT CẢ các ý ĐÚNG:",
+      "options": [
+        "Đoạn văn tả cảnh mùa thu.",
+        "Gió nhẹ thổi.",
+        "Lá vàng rơi đầy đường làng.",
+        "Tuyết rơi trắng xóa."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Ba ý đầu đúng theo đoạn văn."
+    },
+    {
+      "id": "l2_c3_v_dt_001",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền từ so sánh thích hợp vào chỗ trống: \"Mặt trời đỏ ___ quả cầu lửa.\"",
+      "answer": "như",
+      "acceptedAnswers": [
+        "như",
+        "Như"
+      ],
+      "explanation": "Từ so sánh \"như\"."
+    },
+    {
+      "id": "l2_c3_v_dt_002",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền chữ \"r\", \"d\" hoặc \"gi\" vào chỗ trống: \"___ộn ràng tiếng cười.\"",
+      "answer": "r",
+      "acceptedAnswers": [
+        "r",
+        "R"
+      ],
+      "explanation": "\"rộn ràng\" viết bằng chữ r."
+    },
+    {
+      "id": "l2_c3_v_dt_003",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền từ TRÁI NGHĨA với \"kiêu ngạo\" (gồm 2 tiếng) vào câu: \"Học sinh giỏi thường rất ___.\"",
+      "answer": "khiêm tốn",
+      "acceptedAnswers": [
+        "khiêm tốn"
+      ],
+      "explanation": "Trái nghĩa với \"kiêu ngạo\" là \"khiêm tốn\"."
+    },
+    {
+      "id": "l2_c3_v_dt_004",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền từ GẦN NGHĨA với \"quê hương\" (gồm 2 tiếng) vào câu: \"Dù đi xa, ai cũng nhớ về ___.\"",
+      "answer": "quê nhà",
+      "acceptedAnswers": [
+        "quê nhà"
+      ],
+      "explanation": "\"quê nhà\" gần nghĩa với \"quê hương\"."
+    },
+    {
+      "id": "l2_c3_v_dt_005",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền từ so sánh thích hợp vào chỗ trống: \"Mây trắng bồng bềnh ___ bông.\"",
+      "answer": "như",
+      "acceptedAnswers": [
+        "như",
+        "Như"
+      ],
+      "explanation": "Từ so sánh \"như\"."
+    },
+    {
+      "id": "l2_c3_v_dt_006",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền chữ \"s\" hoặc \"x\" vào chỗ trống: \"___inh xắn đáng yêu.\"",
+      "answer": "x",
+      "acceptedAnswers": [
+        "x",
+        "X"
+      ],
+      "explanation": "\"xinh xắn\" viết với chữ x."
+    },
+    {
+      "id": "l2_c3_v_dt_007",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền từ TRÁI NGHĨA với \"nhút nhát\" (gồm 2 tiếng) vào câu: \"Chú lính cứu hỏa rất ___.\"",
+      "answer": "dũng cảm",
+      "acceptedAnswers": [
+        "dũng cảm"
+      ],
+      "explanation": "Trái nghĩa với \"nhút nhát\" là \"dũng cảm\"."
+    },
+    {
+      "id": "l2_c3_v_dt_008",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền từ GẦN NGHĨA với \"chăm chỉ\" (gồm 2 tiếng) vào câu: \"Lan rất ___ làm bài tập.\"",
+      "answer": "siêng năng",
+      "acceptedAnswers": [
+        "siêng năng"
+      ],
+      "explanation": "\"siêng năng\" gần nghĩa với \"chăm chỉ\"."
+    },
+    {
+      "id": "l2_c3_v_noi_001",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối vế so sánh ở cột trái với vế so sánh phù hợp ở cột phải:",
+      "pairs": [
+        {
+          "left": "Trắng như",
+          "right": "bông"
+        },
+        {
+          "left": "Đen như",
+          "right": "than"
+        },
+        {
+          "left": "Nhanh như",
+          "right": "chớp"
+        },
+        {
+          "left": "Hiền như",
+          "right": "bụt"
+        }
+      ],
+      "explanation": "Thành ngữ so sánh quen thuộc."
+    },
+    {
+      "id": "l2_c3_v_noi_002",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối từ ở cột trái với từ trái nghĩa/gần nghĩa đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "khiêm tốn",
+          "right": "kiêu ngạo (trái nghĩa)"
+        },
+        {
+          "left": "quê hương",
+          "right": "quê nhà (gần nghĩa)"
+        },
+        {
+          "left": "đoàn kết",
+          "right": "chia rẽ (trái nghĩa)"
+        },
+        {
+          "left": "chăm chỉ",
+          "right": "siêng năng (gần nghĩa)"
+        }
+      ],
+      "explanation": "Vốn từ mở rộng cấp Xã/Phường lớp 2."
+    },
+    {
+      "id": "l2_c3_v_noi_003",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối vế so sánh ở cột trái với vế so sánh phù hợp ở cột phải:",
+      "pairs": [
+        {
+          "left": "Hiền như",
+          "right": "cô Tấm"
+        },
+        {
+          "left": "Nhanh như",
+          "right": "cắt"
+        },
+        {
+          "left": "Đỏ như",
+          "right": "son"
+        },
+        {
+          "left": "Xanh như",
+          "right": "ngọc"
+        }
+      ],
+      "explanation": "Thành ngữ so sánh quen thuộc."
+    },
+    {
+      "id": "l2_c3_v_noi_004",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối từ ở cột trái với mối quan hệ nghĩa đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "xinh đẹp – xinh xắn",
+          "right": "Gần nghĩa (vẻ đẹp)"
+        },
+        {
+          "left": "lười biếng – chăm chỉ",
+          "right": "Trái nghĩa (thái độ)"
+        },
+        {
+          "left": "quê hương – quê nhà",
+          "right": "Gần nghĩa (nơi chôn rau)"
+        },
+        {
+          "left": "khiêm tốn – kiêu ngạo",
+          "right": "Trái nghĩa (tính cách)"
+        }
+      ],
+      "explanation": "Phân biệt từ gần nghĩa và trái nghĩa."
+    },
+    {
+      "id": "l2_c3_v_sx_001",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành một câu có hình ảnh so sánh:",
+      "items": [
+        "như",
+        "Trăng rằm",
+        "sáng tỏ",
+        "chiếc đèn lồng."
+      ],
+      "answer": "Trăng rằm sáng tỏ như chiếc đèn lồng.",
+      "explanation": "Câu so sánh hoàn chỉnh."
+    },
+    {
+      "id": "l2_c3_v_sx_002",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "kéo mồi",
+        "Đàn kiến nhỏ",
+        "kiên trì",
+        "về tổ."
+      ],
+      "answer": "Đàn kiến nhỏ kiên trì kéo mồi về tổ.",
+      "explanation": "Câu kể hoàn chỉnh."
+    },
+    {
+      "id": "l2_c3_v_sx_003",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "như",
+        "Đôi mắt bé",
+        "hạt nhãn.",
+        "đen"
+      ],
+      "answer": "Đôi mắt bé đen như hạt nhãn.",
+      "explanation": "Câu so sánh hoàn chỉnh."
+    },
+    {
+      "id": "l2_c3_v_sx_004",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành một câu hoàn chỉnh:",
+      "items": [
+        "uốn lượn",
+        "Dòng sông",
+        "dải lụa mềm.",
+        "như"
+      ],
+      "answer": "Dòng sông uốn lượn như dải lụa mềm.",
+      "explanation": "Câu so sánh hoàn chỉnh."
+    },
+    {
+      "id": "l2_c3_tta_tn_001",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is 64 + 29?",
+      "options": [
+        "83",
+        "93",
+        "103",
+        "91"
+      ],
+      "answer": 1,
+      "explanation": "64 + 29 = 93."
+    },
+    {
+      "id": "l2_c3_tta_tn_002",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "3 m 25 cm equals how many cm?",
+      "options": [
+        "305 cm",
+        "352 cm",
+        "325 cm",
+        "523 cm"
+      ],
+      "answer": 2,
+      "explanation": "300 + 25 = 325 cm."
+    },
+    {
+      "id": "l2_c3_tta_tn_003",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Find the missing number: ? + 24 = 90 - 28.",
+      "options": [
+        "36",
+        "40",
+        "39",
+        "38"
+      ],
+      "answer": 3,
+      "explanation": "90 - 28 = 62 -> 38 + 24 = 62."
+    },
+    {
+      "id": "l2_c3_tta_tn_004",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "A rectangle is 16 cm long and 9 cm wide. Find its perimeter.",
+      "options": [
+        "25 cm",
+        "41 cm",
+        "34 cm",
+        "50 cm"
+      ],
+      "answer": 3,
+      "explanation": "2 × (16 + 9) = 50 cm."
+    },
+    {
+      "id": "l2_c3_tta_tn_005",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Binh has 28 marbles, Minh has 16. How many should Binh give Minh so both have the SAME?",
+      "options": [
+        "6",
+        "12",
+        "4",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "28 - 6 = 22 and 16 + 6 = 22."
+    },
+    {
+      "id": "l2_c3_tta_tn_006",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Next number in the pattern: 1, 5, 12, 22, ___",
+      "options": [
+        "32",
+        "35",
+        "34",
+        "36"
+      ],
+      "answer": 1,
+      "explanation": "+4, +7, +10, +13 -> 35."
+    },
+    {
+      "id": "l2_c3_tta_tn_007",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is 75 + 28?",
+      "options": [
+        "93",
+        "103",
+        "113",
+        "98"
+      ],
+      "answer": 1,
+      "explanation": "75 + 28 = 103."
+    },
+    {
+      "id": "l2_c3_tta_tn_008",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "4 m 18 cm equals how many cm?",
+      "options": [
+        "408 cm",
+        "481 cm",
+        "418 cm",
+        "814 cm"
+      ],
+      "answer": 2,
+      "explanation": "400 + 18 = 418 cm."
+    },
+    {
+      "id": "l2_c3_tta_tn_009",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Find the missing number: ? + 27 = 100 - 28.",
+      "options": [
+        "43",
+        "47",
+        "46",
+        "45"
+      ],
+      "answer": 3,
+      "explanation": "100 - 28 = 72 -> 45 + 27 = 72."
+    },
+    {
+      "id": "l2_c3_tta_tn_010",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "A rectangle is 18 cm long and 7 cm wide. Find its perimeter.",
+      "options": [
+        "25 cm",
+        "43 cm",
+        "36 cm",
+        "50 cm"
+      ],
+      "answer": 3,
+      "explanation": "2 × (18 + 7) = 50 cm."
+    },
+    {
+      "id": "l2_c3_tta_tn_011",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Ha has 34 stickers, Mai has 20. How many should Ha give Mai so both have the SAME?",
+      "options": [
+        "7",
+        "14",
+        "5",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "34 - 7 = 27 and 20 + 7 = 27."
+    },
+    {
+      "id": "l2_c3_tta_tn_012",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Next number in the pattern: 2, 7, 15, 26, ___",
+      "options": [
+        "37",
+        "40",
+        "39",
+        "41"
+      ],
+      "answer": 1,
+      "explanation": "+5, +8, +11, +14 -> 40."
+    },
+    {
+      "id": "l2_c3_tta_chon_001",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL calculations equal to 56:",
+      "options": [
+        "7 × 8",
+        "8 × 7",
+        "70 - 14",
+        "6 × 9"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "6 × 9 = 54, not 56."
+    },
+    {
+      "id": "l2_c3_tta_chon_002",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL TRUE facts:",
+      "options": [
+        "1 kg = 1000 g",
+        "1 km = 1000 m",
+        "3 hours 20 mins = 200 mins",
+        "1 m = 50 cm"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1 m = 100 cm."
+    },
+    {
+      "id": "l2_c3_tta_chon_003",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL calculations equal to 64:",
+      "options": [
+        "8 × 8",
+        "80 - 16",
+        "50 + 14",
+        "7 × 9"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "7 × 9 = 63, not 64."
+    },
+    {
+      "id": "l2_c3_tta_chon_004",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL TRUE facts:",
+      "options": [
+        "4 hours 15 mins = 255 mins",
+        "Square side 10 cm -> perimeter 40 cm",
+        "Triangle side 8 cm -> perimeter 24 cm",
+        "1 km = 100 m"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1 km = 1000 m."
+    },
+    {
+      "id": "l2_c3_tta_dt_001",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Calculate: 100 - 37 = ? (Number only)",
+      "answer": "63",
+      "acceptedAnswers": [
+        "63"
+      ],
+      "explanation": "100 - 37 = 63."
+    },
+    {
+      "id": "l2_c3_tta_dt_002",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Calculate: 54 : 6 = ? (Number only)",
+      "answer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "54 : 6 = 9."
+    },
+    {
+      "id": "l2_c3_tta_dt_003",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Calculate: 800 - 245 = ? (Number only)",
+      "answer": "555",
+      "acceptedAnswers": [
+        "555"
+      ],
+      "explanation": "800 - 245 = 555."
+    },
+    {
+      "id": "l2_c3_tta_dt_004",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "A square has perimeter 36 cm. Find one side in cm. (Number only)",
+      "answer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "36 : 4 = 9 cm."
+    },
+    {
+      "id": "l2_c3_tta_dt_005",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Calculate: 100 - 46 = ? (Number only)",
+      "answer": "54",
+      "acceptedAnswers": [
+        "54"
+      ],
+      "explanation": "100 - 46 = 54."
+    },
+    {
+      "id": "l2_c3_tta_dt_006",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Calculate: 45 : 5 = ? (Number only)",
+      "answer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "45 : 5 = 9."
+    },
+    {
+      "id": "l2_c3_tta_dt_007",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Calculate: 900 - 365 = ? (Number only)",
+      "answer": "535",
+      "acceptedAnswers": [
+        "535"
+      ],
+      "explanation": "900 - 365 = 535."
+    },
+    {
+      "id": "l2_c3_tta_dt_008",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "A square has perimeter 40 cm. Find one side in cm. (Number only)",
+      "answer": "10",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "explanation": "40 : 4 = 10 cm."
+    },
+    {
+      "id": "l2_c3_tta_noi_001",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each calculation with its answer:",
+      "pairs": [
+        {
+          "left": "6 × 7",
+          "right": "42"
+        },
+        {
+          "left": "56 : 7",
+          "right": "8"
+        },
+        {
+          "left": "8 × 9",
+          "right": "72"
+        },
+        {
+          "left": "3 × 7",
+          "right": "21"
+        }
+      ],
+      "explanation": "Multiplication and division."
+    },
+    {
+      "id": "l2_c3_tta_noi_002",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each problem with its answer:",
+      "pairs": [
+        {
+          "left": "Rectangle 16 & 9 perimeter",
+          "right": "50 cm"
+        },
+        {
+          "left": "Square side 9 perimeter",
+          "right": "36 cm"
+        },
+        {
+          "left": "800 - 245",
+          "right": "555"
+        },
+        {
+          "left": "3 h 20 min in mins",
+          "right": "200 min"
+        }
+      ],
+      "explanation": "Perimeter, subtraction, conversion."
+    },
+    {
+      "id": "l2_c3_tta_noi_003",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each calculation with its answer:",
+      "pairs": [
+        {
+          "left": "7 × 9",
+          "right": "63"
+        },
+        {
+          "left": "64 : 8",
+          "right": "8"
+        },
+        {
+          "left": "8 × 8",
+          "right": "64"
+        },
+        {
+          "left": "3 × 8",
+          "right": "24"
+        }
+      ],
+      "explanation": "Multiplication and division."
+    },
+    {
+      "id": "l2_c3_tta_noi_004",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each problem with its answer:",
+      "pairs": [
+        {
+          "left": "Rectangle 18 & 7 perimeter",
+          "right": "50 cm"
+        },
+        {
+          "left": "Square side 10 perimeter",
+          "right": "40 cm"
+        },
+        {
+          "left": "900 - 365",
+          "right": "535"
+        },
+        {
+          "left": "4 h 15 min in mins",
+          "right": "255 min"
+        }
+      ],
+      "explanation": "Perimeter, subtraction, conversion."
+    },
+    {
+      "id": "l2_c3_tta_sx_001",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these products from SMALLEST to LARGEST:",
+      "items": [
+        "8 × 9",
+        "6 × 7",
+        "5 × 5",
+        "3 × 8"
+      ],
+      "answer": "3 × 8; 5 × 5; 6 × 7; 8 × 9",
+      "explanation": "24 < 25 < 42 < 72."
+    },
+    {
+      "id": "l2_c3_tta_sx_002",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order these numbers from LARGEST to SMALLEST:",
+      "items": [
+        "648",
+        "905",
+        "512",
+        "780"
+      ],
+      "answer": "905; 780; 648; 512",
+      "explanation": "905 > 780 > 648 > 512."
+    },
+    {
+      "id": "l2_c3_tta_sx_003",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these products from SMALLEST to LARGEST:",
+      "items": [
+        "7 × 9",
+        "8 × 8",
+        "4 × 6",
+        "5 × 7"
+      ],
+      "answer": "4 × 6; 5 × 7; 7 × 9; 8 × 8",
+      "explanation": "24 < 35 < 63 < 64."
+    },
+    {
+      "id": "l2_c3_tta_sx_004",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order these numbers from LARGEST to SMALLEST:",
+      "items": [
+        "712",
+        "940",
+        "528",
+        "835"
+      ],
+      "answer": "940; 835; 712; 528",
+      "explanation": "940 > 835 > 712 > 528."
+    },
+    {
+      "id": "l2_c3_a_tn_001",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What number is 'forty-eight'?",
+      "options": [
+        "46",
+        "48",
+        "58",
+        "84"
+      ],
+      "answer": 1,
+      "explanation": "Forty-eight = 48."
+    },
+    {
+      "id": "l2_c3_a_tn_002",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'cảnh sát'?",
+      "options": [
+        "Policeman",
+        "Baker",
+        "Farmer",
+        "Singer"
+      ],
+      "answer": 0,
+      "explanation": "Policeman = cảnh sát."
+    },
+    {
+      "id": "l2_c3_a_tn_003",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What time is 'half past seven'?",
+      "options": [
+        "7:00",
+        "7:15",
+        "7:30",
+        "8:30"
+      ],
+      "answer": 2,
+      "explanation": "Half past seven = 7:30."
+    },
+    {
+      "id": "l2_c3_a_tn_004",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'bệnh viện'?",
+      "options": [
+        "School",
+        "Park",
+        "Zoo",
+        "Hospital"
+      ],
+      "answer": 3,
+      "explanation": "Hospital = bệnh viện."
+    },
+    {
+      "id": "l2_c3_a_tn_005",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: '___ you ride a bike?' — 'Yes, I can.'",
+      "options": [
+        "Do",
+        "Can",
+        "Are",
+        "Is"
+      ],
+      "answer": 1,
+      "explanation": "Can you ride a bike?"
+    },
+    {
+      "id": "l2_c3_a_tn_006",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'She ___ her teeth every morning.'",
+      "options": [
+        "brushes",
+        "brush",
+        "brushing",
+        "brushed"
+      ],
+      "answer": 0,
+      "explanation": "Singular she -> brushes."
+    },
+    {
+      "id": "l2_c3_a_tn_007",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'There ___ some apples in the basket.'",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answer": 2,
+      "explanation": "Plural apples -> are."
+    },
+    {
+      "id": "l2_c3_a_tn_008",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'The dog is sleeping ___ the bed.'",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "under"
+      ],
+      "answer": 3,
+      "explanation": "Under the bed."
+    },
+    {
+      "id": "l2_c3_a_tn_009",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "What is the opposite of 'dirty'?",
+      "options": [
+        "Clean",
+        "Tall",
+        "Fast",
+        "Old"
+      ],
+      "answer": 0,
+      "explanation": "Dirty <-> clean."
+    },
+    {
+      "id": "l2_c3_a_tn_010",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Count: eighteen and twelve make ___.",
+      "options": [
+        "twenty-eight",
+        "thirty",
+        "thirty-two",
+        "forty"
+      ],
+      "answer": 1,
+      "explanation": "18 + 12 = 30."
+    },
+    {
+      "id": "l2_c3_a_tn_011",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word has a DIFFERENT starting sound?",
+      "options": [
+        "Pen",
+        "Pencil",
+        "Cat",
+        "Panda"
+      ],
+      "answer": 2,
+      "explanation": "Cat starts with /k/."
+    },
+    {
+      "id": "l2_c3_a_tn_012",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'Let's ___ to the library!'",
+      "options": [
+        "going",
+        "goes",
+        "went",
+        "go"
+      ],
+      "answer": 3,
+      "explanation": "Let's + base verb."
+    },
+    {
+      "id": "l2_c3_a_tn_013",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right answer: 'Do they like bananas?' — 'Yes, they ___.'",
+      "options": [
+        "do",
+        "does",
+        "are",
+        "can"
+      ],
+      "answer": 0,
+      "explanation": "Yes, they do."
+    },
+    {
+      "id": "l2_c3_a_tn_014",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right answer: 'Is he swimming?' — 'No, he ___.'",
+      "options": [
+        "aren't",
+        "isn't",
+        "don't",
+        "can't"
+      ],
+      "answer": 1,
+      "explanation": "No, he isn't."
+    },
+    {
+      "id": "l2_c3_a_tn_015",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a place in town?",
+      "options": [
+        "Apple",
+        "Bank",
+        "Hospital",
+        "Post office"
+      ],
+      "answer": 0,
+      "explanation": "Apple is a fruit."
+    },
+    {
+      "id": "l2_c3_a_tn_016",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a daily habit?",
+      "options": [
+        "Tiger",
+        "Brush teeth",
+        "Wash face",
+        "Read books"
+      ],
+      "answer": 0,
+      "explanation": "Tiger is an animal."
+    },
+    {
+      "id": "l2_c3_a_tn_017",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'My dad cook dinner every day.'",
+      "options": [
+        "My dad",
+        "dinner",
+        "cook",
+        "every day"
+      ],
+      "answer": 2,
+      "explanation": "Use 'cooks' with singular 'My dad'."
+    },
+    {
+      "id": "l2_c3_a_tn_018",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'There is five birds in the tree.'",
+      "options": [
+        "There",
+        "five birds",
+        "in the tree",
+        "is"
+      ],
+      "answer": 3,
+      "explanation": "Use 'are' with plural 'five birds'."
+    },
+    {
+      "id": "l2_c3_a_tn_019",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Lan has 20 stickers. She gives 6 to Hoa.' How many left?",
+      "options": [
+        "Fourteen",
+        "Twelve",
+        "Sixteen",
+        "Eighteen"
+      ],
+      "answer": 0,
+      "explanation": "20 - 6 = 14."
+    },
+    {
+      "id": "l2_c3_a_tn_020",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'School starts at 7:30. It takes 15 minutes to walk.' Leave home at:",
+      "options": [
+        "7:00",
+        "7:15",
+        "7:45",
+        "8:00"
+      ],
+      "answer": 1,
+      "explanation": "7:30 - 15m = 7:15."
+    },
+    {
+      "id": "l2_c3_a_tn_021",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right reply: 'Can you pass the ruler?'",
+      "options": [
+        "No, I don't.",
+        "I am eight.",
+        "Sure, here you are.",
+        "It is sunny."
+      ],
+      "answer": 2,
+      "explanation": "Sure, here you are."
+    },
+    {
+      "id": "l2_c3_a_tn_022",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete: '___ is your birthday?' — 'In May.'",
+      "options": [
+        "Who",
+        "Where",
+        "What",
+        "When"
+      ],
+      "answer": 3,
+      "explanation": "When asks about time."
+    },
+    {
+      "id": "l2_c3_a_tn_023",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'We ___ breakfast at 7 o'clock.'",
+      "options": [
+        "have",
+        "has",
+        "is",
+        "doing"
+      ],
+      "answer": 0,
+      "explanation": "We have breakfast."
+    },
+    {
+      "id": "l2_c3_a_tn_024",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: '___ are my new notebooks.'",
+      "options": [
+        "This",
+        "That",
+        "These",
+        "It"
+      ],
+      "answer": 2,
+      "explanation": "These are."
+    },
+    {
+      "id": "l2_c3_a_tn_025",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What number is 'fifty-four'?",
+      "options": [
+        "45",
+        "54",
+        "64",
+        "55"
+      ],
+      "answer": 1,
+      "explanation": "Fifty-four = 54."
+    },
+    {
+      "id": "l2_c3_a_tn_026",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'thợ làm bánh'?",
+      "options": [
+        "Baker",
+        "Policeman",
+        "Farmer",
+        "Singer"
+      ],
+      "answer": 0,
+      "explanation": "Baker = thợ làm bánh."
+    },
+    {
+      "id": "l2_c3_a_tn_027",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What time is 'half past eight'?",
+      "options": [
+        "8:00",
+        "8:15",
+        "8:30",
+        "9:30"
+      ],
+      "answer": 2,
+      "explanation": "Half past eight = 8:30."
+    },
+    {
+      "id": "l2_c3_a_tn_028",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means 'bưu điện'?",
+      "options": [
+        "School",
+        "Park",
+        "Bank",
+        "Post office"
+      ],
+      "answer": 3,
+      "explanation": "Post office = bưu điện."
+    },
+    {
+      "id": "l2_c3_a_tn_029",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: '___ you draw a cat?' — 'Yes, I can.'",
+      "options": [
+        "Do",
+        "Can",
+        "Are",
+        "Is"
+      ],
+      "answer": 1,
+      "explanation": "Can you draw a cat?"
+    },
+    {
+      "id": "l2_c3_a_tn_030",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'He ___ his face every morning.'",
+      "options": [
+        "washes",
+        "wash",
+        "washing",
+        "washed"
+      ],
+      "answer": 0,
+      "explanation": "Singular he -> washes."
+    },
+    {
+      "id": "l2_c3_a_tn_031",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'There ___ many books in the library.'",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answer": 2,
+      "explanation": "Plural books -> are."
+    },
+    {
+      "id": "l2_c3_a_tn_032",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'The bag is ___ the chair.'",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "under"
+      ],
+      "answer": 0,
+      "explanation": "On the chair."
+    },
+    {
+      "id": "l2_c3_a_tn_033",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "What is the opposite of 'slow'?",
+      "options": [
+        "Fast",
+        "Tall",
+        "Short",
+        "Old"
+      ],
+      "answer": 0,
+      "explanation": "Slow <-> fast."
+    },
+    {
+      "id": "l2_c3_a_tn_034",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Count: twenty and fifteen make ___.",
+      "options": [
+        "thirty",
+        "thirty-five",
+        "forty",
+        "twenty-five"
+      ],
+      "answer": 1,
+      "explanation": "20 + 15 = 35."
+    },
+    {
+      "id": "l2_c3_a_tn_035",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word has a DIFFERENT starting sound?",
+      "options": [
+        "Book",
+        "Ball",
+        "Sun",
+        "Boat"
+      ],
+      "answer": 2,
+      "explanation": "Sun starts with /s/."
+    },
+    {
+      "id": "l2_c3_a_tn_036",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right word: 'Let's ___ to the zoo!'",
+      "options": [
+        "going",
+        "goes",
+        "went",
+        "go"
+      ],
+      "answer": 3,
+      "explanation": "Let's + base verb."
+    },
+    {
+      "id": "l2_c3_a_tn_037",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right answer: 'Do they like oranges?' — 'No, they ___.'",
+      "options": [
+        "don't",
+        "doesn't",
+        "aren't",
+        "can't"
+      ],
+      "answer": 0,
+      "explanation": "No, they don't."
+    },
+    {
+      "id": "l2_c3_a_tn_038",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right answer: 'Is she reading?' — 'Yes, she ___.'",
+      "options": [
+        "are",
+        "is",
+        "do",
+        "can"
+      ],
+      "answer": 1,
+      "explanation": "Yes, she is."
+    },
+    {
+      "id": "l2_c3_a_tn_039",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a job?",
+      "options": [
+        "Milk",
+        "Baker",
+        "Singer",
+        "Driver"
+      ],
+      "answer": 0,
+      "explanation": "Milk is a drink."
+    },
+    {
+      "id": "l2_c3_a_tn_040",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Odd one out! Which word is NOT a town place?",
+      "options": [
+        "Frog",
+        "Hospital",
+        "Bank",
+        "Bookshop"
+      ],
+      "answer": 0,
+      "explanation": "Frog is an animal."
+    },
+    {
+      "id": "l2_c3_a_tn_041",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'My mum go to work at 7:00.'",
+      "options": [
+        "My mum",
+        "work",
+        "go",
+        "at 7:00"
+      ],
+      "answer": 2,
+      "explanation": "Use 'goes' with singular 'My mum'."
+    },
+    {
+      "id": "l2_c3_a_tn_042",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'There is ten chairs in the room.'",
+      "options": [
+        "There",
+        "ten chairs",
+        "in the room",
+        "is"
+      ],
+      "answer": 3,
+      "explanation": "Use 'are' with plural 'ten chairs'."
+    },
+    {
+      "id": "l2_c3_a_tn_043",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Minh has 25 cards. He gives 5 to Nam.' How many left?",
+      "options": [
+        "Twenty",
+        "Fifteen",
+        "Thirty",
+        "Ten"
+      ],
+      "answer": 0,
+      "explanation": "25 - 5 = 20."
+    },
+    {
+      "id": "l2_c3_a_tn_044",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Class starts at 8:00. It takes 20 minutes to walk.' Leave at:",
+      "options": [
+        "7:30",
+        "7:40",
+        "8:20",
+        "8:30"
+      ],
+      "answer": 1,
+      "explanation": "8:00 - 20m = 7:40."
+    },
+    {
+      "id": "l2_c3_a_tn_045",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right reply: 'May I borrow your pen?'",
+      "options": [
+        "No, I don't.",
+        "I am nine.",
+        "Yes, here you are.",
+        "It is rainy."
+      ],
+      "answer": 2,
+      "explanation": "Yes, here you are."
+    },
+    {
+      "id": "l2_c3_a_tn_046",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete: '___ is the library?' — 'Next to the school.'",
+      "options": [
+        "Who",
+        "When",
+        "What",
+        "Where"
+      ],
+      "answer": 3,
+      "explanation": "Where asks about place."
+    },
+    {
+      "id": "l2_c3_a_tn_047",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: 'They ___ lunch at 11:30.'",
+      "options": [
+        "have",
+        "has",
+        "is",
+        "doing"
+      ],
+      "answer": 0,
+      "explanation": "They have lunch."
+    },
+    {
+      "id": "l2_c3_a_tn_048",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right word: '___ are my yellow rulers.'",
+      "options": [
+        "This",
+        "That",
+        "These",
+        "It"
+      ],
+      "answer": 2,
+      "explanation": "These are."
+    },
+    {
+      "id": "l2_c3_a_chon_001",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL PLACES in town:",
+      "options": [
+        "Hospital",
+        "Bank",
+        "Park",
+        "Apple"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Apple is a fruit."
+    },
+    {
+      "id": "l2_c3_a_chon_002",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL DAILY HABITS:",
+      "options": [
+        "Brush teeth",
+        "Wash face",
+        "Go to school",
+        "Elephant"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Elephant is an animal."
+    },
+    {
+      "id": "l2_c3_a_chon_003",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL CORRECT sentences:",
+      "options": [
+        "She brushes her teeth.",
+        "They like apples.",
+        "Can you swim?",
+        "He brush his teeth."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "He takes 'brushes'."
+    },
+    {
+      "id": "l2_c3_a_chon_004",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL OPPOSITE pairs:",
+      "options": [
+        "Clean - Dirty",
+        "Fast - Slow",
+        "New - Old",
+        "Cat - Bird"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Cat and bird are animals."
+    },
+    {
+      "id": "l2_c3_a_chon_005",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL QUESTION WORDS:",
+      "options": [
+        "Who",
+        "Where",
+        "When",
+        "Apple"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Apple is a noun."
+    },
+    {
+      "id": "l2_c3_a_chon_006",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL WORDS starting with /p/:",
+      "options": [
+        "Pen",
+        "Pencil",
+        "Panda",
+        "Dog"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Dog starts with /d/."
+    },
+    {
+      "id": "l2_c3_a_chon_007",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL TRUE Q&A pairs:",
+      "options": [
+        "When is your birthday? - In May.",
+        "Do they like milk? - Yes, they do.",
+        "Is he sleeping? - No, he isn't.",
+        "Where is the bag? - Eight."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Eight is a number."
+    },
+    {
+      "id": "l2_c3_a_chon_008",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Read: 'Tom has 10 pens and 5 rulers.' Choose ALL TRUE statements:",
+      "options": [
+        "Tom has 15 items in all.",
+        "Tom has more pens than rulers.",
+        "Tom has fewer rulers than pens.",
+        "Tom has 12 pens."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Tom has 10 pens."
+    },
+    {
+      "id": "l2_c3_a_chon_009",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL JOBS:",
+      "options": [
+        "Baker",
+        "Singer",
+        "Driver",
+        "Apple"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Apple is a fruit."
+    },
+    {
+      "id": "l2_c3_a_chon_010",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL DAILY HABITS:",
+      "options": [
+        "Have breakfast",
+        "Brush teeth",
+        "Go to bed",
+        "Zebra"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Zebra is an animal."
+    },
+    {
+      "id": "l2_c3_a_chon_011",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL CORRECT sentences:",
+      "options": [
+        "He washes his face.",
+        "They like oranges.",
+        "Can you draw?",
+        "She wash her face."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "She takes 'washes'."
+    },
+    {
+      "id": "l2_c3_a_chon_012",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL OPPOSITE pairs:",
+      "options": [
+        "Fast - Slow",
+        "Big - Small",
+        "Hot - Cold",
+        "Pen - Ruler"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Pen and ruler are school things."
+    },
+    {
+      "id": "l2_c3_a_chon_013",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL QUESTION WORDS:",
+      "options": [
+        "What",
+        "Where",
+        "When",
+        "Book"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Book is a noun."
+    },
+    {
+      "id": "l2_c3_a_chon_014",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL WORDS starting with /b/:",
+      "options": [
+        "Book",
+        "Ball",
+        "Boat",
+        "Sun"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Sun starts with /s/."
+    },
+    {
+      "id": "l2_c3_a_chon_015",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL TRUE Q&A pairs:",
+      "options": [
+        "Where is the bank? - Next to the park.",
+        "Do they like apples? - No, they don't.",
+        "Is she reading? - Yes, she is.",
+        "When is your birthday? - Nine."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Nine is a number."
+    },
+    {
+      "id": "l2_c3_a_chon_016",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Read: 'Hoa has 8 dolls and 4 balls.' Choose ALL TRUE statements:",
+      "options": [
+        "Hoa has 12 toys in all.",
+        "Hoa has more dolls than balls.",
+        "Hoa has fewer balls than dolls.",
+        "Hoa has 10 dolls."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Hoa has 8 dolls."
+    },
+    {
+      "id": "l2_c3_a_dt_001",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'bệnh viện':",
+      "answer": "hospital",
+      "acceptedAnswers": [
+        "hospital",
+        "Hospital"
+      ],
+      "explanation": "Hospital."
+    },
+    {
+      "id": "l2_c3_a_dt_002",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'cảnh sát':",
+      "answer": "policeman",
+      "acceptedAnswers": [
+        "policeman",
+        "Policeman"
+      ],
+      "explanation": "Policeman."
+    },
+    {
+      "id": "l2_c3_a_dt_003",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for number 30:",
+      "answer": "thirty",
+      "acceptedAnswers": [
+        "thirty",
+        "Thirty"
+      ],
+      "explanation": "30 = thirty."
+    },
+    {
+      "id": "l2_c3_a_dt_004",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (brushes / brush): She ___ her teeth every day.",
+      "answer": "brushes",
+      "acceptedAnswers": [
+        "brushes"
+      ],
+      "explanation": "Brushes."
+    },
+    {
+      "id": "l2_c3_a_dt_005",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (is / are): There ___ many trees in the park.",
+      "answer": "are",
+      "acceptedAnswers": [
+        "are"
+      ],
+      "explanation": "Are."
+    },
+    {
+      "id": "l2_c3_a_dt_006",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (When / Who): ___ is your birthday? — In June.",
+      "answer": "When",
+      "acceptedAnswers": [
+        "When",
+        "when"
+      ],
+      "explanation": "When."
+    },
+    {
+      "id": "l2_c3_a_dt_007",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the opposite of 'small':",
+      "answer": "big",
+      "acceptedAnswers": [
+        "big",
+        "Big"
+      ],
+      "explanation": "Big."
+    },
+    {
+      "id": "l2_c3_a_dt_008",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the English word for 20 + 20:",
+      "answer": "forty",
+      "acceptedAnswers": [
+        "forty",
+        "Forty"
+      ],
+      "explanation": "40 = forty."
+    },
+    {
+      "id": "l2_c3_a_dt_009",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (cooks / cook): My dad ___ dinner every evening.",
+      "answer": "cooks",
+      "acceptedAnswers": [
+        "cooks"
+      ],
+      "explanation": "Cooks."
+    },
+    {
+      "id": "l2_c3_a_dt_010",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (do / does): 'Do they like juice?' — 'Yes, they ___.'",
+      "answer": "do",
+      "acceptedAnswers": [
+        "do"
+      ],
+      "explanation": "Do."
+    },
+    {
+      "id": "l2_c3_a_dt_011",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (go / goes): Let's ___ home now!",
+      "answer": "go",
+      "acceptedAnswers": [
+        "go"
+      ],
+      "explanation": "Go."
+    },
+    {
+      "id": "l2_c3_a_dt_012",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (under / between): The cat is ___ the bed.",
+      "answer": "under",
+      "acceptedAnswers": [
+        "under"
+      ],
+      "explanation": "Under."
+    },
+    {
+      "id": "l2_c3_a_dt_013",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'bưu điện':",
+      "answer": "post office",
+      "acceptedAnswers": [
+        "post office",
+        "Post office"
+      ],
+      "explanation": "Post office."
+    },
+    {
+      "id": "l2_c3_a_dt_014",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'thợ làm bánh':",
+      "answer": "baker",
+      "acceptedAnswers": [
+        "baker",
+        "Baker"
+      ],
+      "explanation": "Baker."
+    },
+    {
+      "id": "l2_c3_a_dt_015",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for number 40:",
+      "answer": "forty",
+      "acceptedAnswers": [
+        "forty",
+        "Forty"
+      ],
+      "explanation": "40 = forty."
+    },
+    {
+      "id": "l2_c3_a_dt_016",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (washes / wash): He ___ his face every morning.",
+      "answer": "washes",
+      "acceptedAnswers": [
+        "washes"
+      ],
+      "explanation": "Washes."
+    },
+    {
+      "id": "l2_c3_a_dt_017",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (is / are): There ___ many desks in the class.",
+      "answer": "are",
+      "acceptedAnswers": [
+        "are"
+      ],
+      "explanation": "Are."
+    },
+    {
+      "id": "l2_c3_a_dt_018",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in ONE word (Where / When): ___ is the hospital? — In town.",
+      "answer": "Where",
+      "acceptedAnswers": [
+        "Where",
+        "where"
+      ],
+      "explanation": "Where."
+    },
+    {
+      "id": "l2_c3_a_dt_019",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the opposite of 'old' (for a car):",
+      "answer": "new",
+      "acceptedAnswers": [
+        "new",
+        "New"
+      ],
+      "explanation": "New."
+    },
+    {
+      "id": "l2_c3_a_dt_020",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the English word for 25 + 25:",
+      "answer": "fifty",
+      "acceptedAnswers": [
+        "fifty",
+        "Fifty"
+      ],
+      "explanation": "50 = fifty."
+    },
+    {
+      "id": "l2_c3_a_dt_021",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (goes / go): My mum ___ to work at 7:00.",
+      "answer": "goes",
+      "acceptedAnswers": [
+        "goes"
+      ],
+      "explanation": "Goes."
+    },
+    {
+      "id": "l2_c3_a_dt_022",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (do / don't): 'Do they like milk?' — 'No, they ___.'",
+      "answer": "don't",
+      "acceptedAnswers": [
+        "don't"
+      ],
+      "explanation": "Don't."
+    },
+    {
+      "id": "l2_c3_a_dt_024",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in ONE word (on / under): The book is ___ the desk.",
+      "answer": "on",
+      "acceptedAnswers": [
+        "on"
+      ],
+      "explanation": "On."
+    },
+    {
+      "id": "l2_c3_a_noi_001",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match places in town with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Hospital",
+          "right": "Bệnh viện"
+        },
+        {
+          "left": "Bank",
+          "right": "Ngân hàng"
+        },
+        {
+          "left": "Post office",
+          "right": "Bưu điện"
+        },
+        {
+          "left": "Bookshop",
+          "right": "Hiệu sách"
+        }
+      ],
+      "explanation": "Places."
+    },
+    {
+      "id": "l2_c3_a_noi_002",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match jobs with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Policeman",
+          "right": "Cảnh sát"
+        },
+        {
+          "left": "Baker",
+          "right": "Thợ làm bánh"
+        },
+        {
+          "left": "Singer",
+          "right": "Ca sĩ"
+        },
+        {
+          "left": "Driver",
+          "right": "Tài xế"
+        }
+      ],
+      "explanation": "Jobs."
+    },
+    {
+      "id": "l2_c3_a_noi_003",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match daily routines with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Brush teeth",
+          "right": "Đánh răng"
+        },
+        {
+          "left": "Wash face",
+          "right": "Rửa mặt"
+        },
+        {
+          "left": "Have breakfast",
+          "right": "Ăn sáng"
+        },
+        {
+          "left": "Go to bed",
+          "right": "Đi ngủ"
+        }
+      ],
+      "explanation": "Routines."
+    },
+    {
+      "id": "l2_c3_a_noi_004",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match verbs with singular -s forms:",
+      "pairs": [
+        {
+          "left": "brush",
+          "right": "brushes"
+        },
+        {
+          "left": "cook",
+          "right": "cooks"
+        },
+        {
+          "left": "like",
+          "right": "likes"
+        },
+        {
+          "left": "go",
+          "right": "goes"
+        }
+      ],
+      "explanation": "Verb -s."
+    },
+    {
+      "id": "l2_c3_a_noi_005",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match question words with answers:",
+      "pairs": [
+        {
+          "left": "When",
+          "right": "In May"
+        },
+        {
+          "left": "Where",
+          "right": "In the park"
+        },
+        {
+          "left": "Who",
+          "right": "My cousin"
+        },
+        {
+          "left": "How many",
+          "right": "Five pens"
+        }
+      ],
+      "explanation": "Question words."
+    },
+    {
+      "id": "l2_c3_a_noi_006",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match opposites:",
+      "pairs": [
+        {
+          "left": "Clean",
+          "right": "Dirty"
+        },
+        {
+          "left": "Big",
+          "right": "Small"
+        },
+        {
+          "left": "Fast",
+          "right": "Slow"
+        },
+        {
+          "left": "Old",
+          "right": "New"
+        }
+      ],
+      "explanation": "Opposites."
+    },
+    {
+      "id": "l2_c3_a_noi_007",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match numbers with words:",
+      "pairs": [
+        {
+          "left": "30",
+          "right": "Thirty"
+        },
+        {
+          "left": "40",
+          "right": "Forty"
+        },
+        {
+          "left": "48",
+          "right": "Forty-eight"
+        },
+        {
+          "left": "50",
+          "right": "Fifty"
+        }
+      ],
+      "explanation": "Numbers."
+    },
+    {
+      "id": "l2_c3_a_noi_008",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match starting letters with words:",
+      "pairs": [
+        {
+          "left": "B",
+          "right": "Baker"
+        },
+        {
+          "left": "H",
+          "right": "Hospital"
+        },
+        {
+          "left": "P",
+          "right": "Panda"
+        },
+        {
+          "left": "W",
+          "right": "When"
+        }
+      ],
+      "explanation": "Phonics."
+    },
+    {
+      "id": "l2_c3_a_noi_009",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match places with Vietnamese meanings:",
+      "pairs": [
+        {
+          "left": "Park",
+          "right": "Công viên"
+        },
+        {
+          "left": "Zoo",
+          "right": "Sở thú"
+        },
+        {
+          "left": "Market",
+          "right": "Chợ"
+        },
+        {
+          "left": "Cinema",
+          "right": "Rạp chiếu phim"
+        }
+      ],
+      "explanation": "Places."
+    },
+    {
+      "id": "l2_c3_a_noi_011",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match times with digits:",
+      "pairs": [
+        {
+          "left": "Seven o'clock",
+          "right": "7:00"
+        },
+        {
+          "left": "Half past seven",
+          "right": "7:30"
+        },
+        {
+          "left": "Eight o'clock",
+          "right": "8:00"
+        },
+        {
+          "left": "Half past eight",
+          "right": "8:30"
+        }
+      ],
+      "explanation": "Times."
+    },
+    {
+      "id": "l2_c3_a_noi_012",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match verbs with singular -s forms:",
+      "pairs": [
+        {
+          "left": "wash",
+          "right": "washes"
+        },
+        {
+          "left": "play",
+          "right": "plays"
+        },
+        {
+          "left": "read",
+          "right": "reads"
+        },
+        {
+          "left": "draw",
+          "right": "draws"
+        }
+      ],
+      "explanation": "Verb -s."
+    },
+    {
+      "id": "l2_c3_a_noi_013",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match question words with answers:",
+      "pairs": [
+        {
+          "left": "What",
+          "right": "A red bag"
+        },
+        {
+          "left": "Who",
+          "right": "My teacher"
+        },
+        {
+          "left": "Where",
+          "right": "In the yard"
+        },
+        {
+          "left": "When",
+          "right": "At 8:00"
+        }
+      ],
+      "explanation": "Question words."
+    },
+    {
+      "id": "l2_c3_a_noi_014",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match opposites:",
+      "pairs": [
+        {
+          "left": "Happy",
+          "right": "Sad"
+        },
+        {
+          "left": "Hot",
+          "right": "Cold"
+        },
+        {
+          "left": "Long",
+          "right": "Short"
+        },
+        {
+          "left": "Heavy",
+          "right": "Light"
+        }
+      ],
+      "explanation": "Opposites."
+    },
+    {
+      "id": "l2_c3_a_noi_015",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match numbers with words:",
+      "pairs": [
+        {
+          "left": "20",
+          "right": "Twenty"
+        },
+        {
+          "left": "35",
+          "right": "Thirty-five"
+        },
+        {
+          "left": "54",
+          "right": "Fifty-four"
+        },
+        {
+          "left": "60",
+          "right": "Sixty"
+        }
+      ],
+      "explanation": "Numbers."
+    },
+    {
+      "id": "l2_c3_a_noi_016",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match starting letters with words:",
+      "pairs": [
+        {
+          "left": "B",
+          "right": "Book"
+        },
+        {
+          "left": "C",
+          "right": "Cinema"
+        },
+        {
+          "left": "M",
+          "right": "Market"
+        },
+        {
+          "left": "Z",
+          "right": "Zoo"
+        }
+      ],
+      "explanation": "Phonics."
+    },
+    {
+      "id": "l2_c3_a_sx_001",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "He",
+        "policeman.",
+        "a"
+      ],
+      "answer": "He is a policeman.",
+      "explanation": "Job."
+    },
+    {
+      "id": "l2_c3_a_sx_002",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "at",
+        "I",
+        "7:30.",
+        "school",
+        "start"
+      ],
+      "answer": "I start school at 7:30.",
+      "explanation": "Time."
+    },
+    {
+      "id": "l2_c3_a_sx_003",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "brushes",
+        "She",
+        "her",
+        "teeth",
+        "every",
+        "morning."
+      ],
+      "answer": "She brushes her teeth every morning.",
+      "explanation": "Routine."
+    },
+    {
+      "id": "l2_c3_a_sx_004",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "are",
+        "There",
+        "basket.",
+        "apples",
+        "in the"
+      ],
+      "answer": "There are apples in the basket.",
+      "explanation": "There are."
+    },
+    {
+      "id": "l2_c3_a_sx_005",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "like",
+        "They",
+        "bananas."
+      ],
+      "answer": "They like bananas.",
+      "explanation": "Likes."
+    },
+    {
+      "id": "l2_c3_a_sx_006",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a question:",
+      "items": [
+        "is",
+        "When",
+        "birthday?",
+        "your"
+      ],
+      "answer": "When is your birthday?",
+      "explanation": "When question."
+    },
+    {
+      "id": "l2_c3_a_sx_007",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "go",
+        "Let's",
+        "library!",
+        "the",
+        "to"
+      ],
+      "answer": "Let's go to the library!",
+      "explanation": "Let's."
+    },
+    {
+      "id": "l2_c3_a_sx_008",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "The dog",
+        "bed.",
+        "the",
+        "under"
+      ],
+      "answer": "The dog is under the bed.",
+      "explanation": "Under."
+    },
+    {
+      "id": "l2_c3_a_sx_009",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "She",
+        "baker.",
+        "a"
+      ],
+      "answer": "She is a baker.",
+      "explanation": "Job."
+    },
+    {
+      "id": "l2_c3_a_sx_010",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "at",
+        "We",
+        "8:00.",
+        "class",
+        "start"
+      ],
+      "answer": "We start class at 8:00.",
+      "explanation": "Time."
+    },
+    {
+      "id": "l2_c3_a_sx_011",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "washes",
+        "He",
+        "his",
+        "face",
+        "every",
+        "morning."
+      ],
+      "answer": "He washes his face every morning.",
+      "explanation": "Routine."
+    },
+    {
+      "id": "l2_c3_a_sx_012",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "are",
+        "There",
+        "library.",
+        "books",
+        "in the"
+      ],
+      "answer": "There are books in the library.",
+      "explanation": "There are."
+    },
+    {
+      "id": "l2_c3_a_sx_013",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "like",
+        "We",
+        "oranges."
+      ],
+      "answer": "We like oranges.",
+      "explanation": "Likes."
+    },
+    {
+      "id": "l2_c3_a_sx_014",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a question:",
+      "items": [
+        "is",
+        "Where",
+        "bank?",
+        "the"
+      ],
+      "answer": "Where is the bank?",
+      "explanation": "Where question."
+    },
+    {
+      "id": "l2_c3_a_sx_015",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "go",
+        "Let's",
+        "zoo!",
+        "the",
+        "to"
+      ],
+      "answer": "Let's go to the zoo!",
+      "explanation": "Let's."
+    },
+    {
+      "id": "l2_c3_a_sx_016",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "The bag",
+        "chair.",
+        "the",
+        "on"
+      ],
+      "answer": "The bag is on the chair.",
+      "explanation": "On."
+    }
+  ]
+}
