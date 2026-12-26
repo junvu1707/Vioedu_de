@@ -3,25 +3,25 @@
   "grade": 2,
   "round": "c1",
   "roundName": "Vòng Sơ loại",
-  "totalQuestions": 224,
+  "totalQuestions": 704,
   "summary": {
     "bySubject": {
-      "t": 48,
-      "v": 40,
-      "tta": 31,
-      "a": 105
+      "t": 192,
+      "v": 176,
+      "tta": 151,
+      "a": 185
     },
     "byType": {
-      "tn": 94,
-      "chon": 34,
-      "dt": 47,
-      "noi": 25,
-      "sx": 24
+      "tn": 294,
+      "chon": 114,
+      "dt": 143,
+      "noi": 77,
+      "sx": 76
     },
     "byLevel": {
-      "NB-TH": 97,
-      "VD": 87,
-      "VDC": 40
+      "NB-TH": 281,
+      "VD": 283,
+      "VDC": 140
     }
   },
   "questions": [
@@ -3674,6 +3674,7827 @@
       ],
       "answer": "How are you?",
       "explanation": "Greeting question."
+    },
+    {
+      "id": "l2_c1_t_tn_021",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số tròn chục liền sau của số 64 là số nào?",
+      "options": [
+        "60",
+        "70",
+        "65",
+        "80"
+      ],
+      "answer": 1,
+      "explanation": "Số tròn chục liền sau 64 là 70."
+    },
+    {
+      "id": "l2_c1_t_tn_022",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trên tia số, số nào đứng ngay sau số 49?",
+      "options": [
+        "48",
+        "51",
+        "50",
+        "40"
+      ],
+      "answer": 2,
+      "explanation": "Số liền sau của 49 là 49 + 1 = 50."
+    },
+    {
+      "id": "l2_c1_t_tn_023",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số gồm 6 chục và 7 đơn vị được viết là:",
+      "options": [
+        "76",
+        "67",
+        "60",
+        "70"
+      ],
+      "answer": 1,
+      "explanation": "6 chục và 7 đơn vị viết là 67."
+    },
+    {
+      "id": "l2_c1_t_tn_024",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tính nhẩm: 8 + 7 = ?",
+      "options": [
+        "14",
+        "16",
+        "13",
+        "15"
+      ],
+      "answer": 3,
+      "explanation": "8 + 7 = 15."
+    },
+    {
+      "id": "l2_c1_t_tn_025",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tính nhẩm: 14 - 6 = ?",
+      "options": [
+        "8",
+        "7",
+        "9",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "14 - 6 = 8."
+    },
+    {
+      "id": "l2_c1_t_tn_026",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Độ dài 4 dm bằng bao nhiêu xăng-ti-mét (cm)?",
+      "options": [
+        "4 cm",
+        "40 cm",
+        "400 cm",
+        "14 cm"
+      ],
+      "answer": 1,
+      "explanation": "1 dm = 10 cm nên 4 dm = 40 cm."
+    },
+    {
+      "id": "l2_c1_t_tn_027",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính: 37 + 26 = ?",
+      "options": [
+        "53",
+        "62",
+        "63",
+        "64"
+      ],
+      "answer": 2,
+      "explanation": "37 + 26 = 63."
+    },
+    {
+      "id": "l2_c1_t_tn_028",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính: 72 - 38 = ?",
+      "options": [
+        "36",
+        "44",
+        "35",
+        "34"
+      ],
+      "answer": 3,
+      "explanation": "72 - 38 = 34."
+    },
+    {
+      "id": "l2_c1_t_tn_029",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Băng giấy xanh dài 3 dm, băng giấy đỏ dài 25 cm. Băng giấy xanh dài hơn băng giấy đỏ bao nhiêu xăng-ti-mét?",
+      "options": [
+        "5 cm",
+        "15 cm",
+        "55 cm",
+        "10 cm"
+      ],
+      "answer": 0,
+      "explanation": "Đổi 3 dm = 30 cm. Băng giấy xanh dài hơn: 30 - 25 = 5 (cm)."
+    },
+    {
+      "id": "l2_c1_t_tn_030",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Mai có 28 bông hoa, Lan có nhiều hơn Mai 9 bông hoa. Hỏi Lan có bao nhiêu bông hoa?",
+      "options": [
+        "19 bông",
+        "37 bông",
+        "36 bông",
+        "38 bông"
+      ],
+      "answer": 1,
+      "explanation": "Số hoa của Lan là: 28 + 9 = 37 (bông)."
+    },
+    {
+      "id": "l2_c1_t_tn_031",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trong thùng có 54 lít dầu, đã rót ra 19 lít dầu. Trong thùng còn lại bao nhiêu lít dầu?",
+      "options": [
+        "33 lít",
+        "45 lít",
+        "35 lít",
+        "36 lít"
+      ],
+      "answer": 2,
+      "explanation": "54 - 19 = 35 (lít)."
+    },
+    {
+      "id": "l2_c1_t_tn_032",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "So sánh: 46 + 17 ... 82 - 19. Dấu thích hợp điền vào chỗ chấm là:",
+      "options": [
+        ">",
+        "<",
+        "+",
+        "="
+      ],
+      "answer": 3,
+      "explanation": "46 + 17 = 63 và 82 - 19 = 63 nên điền dấu =."
+    },
+    {
+      "id": "l2_c1_t_tn_033",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Cho dãy số: 12; 16; 20; 24; ... Số thích hợp điền vào chỗ chấm là:",
+      "options": [
+        "28",
+        "26",
+        "30",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "Mỗi số đứng sau hơn số đứng trước 4 đơn vị: 24 + 4 = 28."
+    },
+    {
+      "id": "l2_c1_t_tn_034",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Số lớn nhất có hai chữ số khác nhau mà tổng hai chữ số bằng 10 là số nào?",
+      "options": [
+        "82",
+        "91",
+        "73",
+        "90"
+      ],
+      "answer": 1,
+      "explanation": "Chữ số hàng chục lớn nhất là 9, hàng đơn vị là 10 - 9 = 1, được số 91."
+    },
+    {
+      "id": "l2_c1_t_tn_035",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Anh Nam cao 9 dm 5 cm, em Minh cao 78 cm. Anh Nam cao hơn em Minh bao nhiêu xăng-ti-mét?",
+      "options": [
+        "16 cm",
+        "27 cm",
+        "17 cm",
+        "18 cm"
+      ],
+      "answer": 2,
+      "explanation": "9 dm 5 cm = 95 cm. 95 - 78 = 17 (cm)."
+    },
+    {
+      "id": "l2_c1_t_chon_009",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các số lớn hơn 56 và bé hơn 63:",
+      "options": [
+        "58",
+        "55",
+        "61",
+        "64"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Các số thỏa mãn 56 < x < 63 là 58 và 61."
+    },
+    {
+      "id": "l2_c1_t_chon_010",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các phép tính có kết quả bằng 13:",
+      "options": [
+        "6 + 7",
+        "19 - 5",
+        "9 + 4",
+        "20 - 7"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "6+7=13, 9+4=13, 20-7=13; còn 19-5=14."
+    },
+    {
+      "id": "l2_c1_t_chon_011",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các độ dài bằng 50 cm:",
+      "options": [
+        "5 dm",
+        "20 cm + 3 dm",
+        "4 dm + 5 cm",
+        "60 cm - 1 dm"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "5 dm = 50 cm; 20 cm + 30 cm = 50 cm; 60 cm - 10 cm = 50 cm; còn 4 dm + 5 cm = 45 cm."
+    },
+    {
+      "id": "l2_c1_t_chon_012",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các phép tính có kết quả bé hơn 40:",
+      "options": [
+        "65 - 28",
+        "18 + 22",
+        "53 - 15",
+        "27 + 14"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "65-28=37 (<40), 53-15=38 (<40); còn 18+22=40, 27+14=41."
+    },
+    {
+      "id": "l2_c1_t_chon_013",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các số có hai chữ số mà chữ số hàng chục hơn chữ số hàng đơn vị là 3:",
+      "options": [
+        "52",
+        "36",
+        "85",
+        "41"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "5-2=3, 8-5=3, 4-1=3; còn 36 có hàng chục bé hơn hàng đơn vị."
+    },
+    {
+      "id": "l2_c1_t_chon_014",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Trên tia số, chọn TẤT CẢ các số nằm giữa 35 và 45 mà chia hết cho 2 (số chẵn):",
+      "options": [
+        "38",
+        "41",
+        "44",
+        "46"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Các số chẵn giữa 35 và 45 trong các phương án là 38 và 44."
+    },
+    {
+      "id": "l2_c1_t_dt_013",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Số liền sau của số 99 là số nào? (Chỉ điền số)",
+      "answer": "100",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "explanation": "99 + 1 = 100."
+    },
+    {
+      "id": "l2_c1_t_dt_014",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tìm tổng của 9 và 6. (Chỉ điền số)",
+      "answer": "15",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "9 + 6 = 15."
+    },
+    {
+      "id": "l2_c1_t_dt_015",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Đổi đơn vị: 7 dm = ___ cm. (Chỉ điền số)",
+      "answer": "70",
+      "acceptedAnswers": [
+        "70"
+      ],
+      "explanation": "1 dm = 10 cm nên 7 dm = 70 cm."
+    },
+    {
+      "id": "l2_c1_t_dt_016",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền số thích hợp vào chỗ chấm: 47 + 36 = ___ (Chỉ điền số)",
+      "answer": "83",
+      "acceptedAnswers": [
+        "83"
+      ],
+      "explanation": "47 + 36 = 83."
+    },
+    {
+      "id": "l2_c1_t_dt_017",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính: 91 - 47 = ? (Chỉ điền số)",
+      "answer": "44",
+      "acceptedAnswers": [
+        "44"
+      ],
+      "explanation": "91 - 47 = 44."
+    },
+    {
+      "id": "l2_c1_t_dt_018",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Lớp 2B có 34 học sinh, lớp 2A có ít hơn lớp 2B là 5 học sinh. Hỏi lớp 2A có bao nhiêu học sinh? (Chỉ điền số)",
+      "answer": "29",
+      "acceptedAnswers": [
+        "29"
+      ],
+      "explanation": "34 - 5 = 29 (học sinh)."
+    },
+    {
+      "id": "l2_c1_t_dt_019",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tìm số còn thiếu trong dãy số: 90; 82; 74; ___; 58. (Chỉ điền số)",
+      "answer": "66",
+      "acceptedAnswers": [
+        "66"
+      ],
+      "explanation": "Mỗi số giảm 8 đơn vị: 74 - 8 = 66."
+    },
+    {
+      "id": "l2_c1_t_noi_005",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi số ở cột trái với cách đọc đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "45",
+          "right": "Bốn mươi lăm"
+        },
+        {
+          "left": "54",
+          "right": "Năm mươi tư"
+        },
+        {
+          "left": "81",
+          "right": "Tám mươi mốt"
+        },
+        {
+          "left": "18",
+          "right": "Mười tám"
+        }
+      ],
+      "explanation": "Đọc đúng các số có hai chữ số."
+    },
+    {
+      "id": "l2_c1_t_noi_006",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi phép tính ở cột trái với kết quả đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "7 + 8",
+          "right": "15"
+        },
+        {
+          "left": "16 - 9",
+          "right": "7"
+        },
+        {
+          "left": "9 + 5",
+          "right": "14"
+        },
+        {
+          "left": "13 - 4",
+          "right": "9"
+        }
+      ],
+      "explanation": "Bảng cộng, trừ qua 10 trong phạm vi 20."
+    },
+    {
+      "id": "l2_c1_t_noi_007",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi độ dài ở cột trái với độ dài bằng nó ở cột phải:",
+      "pairs": [
+        {
+          "left": "2 dm",
+          "right": "20 cm"
+        },
+        {
+          "left": "60 cm",
+          "right": "6 dm"
+        },
+        {
+          "left": "3 dm 5 cm",
+          "right": "35 cm"
+        },
+        {
+          "left": "8 dm 2 cm",
+          "right": "82 cm"
+        }
+      ],
+      "explanation": "Quy đổi giữa đề-xi-mét (dm) và xăng-ti-mét (cm)."
+    },
+    {
+      "id": "l2_c1_t_noi_008",
+      "subject": "t",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Nối mỗi biểu thức ở cột trái với kết quả đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "39 + 24",
+          "right": "63"
+        },
+        {
+          "left": "85 - 27",
+          "right": "58"
+        },
+        {
+          "left": "46 + 19",
+          "right": "65"
+        },
+        {
+          "left": "70 - 34",
+          "right": "36"
+        }
+      ],
+      "explanation": "Cộng trừ có nhớ trong phạm vi 100."
+    },
+    {
+      "id": "l2_c1_t_sx_005",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các số sau theo thứ tự TỪ LỚN ĐẾN BÉ:",
+      "items": [
+        "29",
+        "85",
+        "61",
+        "47"
+      ],
+      "answer": "85; 61; 47; 29",
+      "explanation": "85 > 61 > 47 > 29."
+    },
+    {
+      "id": "l2_c1_t_sx_006",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các độ dài sau theo thứ tự TỪ NGẮN ĐẾN DÀI:",
+      "items": [
+        "5 dm",
+        "38 cm",
+        "4 dm 2 cm",
+        "61 cm"
+      ],
+      "answer": "38 cm; 4 dm 2 cm; 5 dm; 61 cm",
+      "explanation": "38 cm < 42 cm < 50 cm < 61 cm."
+    },
+    {
+      "id": "l2_c1_t_sx_007",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các phép tính sau theo thứ tự kết quả TĂNG DẦN:",
+      "items": [
+        "45 - 18",
+        "19 + 15",
+        "60 - 22",
+        "14 + 9"
+      ],
+      "answer": "14 + 9; 45 - 18; 19 + 15; 60 - 22",
+      "explanation": "23 < 27 < 34 < 38."
+    },
+    {
+      "id": "l2_c1_t_sx_008",
+      "subject": "t",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các số sau theo thứ tự TỪ BÉ ĐẾN LỚN trên tia số:",
+      "items": [
+        "73",
+        "37",
+        "59",
+        "95"
+      ],
+      "answer": "37; 59; 73; 95",
+      "explanation": "37 < 59 < 73 < 95."
+    },
+    {
+      "id": "l2_c1_v_tn_017",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào dưới đây là từ chỉ sự vật?",
+      "options": [
+        "chạy nhảy",
+        "hiền lành",
+        "quyển sách",
+        "rực rỡ"
+      ],
+      "answer": 2,
+      "explanation": "\"quyển sách\" là từ chỉ đồ vật (sự vật)."
+    },
+    {
+      "id": "l2_c1_v_tn_018",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào dưới đây là từ chỉ hoạt động?",
+      "options": [
+        "tưới cây",
+        "bông hoa",
+        "xinh đẹp",
+        "bầu trời"
+      ],
+      "answer": 0,
+      "explanation": "\"tưới cây\" là từ chỉ hoạt động."
+    },
+    {
+      "id": "l2_c1_v_tn_019",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào dưới đây là từ chỉ đặc điểm tính nết của con người?",
+      "options": [
+        "bàn học",
+        "thật thà",
+        "đọc báo",
+        "mặt trời"
+      ],
+      "answer": 1,
+      "explanation": "\"thật thà\" chỉ tính nết (đặc điểm)."
+    },
+    {
+      "id": "l2_c1_v_tn_020",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Câu \"Mẹ em là bác sĩ.\" thuộc kiểu câu nào?",
+      "options": [
+        "Ai làm gì?",
+        "Ai thế nào?",
+        "Ai là gì?",
+        "Câu hỏi"
+      ],
+      "answer": 2,
+      "explanation": "Câu có từ \"là\" giới thiệu nghề nghiệp thuộc mẫu Ai là gì?"
+    },
+    {
+      "id": "l2_c1_v_tn_021",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Câu \"Đàn chim đang hót líu lo trên cành.\" thuộc kiểu câu nào?",
+      "options": [
+        "Ai là gì?",
+        "Ai thế nào?",
+        "Ai ở đâu?",
+        "Ai làm gì?"
+      ],
+      "answer": 3,
+      "explanation": "Trả lời câu hỏi đàn chim làm gì? -> thuộc mẫu Ai làm gì?"
+    },
+    {
+      "id": "l2_c1_v_tn_022",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Câu \"Bông hoa hồng rất thơm và đẹp.\" thuộc kiểu câu nào?",
+      "options": [
+        "Ai thế nào?",
+        "Ai làm gì?",
+        "Ai là gì?",
+        "Câu khiến"
+      ],
+      "answer": 0,
+      "explanation": "Nêu đặc điểm của bông hoa hồng -> thuộc mẫu Ai thế nào?"
+    },
+    {
+      "id": "l2_c1_v_tn_023",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào viết ĐÚNG chính tả?",
+      "options": [
+        "ngĩ ngợi",
+        "nghĩ ngợi",
+        "nghỉ ngợi",
+        "ngỉ ngợi"
+      ],
+      "answer": 1,
+      "explanation": "Trước âm \"i\" phải viết \"ngh\": \"nghĩ ngợi\"."
+    },
+    {
+      "id": "l2_c1_v_tn_024",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào viết ĐÚNG chính tả?",
+      "options": [
+        "con kién",
+        "con ciến",
+        "con kiến",
+        "con qiến"
+      ],
+      "answer": 2,
+      "explanation": "Trước âm \"iê\" phải viết \"k\": \"con kiến\"."
+    },
+    {
+      "id": "l2_c1_v_tn_025",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào trái nghĩa với từ \"chăm chỉ\"?",
+      "options": [
+        "siêng năng",
+        "cần cù",
+        "nhanh nhẹn",
+        "lười biếng"
+      ],
+      "answer": 3,
+      "explanation": "Trái nghĩa với \"chăm chỉ\" là \"lười biếng\"."
+    },
+    {
+      "id": "l2_c1_v_tn_026",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào đồng nghĩa (cùng nghĩa) với từ \"dũng cảm\"?",
+      "options": [
+        "gan dạ",
+        "nhút nhát",
+        "hiền hậu",
+        "chậm chạp"
+      ],
+      "answer": 0,
+      "explanation": "\"dũng cảm\" gần nghĩa với \"gan dạ\"."
+    },
+    {
+      "id": "l2_c1_v_tn_027",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Chọn từ viết ĐÚNG chính tả để điền vào chỗ trống: \"Mặt trời ___ sáng rực rỡ.\"",
+      "options": [
+        "chiếu",
+        "tiếu",
+        "chíu",
+        "xiếu"
+      ],
+      "answer": 0,
+      "explanation": "\"chiếu sáng\" viết với \"ch\"."
+    },
+    {
+      "id": "l2_c1_v_tn_028",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc câu sau: \"Sáng sớm, bé Na tự gấp chăn màn gọn gàng rồi mới đi đánh răng.\" Câu trên khen ngợi đức tính gì của bé Na?",
+      "options": [
+        "Dũng cảm",
+        "Tự giác, ngăn nắp",
+        "Thật thà",
+        "Hài hước"
+      ],
+      "answer": 1,
+      "explanation": "Bé tự gấp chăn màn gọn gàng thể hiện tính tự giác và ngăn nắp."
+    },
+    {
+      "id": "l2_c1_v_tn_029",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trong các câu sau, câu nào là câu nêu đặc điểm (Ai thế nào?)?",
+      "options": [
+        "Bố em đang đọc sách.",
+        "Cô giáo em là người Hà Nội.",
+        "Nước suối trong vắt và mát lạnh.",
+        "Các bạn đang chơi nhảy dây."
+      ],
+      "answer": 2,
+      "explanation": "\"Nước suối trong vắt và mát lạnh\" nêu đặc điểm của nước suối."
+    },
+    {
+      "id": "l2_c1_v_tn_030",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Dòng nào chỉ gồm các từ viết ĐÚNG chính tả?",
+      "options": [
+        "xinh xắn, chia sẻ, rực rỡ",
+        "sinh sắn, chia xẻ, dực dỡ",
+        "xinh xắn, tria sẻ, giực giỡ",
+        "xinh sắn, chia sẻ, rực rở"
+      ],
+      "answer": 0,
+      "explanation": "\"xinh xắn\", \"chia sẻ\", \"rực rỡ\" đều viết đúng chính tả."
+    },
+    {
+      "id": "l2_c1_v_chon_009",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ chỉ hoạt động:",
+      "options": [
+        "viết bài",
+        "cái thước",
+        "nhảy dây",
+        "tươi tốt"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "\"viết bài\" và \"nhảy dây\" là từ chỉ hoạt động."
+    },
+    {
+      "id": "l2_c1_v_chon_010",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ chỉ sự vật:",
+      "options": [
+        "bút chì",
+        "ngoan ngoãn",
+        "dòng sông",
+        "cô giáo"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "\"bút chì\", \"dòng sông\", \"cô giáo\" là từ chỉ sự vật; \"ngoan ngoãn\" là từ chỉ đặc điểm."
+    },
+    {
+      "id": "l2_c1_v_chon_011",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả:",
+      "options": [
+        "quả cam",
+        "kỉ niệm",
+        "nghành nghề",
+        "giòng sông"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "\"quả cam\", \"kỉ niệm\" đúng chính tả; đúng phải là \"ngành nghề\", \"dòng sông\"."
+    },
+    {
+      "id": "l2_c1_v_chon_012",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các cặp từ trái nghĩa:",
+      "options": [
+        "cao - thấp",
+        "nhanh - mau",
+        "nóng - lạnh",
+        "sáng - tối"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "cao-thấp, nóng-lạnh, sáng-tối là cặp từ trái nghĩa; nhanh-mau đồng nghĩa."
+    },
+    {
+      "id": "l2_c1_v_chon_013",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu thuộc kiểu câu \"Ai làm gì?\":",
+      "options": [
+        "Mẹ đang nấu cơm trong bếp.",
+        "Bầu trời hôm nay thật xanh.",
+        "Đàn gà con đang nhặt thóc.",
+        "Em là học sinh lớp 2."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Câu 1 và 3 kể về hoạt động của người/con vật -> Ai làm gì?"
+    },
+    {
+      "id": "l2_c1_v_chon_014",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các từ chỉ tính nết tốt của học sinh:",
+      "options": [
+        "lễ phép",
+        "kiêu căng",
+        "khiêm tốn",
+        "nhân hậu"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "lễ phép, khiêm tốn, nhân hậu là tính nết tốt; kiêu căng là tính xấu."
+    },
+    {
+      "id": "l2_c1_v_dt_009",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền \"c\" hoặc \"k\" vào chỗ trống: \"___éo co\" (một trò chơi dân gian).",
+      "answer": "k",
+      "acceptedAnswers": [
+        "k",
+        "K"
+      ],
+      "explanation": "Trước âm \"e\" viết \"k\": \"kéo co\"."
+    },
+    {
+      "id": "l2_c1_v_dt_010",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền \"ng\" hoặc \"ngh\" vào chỗ trống: \"___e nhạc\".",
+      "answer": "ngh",
+      "acceptedAnswers": [
+        "ngh",
+        "Ngh"
+      ],
+      "explanation": "Trước âm \"e\" viết \"ngh\": \"nghe nhạc\"."
+    },
+    {
+      "id": "l2_c1_v_dt_011",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền \"s\" hoặc \"x\" vào chỗ trống: \"hoa ___en\" (loài hoa nở trong đầm mùa hè).",
+      "answer": "s",
+      "acceptedAnswers": [
+        "s",
+        "S"
+      ],
+      "explanation": "\"hoa sen\" viết với \"s\"."
+    },
+    {
+      "id": "l2_c1_v_dt_012",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền \"tr\" hoặc \"ch\" vào chỗ trống: \"vầng ___ăng\" (tỏa sáng ban đêm).",
+      "answer": "tr",
+      "acceptedAnswers": [
+        "tr",
+        "Tr"
+      ],
+      "explanation": "\"vầng trăng\" viết với \"tr\"."
+    },
+    {
+      "id": "l2_c1_v_dt_013",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tìm từ trái nghĩa với từ \"vui\" (chỉ điền 1 từ).",
+      "answer": "buồn",
+      "acceptedAnswers": [
+        "buồn",
+        "Buồn"
+      ],
+      "explanation": "Trái nghĩa với \"vui\" là \"buồn\"."
+    },
+    {
+      "id": "l2_c1_v_dt_014",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền \"d\", \"gi\" hoặc \"r\" vào chỗ trống: \"___ó thổi mát rượi\".",
+      "answer": "gi",
+      "acceptedAnswers": [
+        "gi",
+        "Gi"
+      ],
+      "explanation": "\"gió thổi\" viết với \"gi\"."
+    },
+    {
+      "id": "l2_c1_v_noi_005",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi từ ở cột trái với nhóm từ loại phù hợp ở cột phải:",
+      "pairs": [
+        {
+          "left": "cánh đồng",
+          "right": "Từ chỉ sự vật"
+        },
+        {
+          "left": "bơi lội",
+          "right": "Từ chỉ hoạt động"
+        },
+        {
+          "left": "nhanh nhẹn",
+          "right": "Từ chỉ đặc điểm"
+        },
+        {
+          "left": "buổi sáng",
+          "right": "Từ chỉ thời gian"
+        }
+      ],
+      "explanation": "Phân loại từ chỉ sự vật, hoạt động, đặc điểm, thời gian."
+    },
+    {
+      "id": "l2_c1_v_noi_006",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi cặp từ ở cột trái với từ trái nghĩa của nó ở cột phải:",
+      "pairs": [
+        {
+          "left": "chăm chỉ",
+          "right": "lười biếng"
+        },
+        {
+          "left": "rộng rãi",
+          "right": "chật hẹp"
+        },
+        {
+          "left": "cũ kĩ",
+          "right": "mới mẻ"
+        },
+        {
+          "left": "khỏe mạnh",
+          "right": "yếu ớt"
+        }
+      ],
+      "explanation": "Các cặp từ trái nghĩa cơ bản."
+    },
+    {
+      "id": "l2_c1_v_noi_007",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi câu ở cột trái với kiểu câu đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "Bố em là kĩ sư.",
+          "right": "Ai là gì?"
+        },
+        {
+          "left": "Bé đang quét nhà.",
+          "right": "Ai làm gì?"
+        },
+        {
+          "left": "Quả bưởi rất ngọt.",
+          "right": "Ai thế nào?"
+        },
+        {
+          "left": "Mấy giờ rồi bạn ơi?",
+          "right": "Câu hỏi"
+        }
+      ],
+      "explanation": "Nhận diện kiểu câu lớp 2."
+    },
+    {
+      "id": "l2_c1_v_noi_008",
+      "subject": "v",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Nối từ ở cột trái với từ đồng nghĩa ở cột phải:",
+      "pairs": [
+        {
+          "left": "hiền lành",
+          "right": "hiền hậu"
+        },
+        {
+          "left": "chăm chỉ",
+          "right": "siêng năng"
+        },
+        {
+          "left": "dũng cảm",
+          "right": "gan dạ"
+        },
+        {
+          "left": "nhanh nhẹn",
+          "right": "mau lẹ"
+        }
+      ],
+      "explanation": "Các cặp từ đồng nghĩa quen thuộc."
+    },
+    {
+      "id": "l2_c1_v_sx_005",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "đang",
+        "Em",
+        "bài tập.",
+        "làm"
+      ],
+      "answer": "Em đang làm bài tập.",
+      "explanation": "Câu theo mẫu Ai làm gì?"
+    },
+    {
+      "id": "l2_c1_v_sx_006",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "rất",
+        "Cô giáo",
+        "dịu dàng.",
+        "của em"
+      ],
+      "answer": "Cô giáo của em rất dịu dàng.",
+      "explanation": "Câu theo mẫu Ai thế nào?"
+    },
+    {
+      "id": "l2_c1_v_sx_007",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "là",
+        "Hải Phòng",
+        "của em.",
+        "quê hương"
+      ],
+      "answer": "Hải Phòng là quê hương của em.",
+      "explanation": "Câu theo mẫu Ai là gì?"
+    },
+    {
+      "id": "l2_c1_v_sx_008",
+      "subject": "v",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "trong vườn",
+        "Những chú chim",
+        "rất vui.",
+        "hót vang"
+      ],
+      "answer": "Những chú chim hót vang trong vườn rất vui.",
+      "explanation": "Sắp xếp đúng trật tự chủ ngữ - vị ngữ."
+    },
+    {
+      "id": "l2_c1_tta_tn_013",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What number comes right BEFORE 50?",
+      "options": [
+        "51",
+        "49",
+        "48",
+        "40"
+      ],
+      "answer": 1,
+      "explanation": "50 - 1 = 49."
+    },
+    {
+      "id": "l2_c1_tta_tn_014",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which number has 5 tens and 8 ones?",
+      "options": [
+        "85",
+        "50",
+        "58",
+        "80"
+      ],
+      "answer": 2,
+      "explanation": "5 tens and 8 ones make 58."
+    },
+    {
+      "id": "l2_c1_tta_tn_015",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which number is the SMALLEST among: 64, 46, 58, 71?",
+      "options": [
+        "64",
+        "58",
+        "71",
+        "46"
+      ],
+      "answer": 3,
+      "explanation": "46 is smaller than 58, 64, and 71."
+    },
+    {
+      "id": "l2_c1_tta_tn_016",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Calculate: 9 + 8 = ?",
+      "options": [
+        "17",
+        "16",
+        "18",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "9 + 8 = 17."
+    },
+    {
+      "id": "l2_c1_tta_tn_017",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Calculate: 15 - 7 = ?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "15 - 7 = 8."
+    },
+    {
+      "id": "l2_c1_tta_tn_018",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Calculate: 47 + 28 = ?",
+      "options": [
+        "65",
+        "74",
+        "75",
+        "76"
+      ],
+      "answer": 2,
+      "explanation": "47 + 28 = 75."
+    },
+    {
+      "id": "l2_c1_tta_tn_019",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Calculate: 83 - 36 = ?",
+      "options": [
+        "57",
+        "48",
+        "46",
+        "47"
+      ],
+      "answer": 3,
+      "explanation": "83 - 36 = 47."
+    },
+    {
+      "id": "l2_c1_tta_tn_020",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tom has 18 marbles. Ben has 7 MORE marbles than Tom. How many marbles does Ben have?",
+      "options": [
+        "25",
+        "11",
+        "24",
+        "26"
+      ],
+      "answer": 0,
+      "explanation": "18 + 7 = 25 marbles."
+    },
+    {
+      "id": "l2_c1_tta_tn_021",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Lucy has 32 stickers. She gives 14 stickers to her friend. How many stickers are LEFT?",
+      "options": [
+        "19",
+        "18",
+        "28",
+        "16"
+      ],
+      "answer": 1,
+      "explanation": "32 - 14 = 18 stickers left."
+    },
+    {
+      "id": "l2_c1_tta_tn_022",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "There are 26 boys and 29 girls in a room. How many children are there ALTOGETHER?",
+      "options": [
+        "54",
+        "45",
+        "55",
+        "56"
+      ],
+      "answer": 2,
+      "explanation": "26 + 29 = 55 children altogether."
+    },
+    {
+      "id": "l2_c1_tta_tn_023",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Anna has 41 apples. Sam has 13 LESS apples than Anna. How many apples does Sam have?",
+      "options": [
+        "54",
+        "29",
+        "38",
+        "28"
+      ],
+      "answer": 3,
+      "explanation": "41 - 13 = 28 apples."
+    },
+    {
+      "id": "l2_c1_tta_tn_024",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Compare: 38 + 25 ___ 90 - 27. Which sign goes in the blank?",
+      "options": [
+        "=",
+        ">",
+        "<",
+        "+"
+      ],
+      "answer": 0,
+      "explanation": "38 + 25 = 63 and 90 - 27 = 63."
+    },
+    {
+      "id": "l2_c1_tta_chon_005",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL numbers that are GREATER than 65:",
+      "options": [
+        "68",
+        "62",
+        "74",
+        "59"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "68 > 65 and 74 > 65."
+    },
+    {
+      "id": "l2_c1_tta_chon_006",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL calculations that equal 16:",
+      "options": [
+        "8 + 8",
+        "20 - 4",
+        "9 + 6",
+        "7 + 9"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "8+8=16, 20-4=16, 7+9=16; while 9+6=15."
+    },
+    {
+      "id": "l2_c1_tta_chon_007",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL calculations with an answer LESS than 30:",
+      "options": [
+        "45 - 18",
+        "17 + 15",
+        "50 - 23",
+        "12 + 18"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "45-18=27 (<30), 50-23=27 (<30); 17+15=32, 12+18=30."
+    },
+    {
+      "id": "l2_c1_tta_chon_008",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL numbers between 40 and 55:",
+      "options": [
+        "43",
+        "39",
+        "52",
+        "58"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "43 and 52 are between 40 and 55."
+    },
+    {
+      "id": "l2_c1_tta_chon_009",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Select ALL calculations that equal 50:",
+      "options": [
+        "24 + 26",
+        "72 - 22",
+        "35 + 25",
+        "81 - 31"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "24+26=50, 72-22=50, 81-31=50; while 35+25=60."
+    },
+    {
+      "id": "l2_c1_tta_dt_009",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "What number is 1 more than 68? (Number only)",
+      "answer": "69",
+      "acceptedAnswers": [
+        "69"
+      ],
+      "explanation": "68 + 1 = 69."
+    },
+    {
+      "id": "l2_c1_tta_dt_010",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Calculate: 13 - 5 = ? (Number only)",
+      "answer": "8",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "13 - 5 = 8."
+    },
+    {
+      "id": "l2_c1_tta_dt_011",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Calculate: 56 + 27 = ? (Number only)",
+      "answer": "83",
+      "acceptedAnswers": [
+        "83"
+      ],
+      "explanation": "56 + 27 = 83."
+    },
+    {
+      "id": "l2_c1_tta_dt_012",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Calculate: 74 - 29 = ? (Number only)",
+      "answer": "45",
+      "acceptedAnswers": [
+        "45"
+      ],
+      "explanation": "74 - 29 = 45."
+    },
+    {
+      "id": "l2_c1_tta_dt_013",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "There are 25 red balloons and 17 blue balloons. How many balloons are there ALTOGETHER? (Number only)",
+      "answer": "42",
+      "acceptedAnswers": [
+        "42"
+      ],
+      "explanation": "25 + 17 = 42 balloons."
+    },
+    {
+      "id": "l2_c1_tta_dt_014",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "A basket has 40 oranges. Mom uses 16 oranges. How many oranges are LEFT? (Number only)",
+      "answer": "24",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "explanation": "40 - 16 = 24 oranges."
+    },
+    {
+      "id": "l2_c1_tta_dt_015",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Minh has 35 books. Hoa has 9 LESS books than Minh. How many books does Hoa have? (Number only)",
+      "answer": "26",
+      "acceptedAnswers": [
+        "26"
+      ],
+      "explanation": "35 - 9 = 26 books."
+    },
+    {
+      "id": "l2_c1_tta_noi_005",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each calculation with its answer:",
+      "pairs": [
+        {
+          "left": "8 + 6",
+          "right": "14"
+        },
+        {
+          "left": "17 - 9",
+          "right": "8"
+        },
+        {
+          "left": "7 + 5",
+          "right": "12"
+        },
+        {
+          "left": "15 - 6",
+          "right": "9"
+        }
+      ],
+      "explanation": "Basic addition and subtraction within 20."
+    },
+    {
+      "id": "l2_c1_tta_noi_006",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each number in words with its digits:",
+      "pairs": [
+        {
+          "left": "thirty-four",
+          "right": "34"
+        },
+        {
+          "left": "forty-nine",
+          "right": "49"
+        },
+        {
+          "left": "seventy-two",
+          "right": "72"
+        },
+        {
+          "left": "ninety-five",
+          "right": "95"
+        }
+      ],
+      "explanation": "Reading two-digit numbers in English."
+    },
+    {
+      "id": "l2_c1_tta_noi_007",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each calculation with its result:",
+      "pairs": [
+        {
+          "left": "36 + 25",
+          "right": "61"
+        },
+        {
+          "left": "80 - 24",
+          "right": "56"
+        },
+        {
+          "left": "49 + 18",
+          "right": "67"
+        },
+        {
+          "left": "92 - 37",
+          "right": "55"
+        }
+      ],
+      "explanation": "Two-digit addition and subtraction with regrouping."
+    },
+    {
+      "id": "l2_c1_tta_sx_005",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these numbers from SMALLEST to LARGEST:",
+      "items": [
+        "81",
+        "27",
+        "64",
+        "45"
+      ],
+      "answer": "27; 45; 64; 81",
+      "explanation": "27 < 45 < 64 < 81."
+    },
+    {
+      "id": "l2_c1_tta_sx_006",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order these numbers from LARGEST to SMALLEST:",
+      "items": [
+        "39",
+        "93",
+        "58",
+        "72"
+      ],
+      "answer": "93; 72; 58; 39",
+      "explanation": "93 > 72 > 58 > 39."
+    },
+    {
+      "id": "l2_c1_tta_sx_007",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Order these calculations from SMALLEST to LARGEST result:",
+      "items": [
+        "50 - 16",
+        "18 + 11",
+        "27 + 15",
+        "61 - 24"
+      ],
+      "answer": "18 + 11; 50 - 16; 61 - 24; 27 + 15",
+      "explanation": "29 < 34 < 37 < 42."
+    },
+    {
+      "id": "l2_c1_a_tn_049",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word is a COLOR?",
+      "options": [
+        "pencil",
+        "purple",
+        "sister",
+        "chair"
+      ],
+      "answer": 1,
+      "explanation": "\"purple\" (màu tím) is a color."
+    },
+    {
+      "id": "l2_c1_a_tn_050",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the correct word: \"This ___ my father.\"",
+      "options": [
+        "am",
+        "are",
+        "is",
+        "be"
+      ],
+      "answer": 2,
+      "explanation": "\"This\" goes with \"is\"."
+    },
+    {
+      "id": "l2_c1_a_tn_051",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the correct answer: \"___ are my friends.\"",
+      "options": [
+        "They",
+        "He",
+        "She",
+        "It"
+      ],
+      "answer": 0,
+      "explanation": "\"They\" goes with \"are\" for plural."
+    },
+    {
+      "id": "l2_c1_a_tn_052",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "\"___ is your name?\" - \"My name is Nam.\"",
+      "options": [
+        "Who",
+        "How",
+        "Where",
+        "What"
+      ],
+      "answer": 3,
+      "explanation": "\"What is your name?\" asks for a name."
+    },
+    {
+      "id": "l2_c1_a_tn_053",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "\"___ old are you?\" - \"I am seven years old.\"",
+      "options": [
+        "What",
+        "How",
+        "Who",
+        "Which"
+      ],
+      "answer": 1,
+      "explanation": "\"How old are you?\" asks about age."
+    },
+    {
+      "id": "l2_c1_a_tn_054",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the plural form of \"book\":",
+      "options": [
+        "book",
+        "bookes",
+        "books",
+        "a books"
+      ],
+      "answer": 2,
+      "explanation": "The plural of \"book\" is \"books\"."
+    },
+    {
+      "id": "l2_c1_a_tn_055",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "\"___ is that woman?\" - \"She is my mother.\"",
+      "options": [
+        "Who",
+        "What",
+        "How",
+        "When"
+      ],
+      "answer": 0,
+      "explanation": "\"Who\" asks about a person."
+    },
+    {
+      "id": "l2_c1_a_tn_056",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "My hobby is ___. I like playing with a ball.",
+      "options": [
+        "singing",
+        "drawing",
+        "reading",
+        "football"
+      ],
+      "answer": 3,
+      "explanation": "Playing with a ball is \"football\"."
+    },
+    {
+      "id": "l2_c1_a_tn_057",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the CORRECT sentence:",
+      "options": [
+        "I is a student.",
+        "She are my sister.",
+        "We are happy.",
+        "They is at school."
+      ],
+      "answer": 2,
+      "explanation": "\"We are happy.\" uses the correct subject-verb agreement."
+    },
+    {
+      "id": "l2_c1_a_chon_017",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL words about FAMILY members:",
+      "options": [
+        "mother",
+        "ruler",
+        "brother",
+        "grandma"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "mother, brother, grandma are family members; ruler is a school object."
+    },
+    {
+      "id": "l2_c1_a_chon_018",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL words about SCHOOL things:",
+      "options": [
+        "eraser",
+        "backpack",
+        "uncle",
+        "notebook"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "eraser, backpack, notebook are school things; uncle is a family member."
+    },
+    {
+      "id": "l2_c1_a_chon_019",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Select ALL sentences that are grammatically CORRECT:",
+      "options": [
+        "I am eight.",
+        "He is my teacher.",
+        "You is nice.",
+        "They are in the classroom."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "\"You is nice.\" is wrong (should be \"You are nice.\")."
+    },
+    {
+      "id": "l2_c1_a_dt_025",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Fill in the blank with \"am\", \"is\", or \"are\": \"I ___ a pupil.\"",
+      "answer": "am",
+      "acceptedAnswers": [
+        "am",
+        "Am"
+      ],
+      "explanation": "\"I\" goes with \"am\"."
+    },
+    {
+      "id": "l2_c1_a_dt_026",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Unscramble the letters to make a color word: G - R - E - E - N",
+      "answer": "green",
+      "acceptedAnswers": [
+        "green",
+        "Green",
+        "GREEN"
+      ],
+      "explanation": "G-R-E-E-N spells green (màu xanh lá)."
+    },
+    {
+      "id": "l2_c1_a_dt_027",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in the blank with \"am\", \"is\", or \"are\": \"My pencils ___ yellow.\"",
+      "answer": "are",
+      "acceptedAnswers": [
+        "are",
+        "Are"
+      ],
+      "explanation": "\"My pencils\" is plural, so use \"are\"."
+    },
+    {
+      "id": "l2_c1_a_dt_028",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the plural form of \"box\":",
+      "answer": "boxes",
+      "acceptedAnswers": [
+        "boxes",
+        "Boxes"
+      ],
+      "explanation": "Nouns ending in -x take -es: \"boxes\"."
+    },
+    {
+      "id": "l2_c1_a_noi_016",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each English word with its Vietnamese meaning:",
+      "pairs": [
+        {
+          "left": "grandpa",
+          "right": "ông"
+        },
+        {
+          "left": "aunt",
+          "right": "cô / dì"
+        },
+        {
+          "left": "classroom",
+          "right": "phòng học"
+        },
+        {
+          "left": "orange",
+          "right": "màu cam"
+        }
+      ],
+      "explanation": "Family, school, and color vocabulary."
+    },
+    {
+      "id": "l2_c1_a_noi_017",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each question with its suitable answer:",
+      "pairs": [
+        {
+          "left": "What color is it?",
+          "right": "It is blue."
+        },
+        {
+          "left": "Who is he?",
+          "right": "He is my brother."
+        },
+        {
+          "left": "How are you?",
+          "right": "I am fine, thank you."
+        },
+        {
+          "left": "What is your hobby?",
+          "right": "I like swimming."
+        }
+      ],
+      "explanation": "Basic Grade 2 Q&A."
+    },
+    {
+      "id": "l2_c1_a_sx_017",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a complete sentence:",
+      "items": [
+        "is",
+        "This",
+        "pen.",
+        "my"
+      ],
+      "answer": "This is my pen.",
+      "explanation": "Basic demonstrative sentence."
+    },
+    {
+      "id": "l2_c1_a_sx_018",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a complete sentence:",
+      "items": [
+        "like",
+        "I",
+        "reading",
+        "books."
+      ],
+      "answer": "I like reading books.",
+      "explanation": "Expressing a hobby."
+    },
+    {
+      "id": "l2_c1_t_tn_036",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số gồm 9 chục và 4 đơn vị là số nào?",
+      "options": [
+        "49",
+        "94",
+        "90",
+        "40"
+      ],
+      "answer": 1,
+      "explanation": "9 chục và 4 đơn vị viết là 94."
+    },
+    {
+      "id": "l2_c1_t_tn_037",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số bé nhất có hai chữ số giống nhau là:",
+      "options": [
+        "10",
+        "22",
+        "11",
+        "99"
+      ],
+      "answer": 2,
+      "explanation": "Số có hai chữ số giống nhau bé nhất là 11."
+    },
+    {
+      "id": "l2_c1_t_tn_038",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Kết quả của phép tính 7 + 9 là:",
+      "options": [
+        "15",
+        "17",
+        "14",
+        "16"
+      ],
+      "answer": 3,
+      "explanation": "7 + 9 = 16."
+    },
+    {
+      "id": "l2_c1_t_tn_039",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Kết quả của phép tính 13 - 8 là:",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "13 - 8 = 5."
+    },
+    {
+      "id": "l2_c1_t_tn_040",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "90 cm bằng bao nhiêu đề-xi-mét (dm)?",
+      "options": [
+        "90 dm",
+        "9 dm",
+        "19 dm",
+        "10 dm"
+      ],
+      "answer": 1,
+      "explanation": "10 cm = 1 dm nên 90 cm = 9 dm."
+    },
+    {
+      "id": "l2_c1_t_tn_041",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trên tia số, số đứng ngay bên trái số 60 là:",
+      "options": [
+        "61",
+        "50",
+        "59",
+        "58"
+      ],
+      "answer": 2,
+      "explanation": "Số đứng ngay bên trái (liền trước) số 60 là 59."
+    },
+    {
+      "id": "l2_c1_t_tn_042",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm kết quả của phép cộng: 58 + 27 = ?",
+      "options": [
+        "75",
+        "84",
+        "86",
+        "85"
+      ],
+      "answer": 3,
+      "explanation": "58 + 27 = 85."
+    },
+    {
+      "id": "l2_c1_t_tn_043",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm kết quả của phép trừ: 84 - 49 = ?",
+      "options": [
+        "35",
+        "45",
+        "36",
+        "34"
+      ],
+      "answer": 0,
+      "explanation": "84 - 49 = 35."
+    },
+    {
+      "id": "l2_c1_t_tn_044",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Sợi dây thứ nhất dài 4 dm 6 cm, sợi dây thứ hai dài 52 cm. Sợi dây thứ hai dài hơn sợi dây thứ nhất bao nhiêu xăng-ti-mét?",
+      "options": [
+        "16 cm",
+        "6 cm",
+        "8 cm",
+        "14 cm"
+      ],
+      "answer": 1,
+      "explanation": "Đổi 4 dm 6 cm = 46 cm. 52 - 46 = 6 (cm)."
+    },
+    {
+      "id": "l2_c1_t_tn_045",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Hùng có 36 viên bi, Dũng có ít hơn Hùng 8 viên bi. Hỏi Dũng có bao nhiêu viên bi?",
+      "options": [
+        "44 viên",
+        "26 viên",
+        "28 viên",
+        "29 viên"
+      ],
+      "answer": 2,
+      "explanation": "36 - 8 = 28 (viên bi)."
+    },
+    {
+      "id": "l2_c1_t_tn_046",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Cửa hàng buổi sáng bán được 45 kg gạo, buổi chiều bán được nhiều hơn buổi sáng 17 kg gạo. Buổi chiều cửa hàng bán được bao nhiêu ki-lô-gam gạo?",
+      "options": [
+        "52 kg",
+        "28 kg",
+        "63 kg",
+        "62 kg"
+      ],
+      "answer": 3,
+      "explanation": "45 + 17 = 62 (kg)."
+    },
+    {
+      "id": "l2_c1_t_tn_047",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Dấu thích hợp điền vào chỗ chấm: 74 - 28 ... 29 + 18 là:",
+      "options": [
+        "<",
+        ">",
+        "=",
+        "+"
+      ],
+      "answer": 0,
+      "explanation": "74 - 28 = 46; 29 + 18 = 47. Vì 46 < 47 nên điền dấu <."
+    },
+    {
+      "id": "l2_c1_t_tn_048",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Cho dãy số: 3; 8; 13; 18; ...; 28. Số thích hợp điền vào chỗ chấm là:",
+      "options": [
+        "22",
+        "23",
+        "24",
+        "25"
+      ],
+      "answer": 1,
+      "explanation": "Mỗi số đứng sau hơn số đứng trước 5 đơn vị: 18 + 5 = 23."
+    },
+    {
+      "id": "l2_c1_t_tn_049",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Hiệu của số lớn nhất có hai chữ số và số tròn chục lớn nhất có hai chữ số là:",
+      "options": [
+        "10",
+        "8",
+        "9",
+        "19"
+      ],
+      "answer": 2,
+      "explanation": "Số lớn nhất có hai chữ số là 99, số tròn chục lớn nhất có hai chữ số là 90. 99 - 90 = 9."
+    },
+    {
+      "id": "l2_c1_t_tn_050",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Bạn An có một đoạn dây dài 8 dm. An cắt đi 35 cm để buộc gói quà. Đoạn dây còn lại dài bao nhiêu xăng-ti-mét?",
+      "options": [
+        "55 cm",
+        "45 cm",
+        "35 cm",
+        "27 cm"
+      ],
+      "answer": 1,
+      "explanation": "Đổi 8 dm = 80 cm. 80 - 35 = 45 (cm)."
+    },
+    {
+      "id": "l2_c1_t_chon_015",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các số tròn chục nằm giữa 25 và 65:",
+      "options": [
+        "30",
+        "20",
+        "50",
+        "70"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Các số tròn chục nằm giữa 25 và 65 là 30, 40, 50, 60; trong các đáp án có 30 và 50."
+    },
+    {
+      "id": "l2_c1_t_chon_016",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các phép tính có tổng bằng 14:",
+      "options": [
+        "5 + 9",
+        "8 + 7",
+        "6 + 8",
+        "7 + 7"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "5+9=14, 6+8=14, 7+7=14; còn 8+7=15."
+    },
+    {
+      "id": "l2_c1_t_chon_017",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các độ dài lớn hơn 3 dm:",
+      "options": [
+        "35 cm",
+        "28 cm",
+        "4 dm",
+        "3 dm 2 cm"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "3 dm = 30 cm. Các độ dài > 30 cm là 35 cm, 4 dm (40 cm), 3 dm 2 cm (32 cm)."
+    },
+    {
+      "id": "l2_c1_t_chon_018",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các phép tính có kết quả là số tròn chục:",
+      "options": [
+        "24 + 16",
+        "53 - 13",
+        "68 - 29",
+        "35 + 25"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "24+16=40, 53-13=40, 35+25=60; còn 68-29=39."
+    },
+    {
+      "id": "l2_c1_t_chon_019",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các số có hai chữ số mà tổng hai chữ số bằng 9:",
+      "options": [
+        "45",
+        "72",
+        "37",
+        "81"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "4+5=9, 7+2=9, 8+1=9; còn 3+7=10."
+    },
+    {
+      "id": "l2_c1_t_chon_020",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các phép tính có kết quả lớn hơn 50:",
+      "options": [
+        "28 + 25",
+        "70 - 22",
+        "83 - 31",
+        "19 + 30"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "28+25=53 (>50), 83-31=52 (>50); còn 70-22=48, 19+30=49."
+    },
+    {
+      "id": "l2_c1_t_dt_020",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Số liền trước của số 51 là số nào? (Chỉ điền số)",
+      "answer": "50",
+      "acceptedAnswers": [
+        "50"
+      ],
+      "explanation": "51 - 1 = 50."
+    },
+    {
+      "id": "l2_c1_t_dt_021",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tìm hiệu của 17 và 9. (Chỉ điền số)",
+      "answer": "8",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "17 - 9 = 8."
+    },
+    {
+      "id": "l2_c1_t_dt_022",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Một chiếc thước dài 10 dm. Hỏi chiếc thước đó dài bao nhiêu xăng-ti-mét? (Chỉ điền số)",
+      "answer": "100",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "explanation": "1 dm = 10 cm nên 10 dm = 100 cm."
+    },
+    {
+      "id": "l2_c1_t_dt_023",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền số thích hợp vào chỗ chấm: 67 + 25 = ___ (Chỉ điền số)",
+      "answer": "92",
+      "acceptedAnswers": [
+        "92"
+      ],
+      "explanation": "67 + 25 = 92."
+    },
+    {
+      "id": "l2_c1_t_dt_024",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền số thích hợp vào chỗ chấm: 93 - 56 = ___ (Chỉ điền số)",
+      "answer": "37",
+      "acceptedAnswers": [
+        "37"
+      ],
+      "explanation": "93 - 56 = 37."
+    },
+    {
+      "id": "l2_c1_t_dt_025",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Vườn nhà bà có 27 cây cam và 18 cây bưởi. Hỏi vườn nhà bà có tất cả bao nhiêu cây cam và cây bưởi? (Chỉ điền số)",
+      "answer": "45",
+      "acceptedAnswers": [
+        "45"
+      ],
+      "explanation": "27 + 18 = 45 (cây)."
+    },
+    {
+      "id": "l2_c1_t_dt_026",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tìm số còn thiếu trong quy luật: 11; 22; 33; ___; 55. (Chỉ điền số)",
+      "answer": "44",
+      "acceptedAnswers": [
+        "44"
+      ],
+      "explanation": "Mỗi số tăng 11 đơn vị: 33 + 11 = 44."
+    },
+    {
+      "id": "l2_c1_t_noi_009",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi phép cộng ở cột trái với tổng đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "6 + 9",
+          "right": "15"
+        },
+        {
+          "left": "8 + 8",
+          "right": "16"
+        },
+        {
+          "left": "9 + 9",
+          "right": "18"
+        },
+        {
+          "left": "7 + 6",
+          "right": "13"
+        }
+      ],
+      "explanation": "Bảng cộng qua 10 trong phạm vi 20."
+    },
+    {
+      "id": "l2_c1_t_noi_010",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi phép trừ ở cột trái với hiệu đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "12 - 5",
+          "right": "7"
+        },
+        {
+          "left": "15 - 9",
+          "right": "6"
+        },
+        {
+          "left": "14 - 5",
+          "right": "9"
+        },
+        {
+          "left": "11 - 7",
+          "right": "4"
+        }
+      ],
+      "explanation": "Bảng trừ qua 10 trong phạm vi 20."
+    },
+    {
+      "id": "l2_c1_t_noi_011",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi số đo ở cột trái với số đo bằng nó ở cột phải:",
+      "pairs": [
+        {
+          "left": "4 dm",
+          "right": "40 cm"
+        },
+        {
+          "left": "75 cm",
+          "right": "7 dm 5 cm"
+        },
+        {
+          "left": "9 dm",
+          "right": "90 cm"
+        },
+        {
+          "left": "1 dm 8 cm",
+          "right": "18 cm"
+        }
+      ],
+      "explanation": "Quy đổi đơn vị dm và cm."
+    },
+    {
+      "id": "l2_c1_t_noi_012",
+      "subject": "t",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Nối mỗi phép tính ở cột trái với kết quả đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "47 + 38",
+          "right": "85"
+        },
+        {
+          "left": "91 - 26",
+          "right": "65"
+        },
+        {
+          "left": "54 + 29",
+          "right": "83"
+        },
+        {
+          "left": "80 - 33",
+          "right": "47"
+        }
+      ],
+      "explanation": "Cộng trừ có nhớ trong phạm vi 100."
+    },
+    {
+      "id": "l2_c1_t_sx_009",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các số sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
+      "items": [
+        "68",
+        "24",
+        "86",
+        "42"
+      ],
+      "answer": "24; 42; 68; 86",
+      "explanation": "24 < 42 < 68 < 86."
+    },
+    {
+      "id": "l2_c1_t_sx_010",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các độ dài sau theo thứ tự TỪ DÀI ĐẾN NGẮN:",
+      "items": [
+        "7 dm",
+        "58 cm",
+        "6 dm 5 cm",
+        "81 cm"
+      ],
+      "answer": "81 cm; 7 dm; 6 dm 5 cm; 58 cm",
+      "explanation": "81 cm > 70 cm > 65 cm > 58 cm."
+    },
+    {
+      "id": "l2_c1_t_sx_011",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các phép tính sau theo thứ tự kết quả GIẢM DẦN:",
+      "items": [
+        "32 + 19",
+        "80 - 35",
+        "27 + 15",
+        "91 - 37"
+      ],
+      "answer": "91 - 37; 32 + 19; 80 - 35; 27 + 15",
+      "explanation": "54 > 51 > 45 > 42."
+    },
+    {
+      "id": "l2_c1_t_sx_012",
+      "subject": "t",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các số sau theo thứ tự TỪ LỚN ĐẾN BÉ trên tia số:",
+      "items": [
+        "19",
+        "91",
+        "56",
+        "65"
+      ],
+      "answer": "91; 65; 56; 19",
+      "explanation": "91 > 65 > 56 > 19."
+    },
+    {
+      "id": "l2_c1_v_tn_031",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào dưới đây là từ chỉ con vật (sự vật)?",
+      "options": [
+        "bay lượn",
+        "con hổ",
+        "nhanh thoăn thoắt",
+        "gầm vang"
+      ],
+      "answer": 1,
+      "explanation": "\"con hổ\" là từ chỉ con vật (sự vật)."
+    },
+    {
+      "id": "l2_c1_v_tn_032",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào dưới đây là từ chỉ hoạt động của học sinh?",
+      "options": [
+        "trang vở",
+        "trắng tinh",
+        "giơ tay",
+        "cây phượng"
+      ],
+      "answer": 2,
+      "explanation": "\"giơ tay\" là từ chỉ hoạt động."
+    },
+    {
+      "id": "l2_c1_v_tn_033",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào dưới đây là từ chỉ đặc điểm màu sắc?",
+      "options": [
+        "xanh biếc",
+        "ngôi nhà",
+        "chạy bộ",
+        "tiếng trống"
+      ],
+      "answer": 0,
+      "explanation": "\"xanh biếc\" là từ chỉ đặc điểm màu sắc."
+    },
+    {
+      "id": "l2_c1_v_tn_034",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Câu \"Chú công an đang hướng dẫn giao thông.\" thuộc kiểu câu nào?",
+      "options": [
+        "Ai là gì?",
+        "Ai thế nào?",
+        "Ai làm gì?",
+        "Câu hỏi"
+      ],
+      "answer": 2,
+      "explanation": "Nêu hoạt động của chú công an -> Ai làm gì?"
+    },
+    {
+      "id": "l2_c1_v_tn_035",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Câu \"Cây bàng sân trường em tỏa bóng mát rượi.\" thuộc kiểu câu nào?",
+      "options": [
+        "Ai là gì?",
+        "Ai làm gì?",
+        "Câu cảm",
+        "Ai thế nào?"
+      ],
+      "answer": 3,
+      "explanation": "Nêu đặc điểm của cây bàng -> Ai thế nào?"
+    },
+    {
+      "id": "l2_c1_v_tn_036",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Câu \"Hà Nội là thủ đô của nước Việt Nam.\" thuộc kiểu câu nào?",
+      "options": [
+        "Ai là gì?",
+        "Ai làm gì?",
+        "Ai thế nào?",
+        "Câu khiến"
+      ],
+      "answer": 0,
+      "explanation": "Giới thiệu, nhận định có từ \"là\" -> Ai là gì?"
+    },
+    {
+      "id": "l2_c1_v_tn_037",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào viết ĐÚNG chính tả?",
+      "options": [
+        "ngiêng ngả",
+        "nghiêng ngả",
+        "nghêng ngả",
+        "nghiêng ngã"
+      ],
+      "answer": 1,
+      "explanation": "Trước \"iê\" viết \"ngh\"; \"ngả\" dùng dấu hỏi: \"nghiêng ngả\"."
+    },
+    {
+      "id": "l2_c1_v_tn_038",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào viết ĐÚNG chính tả?",
+      "options": [
+        "quả chanh",
+        "của chanh",
+        "quả tranh",
+        "kủa chanh"
+      ],
+      "answer": 0,
+      "explanation": "\"quả chanh\" viết với \"qu\" và \"ch\"."
+    },
+    {
+      "id": "l2_c1_v_tn_039",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào trái nghĩa với từ \"cao\"?",
+      "options": [
+        "dài",
+        "rộng",
+        "thấp",
+        "to"
+      ],
+      "answer": 2,
+      "explanation": "Trái nghĩa với \"cao\" là \"thấp\"."
+    },
+    {
+      "id": "l2_c1_v_tn_040",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào đồng nghĩa với từ \"siêng năng\"?",
+      "options": [
+        "lười nhác",
+        "chậm chạp",
+        "nhút nhát",
+        "cần cù"
+      ],
+      "answer": 3,
+      "explanation": "\"siêng năng\" đồng nghĩa với \"cần cù\"."
+    },
+    {
+      "id": "l2_c1_v_tn_041",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Chọn tiếng viết ĐÚNG chính tả điền vào chỗ trống: \"Bé ___ sẻ đồ chơi với em.\"",
+      "options": [
+        "chia",
+        "tria",
+        "xua",
+        "siên"
+      ],
+      "answer": 0,
+      "explanation": "\"chia sẻ\" viết với \"ch\"."
+    },
+    {
+      "id": "l2_c1_v_tn_042",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc câu sau: \"Dù trời mưa to, bạn Minh vẫn đến trường đúng giờ và giúp cô lau bảng.\" Câu văn cho thấy Minh là người thế nào?",
+      "options": [
+        "Lười biếng",
+        "Chăm ngoan, có trách nhiệm",
+        "Nhút nhát",
+        "Kiêu ngạo"
+      ],
+      "answer": 1,
+      "explanation": "Đi học đúng giờ và giúp cô giáo thể hiện sự chăm ngoan, có trách nhiệm."
+    },
+    {
+      "id": "l2_c1_v_tn_043",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trong các câu sau, câu nào thuộc kiểu câu \"Ai là gì?\"?",
+      "options": [
+        "Mùa xuân, hoa đào nở rộ.",
+        "Em đang tập viết chữ đẹp.",
+        "Quyển sách này là người bạn thân của em.",
+        "Con mèo mướp rất tinh nghịch."
+      ],
+      "answer": 2,
+      "explanation": "\"Quyển sách này là người bạn thân của em.\" thuộc mẫu Ai là gì?"
+    },
+    {
+      "id": "l2_c1_v_tn_044",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Dòng nào chứa toàn từ viết ĐÚNG chính tả?",
+      "options": [
+        "sáng suốt, trăng tròn, dịu dàng",
+        "xáng suốt, chăng tròn, giịu dàng",
+        "sáng xuốt, trăng chòn, rịu dàng",
+        "sáng suốt, trăng tròn, rịu dàng"
+      ],
+      "answer": 0,
+      "explanation": "\"sáng suốt\", \"trăng tròn\", \"dịu dàng\" đều viết đúng."
+    },
+    {
+      "id": "l2_c1_v_chon_015",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ chỉ đồ dùng học tập:",
+      "options": [
+        "cục tẩy",
+        "vui vẻ",
+        "thước kẻ",
+        "hộp bút"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "\"cục tẩy\", \"thước kẻ\", \"hộp bút\" là đồ dùng học tập; \"vui vẻ\" là từ chỉ đặc điểm."
+    },
+    {
+      "id": "l2_c1_v_chon_016",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ chỉ hoạt động:",
+      "options": [
+        "đọc truyện",
+        "nhảy múa",
+        "hiền từ",
+        "mặt trăng"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "\"đọc truyện\" và \"nhảy múa\" là từ chỉ hoạt động."
+    },
+    {
+      "id": "l2_c1_v_chon_017",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả:",
+      "options": [
+        "cây tre",
+        "dòng nước",
+        "ngỉ hè",
+        "sắp xếp"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "\"cây tre\", \"dòng nước\", \"sắp xếp\" đúng chính tả; \"ngỉ hè\" sai (đúng là \"nghỉ hè\")."
+    },
+    {
+      "id": "l2_c1_v_chon_018",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các cặp từ đồng nghĩa:",
+      "options": [
+        "to - lớn",
+        "đẹp - xấu",
+        "vui - mừng",
+        "bé - nhỏ"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "to-lớn, vui-mừng, bé-nhỏ đồng nghĩa; đẹp-xấu trái nghĩa."
+    },
+    {
+      "id": "l2_c1_v_chon_019",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu thuộc kiểu câu \"Ai thế nào?\":",
+      "options": [
+        "Bầu trời mùa thu cao và trong xanh.",
+        "Cô giáo đang giảng bài.",
+        "Quả na chín rất thơm.",
+        "Bố em là bộ đội."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Câu 1 và 3 nêu đặc điểm của bầu trời và quả na -> Ai thế nào?"
+    },
+    {
+      "id": "l2_c1_v_chon_020",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các từ chỉ tình cảm tốt đẹp với bạn bè:",
+      "options": [
+        "thân thiết",
+        "ích kỉ",
+        "đoàn kết",
+        "quan tâm"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "thân thiết, đoàn kết, quan tâm là tình cảm tốt đẹp; ích kỉ là tính xấu."
+    },
+    {
+      "id": "l2_c1_v_dt_015",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền \"c\" hoặc \"k\" vào chỗ trống: \"___ái kéo\".",
+      "answer": "c",
+      "acceptedAnswers": [
+        "c",
+        "C"
+      ],
+      "explanation": "Trước âm \"a\" viết \"c\": \"cái kéo\"."
+    },
+    {
+      "id": "l2_c1_v_dt_016",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền \"ng\" hoặc \"ngh\" vào chỗ trống: \"___ôi sao\".",
+      "answer": "ng",
+      "acceptedAnswers": [
+        "ng",
+        "Ng"
+      ],
+      "explanation": "Trước âm \"ô\" viết \"ng\": \"ngôi sao\"."
+    },
+    {
+      "id": "l2_c1_v_dt_017",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền \"s\" hoặc \"x\" vào chỗ trống: \"dòng ___ông\".",
+      "answer": "s",
+      "acceptedAnswers": [
+        "s",
+        "S"
+      ],
+      "explanation": "\"dòng sông\" viết với \"s\"."
+    },
+    {
+      "id": "l2_c1_v_dt_018",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền \"tr\" hoặc \"ch\" vào chỗ trống: \"con ___âu\".",
+      "answer": "tr",
+      "acceptedAnswers": [
+        "tr",
+        "Tr"
+      ],
+      "explanation": "\"con trâu\" viết với \"tr\"."
+    },
+    {
+      "id": "l2_c1_v_dt_019",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Từ nào có nghĩa trái ngược với \"rộng\" (chỉ điền 1 tiếng)?",
+      "answer": "hẹp",
+      "acceptedAnswers": [
+        "hẹp",
+        "Hẹp"
+      ],
+      "explanation": "Trái nghĩa với \"rộng\" là \"hẹp\"."
+    },
+    {
+      "id": "l2_c1_v_dt_020",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền \"d\", \"gi\" hoặc \"r\" vào chỗ trống: \"cô ___áo\".",
+      "answer": "gi",
+      "acceptedAnswers": [
+        "gi",
+        "Gi"
+      ],
+      "explanation": "\"cô giáo\" viết với \"gi\"."
+    },
+    {
+      "id": "l2_c1_v_noi_009",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi từ ở cột trái với nhóm thích hợp ở cột phải:",
+      "pairs": [
+        {
+          "left": "cái bảng",
+          "right": "Đồ dùng học tập"
+        },
+        {
+          "left": "bác nông dân",
+          "right": "Nghề nghiệp"
+        },
+        {
+          "left": "con mèo",
+          "right": "Con vật"
+        },
+        {
+          "left": "hoa phượng",
+          "right": "Loài hoa"
+        }
+      ],
+      "explanation": "Mở rộng vốn từ theo chủ điểm."
+    },
+    {
+      "id": "l2_c1_v_noi_010",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi từ ở cột trái với từ trái nghĩa ở cột phải:",
+      "pairs": [
+        {
+          "left": "sạch sẽ",
+          "right": "bẩn thỉu"
+        },
+        {
+          "left": "dũng cảm",
+          "right": "nhút nhát"
+        },
+        {
+          "left": "thật thà",
+          "right": "dối trá"
+        },
+        {
+          "left": "gần gũi",
+          "right": "xa cách"
+        }
+      ],
+      "explanation": "Các cặp từ trái nghĩa về phẩm chất và trạng thái."
+    },
+    {
+      "id": "l2_c1_v_noi_011",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi câu ở cột trái với mẫu câu đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "Chú bộ đội canh giữ biên cương.",
+          "right": "Ai làm gì?"
+        },
+        {
+          "left": "Ông em là thầy thuốc.",
+          "right": "Ai là gì?"
+        },
+        {
+          "left": "Mặt hồ phẳng lặng như gương.",
+          "right": "Ai thế nào?"
+        },
+        {
+          "left": "Bạn học lớp nào thế?",
+          "right": "Câu hỏi"
+        }
+      ],
+      "explanation": "Phân biệt các kiểu câu cơ bản."
+    },
+    {
+      "id": "l2_c1_v_noi_012",
+      "subject": "v",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Nối từ ở cột trái với nghĩa giải thích phù hợp ở cột phải:",
+      "pairs": [
+        {
+          "left": "lễ phép",
+          "right": "biết kính trọng người lớn"
+        },
+        {
+          "left": "hiền hậu",
+          "right": "tính tình hiền lành, tốt bụng"
+        },
+        {
+          "left": "ngăn nắp",
+          "right": "xếp đặt gọn gàng, có trật tự"
+        },
+        {
+          "left": "trung thực",
+          "right": "luôn nói đúng sự thật"
+        }
+      ],
+      "explanation": "Hiểu nghĩa từ chỉ tính nết."
+    },
+    {
+      "id": "l2_c1_v_sx_009",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "tưới",
+        "Bà em",
+        "hoa.",
+        "đang"
+      ],
+      "answer": "Bà em đang tưới hoa.",
+      "explanation": "Câu kể theo mẫu Ai làm gì?"
+    },
+    {
+      "id": "l2_c1_v_sx_010",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "rất",
+        "Sân trường",
+        "sạch sẽ.",
+        "hôm nay"
+      ],
+      "answer": "Sân trường hôm nay rất sạch sẽ.",
+      "explanation": "Câu kể theo mẫu Ai thế nào?"
+    },
+    {
+      "id": "l2_c1_v_sx_011",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "là",
+        "Quyển từ điển",
+        "hữu ích.",
+        "một cuốn sách"
+      ],
+      "answer": "Quyển từ điển là một cuốn sách hữu ích.",
+      "explanation": "Câu kể theo mẫu Ai là gì?"
+    },
+    {
+      "id": "l2_c1_v_sx_012",
+      "subject": "v",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "rất chăm chỉ.",
+        "Các bạn",
+        "trực nhật",
+        "tổ một"
+      ],
+      "answer": "Các bạn tổ một trực nhật rất chăm chỉ.",
+      "explanation": "Câu hoàn chỉnh có đầy đủ chủ ngữ, vị ngữ."
+    },
+    {
+      "id": "l2_c1_tta_tn_025",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What number has 7 tens and 3 ones?",
+      "options": [
+        "37",
+        "73",
+        "70",
+        "30"
+      ],
+      "answer": 1,
+      "explanation": "7 tens and 3 ones make 73."
+    },
+    {
+      "id": "l2_c1_tta_tn_026",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which number is the LARGEST among: 49, 82, 67, 78?",
+      "options": [
+        "78",
+        "67",
+        "82",
+        "49"
+      ],
+      "answer": 2,
+      "explanation": "82 has the largest tens digit (8)."
+    },
+    {
+      "id": "l2_c1_tta_tn_027",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is the sum of 6 and 9?",
+      "options": [
+        "14",
+        "16",
+        "13",
+        "15"
+      ],
+      "answer": 3,
+      "explanation": "6 + 9 = 15."
+    },
+    {
+      "id": "l2_c1_tta_tn_028",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is 14 minus 8?",
+      "options": [
+        "6",
+        "7",
+        "5",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "14 - 8 = 6."
+    },
+    {
+      "id": "l2_c1_tta_tn_029",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What number comes right BEFORE 90?",
+      "options": [
+        "91",
+        "89",
+        "88",
+        "80"
+      ],
+      "answer": 1,
+      "explanation": "90 - 1 = 89."
+    },
+    {
+      "id": "l2_c1_tta_tn_030",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Calculate: 39 + 26 = ?",
+      "options": [
+        "55",
+        "64",
+        "65",
+        "66"
+      ],
+      "answer": 2,
+      "explanation": "39 + 26 = 65."
+    },
+    {
+      "id": "l2_c1_tta_tn_031",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Calculate: 71 - 34 = ?",
+      "options": [
+        "47",
+        "36",
+        "38",
+        "37"
+      ],
+      "answer": 3,
+      "explanation": "71 - 34 = 37."
+    },
+    {
+      "id": "l2_c1_tta_tn_032",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Amy has 23 candies. Lisa has 9 MORE candies than Amy. How many candies does Lisa have?",
+      "options": [
+        "32",
+        "14",
+        "31",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "23 + 9 = 32 candies."
+    },
+    {
+      "id": "l2_c1_tta_tn_033",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "A shop had 52 toys. It sold 18 toys. How many toys are LEFT?",
+      "options": [
+        "44",
+        "34",
+        "36",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "52 - 18 = 34 toys left."
+    },
+    {
+      "id": "l2_c1_tta_tn_034",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "John picks 19 red apples and 24 green apples. How many apples does he pick ALTOGETHER?",
+      "options": [
+        "42",
+        "33",
+        "43",
+        "44"
+      ],
+      "answer": 2,
+      "explanation": "19 + 24 = 43 apples altogether."
+    },
+    {
+      "id": "l2_c1_tta_tn_035",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Peter has 45 cards. Dan has 16 LESS cards than Peter. How many cards does Dan have?",
+      "options": [
+        "61",
+        "39",
+        "31",
+        "29"
+      ],
+      "answer": 3,
+      "explanation": "45 - 16 = 29 cards."
+    },
+    {
+      "id": "l2_c1_tta_tn_036",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the missing number in the pattern: 15, 20, 25, ___, 35.",
+      "options": [
+        "30",
+        "28",
+        "32",
+        "29"
+      ],
+      "answer": 0,
+      "explanation": "Add 5 each time: 25 + 5 = 30."
+    },
+    {
+      "id": "l2_c1_tta_chon_010",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL numbers that are SMALLER than 42:",
+      "options": [
+        "38",
+        "45",
+        "29",
+        "51"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "38 < 42 and 29 < 42."
+    },
+    {
+      "id": "l2_c1_tta_chon_011",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL calculations that equal 12:",
+      "options": [
+        "5 + 7",
+        "18 - 6",
+        "9 + 4",
+        "4 + 8"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "5+7=12, 18-6=12, 4+8=12; while 9+4=13."
+    },
+    {
+      "id": "l2_c1_tta_chon_012",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL calculations with an answer GREATER than 50:",
+      "options": [
+        "28 + 25",
+        "70 - 25",
+        "84 - 31",
+        "19 + 29"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "28+25=53 (>50), 84-31=53 (>50); 70-25=45, 19+29=48."
+    },
+    {
+      "id": "l2_c1_tta_chon_013",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL even numbers between 20 and 30:",
+      "options": [
+        "22",
+        "25",
+        "28",
+        "32"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "22 and 28 are even numbers between 20 and 30."
+    },
+    {
+      "id": "l2_c1_tta_chon_014",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Select ALL calculations that equal 60:",
+      "options": [
+        "34 + 26",
+        "85 - 25",
+        "42 + 19",
+        "92 - 32"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "34+26=60, 85-25=60, 92-32=60; while 42+19=61."
+    },
+    {
+      "id": "l2_c1_tta_dt_016",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "What number is 1 less than 40? (Number only)",
+      "answer": "39",
+      "acceptedAnswers": [
+        "39"
+      ],
+      "explanation": "40 - 1 = 39."
+    },
+    {
+      "id": "l2_c1_tta_dt_017",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Find the answer: 16 - 9 = ? (Number only)",
+      "answer": "7",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "explanation": "16 - 9 = 7."
+    },
+    {
+      "id": "l2_c1_tta_dt_018",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Find the sum: 48 + 37 = ? (Number only)",
+      "answer": "85",
+      "acceptedAnswers": [
+        "85"
+      ],
+      "explanation": "48 + 37 = 85."
+    },
+    {
+      "id": "l2_c1_tta_dt_019",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Find the difference: 82 - 45 = ? (Number only)",
+      "answer": "37",
+      "acceptedAnswers": [
+        "37"
+      ],
+      "explanation": "82 - 45 = 37."
+    },
+    {
+      "id": "l2_c1_tta_dt_020",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "There are 28 ducks in a pond and 16 ducks on the grass. How many ducks are there ALTOGETHER? (Number only)",
+      "answer": "44",
+      "acceptedAnswers": [
+        "44"
+      ],
+      "explanation": "28 + 16 = 44 ducks."
+    },
+    {
+      "id": "l2_c1_tta_dt_021",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Mary had 35 crayons. She lost 12 crayons. How many crayons are LEFT? (Number only)",
+      "answer": "23",
+      "acceptedAnswers": [
+        "23"
+      ],
+      "explanation": "35 - 12 = 23 crayons."
+    },
+    {
+      "id": "l2_c1_tta_dt_022",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Ben has 42 stars. Anna has 14 LESS stars than Ben. How many stars does Anna have? (Number only)",
+      "answer": "28",
+      "acceptedAnswers": [
+        "28"
+      ],
+      "explanation": "42 - 14 = 28 stars."
+    },
+    {
+      "id": "l2_c1_tta_noi_008",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each calculation with its correct result:",
+      "pairs": [
+        {
+          "left": "7 + 8",
+          "right": "15"
+        },
+        {
+          "left": "14 - 6",
+          "right": "8"
+        },
+        {
+          "left": "9 + 4",
+          "right": "13"
+        },
+        {
+          "left": "16 - 7",
+          "right": "9"
+        }
+      ],
+      "explanation": "Addition and subtraction within 20."
+    },
+    {
+      "id": "l2_c1_tta_noi_009",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each English number with its digits:",
+      "pairs": [
+        {
+          "left": "twenty-six",
+          "right": "26"
+        },
+        {
+          "left": "fifty-eight",
+          "right": "58"
+        },
+        {
+          "left": "sixty-three",
+          "right": "63"
+        },
+        {
+          "left": "eighty-one",
+          "right": "81"
+        }
+      ],
+      "explanation": "Two-digit numbers in English."
+    },
+    {
+      "id": "l2_c1_tta_noi_010",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each expression with its value:",
+      "pairs": [
+        {
+          "left": "29 + 34",
+          "right": "63"
+        },
+        {
+          "left": "75 - 28",
+          "right": "47"
+        },
+        {
+          "left": "46 + 27",
+          "right": "73"
+        },
+        {
+          "left": "90 - 36",
+          "right": "54"
+        }
+      ],
+      "explanation": "Two-digit calculations with regrouping."
+    },
+    {
+      "id": "l2_c1_tta_sx_008",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these numbers from SMALLEST to LARGEST:",
+      "items": [
+        "75",
+        "19",
+        "57",
+        "34"
+      ],
+      "answer": "19; 34; 57; 75",
+      "explanation": "19 < 34 < 57 < 75."
+    },
+    {
+      "id": "l2_c1_tta_sx_009",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order these numbers from LARGEST to SMALLEST:",
+      "items": [
+        "28",
+        "82",
+        "46",
+        "64"
+      ],
+      "answer": "82; 64; 46; 28",
+      "explanation": "82 > 64 > 46 > 28."
+    },
+    {
+      "id": "l2_c1_tta_sx_010",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Order these calculations from LARGEST to SMALLEST result:",
+      "items": [
+        "19 + 14",
+        "60 - 22",
+        "25 + 17",
+        "51 - 23"
+      ],
+      "answer": "25 + 17; 60 - 22; 19 + 14; 51 - 23",
+      "explanation": "42 > 38 > 33 > 28."
+    },
+    {
+      "id": "l2_c1_a_tn_058",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word is a FAMILY member?",
+      "options": [
+        "crayon",
+        "cousin",
+        "yellow",
+        "desk"
+      ],
+      "answer": 1,
+      "explanation": "\"cousin\" (anh/chị/em họ) is a family member."
+    },
+    {
+      "id": "l2_c1_a_tn_059",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Complete the sentence: \"My mother ___ a doctor.\"",
+      "options": [
+        "am",
+        "are",
+        "is",
+        "be"
+      ],
+      "answer": 2,
+      "explanation": "\"My mother\" is singular, so use \"is\"."
+    },
+    {
+      "id": "l2_c1_a_tn_060",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the correct pronoun: \"___ am seven years old.\"",
+      "options": [
+        "I",
+        "You",
+        "He",
+        "We"
+      ],
+      "answer": 0,
+      "explanation": "\"I\" goes with \"am\"."
+    },
+    {
+      "id": "l2_c1_a_tn_061",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "\"___ is that?\" - \"That is my teacher.\"",
+      "options": [
+        "What",
+        "How",
+        "Where",
+        "Who"
+      ],
+      "answer": 3,
+      "explanation": "\"Who\" asks about a person."
+    },
+    {
+      "id": "l2_c1_a_tn_062",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "\"___ color is your bag?\" - \"It is red.\"",
+      "options": [
+        "Who",
+        "What",
+        "How",
+        "When"
+      ],
+      "answer": 1,
+      "explanation": "\"What color...?\" asks about color."
+    },
+    {
+      "id": "l2_c1_a_tn_063",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the plural form of \"ruler\":",
+      "options": [
+        "ruler",
+        "ruleres",
+        "rulers",
+        "a rulers"
+      ],
+      "answer": 2,
+      "explanation": "The plural of \"ruler\" is \"rulers\"."
+    },
+    {
+      "id": "l2_c1_a_tn_064",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "\"How ___ you?\" - \"I am fine, thank you.\"",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "\"You\" goes with \"are\"."
+    },
+    {
+      "id": "l2_c1_a_tn_065",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "My favorite hobby is ___. I like singing songs.",
+      "options": [
+        "cycling",
+        "painting",
+        "cooking",
+        "singing"
+      ],
+      "answer": 3,
+      "explanation": "\"singing songs\" matches \"singing\"."
+    },
+    {
+      "id": "l2_c1_a_tn_066",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which sentence is CORRECT?",
+      "options": [
+        "They is my friends.",
+        "He are my brother.",
+        "It is a blue pen.",
+        "I are a student."
+      ],
+      "answer": 2,
+      "explanation": "\"It is a blue pen.\" is grammatically correct."
+    },
+    {
+      "id": "l2_c1_a_chon_020",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL words that are COLORS:",
+      "options": [
+        "pink",
+        "uncle",
+        "brown",
+        "white"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "pink, brown, white are colors; uncle is a family member."
+    },
+    {
+      "id": "l2_c1_a_chon_021",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL words that are HOBBIES:",
+      "options": [
+        "dancing",
+        "swimming",
+        "window",
+        "drawing"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "dancing, swimming, drawing are hobbies; window is an object."
+    },
+    {
+      "id": "l2_c1_a_chon_022",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Select ALL sentences with CORRECT grammar:",
+      "options": [
+        "She is my aunt.",
+        "We are in class 2A.",
+        "He am tall.",
+        "You are very kind."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "\"He am tall.\" is wrong (should be \"He is tall.\")."
+    },
+    {
+      "id": "l2_c1_a_dt_029",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the missing word: \"That ___ my classroom.\" (am / is / are)",
+      "answer": "is",
+      "acceptedAnswers": [
+        "is",
+        "Is"
+      ],
+      "explanation": "\"That\" is singular, so use \"is\"."
+    },
+    {
+      "id": "l2_c1_a_dt_030",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Unscramble the letters to make a family word: M - O - T - H - E - R",
+      "answer": "mother",
+      "acceptedAnswers": [
+        "mother",
+        "Mother",
+        "MOTHER"
+      ],
+      "explanation": "M-O-T-H-E-R spells mother."
+    },
+    {
+      "id": "l2_c1_a_dt_031",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in the blank with \"am\", \"is\", or \"are\": \"The books ___ on the table.\"",
+      "answer": "are",
+      "acceptedAnswers": [
+        "are",
+        "Are"
+      ],
+      "explanation": "\"The books\" is plural, so use \"are\"."
+    },
+    {
+      "id": "l2_c1_a_dt_032",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Change the word \"child\" into its plural form (nhiều hơn 1 đứa trẻ):",
+      "answer": "children",
+      "acceptedAnswers": [
+        "children",
+        "Children"
+      ],
+      "explanation": "The irregular plural of \"child\" is \"children\"."
+    },
+    {
+      "id": "l2_c1_a_noi_018",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each English word with its Vietnamese meaning:",
+      "pairs": [
+        {
+          "left": "sharpener",
+          "right": "gọt bút chì"
+        },
+        {
+          "left": "brother",
+          "right": "anh / em trai"
+        },
+        {
+          "left": "black",
+          "right": "màu đen"
+        },
+        {
+          "left": "library",
+          "right": "thư viện"
+        }
+      ],
+      "explanation": "School, family, and color vocabulary."
+    },
+    {
+      "id": "l2_c1_a_noi_019",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each question with the correct response:",
+      "pairs": [
+        {
+          "left": "How old are you?",
+          "right": "I am eight."
+        },
+        {
+          "left": "What is your name?",
+          "right": "My name is Linh."
+        },
+        {
+          "left": "Who is she?",
+          "right": "She is my grandma."
+        },
+        {
+          "left": "Do you like drawing?",
+          "right": "Yes, I do."
+        }
+      ],
+      "explanation": "Common Grade 2 questions and answers."
+    },
+    {
+      "id": "l2_c1_a_sx_019",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a complete sentence:",
+      "items": [
+        "are",
+        "We",
+        "friends.",
+        "good"
+      ],
+      "answer": "We are good friends.",
+      "explanation": "Basic sentence with 'are'."
+    },
+    {
+      "id": "l2_c1_a_sx_020",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a complete sentence:",
+      "items": [
+        "is",
+        "color",
+        "My",
+        "favorite",
+        "blue."
+      ],
+      "answer": "My favorite color is blue.",
+      "explanation": "Talking about favorite color."
+    },
+    {
+      "id": "l2_c1_t_tn_051",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Chữ số 5 trong số 53 có giá trị là bao nhiêu?",
+      "options": [
+        "5",
+        "50",
+        "3",
+        "53"
+      ],
+      "answer": 1,
+      "explanation": "Chữ số 5 ở hàng chục nên có giá trị là 50."
+    },
+    {
+      "id": "l2_c1_t_tn_052",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số nào đứng liền sau số 39 trên tia số?",
+      "options": [
+        "38",
+        "41",
+        "40",
+        "30"
+      ],
+      "answer": 2,
+      "explanation": "39 + 1 = 40."
+    },
+    {
+      "id": "l2_c1_t_tn_053",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tổng của 9 và 7 là:",
+      "options": [
+        "15",
+        "17",
+        "14",
+        "16"
+      ],
+      "answer": 3,
+      "explanation": "9 + 7 = 16."
+    },
+    {
+      "id": "l2_c1_t_tn_054",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Hiệu của 15 và 6 là:",
+      "options": [
+        "9",
+        "8",
+        "7",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "15 - 6 = 9."
+    },
+    {
+      "id": "l2_c1_t_tn_055",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Độ dài 6 dm 3 cm bằng bao nhiêu xăng-ti-mét?",
+      "options": [
+        "36 cm",
+        "63 cm",
+        "60 cm",
+        "9 cm"
+      ],
+      "answer": 1,
+      "explanation": "6 dm = 60 cm; 60 cm + 3 cm = 63 cm."
+    },
+    {
+      "id": "l2_c1_t_tn_056",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số tròn chục bé nhất có hai chữ số là:",
+      "options": [
+        "20",
+        "11",
+        "10",
+        "90"
+      ],
+      "answer": 2,
+      "explanation": "Số tròn chục bé nhất có hai chữ số là 10."
+    },
+    {
+      "id": "l2_c1_t_tn_057",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Thực hiện phép tính: 64 + 19 = ?",
+      "options": [
+        "73",
+        "82",
+        "84",
+        "83"
+      ],
+      "answer": 3,
+      "explanation": "64 + 19 = 83."
+    },
+    {
+      "id": "l2_c1_t_tn_058",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Thực hiện phép tính: 75 - 28 = ?",
+      "options": [
+        "47",
+        "57",
+        "48",
+        "46"
+      ],
+      "answer": 0,
+      "explanation": "75 - 28 = 47."
+    },
+    {
+      "id": "l2_c1_t_tn_059",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Đoạn thẳng AB dài 2 dm 4 cm, đoạn thẳng CD dài 30 cm. Đoạn thẳng CD dài hơn đoạn thẳng AB bao nhiêu xăng-ti-mét?",
+      "options": [
+        "16 cm",
+        "6 cm",
+        "14 cm",
+        "8 cm"
+      ],
+      "answer": 1,
+      "explanation": "2 dm 4 cm = 24 cm. 30 - 24 = 6 (cm)."
+    },
+    {
+      "id": "l2_c1_t_tn_060",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tổ Một trồng được 29 cây, tổ Hai trồng được nhiều hơn tổ Một 14 cây. Hỏi tổ Hai trồng được bao nhiêu cây?",
+      "options": [
+        "15 cây",
+        "33 cây",
+        "43 cây",
+        "44 cây"
+      ],
+      "answer": 2,
+      "explanation": "29 + 14 = 43 (cây)."
+    },
+    {
+      "id": "l2_c1_t_tn_061",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trên xe buýt có 42 hành khách, đến bến có 16 hành khách xuống xe. Trên xe còn lại bao nhiêu hành khách?",
+      "options": [
+        "58 người",
+        "36 người",
+        "28 người",
+        "26 người"
+      ],
+      "answer": 3,
+      "explanation": "42 - 16 = 26 (hành khách)."
+    },
+    {
+      "id": "l2_c1_t_tn_062",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Điền dấu thích hợp vào chỗ chấm: 35 + 27 ... 90 - 29",
+      "options": [
+        ">",
+        "<",
+        "=",
+        "-"
+      ],
+      "answer": 0,
+      "explanation": "35 + 27 = 62; 90 - 29 = 61. Vì 62 > 61 nên điền dấu >."
+    },
+    {
+      "id": "l2_c1_t_tn_063",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Quan sát dãy số: 4; 10; 16; 22; ... Số tiếp theo của dãy là:",
+      "options": [
+        "26",
+        "28",
+        "30",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "Mỗi số tăng thêm 6 đơn vị: 22 + 6 = 28."
+    },
+    {
+      "id": "l2_c1_t_tn_064",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Có bao nhiêu số có hai chữ số mà chữ số hàng đơn vị bằng 0?",
+      "options": [
+        "8 số",
+        "10 số",
+        "9 số",
+        "11 số"
+      ],
+      "answer": 2,
+      "explanation": "Gồm 10, 20, 30, 40, 50, 60, 70, 80, 90 -> có 9 số."
+    },
+    {
+      "id": "l2_c1_t_tn_065",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Mảnh vải dài 10 dm, mẹ cắt đi 45 cm để may túi. Mảnh vải còn lại dài bao nhiêu xăng-ti-mét?",
+      "options": [
+        "65 cm",
+        "55 cm",
+        "45 cm",
+        "35 cm"
+      ],
+      "answer": 1,
+      "explanation": "10 dm = 100 cm. 100 - 45 = 55 (cm)."
+    },
+    {
+      "id": "l2_c1_t_chon_021",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các số bé hơn 34:",
+      "options": [
+        "29",
+        "36",
+        "18",
+        "41"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "29 < 34 và 18 < 34."
+    },
+    {
+      "id": "l2_c1_t_chon_022",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các phép tính có hiệu bằng 7:",
+      "options": [
+        "15 - 8",
+        "12 - 4",
+        "16 - 9",
+        "11 - 4"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "15-8=7, 16-9=7, 11-4=7; còn 12-4=8."
+    },
+    {
+      "id": "l2_c1_t_chon_023",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các độ dài ngắn hơn 6 dm:",
+      "options": [
+        "55 cm",
+        "64 cm",
+        "4 dm 8 cm",
+        "5 dm"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "6 dm = 60 cm. Các độ dài < 60 cm là 55 cm, 48 cm (4 dm 8 cm), 50 cm (5 dm)."
+    },
+    {
+      "id": "l2_c1_t_chon_024",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các phép tính có kết quả nằm trong khoảng từ 40 đến 50:",
+      "options": [
+        "26 + 18",
+        "81 - 29",
+        "63 - 15",
+        "19 + 18"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "26+18=44, 63-15=48 (nằm giữa 40 và 50); còn 81-29=52, 19+18=37."
+    },
+    {
+      "id": "l2_c1_t_chon_025",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các số có hai chữ số mà hiệu giữa chữ số hàng chục và hàng đơn vị bằng 4:",
+      "options": [
+        "73",
+        "59",
+        "84",
+        "62"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "7-3=4, 8-4=4, 6-2=4; còn 59 có hàng chục bé hơn hàng đơn vị."
+    },
+    {
+      "id": "l2_c1_t_chon_026",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các số lẻ nằm giữa 60 và 70:",
+      "options": [
+        "63",
+        "66",
+        "69",
+        "71"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "63 và 69 là số lẻ nằm giữa 60 và 70."
+    },
+    {
+      "id": "l2_c1_t_dt_027",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tìm số đứng ngay sau số 79 trên tia số. (Chỉ điền số)",
+      "answer": "80",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "explanation": "79 + 1 = 80."
+    },
+    {
+      "id": "l2_c1_t_dt_028",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính tổng của 8 và 5. (Chỉ điền số)",
+      "answer": "13",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "explanation": "8 + 5 = 13."
+    },
+    {
+      "id": "l2_c1_t_dt_029",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Một sợi dây dài 8 dm. Sợi dây đó dài bao nhiêu xăng-ti-mét? (Chỉ điền số)",
+      "answer": "80",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "explanation": "8 dm = 80 cm."
+    },
+    {
+      "id": "l2_c1_t_dt_030",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tìm kết quả: 56 + 28 = ___ (Chỉ điền số)",
+      "answer": "84",
+      "acceptedAnswers": [
+        "84"
+      ],
+      "explanation": "56 + 28 = 84."
+    },
+    {
+      "id": "l2_c1_t_dt_031",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tìm kết quả: 81 - 37 = ___ (Chỉ điền số)",
+      "answer": "44",
+      "acceptedAnswers": [
+        "44"
+      ],
+      "explanation": "81 - 37 = 44."
+    },
+    {
+      "id": "l2_c1_t_dt_032",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Bình có 26 nhãn vở, An có ít hơn Bình 7 nhãn vở. Hỏi An có bao nhiêu nhãn vở? (Chỉ điền số)",
+      "answer": "19",
+      "acceptedAnswers": [
+        "19"
+      ],
+      "explanation": "26 - 7 = 19 (nhãn vở)."
+    },
+    {
+      "id": "l2_c1_t_dt_033",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền số còn thiếu vào dãy: 85; 78; 71; ___; 57. (Chỉ điền số)",
+      "answer": "64",
+      "acceptedAnswers": [
+        "64"
+      ],
+      "explanation": "Mỗi số giảm 7 đơn vị: 71 - 7 = 64."
+    },
+    {
+      "id": "l2_c1_t_noi_013",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi phép tính cộng ở cột trái với kết quả đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "9 + 3",
+          "right": "12"
+        },
+        {
+          "left": "8 + 9",
+          "right": "17"
+        },
+        {
+          "left": "7 + 7",
+          "right": "14"
+        },
+        {
+          "left": "6 + 5",
+          "right": "11"
+        }
+      ],
+      "explanation": "Ôn bảng cộng có nhớ trong phạm vi 20."
+    },
+    {
+      "id": "l2_c1_t_noi_014",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Ghép các phép trừ bên trái với đáp án tương ứng bên phải:",
+      "pairs": [
+        {
+          "left": "18 - 9",
+          "right": "9"
+        },
+        {
+          "left": "15 - 7",
+          "right": "8"
+        },
+        {
+          "left": "13 - 6",
+          "right": "7"
+        },
+        {
+          "left": "11 - 5",
+          "right": "6"
+        }
+      ],
+      "explanation": "Ôn bảng trừ có nhớ trong phạm vi 20."
+    },
+    {
+      "id": "l2_c1_t_noi_015",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi độ dài ở cột trái với số đo tương ứng ở cột phải:",
+      "pairs": [
+        {
+          "left": "3 dm",
+          "right": "30 cm"
+        },
+        {
+          "left": "54 cm",
+          "right": "5 dm 4 cm"
+        },
+        {
+          "left": "8 dm 5 cm",
+          "right": "85 cm"
+        },
+        {
+          "left": "70 cm",
+          "right": "7 dm"
+        }
+      ],
+      "explanation": "Chuyển đổi đơn vị đo độ dài dm và cm."
+    },
+    {
+      "id": "l2_c1_t_noi_016",
+      "subject": "t",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Nối mỗi biểu thức sau với giá trị đúng của nó:",
+      "pairs": [
+        {
+          "left": "38 + 47",
+          "right": "85"
+        },
+        {
+          "left": "94 - 28",
+          "right": "66"
+        },
+        {
+          "left": "59 + 16",
+          "right": "75"
+        },
+        {
+          "left": "72 - 35",
+          "right": "37"
+        }
+      ],
+      "explanation": "Phép cộng, trừ có nhớ trong phạm vi 100."
+    },
+    {
+      "id": "l2_c1_t_sx_013",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các số sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
+      "items": [
+        "51",
+        "15",
+        "83",
+        "38"
+      ],
+      "answer": "15; 38; 51; 83",
+      "explanation": "15 < 38 < 51 < 83."
+    },
+    {
+      "id": "l2_c1_t_sx_014",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Xếp các số đo độ dài dưới đây theo thứ tự tăng dần:",
+      "items": [
+        "6 dm",
+        "49 cm",
+        "5 dm 3 cm",
+        "72 cm"
+      ],
+      "answer": "49 cm; 5 dm 3 cm; 6 dm; 72 cm",
+      "explanation": "49 cm < 53 cm < 60 cm < 72 cm."
+    },
+    {
+      "id": "l2_c1_t_sx_015",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các phép tính sau theo thứ tự kết quả TĂNG DẦN:",
+      "items": [
+        "70 - 34",
+        "18 + 25",
+        "52 - 23",
+        "29 + 19"
+      ],
+      "answer": "52 - 23; 70 - 34; 18 + 25; 29 + 19",
+      "explanation": "29 < 36 < 43 < 48."
+    },
+    {
+      "id": "l2_c1_t_sx_016",
+      "subject": "t",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các số sau theo thứ tự TỪ LỚN ĐẾN BÉ:",
+      "items": [
+        "44",
+        "92",
+        "29",
+        "67"
+      ],
+      "answer": "92; 67; 44; 29",
+      "explanation": "92 > 67 > 44 > 29."
+    },
+    {
+      "id": "l2_c1_v_tn_045",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào dưới đây là từ chỉ cây cối (sự vật)?",
+      "options": [
+        "tỏa bóng",
+        "cây bàng",
+        "xanh mướt",
+        "xào xạc"
+      ],
+      "answer": 1,
+      "explanation": "\"cây bàng\" là từ chỉ sự vật."
+    },
+    {
+      "id": "l2_c1_v_tn_046",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào dưới đây là từ chỉ hoạt động của cô giáo?",
+      "options": [
+        "phấn trắng",
+        "hiền dịu",
+        "giảng bài",
+        "bảng đen"
+      ],
+      "answer": 2,
+      "explanation": "\"giảng bài\" là từ chỉ hoạt động."
+    },
+    {
+      "id": "l2_c1_v_tn_047",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào dưới đây là từ chỉ đặc điểm hình dáng?",
+      "options": [
+        "cao lớn",
+        "đi bộ",
+        "cái bàn",
+        "viết chữ"
+      ],
+      "answer": 0,
+      "explanation": "\"cao lớn\" chỉ đặc điểm về hình dáng."
+    },
+    {
+      "id": "l2_c1_v_tn_048",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Câu \"Chị gái em là sinh viên.\" thuộc kiểu câu nào?",
+      "options": [
+        "Ai làm gì?",
+        "Ai thế nào?",
+        "Ai là gì?",
+        "Câu cảm"
+      ],
+      "answer": 2,
+      "explanation": "Câu giới thiệu có từ \"là\" thuộc mẫu Ai là gì?"
+    },
+    {
+      "id": "l2_c1_v_tn_049",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Câu \"Các bạn nhỏ đang thả diều trên đê.\" thuộc kiểu câu nào?",
+      "options": [
+        "Ai là gì?",
+        "Ai thế nào?",
+        "Câu hỏi",
+        "Ai làm gì?"
+      ],
+      "answer": 3,
+      "explanation": "Kể về hoạt động thả diều -> mẫu Ai làm gì?"
+    },
+    {
+      "id": "l2_c1_v_tn_050",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Câu \"Chiếc cặp sách mới của em rất bền và đẹp.\" thuộc kiểu câu nào?",
+      "options": [
+        "Ai thế nào?",
+        "Ai làm gì?",
+        "Ai là gì?",
+        "Câu khiến"
+      ],
+      "answer": 0,
+      "explanation": "Nêu đặc điểm của chiếc cặp -> mẫu Ai thế nào?"
+    },
+    {
+      "id": "l2_c1_v_tn_051",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào viết ĐÚNG chính tả?",
+      "options": [
+        "con ngỗng",
+        "con nghỗng",
+        "con nghổng",
+        "con ngổng"
+      ],
+      "answer": 0,
+      "explanation": "\"con ngỗng\" viết với \"ng\" và dấu ngã."
+    },
+    {
+      "id": "l2_c1_v_tn_052",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào viết ĐÚNG chính tả?",
+      "options": [
+        "kể chuyện",
+        "cể chuyện",
+        "kể truyện",
+        "cể truyện"
+      ],
+      "answer": 0,
+      "explanation": "Trước \"ê\" viết \"k\"; \"kể chuyện\" viết đúng với \"ch\"."
+    },
+    {
+      "id": "l2_c1_v_tn_053",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào trái nghĩa với từ \"nóng\"?",
+      "options": [
+        "ấm",
+        "lạnh",
+        "rát",
+        "oi"
+      ],
+      "answer": 1,
+      "explanation": "Trái nghĩa với \"nóng\" là \"lạnh\"."
+    },
+    {
+      "id": "l2_c1_v_tn_054",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào đồng nghĩa với từ \"nhanh nhẹn\"?",
+      "options": [
+        "chậm chạp",
+        "lề mề",
+        "mau lẹ",
+        "nặng nề"
+      ],
+      "answer": 2,
+      "explanation": "\"nhanh nhẹn\" đồng nghĩa với \"mau lẹ\"."
+    },
+    {
+      "id": "l2_c1_v_tn_055",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Chọn tiếng viết ĐÚNG chính tả để điền vào chỗ trống: \"Ngoài sân, lá vàng ___ đầy thềm.\"",
+      "options": [
+        "giụng",
+        "dụng",
+        "rụng",
+        "rụm"
+      ],
+      "answer": 2,
+      "explanation": "\"lá rụng\" viết với \"r\"."
+    },
+    {
+      "id": "l2_c1_v_tn_056",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc câu sau: \"Thấy cụ già qua đường, bạn Hùng liền chạy lại dắt cụ sang bên kia đường.\" Việc làm của Hùng thể hiện đức tính gì?",
+      "options": [
+        "Thông minh",
+        "Tốt bụng, biết giúp đỡ người khác",
+        "Cẩn thận",
+        "Chăm chỉ"
+      ],
+      "answer": 1,
+      "explanation": "Giúp cụ già qua đường thể hiện lòng tốt bụng, biết giúp đỡ mọi người."
+    },
+    {
+      "id": "l2_c1_v_tn_057",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trong các câu sau, câu nào thuộc kiểu câu \"Ai làm gì?\"?",
+      "options": [
+        "Mùa hè, tiếng ve kêu râm ran.",
+        "Hoa hướng dương có màu vàng rực.",
+        "Sách vở là hành trang của học sinh.",
+        "Bầu trời đêm nay đầy sao."
+      ],
+      "answer": 0,
+      "explanation": "\"tiếng ve kêu râm ran\" là câu nêu hoạt động (Ai làm gì?)."
+    },
+    {
+      "id": "l2_c1_v_tn_058",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Dòng nào chỉ gồm các từ viết ĐÚNG chính tả?",
+      "options": [
+        "xúc động, chung thủy, rộn ràng",
+        "súc động, trung thủy, giộn giàng",
+        "xúc động, trung thủy, dộn dàng",
+        "súc động, chung thủy, rộn ràng"
+      ],
+      "answer": 0,
+      "explanation": "\"xúc động\", \"chung thủy\", \"rộn ràng\" đều viết đúng chính tả."
+    },
+    {
+      "id": "l2_c1_v_chon_021",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ chỉ người thân trong gia đình:",
+      "options": [
+        "ông nội",
+        "cái chổi",
+        "chú bác",
+        "em gái"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "ông nội, chú bác, em gái là người thân; cái chổi là đồ vật."
+    },
+    {
+      "id": "l2_c1_v_chon_022",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ chỉ đặc điểm:",
+      "options": [
+        "thơm ngát",
+        "rực rỡ",
+        "chạy nhảy",
+        "bút mực"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "\"thơm ngát\" và \"rực rỡ\" là từ chỉ đặc điểm."
+    },
+    {
+      "id": "l2_c1_v_chon_023",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả:",
+      "options": [
+        "quả bưởi",
+        "nghệ sĩ",
+        "sao xuyến",
+        "trung thực"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "\"quả bưởi\", \"nghệ sĩ\", \"trung thực\" đúng chính tả; đúng phải là \"xao xuyến\"."
+    },
+    {
+      "id": "l2_c1_v_chon_024",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các cặp từ trái nghĩa:",
+      "options": [
+        "mới - cũ",
+        "vui - buồn",
+        "hiền - lành",
+        "đầy - vơi"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "mới-cũ, vui-buồn, đầy-vơi là cặp từ trái nghĩa; hiền-lành ghép thành từ."
+    },
+    {
+      "id": "l2_c1_v_chon_025",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu thuộc kiểu câu \"Ai là gì?\":",
+      "options": [
+        "Bà ngoại em là người rất hiền hậu.",
+        "Sư tử là chúa tể rừng xanh.",
+        "Mưa rơi tí tách trên mái nhà.",
+        "Lúa chín vàng ươm trên cánh đồng."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Cả hai câu đầu đều có từ \"là\" thuộc mẫu Ai là gì?"
+    },
+    {
+      "id": "l2_c1_v_chon_026",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các từ chỉ hoạt động bảo vệ môi trường:",
+      "options": [
+        "trồng cây",
+        "xả rác",
+        "nhặt rác",
+        "tưới nước"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "trồng cây, nhặt rác, tưới nước là hoạt động bảo vệ môi trường."
+    },
+    {
+      "id": "l2_c1_v_dt_021",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền \"c\" hoặc \"k\" vào chỗ trống: \"___ính mắt\".",
+      "answer": "k",
+      "acceptedAnswers": [
+        "k",
+        "K"
+      ],
+      "explanation": "Trước âm \"i\" viết \"k\": \"kính mắt\"."
+    },
+    {
+      "id": "l2_c1_v_dt_022",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền \"ng\" hoặc \"ngh\" vào chỗ trống: \"___ày hội\".",
+      "answer": "ng",
+      "acceptedAnswers": [
+        "ng",
+        "Ng"
+      ],
+      "explanation": "Trước âm \"a\" viết \"ng\": \"ngày hội\"."
+    },
+    {
+      "id": "l2_c1_v_dt_023",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền \"s\" hoặc \"x\" vào chỗ trống: \"mùa ___uân\".",
+      "answer": "x",
+      "acceptedAnswers": [
+        "x",
+        "X"
+      ],
+      "explanation": "\"mùa xuân\" viết với \"x\"."
+    },
+    {
+      "id": "l2_c1_v_dt_024",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền \"tr\" hoặc \"ch\" vào chỗ trống: \"bức ___anh\".",
+      "answer": "tr",
+      "acceptedAnswers": [
+        "tr",
+        "Tr"
+      ],
+      "explanation": "\"bức tranh\" viết với \"tr\"."
+    },
+    {
+      "id": "l2_c1_v_dt_025",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Viết một từ có nghĩa trái ngược với từ \"sáng\" (chỉ điền 1 từ).",
+      "answer": "tối",
+      "acceptedAnswers": [
+        "tối",
+        "Tối"
+      ],
+      "explanation": "Trái nghĩa với \"sáng\" là \"tối\"."
+    },
+    {
+      "id": "l2_c1_v_dt_026",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền \"d\", \"gi\" hoặc \"r\" vào chỗ trống: \"___òng chữ ngay ngắn\".",
+      "answer": "d",
+      "acceptedAnswers": [
+        "d",
+        "D"
+      ],
+      "explanation": "\"dòng chữ\" viết với \"d\"."
+    },
+    {
+      "id": "l2_c1_v_noi_013",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi từ ở cột trái với loại từ đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "cây dừa",
+          "right": "Từ chỉ cây cối"
+        },
+        {
+          "left": "học bài",
+          "right": "Từ chỉ hoạt động"
+        },
+        {
+          "left": "trắng muốt",
+          "right": "Từ chỉ màu sắc"
+        },
+        {
+          "left": "thật thà",
+          "right": "Từ chỉ tính nết"
+        }
+      ],
+      "explanation": "Phân loại từ ngữ lớp 2."
+    },
+    {
+      "id": "l2_c1_v_noi_014",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi từ ở cột trái với từ đồng nghĩa ở cột phải:",
+      "pairs": [
+        {
+          "left": "to lớn",
+          "right": "khổng lồ"
+        },
+        {
+          "left": "nhỏ bé",
+          "right": "tí hon"
+        },
+        {
+          "left": "thông minh",
+          "right": "sáng dạ"
+        },
+        {
+          "left": "chăm chỉ",
+          "right": "cần mẫn"
+        }
+      ],
+      "explanation": "Các cặp từ đồng nghĩa."
+    },
+    {
+      "id": "l2_c1_v_noi_015",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi câu ở cột trái với kiểu câu tương ứng ở cột phải:",
+      "pairs": [
+        {
+          "left": "Mẹ em là cô giáo.",
+          "right": "Ai là gì?"
+        },
+        {
+          "left": "Đàn ong đi tìm mật.",
+          "right": "Ai làm gì?"
+        },
+        {
+          "left": "Cánh đồng lúa chín vàng rực.",
+          "right": "Ai thế nào?"
+        },
+        {
+          "left": "Hãy giữ gìn sách vở sạch đẹp!",
+          "right": "Câu khiến"
+        }
+      ],
+      "explanation": "Nhận diện kiểu câu."
+    },
+    {
+      "id": "l2_c1_v_noi_016",
+      "subject": "v",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Nối mỗi thành ngữ/cụm từ ở cột trái với ý nghĩa phù hợp ở cột phải:",
+      "pairs": [
+        {
+          "left": "học hành chăm chỉ",
+          "right": "siêng năng học tập"
+        },
+        {
+          "left": "giúp đỡ bạn bè",
+          "right": "biết yêu thương, sẻ chia"
+        },
+        {
+          "left": "giữ lời hứa",
+          "right": "nói được làm được"
+        },
+        {
+          "left": "kính trên nhường dưới",
+          "right": "lễ phép với người lớn, nhường nhịn em nhỏ"
+        }
+      ],
+      "explanation": "Hiểu ý nghĩa các cụm từ về đạo đức học sinh."
+    },
+    {
+      "id": "l2_c1_v_sx_013",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "đang",
+        "Con mèo",
+        "nắng.",
+        "sưởi"
+      ],
+      "answer": "Con mèo đang sưởi nắng.",
+      "explanation": "Câu theo mẫu Ai làm gì?"
+    },
+    {
+      "id": "l2_c1_v_sx_014",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "rất",
+        "Quả xoài",
+        "và thơm.",
+        "ngọt"
+      ],
+      "answer": "Quả xoài rất ngọt và thơm.",
+      "explanation": "Câu theo mẫu Ai thế nào?"
+    },
+    {
+      "id": "l2_c1_v_sx_015",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "là",
+        "Trường tiểu học",
+        "ngôi nhà",
+        "của em.",
+        "thứ hai"
+      ],
+      "answer": "Trường tiểu học là ngôi nhà thứ hai của em.",
+      "explanation": "Câu theo mẫu Ai là gì?"
+    },
+    {
+      "id": "l2_c1_v_sx_016",
+      "subject": "v",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "cùng nhau",
+        "Sáng chủ nhật,",
+        "dọn dẹp",
+        "cả nhà em",
+        "nhà cửa."
+      ],
+      "answer": "Sáng chủ nhật, cả nhà em cùng nhau dọn dẹp nhà cửa.",
+      "explanation": "Câu kể hoàn chỉnh có trạng ngữ chỉ thời gian."
+    },
+    {
+      "id": "l2_c1_tta_tn_037",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What number has 8 tens and 6 ones?",
+      "options": [
+        "68",
+        "86",
+        "80",
+        "60"
+      ],
+      "answer": 1,
+      "explanation": "8 tens and 6 ones make 86."
+    },
+    {
+      "id": "l2_c1_tta_tn_038",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which number is between 57 and 59?",
+      "options": [
+        "56",
+        "60",
+        "58",
+        "55"
+      ],
+      "answer": 2,
+      "explanation": "58 is between 57 and 59."
+    },
+    {
+      "id": "l2_c1_tta_tn_039",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Add: 7 + 8 = ?",
+      "options": [
+        "14",
+        "16",
+        "13",
+        "15"
+      ],
+      "answer": 3,
+      "explanation": "7 + 8 = 15."
+    },
+    {
+      "id": "l2_c1_tta_tn_040",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Subtract: 17 - 8 = ?",
+      "options": [
+        "9",
+        "8",
+        "7",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "17 - 8 = 9."
+    },
+    {
+      "id": "l2_c1_tta_tn_041",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which number is the GREATEST: 34, 91, 79, 88?",
+      "options": [
+        "88",
+        "91",
+        "79",
+        "34"
+      ],
+      "answer": 1,
+      "explanation": "91 is greater than 88, 79, and 34."
+    },
+    {
+      "id": "l2_c1_tta_tn_042",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Calculate: 57 + 26 = ?",
+      "options": [
+        "73",
+        "84",
+        "83",
+        "82"
+      ],
+      "answer": 2,
+      "explanation": "57 + 26 = 83."
+    },
+    {
+      "id": "l2_c1_tta_tn_043",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Calculate: 94 - 47 = ?",
+      "options": [
+        "57",
+        "46",
+        "48",
+        "47"
+      ],
+      "answer": 3,
+      "explanation": "94 - 47 = 47."
+    },
+    {
+      "id": "l2_c1_tta_tn_044",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Mia has 29 shells. Leo has 8 MORE shells than Mia. How many shells does Leo have?",
+      "options": [
+        "37",
+        "21",
+        "36",
+        "38"
+      ],
+      "answer": 0,
+      "explanation": "29 + 8 = 37 shells."
+    },
+    {
+      "id": "l2_c1_tta_tn_045",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "There are 46 birds on a tree. 19 birds fly away. How many birds are LEFT?",
+      "options": [
+        "37",
+        "27",
+        "28",
+        "26"
+      ],
+      "answer": 1,
+      "explanation": "46 - 19 = 27 birds left."
+    },
+    {
+      "id": "l2_c1_tta_tn_046",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "A box has 24 blue pens and 18 black pens. How many pens are there ALTOGETHER?",
+      "options": [
+        "41",
+        "32",
+        "42",
+        "43"
+      ],
+      "answer": 2,
+      "explanation": "24 + 18 = 42 pens altogether."
+    },
+    {
+      "id": "l2_c1_tta_tn_047",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Kate has 53 beads. Sue has 15 LESS beads than Kate. How many beads does Sue have?",
+      "options": [
+        "68",
+        "48",
+        "39",
+        "38"
+      ],
+      "answer": 3,
+      "explanation": "53 - 15 = 38 beads."
+    },
+    {
+      "id": "l2_c1_tta_tn_048",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "What is the next number in the sequence: 12, 18, 24, 30, ___?",
+      "options": [
+        "36",
+        "34",
+        "38",
+        "32"
+      ],
+      "answer": 0,
+      "explanation": "Add 6 each step: 30 + 6 = 36."
+    },
+    {
+      "id": "l2_c1_tta_chon_015",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL numbers GREATER than 70:",
+      "options": [
+        "75",
+        "69",
+        "83",
+        "58"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "75 > 70 and 83 > 70."
+    },
+    {
+      "id": "l2_c1_tta_chon_016",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL calculations that equal 11:",
+      "options": [
+        "4 + 7",
+        "19 - 8",
+        "6 + 6",
+        "3 + 8"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "4+7=11, 19-8=11, 3+8=11; while 6+6=12."
+    },
+    {
+      "id": "l2_c1_tta_chon_017",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL calculations with an answer SMALLER than 40:",
+      "options": [
+        "62 - 25",
+        "18 + 24",
+        "51 - 14",
+        "27 + 15"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "62-25=37 (<40), 51-14=37 (<40); 18+24=42, 27+15=42."
+    },
+    {
+      "id": "l2_c1_tta_chon_018",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL odd numbers between 30 and 40:",
+      "options": [
+        "33",
+        "36",
+        "37",
+        "41"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "33 and 37 are odd numbers between 30 and 40."
+    },
+    {
+      "id": "l2_c1_tta_chon_019",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Select ALL calculations that equal 75:",
+      "options": [
+        "48 + 27",
+        "90 - 15",
+        "39 + 35",
+        "82 - 7"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "48+27=75, 90-15=75, 82-7=75; while 39+35=74."
+    },
+    {
+      "id": "l2_c1_tta_dt_023",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Count forward by 1 from 89. What number do you get? (Number only)",
+      "answer": "90",
+      "acceptedAnswers": [
+        "90"
+      ],
+      "explanation": "89 + 1 = 90."
+    },
+    {
+      "id": "l2_c1_tta_dt_024",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Subtract 6 from 14. What do you get? (Number only)",
+      "answer": "8",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "14 - 6 = 8."
+    },
+    {
+      "id": "l2_c1_tta_dt_025",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "What is 35 plus 48? (Number only)",
+      "answer": "83",
+      "acceptedAnswers": [
+        "83"
+      ],
+      "explanation": "35 + 48 = 83."
+    },
+    {
+      "id": "l2_c1_tta_dt_026",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "What is 76 minus 38? (Number only)",
+      "answer": "38",
+      "acceptedAnswers": [
+        "38"
+      ],
+      "explanation": "76 - 38 = 38."
+    },
+    {
+      "id": "l2_c1_tta_dt_027",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Emma collects 27 leaves. Her brother collects 15 leaves. How many leaves do they have ALTOGETHER? (Number only)",
+      "answer": "42",
+      "acceptedAnswers": [
+        "42"
+      ],
+      "explanation": "27 + 15 = 42 leaves."
+    },
+    {
+      "id": "l2_c1_tta_dt_028",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "A baker makes 50 cakes and sells 23 cakes. How many cakes are LEFT? (Number only)",
+      "answer": "27",
+      "acceptedAnswers": [
+        "27"
+      ],
+      "explanation": "50 - 23 = 27 cakes."
+    },
+    {
+      "id": "l2_c1_tta_dt_029",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tom has 38 marbles. Jack has 12 LESS marbles than Tom. How many marbles does Jack have? (Number only)",
+      "answer": "26",
+      "acceptedAnswers": [
+        "26"
+      ],
+      "explanation": "38 - 12 = 26 marbles."
+    },
+    {
+      "id": "l2_c1_tta_noi_011",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Pair each math fact on the left with its value on the right:",
+      "pairs": [
+        {
+          "left": "6 + 8",
+          "right": "14"
+        },
+        {
+          "left": "13 - 5",
+          "right": "8"
+        },
+        {
+          "left": "9 + 7",
+          "right": "16"
+        },
+        {
+          "left": "12 - 7",
+          "right": "5"
+        }
+      ],
+      "explanation": "Basic addition and subtraction within 20."
+    },
+    {
+      "id": "l2_c1_tta_noi_012",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each word number with its digits:",
+      "pairs": [
+        {
+          "left": "forty-two",
+          "right": "42"
+        },
+        {
+          "left": "fifty-five",
+          "right": "55"
+        },
+        {
+          "left": "seventy-nine",
+          "right": "79"
+        },
+        {
+          "left": "eighty-four",
+          "right": "84"
+        }
+      ],
+      "explanation": "Reading two-digit numbers."
+    },
+    {
+      "id": "l2_c1_tta_noi_013",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each calculation with its result:",
+      "pairs": [
+        {
+          "left": "37 + 28",
+          "right": "65"
+        },
+        {
+          "left": "81 - 34",
+          "right": "47"
+        },
+        {
+          "left": "45 + 29",
+          "right": "74"
+        },
+        {
+          "left": "93 - 26",
+          "right": "67"
+        }
+      ],
+      "explanation": "Two-digit addition and subtraction with regrouping."
+    },
+    {
+      "id": "l2_c1_tta_sx_011",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these numbers from SMALLEST to LARGEST:",
+      "items": [
+        "92",
+        "35",
+        "71",
+        "48"
+      ],
+      "answer": "35; 48; 71; 92",
+      "explanation": "35 < 48 < 71 < 92."
+    },
+    {
+      "id": "l2_c1_tta_sx_012",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order these numbers from LARGEST to SMALLEST:",
+      "items": [
+        "37",
+        "84",
+        "52",
+        "69"
+      ],
+      "answer": "84; 69; 52; 37",
+      "explanation": "84 > 69 > 52 > 37."
+    },
+    {
+      "id": "l2_c1_tta_sx_013",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Order these calculations from SMALLEST to LARGEST result:",
+      "items": [
+        "64 - 28",
+        "17 + 14",
+        "28 + 15",
+        "50 - 11"
+      ],
+      "answer": "17 + 14; 64 - 28; 50 - 11; 28 + 15",
+      "explanation": "31 < 36 < 39 < 43."
+    },
+    {
+      "id": "l2_c1_a_tn_067",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word is a SCHOOL object?",
+      "options": [
+        "grandpa",
+        "crayon",
+        "purple",
+        "swimming"
+      ],
+      "answer": 1,
+      "explanation": "\"crayon\" (bút sáp màu) is a school object."
+    },
+    {
+      "id": "l2_c1_a_tn_068",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the correct verb: \"We ___ in the library.\"",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 2,
+      "explanation": "\"We\" goes with \"are\"."
+    },
+    {
+      "id": "l2_c1_a_tn_069",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the right pronoun: \"___ is my best friend, Lan.\"",
+      "options": [
+        "She",
+        "They",
+        "We",
+        "I"
+      ],
+      "answer": 0,
+      "explanation": "\"Lan\" is a girl -> use \"She\"."
+    },
+    {
+      "id": "l2_c1_a_tn_070",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "\"___ is that boy?\" - \"He is my cousin.\"",
+      "options": [
+        "What",
+        "How",
+        "Where",
+        "Who"
+      ],
+      "answer": 3,
+      "explanation": "\"Who\" asks about a person."
+    },
+    {
+      "id": "l2_c1_a_tn_071",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "\"___ many pencils do you have?\" - \"I have five.\"",
+      "options": [
+        "What",
+        "How",
+        "Who",
+        "Which"
+      ],
+      "answer": 1,
+      "explanation": "\"How many...?\" asks about quantity."
+    },
+    {
+      "id": "l2_c1_a_tn_072",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the plural form of \"crayon\":",
+      "options": [
+        "crayon",
+        "crayones",
+        "crayons",
+        "a crayons"
+      ],
+      "answer": 2,
+      "explanation": "The plural of \"crayon\" is \"crayons\"."
+    },
+    {
+      "id": "l2_c1_a_tn_073",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Fill in the blank: \"The cat ___ white and cute.\"",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "\"The cat\" is singular, so use \"is\"."
+    },
+    {
+      "id": "l2_c1_a_tn_074",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "I like ___ pictures with my colored pencils.",
+      "options": [
+        "singing",
+        "swimming",
+        "running",
+        "drawing"
+      ],
+      "answer": 3,
+      "explanation": "Using colored pencils to make pictures is \"drawing\"."
+    },
+    {
+      "id": "l2_c1_a_tn_075",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the sentence that is GRAMMATICALLY RIGHT:",
+      "options": [
+        "He are my father.",
+        "I is happy today.",
+        "They are my classmates.",
+        "She am a pupil."
+      ],
+      "answer": 2,
+      "explanation": "\"They are my classmates.\" is correct."
+    },
+    {
+      "id": "l2_c1_a_chon_023",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL words that are NUMBERS:",
+      "options": [
+        "eleven",
+        "rubber",
+        "fifteen",
+        "nineteen"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "eleven, fifteen, nineteen are numbers; rubber is an eraser."
+    },
+    {
+      "id": "l2_c1_a_chon_024",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL words that are SCHOOL subjects or places:",
+      "options": [
+        "classroom",
+        "playground",
+        "orange",
+        "library"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "classroom, playground, library are school places; orange is a color."
+    },
+    {
+      "id": "l2_c1_a_chon_025",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Select ALL sentences that are CORRECT:",
+      "options": [
+        "I am nine years old.",
+        "It is a red apple.",
+        "We is at home.",
+        "You are my friend."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "\"We is at home.\" is wrong (should be \"We are at home.\")."
+    },
+    {
+      "id": "l2_c1_a_dt_033",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Complete with \"am\", \"is\", or \"are\": \"He ___ my grandpa.\"",
+      "answer": "is",
+      "acceptedAnswers": [
+        "is",
+        "Is"
+      ],
+      "explanation": "\"He\" goes with \"is\"."
+    },
+    {
+      "id": "l2_c1_a_dt_034",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Unscramble the letters to make a number word: T - W - E - L - V - E",
+      "answer": "twelve",
+      "acceptedAnswers": [
+        "twelve",
+        "Twelve",
+        "TWELVE"
+      ],
+      "explanation": "T-W-E-L-V-E spells twelve (12)."
+    },
+    {
+      "id": "l2_c1_a_dt_035",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Complete with \"am\", \"is\", or \"are\": \"Those rulers ___ long.\"",
+      "answer": "are",
+      "acceptedAnswers": [
+        "are",
+        "Are"
+      ],
+      "explanation": "\"Those rulers\" is plural, so use \"are\"."
+    },
+    {
+      "id": "l2_c1_a_dt_036",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the plural form of \"watch\" (đồng hồ đeo tay):",
+      "answer": "watches",
+      "acceptedAnswers": [
+        "watches",
+        "Watches"
+      ],
+      "explanation": "Nouns ending in -ch take -es: \"watches\"."
+    },
+    {
+      "id": "l2_c1_a_noi_020",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each English word with its Vietnamese meaning:",
+      "pairs": [
+        {
+          "left": "cousin",
+          "right": "anh/chị/em họ"
+        },
+        {
+          "left": "eraser",
+          "right": "cục tẩy"
+        },
+        {
+          "left": "yellow",
+          "right": "màu vàng"
+        },
+        {
+          "left": "painting",
+          "right": "vẽ tranh"
+        }
+      ],
+      "explanation": "Family, school, color, and hobby vocabulary."
+    },
+    {
+      "id": "l2_c1_a_noi_021",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each question with the best answer:",
+      "pairs": [
+        {
+          "left": "What is it?",
+          "right": "It is a notebook."
+        },
+        {
+          "left": "Who is that man?",
+          "right": "He is my uncle."
+        },
+        {
+          "left": "What color is the sky?",
+          "right": "It is blue."
+        },
+        {
+          "left": "How many pens are there?",
+          "right": "There are three pens."
+        }
+      ],
+      "explanation": "Grade 2 Q&A practice."
+    },
+    {
+      "id": "l2_c1_a_sx_021",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a complete sentence:",
+      "items": [
+        "is",
+        "She",
+        "teacher.",
+        "my"
+      ],
+      "answer": "She is my teacher.",
+      "explanation": "Basic sentence with 'is'."
+    },
+    {
+      "id": "l2_c1_a_sx_022",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a complete sentence:",
+      "items": [
+        "hobby",
+        "My",
+        "is",
+        "cycling."
+      ],
+      "answer": "My hobby is cycling.",
+      "explanation": "Talking about a hobby."
+    },
+    {
+      "id": "l2_c1_t_tn_066",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số gồm 3 chục và 8 đơn vị đọc là:",
+      "options": [
+        "Tám mươi ba",
+        "Ba mươi tám",
+        "Ba mươi lăm",
+        "Ba tám chục"
+      ],
+      "answer": 1,
+      "explanation": "3 chục và 8 đơn vị viết là 38, đọc là ba mươi tám."
+    },
+    {
+      "id": "l2_c1_t_tn_067",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trên tia số từ 0 đến 100, số nào nằm ngay bên phải số 29?",
+      "options": [
+        "28",
+        "31",
+        "30",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "Số đứng ngay bên phải 29 là 29 + 1 = 30."
+    },
+    {
+      "id": "l2_c1_t_tn_068",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Phép cộng 5 + 8 cho kết quả bằng:",
+      "options": [
+        "12",
+        "14",
+        "11",
+        "13"
+      ],
+      "answer": 3,
+      "explanation": "5 + 8 = 13."
+    },
+    {
+      "id": "l2_c1_t_tn_069",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Phép trừ 12 - 7 cho kết quả bằng:",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "12 - 7 = 5."
+    },
+    {
+      "id": "l2_c1_t_tn_070",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Một gang tay của em dài khoảng 15 cm, còn chiếc bút chì dài 1 dm 8 cm. Chiếc bút chì dài hơn gang tay em bao nhiêu xăng-ti-mét?",
+      "options": [
+        "2 cm",
+        "3 cm",
+        "4 cm",
+        "5 cm"
+      ],
+      "answer": 1,
+      "explanation": "1 dm 8 cm = 18 cm. 18 - 15 = 3 (cm)."
+    },
+    {
+      "id": "l2_c1_t_tn_071",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Chữ số 9 trong số 29 nằm ở hàng nào?",
+      "options": [
+        "Hàng chục",
+        "Hàng trăm",
+        "Hàng đơn vị",
+        "Hàng nghìn"
+      ],
+      "answer": 2,
+      "explanation": "Số 29 gồm 2 chục và 9 đơn vị nên chữ số 9 ở hàng đơn vị."
+    },
+    {
+      "id": "l2_c1_t_tn_072",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Kết quả của phép cộng 29 + 46 là:",
+      "options": [
+        "65",
+        "74",
+        "76",
+        "75"
+      ],
+      "answer": 3,
+      "explanation": "29 + 46 = 75."
+    },
+    {
+      "id": "l2_c1_t_tn_073",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Kết quả của phép trừ 63 - 27 là:",
+      "options": [
+        "36",
+        "46",
+        "34",
+        "35"
+      ],
+      "answer": 0,
+      "explanation": "63 - 27 = 36."
+    },
+    {
+      "id": "l2_c1_t_tn_074",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Sợi ruy-băng đỏ dài 5 dm, sợi ruy-băng vàng ngắn hơn sợi ruy-băng đỏ 14 cm. Sợi ruy-băng vàng dài bao nhiêu xăng-ti-mét?",
+      "options": [
+        "64 cm",
+        "36 cm",
+        "46 cm",
+        "26 cm"
+      ],
+      "answer": 1,
+      "explanation": "5 dm = 50 cm. 50 - 14 = 36 (cm)."
+    },
+    {
+      "id": "l2_c1_t_tn_075",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Khối Một có 38 bạn nữ, khối Hai có nhiều hơn khối Một 15 bạn nữ. Hỏi khối Hai có bao nhiêu bạn nữ?",
+      "options": [
+        "23 bạn",
+        "43 bạn",
+        "53 bạn",
+        "54 bạn"
+      ],
+      "answer": 2,
+      "explanation": "38 + 15 = 53 (bạn nữ)."
+    },
+    {
+      "id": "l2_c1_t_tn_076",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Mẹ hái được 41 quả táo, biếu bà 17 quả táo. Mẹ còn lại bao nhiêu quả táo?",
+      "options": [
+        "58 quả",
+        "34 quả",
+        "26 quả",
+        "24 quả"
+      ],
+      "answer": 3,
+      "explanation": "41 - 17 = 24 (quả táo)."
+    },
+    {
+      "id": "l2_c1_t_tn_077",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "So sánh giá trị hai biểu thức: 53 - 18 ... 19 + 16",
+      "options": [
+        "=",
+        ">",
+        "<",
+        "+"
+      ],
+      "answer": 0,
+      "explanation": "53 - 18 = 35 và 19 + 16 = 35 nên điền dấu =."
+    },
+    {
+      "id": "l2_c1_t_tn_078",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Tìm số tiếp theo trong dãy quy luật: 7; 14; 21; 28; ...",
+      "options": [
+        "34",
+        "35",
+        "36",
+        "32"
+      ],
+      "answer": 1,
+      "explanation": "Mỗi số tăng thêm 7 đơn vị: 28 + 7 = 35."
+    },
+    {
+      "id": "l2_c1_t_tn_079",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Từ ba chữ số 2, 5, 8 có thể lập được bao nhiêu số có hai chữ số khác nhau?",
+      "options": [
+        "4 số",
+        "5 số",
+        "6 số",
+        "9 số"
+      ],
+      "answer": 2,
+      "explanation": "Các số là 25, 28, 52, 58, 82, 85 -> 6 số."
+    },
+    {
+      "id": "l2_c1_t_tn_080",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Cuộn dây điện dài 7 dm 5 cm. Chú thợ điện đã dùng hết 38 cm. Cuộn dây còn lại dài bao nhiêu xăng-ti-mét?",
+      "options": [
+        "47 cm",
+        "37 cm",
+        "33 cm",
+        "27 cm"
+      ],
+      "answer": 1,
+      "explanation": "7 dm 5 cm = 75 cm. 75 - 38 = 37 (cm)."
+    },
+    {
+      "id": "l2_c1_t_chon_027",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các số lớn hơn 72 và bé hơn 85:",
+      "options": [
+        "76",
+        "70",
+        "81",
+        "88"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "76 và 81 nằm giữa 72 và 85."
+    },
+    {
+      "id": "l2_c1_t_chon_028",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Tìm TẤT CẢ các cặp số có tổng đúng bằng 12:",
+      "options": [
+        "4 + 8",
+        "7 + 6",
+        "9 + 3",
+        "5 + 7"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "4+8=12, 9+3=12, 5+7=12; còn 7+6=13."
+    },
+    {
+      "id": "l2_c1_t_chon_029",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các độ dài bằng 40 cm:",
+      "options": [
+        "4 dm",
+        "15 cm + 25 cm",
+        "3 dm + 5 cm",
+        "5 dm - 10 cm"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "4 dm = 40 cm; 15+25=40 cm; 50-10=40 cm; còn 3 dm + 5 cm = 35 cm."
+    },
+    {
+      "id": "l2_c1_t_chon_030",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các phép tính có hiệu bé hơn 30:",
+      "options": [
+        "54 - 28",
+        "72 - 39",
+        "41 - 15",
+        "80 - 45"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "54-28=26 (<30), 41-15=26 (<30); còn 72-39=33, 80-45=35."
+    },
+    {
+      "id": "l2_c1_t_chon_031",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các số có hai chữ số mà chữ số hàng đơn vị gấp đôi chữ số hàng chục:",
+      "options": [
+        "12",
+        "24",
+        "39",
+        "48"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "12 (2=1×2), 24 (4=2×2), 48 (8=4×2); còn 39 là gấp 3."
+    },
+    {
+      "id": "l2_c1_t_chon_032",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các số chẵn nằm giữa 15 và 25:",
+      "options": [
+        "18",
+        "21",
+        "24",
+        "26"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "18 và 24 là số chẵn nằm giữa 15 và 25."
+    },
+    {
+      "id": "l2_c1_t_dt_034",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Số nào đứng liền trước số 40 trên tia số? (Chỉ điền số)",
+      "answer": "39",
+      "acceptedAnswers": [
+        "39"
+      ],
+      "explanation": "40 - 1 = 39."
+    },
+    {
+      "id": "l2_c1_t_dt_035",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Lấy 16 trừ đi 8 được kết quả là bao nhiêu? (Chỉ điền số)",
+      "answer": "8",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "explanation": "16 - 8 = 8."
+    },
+    {
+      "id": "l2_c1_t_dt_036",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Chiếc bàn học cao 5 dm. Chiều cao chiếc bàn là bao nhiêu cm? (Chỉ điền số)",
+      "answer": "50",
+      "acceptedAnswers": [
+        "50"
+      ],
+      "explanation": "5 dm = 50 cm."
+    },
+    {
+      "id": "l2_c1_t_dt_037",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính tổng của 39 và 44. (Chỉ điền số)",
+      "answer": "83",
+      "acceptedAnswers": [
+        "83"
+      ],
+      "explanation": "39 + 44 = 83."
+    },
+    {
+      "id": "l2_c1_t_dt_038",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính hiệu của 92 và 58. (Chỉ điền số)",
+      "answer": "34",
+      "acceptedAnswers": [
+        "34"
+      ],
+      "explanation": "92 - 58 = 34."
+    },
+    {
+      "id": "l2_c1_t_dt_039",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Lớp 2C quyên góp được 35 quyển truyện, lớp 2D quyên góp được nhiều hơn lớp 2C là 9 quyển truyện. Hỏi lớp 2D quyên góp được bao nhiêu quyển truyện? (Chỉ điền số)",
+      "answer": "44",
+      "acceptedAnswers": [
+        "44"
+      ],
+      "explanation": "35 + 9 = 44 (quyển truyện)."
+    },
+    {
+      "id": "l2_c1_t_dt_040",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Viết số còn thiếu vào chỗ trống của dãy: 96; 87; 78; ___; 60. (Chỉ điền số)",
+      "answer": "69",
+      "acceptedAnswers": [
+        "69"
+      ],
+      "explanation": "Mỗi số giảm 9 đơn vị: 78 - 9 = 69."
+    },
+    {
+      "id": "l2_c1_t_noi_017",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Tìm kết quả tương ứng cho bốn phép cộng sau:",
+      "pairs": [
+        {
+          "left": "8 + 4",
+          "right": "12"
+        },
+        {
+          "left": "9 + 6",
+          "right": "15"
+        },
+        {
+          "left": "7 + 9",
+          "right": "16"
+        },
+        {
+          "left": "5 + 8",
+          "right": "13"
+        }
+      ],
+      "explanation": "Cộng qua 10 trong phạm vi 20."
+    },
+    {
+      "id": "l2_c1_t_noi_018",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Ghép mỗi phép trừ ở cột trái với hiệu đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "17 - 8",
+          "right": "9"
+        },
+        {
+          "left": "14 - 7",
+          "right": "7"
+        },
+        {
+          "left": "12 - 9",
+          "right": "3"
+        },
+        {
+          "left": "16 - 8",
+          "right": "8"
+        }
+      ],
+      "explanation": "Trừ qua 10 trong phạm vi 20."
+    },
+    {
+      "id": "l2_c1_t_noi_019",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Ghép mỗi độ dài bên trái với số đo bằng nó bên phải:",
+      "pairs": [
+        {
+          "left": "1 dm 4 cm",
+          "right": "14 cm"
+        },
+        {
+          "left": "5 dm",
+          "right": "50 cm"
+        },
+        {
+          "left": "67 cm",
+          "right": "6 dm 7 cm"
+        },
+        {
+          "left": "9 dm 1 cm",
+          "right": "91 cm"
+        }
+      ],
+      "explanation": "Đổi đơn vị giữa dm và cm."
+    },
+    {
+      "id": "l2_c1_t_noi_020",
+      "subject": "t",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Ghép mỗi phép tính ở cột trái với kết quả đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "49 + 36",
+          "right": "85"
+        },
+        {
+          "left": "73 - 25",
+          "right": "48"
+        },
+        {
+          "left": "58 + 24",
+          "right": "82"
+        },
+        {
+          "left": "90 - 41",
+          "right": "49"
+        }
+      ],
+      "explanation": "Tính cộng trừ có nhớ trong phạm vi 100."
+    },
+    {
+      "id": "l2_c1_t_sx_017",
+      "subject": "t",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Xếp các số sau theo thứ tự tăng dần:",
+      "items": [
+        "74",
+        "28",
+        "91",
+        "53"
+      ],
+      "answer": "28; 53; 74; 91",
+      "explanation": "28 < 53 < 74 < 91."
+    },
+    {
+      "id": "l2_c1_t_sx_018",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Xếp các độ dài sau theo thứ tự từ dài nhất đến ngắn nhất:",
+      "items": [
+        "4 dm",
+        "29 cm",
+        "3 dm 6 cm",
+        "51 cm"
+      ],
+      "answer": "51 cm; 4 dm; 3 dm 6 cm; 29 cm",
+      "explanation": "51 cm > 40 cm > 36 cm > 29 cm."
+    },
+    {
+      "id": "l2_c1_t_sx_019",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Xếp các phép tính sau theo thứ tự kết quả giảm dần:",
+      "items": [
+        "24 + 17",
+        "61 - 25",
+        "18 + 15",
+        "70 - 21"
+      ],
+      "answer": "70 - 21; 24 + 17; 61 - 25; 18 + 15",
+      "explanation": "49 > 41 > 36 > 33."
+    },
+    {
+      "id": "l2_c1_t_sx_020",
+      "subject": "t",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Xếp các số sau theo thứ tự từ lớn đến bé:",
+      "items": [
+        "31",
+        "87",
+        "62",
+        "49"
+      ],
+      "answer": "87; 62; 49; 31",
+      "explanation": "87 > 62 > 49 > 31."
+    },
+    {
+      "id": "l2_c1_v_tn_059",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào dưới đây là từ chỉ hiện tượng tự nhiên (sự vật)?",
+      "options": [
+        "thổi mạnh",
+        "cơn mưa",
+        "mát mẻ",
+        "tí tách"
+      ],
+      "answer": 1,
+      "explanation": "\"cơn mưa\" là từ chỉ sự vật/hiện tượng tự nhiên."
+    },
+    {
+      "id": "l2_c1_v_tn_060",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào dưới đây là từ chỉ hoạt động thể thao?",
+      "options": [
+        "quả bóng",
+        "sân vận động",
+        "đá cầu",
+        "khỏe khoắn"
+      ],
+      "answer": 2,
+      "explanation": "\"đá cầu\" là từ chỉ hoạt động."
+    },
+    {
+      "id": "l2_c1_v_tn_061",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào dưới đây là từ chỉ đặc điểm âm thanh?",
+      "options": [
+        "vang dội",
+        "cái trống",
+        "đánh trống",
+        "giờ ra chơi"
+      ],
+      "answer": 0,
+      "explanation": "\"vang dội\" là từ chỉ đặc điểm âm thanh."
+    },
+    {
+      "id": "l2_c1_v_tn_062",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Câu \"Bạn Minh là lớp trưởng lớp 2A.\" thuộc kiểu câu nào?",
+      "options": [
+        "Ai làm gì?",
+        "Ai thế nào?",
+        "Ai là gì?",
+        "Câu hỏi"
+      ],
+      "answer": 2,
+      "explanation": "Câu giới thiệu có từ \"là\" thuộc mẫu Ai là gì?"
+    },
+    {
+      "id": "l2_c1_v_tn_063",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Câu \"Bác lao công đang quét dọn sân trường.\" thuộc kiểu câu nào?",
+      "options": [
+        "Ai là gì?",
+        "Ai thế nào?",
+        "Câu cảm",
+        "Ai làm gì?"
+      ],
+      "answer": 3,
+      "explanation": "Kể về hoạt động quét dọn -> mẫu Ai làm gì?"
+    },
+    {
+      "id": "l2_c1_v_tn_064",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Câu \"Dòng sông quê em hiền hòa và thơ mộng.\" thuộc kiểu câu nào?",
+      "options": [
+        "Ai thế nào?",
+        "Ai làm gì?",
+        "Ai là gì?",
+        "Câu khiến"
+      ],
+      "answer": 0,
+      "explanation": "Nêu đặc điểm của dòng sông -> mẫu Ai thế nào?"
+    },
+    {
+      "id": "l2_c1_v_tn_065",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào viết ĐÚNG chính tả?",
+      "options": [
+        "sáng sủa",
+        "xáng xủa",
+        "sáng xủa",
+        "xáng sủa"
+      ],
+      "answer": 0,
+      "explanation": "\"sáng sủa\" viết với \"s\" và dấu hỏi."
+    },
+    {
+      "id": "l2_c1_v_tn_066",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào viết ĐÚNG chính tả?",
+      "options": [
+        "cái kẹo",
+        "cái cẹo",
+        "gái kẹo",
+        "cái qẹo"
+      ],
+      "answer": 0,
+      "explanation": "Trước \"e\" viết \"k\": \"cái kẹo\"."
+    },
+    {
+      "id": "l2_c1_v_tn_067",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào trái nghĩa với từ \"cứng\"?",
+      "options": [
+        "chắc",
+        "mềm",
+        "rắn",
+        "bền"
+      ],
+      "answer": 1,
+      "explanation": "Trái nghĩa với \"cứng\" là \"mềm\"."
+    },
+    {
+      "id": "l2_c1_v_tn_068",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào đồng nghĩa với từ \"hiền lành\"?",
+      "options": [
+        "hung dữ",
+        "nóng nảy",
+        "hiền từ",
+        "nhanh nhẹn"
+      ],
+      "answer": 2,
+      "explanation": "\"hiền lành\" đồng nghĩa với \"hiền từ\"."
+    },
+    {
+      "id": "l2_c1_v_tn_069",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Chọn tiếng viết ĐÚNG chính tả điền vào chỗ trống: \"Mặt hồ ___ lặng.\"",
+      "options": [
+        "trầm",
+        "chầm",
+        "phẳng",
+        "rẳng"
+      ],
+      "answer": 2,
+      "explanation": "\"phẳng lặng\" là từ viết đúng."
+    },
+    {
+      "id": "l2_c1_v_tn_070",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc câu sau: \"Bé Lan luôn nhường đồ chơi cho em nhỏ và chia sẻ bánh kẹo với bạn.\" Câu trên nói về đức tính gì của bé Lan?",
+      "options": [
+        "Dũng cảm",
+        "Nhường nhịn, biết chia sẻ",
+        "Cẩn thận",
+        "Trung thực"
+      ],
+      "answer": 1,
+      "explanation": "Nhường em nhỏ và chia bánh cho bạn thể hiện tính nhường nhịn, biết chia sẻ."
+    },
+    {
+      "id": "l2_c1_v_tn_071",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trong các câu sau, câu nào thuộc kiểu câu \"Ai thế nào?\"?",
+      "options": [
+        "Ngọn núi cao sừng sững giữa trời xanh.",
+        "Các bạn học sinh đang chào cờ.",
+        "Chú em là thợ mộc giỏi.",
+        "Mẹ đang nhặt rau ngoài vườn."
+      ],
+      "answer": 0,
+      "explanation": "\"Ngọn núi cao sừng sững...\" nêu đặc điểm của ngọn núi (Ai thế nào?)."
+    },
+    {
+      "id": "l2_c1_v_tn_072",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Dòng nào chỉ gồm các từ viết ĐÚNG chính tả?",
+      "options": [
+        "rì rào, chong chóng, giữ gìn",
+        "dì dào, trong chóng, dữ dìn",
+        "giì giào, chong chóng, rữ rìn",
+        "rì rào, trong chóng, giữ gìn"
+      ],
+      "answer": 0,
+      "explanation": "\"rì rào\", \"chong chóng\", \"giữ gìn\" đều viết đúng."
+    },
+    {
+      "id": "l2_c1_v_chon_027",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ chỉ các loài chim:",
+      "options": [
+        "chim sẻ",
+        "cá chép",
+        "sơn ca",
+        "bồ câu"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "chim sẻ, sơn ca, bồ câu là loài chim; cá chép là loài cá."
+    },
+    {
+      "id": "l2_c1_v_chon_028",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ chỉ hoạt động giúp đỡ gia đình:",
+      "options": [
+        "quét nhà",
+        "rửa bát",
+        "xinh xắn",
+        "cái bàn"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "\"quét nhà\" và \"rửa bát\" là từ chỉ hoạt động."
+    },
+    {
+      "id": "l2_c1_v_chon_029",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả:",
+      "options": [
+        "quả quýt",
+        "nghề nghiệp",
+        "trân thật",
+        "xinh đẹp"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "\"quả quýt\", \"nghề nghiệp\", \"xinh đẹp\" đúng chính tả; đúng phải là \"chân thật\"."
+    },
+    {
+      "id": "l2_c1_v_chon_030",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các cặp từ trái nghĩa:",
+      "options": [
+        "nặng - nhẹ",
+        "xa - gần",
+        "tốt - đẹp",
+        "khóc - cười"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "nặng-nhẹ, xa-gần, khóc-cười là cặp từ trái nghĩa; tốt-đẹp không trái nghĩa."
+    },
+    {
+      "id": "l2_c1_v_chon_031",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu thuộc kiểu câu \"Ai làm gì?\":",
+      "options": [
+        "Bác nông dân đang cày ruộng.",
+        "Hoa cúc nở vàng rực góc sân.",
+        "Em là học sinh chăm ngoan.",
+        "Đàn vịt đang bơi lội dưới ao."
+      ],
+      "answers": [
+        0,
+        3
+      ],
+      "explanation": "Câu 1 và 4 kể về hoạt động của bác nông dân và đàn vịt -> Ai làm gì?"
+    },
+    {
+      "id": "l2_c1_v_chon_032",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các từ chỉ đặc điểm tốt của một người bạn:",
+      "options": [
+        "chân thành",
+        "ganh tị",
+        "tốt bụng",
+        "hòa đồng"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "chân thành, tốt bụng, hòa đồng là đặc điểm tốt; ganh tị là tính xấu."
+    },
+    {
+      "id": "l2_c1_v_dt_027",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền \"c\" hoặc \"k\" vào chỗ trống: \"___on đường\".",
+      "answer": "c",
+      "acceptedAnswers": [
+        "c",
+        "C"
+      ],
+      "explanation": "Trước âm \"o\" viết \"c\": \"con đường\"."
+    },
+    {
+      "id": "l2_c1_v_dt_028",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền \"ng\" hoặc \"ngh\" vào chỗ trống: \"suy ___ĩ\".",
+      "answer": "ngh",
+      "acceptedAnswers": [
+        "ngh",
+        "Ngh"
+      ],
+      "explanation": "Trước âm \"i\" viết \"ngh\": \"suy nghĩ\"."
+    },
+    {
+      "id": "l2_c1_v_dt_029",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền \"s\" hoặc \"x\" vào chỗ trống: \"con ___e đạp\".",
+      "answer": "x",
+      "acceptedAnswers": [
+        "x",
+        "X"
+      ],
+      "explanation": "\"xe đạp\" viết với \"x\"."
+    },
+    {
+      "id": "l2_c1_v_dt_030",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền \"tr\" hoặc \"ch\" vào chỗ trống: \"cây ___e\".",
+      "answer": "tr",
+      "acceptedAnswers": [
+        "tr",
+        "Tr"
+      ],
+      "explanation": "\"cây tre\" viết với \"tr\"."
+    },
+    {
+      "id": "l2_c1_v_dt_031",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền từ trái nghĩa với \"dài\" để hoàn thành câu: \"Con sông thì dài, còn con suối thì ___.\" (chỉ điền 1 tiếng)",
+      "answer": "ngắn",
+      "acceptedAnswers": [
+        "ngắn",
+        "Ngắn"
+      ],
+      "explanation": "Trái nghĩa với \"dài\" là \"ngắn\"."
+    },
+    {
+      "id": "l2_c1_v_dt_032",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền \"d\", \"gi\" hoặc \"r\" vào chỗ trống: \"tiếng ___ó vi vu\".",
+      "answer": "gi",
+      "acceptedAnswers": [
+        "gi",
+        "Gi"
+      ],
+      "explanation": "\"tiếng gió\" viết với \"gi\"."
+    },
+    {
+      "id": "l2_c1_v_noi_017",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Ghép mỗi từ ở cột trái với nhóm nghĩa phù hợp ở cột phải:",
+      "pairs": [
+        {
+          "left": "bút máy",
+          "right": "Đồ dùng học tập"
+        },
+        {
+          "left": "con trâu",
+          "right": "Vật nuôi"
+        },
+        {
+          "left": "hoa mai",
+          "right": "Loài hoa"
+        },
+        {
+          "left": "bơi lội",
+          "right": "Hoạt động"
+        }
+      ],
+      "explanation": "Phân loại từ vựng quen thuộc."
+    },
+    {
+      "id": "l2_c1_v_noi_018",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Ghép mỗi từ ở cột trái với từ trái nghĩa ở cột phải:",
+      "pairs": [
+        {
+          "left": "khỏe",
+          "right": "yếu"
+        },
+        {
+          "left": "cao",
+          "right": "thấp"
+        },
+        {
+          "left": "sạch",
+          "right": "bẩn"
+        },
+        {
+          "left": "đúng",
+          "right": "sai"
+        }
+      ],
+      "explanation": "Các cặp từ trái nghĩa đơn giản."
+    },
+    {
+      "id": "l2_c1_v_noi_019",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Ghép mỗi câu ở cột trái với kiểu câu đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "Cô ấy là ca sĩ.",
+          "right": "Ai là gì?"
+        },
+        {
+          "left": "Bạn Hùng đang vẽ tranh.",
+          "right": "Ai làm gì?"
+        },
+        {
+          "left": "Nước biển xanh biếc.",
+          "right": "Ai thế nào?"
+        },
+        {
+          "left": "Hôm nay thứ mấy?",
+          "right": "Câu hỏi"
+        }
+      ],
+      "explanation": "Phân biệt các kiểu câu lớp 2."
+    },
+    {
+      "id": "l2_c1_v_noi_020",
+      "subject": "v",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Ghép mỗi từ ở cột trái với từ đồng nghĩa ở cột phải:",
+      "pairs": [
+        {
+          "left": "vui sướng",
+          "right": "hạnh phúc"
+        },
+        {
+          "left": "luyện tập",
+          "right": "rèn luyện"
+        },
+        {
+          "left": "giúp đỡ",
+          "right": "hỗ trợ"
+        },
+        {
+          "left": "gọn gàng",
+          "right": "ngăn nắp"
+        }
+      ],
+      "explanation": "Các cặp từ đồng nghĩa lớp 2."
+    },
+    {
+      "id": "l2_c1_v_sx_017",
+      "subject": "v",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "đang",
+        "Bố em",
+        "báo.",
+        "đọc"
+      ],
+      "answer": "Bố em đang đọc báo.",
+      "explanation": "Câu theo mẫu Ai làm gì?"
+    },
+    {
+      "id": "l2_c1_v_sx_018",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "rất",
+        "Bầu trời",
+        "và rộng.",
+        "cao"
+      ],
+      "answer": "Bầu trời rất cao và rộng.",
+      "explanation": "Câu theo mẫu Ai thế nào?"
+    },
+    {
+      "id": "l2_c1_v_sx_019",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "là",
+        "Sách",
+        "kho tàng",
+        "quý giá.",
+        "kiến thức"
+      ],
+      "answer": "Sách là kho tàng kiến thức quý giá.",
+      "explanation": "Câu theo mẫu Ai là gì?"
+    },
+    {
+      "id": "l2_c1_v_sx_020",
+      "subject": "v",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "đều",
+        "Mỗi buổi sáng,",
+        "tập thể dục",
+        "em",
+        "cùng ông."
+      ],
+      "answer": "Mỗi buổi sáng, em đều tập thể dục cùng ông.",
+      "explanation": "Câu kể có trạng ngữ chỉ thời gian."
+    },
+    {
+      "id": "l2_c1_tta_tn_049",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What number has 4 tens and 9 ones?",
+      "options": [
+        "94",
+        "49",
+        "40",
+        "90"
+      ],
+      "answer": 1,
+      "explanation": "4 tens and 9 ones make 49."
+    },
+    {
+      "id": "l2_c1_tta_tn_050",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which number is between 81 and 83?",
+      "options": [
+        "80",
+        "84",
+        "82",
+        "79"
+      ],
+      "answer": 2,
+      "explanation": "82 is between 81 and 83."
+    },
+    {
+      "id": "l2_c1_tta_tn_051",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Find the sum: 8 + 5 = ?",
+      "options": [
+        "12",
+        "14",
+        "11",
+        "13"
+      ],
+      "answer": 3,
+      "explanation": "8 + 5 = 13."
+    },
+    {
+      "id": "l2_c1_tta_tn_052",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Find the difference: 15 - 6 = ?",
+      "options": [
+        "9",
+        "8",
+        "7",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "15 - 6 = 9."
+    },
+    {
+      "id": "l2_c1_tta_tn_053",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which number is the SMALLEST: 67, 29, 54, 41?",
+      "options": [
+        "41",
+        "29",
+        "54",
+        "67"
+      ],
+      "answer": 1,
+      "explanation": "29 is smaller than 41, 54, and 67."
+    },
+    {
+      "id": "l2_c1_tta_tn_054",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Add: 46 + 37 = ?",
+      "options": [
+        "73",
+        "84",
+        "83",
+        "82"
+      ],
+      "answer": 2,
+      "explanation": "46 + 37 = 83."
+    },
+    {
+      "id": "l2_c1_tta_tn_055",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Subtract: 82 - 35 = ?",
+      "options": [
+        "57",
+        "46",
+        "48",
+        "47"
+      ],
+      "answer": 3,
+      "explanation": "82 - 35 = 47."
+    },
+    {
+      "id": "l2_c1_tta_tn_056",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Lily has 27 flowers. Rose has 9 MORE flowers than Lily. How many flowers does Rose have?",
+      "options": [
+        "36",
+        "18",
+        "35",
+        "37"
+      ],
+      "answer": 0,
+      "explanation": "27 + 9 = 36 flowers."
+    },
+    {
+      "id": "l2_c1_tta_tn_057",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "There are 54 cookies in a jar. Kids eat 17 cookies. How many cookies are LEFT?",
+      "options": [
+        "47",
+        "37",
+        "38",
+        "36"
+      ],
+      "answer": 1,
+      "explanation": "54 - 17 = 37 cookies left."
+    },
+    {
+      "id": "l2_c1_tta_tn_058",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "A farmer has 28 cows and 16 sheep. How many animals does he have ALTOGETHER?",
+      "options": [
+        "43",
+        "34",
+        "44",
+        "45"
+      ],
+      "answer": 2,
+      "explanation": "28 + 16 = 44 animals altogether."
+    },
+    {
+      "id": "l2_c1_tta_tn_059",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Sam has 48 stickers. Tim has 19 LESS stickers than Sam. How many stickers does Tim have?",
+      "options": [
+        "67",
+        "39",
+        "31",
+        "29"
+      ],
+      "answer": 3,
+      "explanation": "48 - 19 = 29 stickers."
+    },
+    {
+      "id": "l2_c1_tta_tn_060",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "What number is missing: 10, 17, 24, 31, ___?",
+      "options": [
+        "38",
+        "36",
+        "40",
+        "35"
+      ],
+      "answer": 0,
+      "explanation": "Add 7 each time: 31 + 7 = 38."
+    },
+    {
+      "id": "l2_c1_tta_chon_020",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL numbers SMALLER than 50:",
+      "options": [
+        "44",
+        "53",
+        "37",
+        "61"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "44 < 50 and 37 < 50."
+    },
+    {
+      "id": "l2_c1_tta_chon_021",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Which expressions have a value of 15? (Select ALL)",
+      "options": [
+        "7 + 8",
+        "20 - 5",
+        "8 + 6",
+        "6 + 9"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "7+8=15, 20-5=15, 6+9=15; while 8+6=14."
+    },
+    {
+      "id": "l2_c1_tta_chon_022",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL calculations with an answer GREATER than 60:",
+      "options": [
+        "38 + 27",
+        "80 - 25",
+        "91 - 28",
+        "29 + 30"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "38+27=65 (>60), 91-28=63 (>60); 80-25=55, 29+30=59."
+    },
+    {
+      "id": "l2_c1_tta_chon_023",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL even numbers between 50 and 60:",
+      "options": [
+        "54",
+        "57",
+        "58",
+        "62"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "54 and 58 are even numbers between 50 and 60."
+    },
+    {
+      "id": "l2_c1_tta_chon_024",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Select ALL calculations that equal 40:",
+      "options": [
+        "17 + 23",
+        "65 - 25",
+        "28 + 13",
+        "72 - 32"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "17+23=40, 65-25=40, 72-32=40; while 28+13=41."
+    },
+    {
+      "id": "l2_c1_tta_dt_030",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Count backward by 1 from 70. What number comes just before 70? (Number only)",
+      "answer": "69",
+      "acceptedAnswers": [
+        "69"
+      ],
+      "explanation": "70 - 1 = 69."
+    },
+    {
+      "id": "l2_c1_tta_dt_031",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Calculate: 18 - 9 = ? (Number only)",
+      "answer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "18 - 9 = 9."
+    },
+    {
+      "id": "l2_c1_tta_dt_032",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "What is 54 plus 29? (Number only)",
+      "answer": "83",
+      "acceptedAnswers": [
+        "83"
+      ],
+      "explanation": "54 + 29 = 83."
+    },
+    {
+      "id": "l2_c1_tta_dt_033",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "What is 91 minus 46? (Number only)",
+      "answer": "45",
+      "acceptedAnswers": [
+        "45"
+      ],
+      "explanation": "91 - 46 = 45."
+    },
+    {
+      "id": "l2_c1_tta_dt_034",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Anna has 32 red beads and 19 white beads. How many beads does she have ALTOGETHER? (Number only)",
+      "answer": "51",
+      "acceptedAnswers": [
+        "51"
+      ],
+      "explanation": "32 + 19 = 51 beads."
+    },
+    {
+      "id": "l2_c1_tta_dt_035",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "A bus has 45 people. 18 people get off. How many people are LEFT on the bus? (Number only)",
+      "answer": "27",
+      "acceptedAnswers": [
+        "27"
+      ],
+      "explanation": "45 - 18 = 27 people."
+    },
+    {
+      "id": "l2_c1_tta_dt_036",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Leo has 44 cards. Max has 15 LESS cards than Leo. How many cards does Max have? (Number only)",
+      "answer": "29",
+      "acceptedAnswers": [
+        "29"
+      ],
+      "explanation": "44 - 15 = 29 cards."
+    },
+    {
+      "id": "l2_c1_tta_noi_014",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each math expression with its value:",
+      "pairs": [
+        {
+          "left": "8 + 7",
+          "right": "15"
+        },
+        {
+          "left": "16 - 9",
+          "right": "7"
+        },
+        {
+          "left": "5 + 9",
+          "right": "14"
+        },
+        {
+          "left": "11 - 3",
+          "right": "8"
+        }
+      ],
+      "explanation": "Basic addition and subtraction within 20."
+    },
+    {
+      "id": "l2_c1_tta_noi_015",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each number name with its digits:",
+      "pairs": [
+        {
+          "left": "thirty-eight",
+          "right": "38"
+        },
+        {
+          "left": "sixty-one",
+          "right": "61"
+        },
+        {
+          "left": "seventy-four",
+          "right": "74"
+        },
+        {
+          "left": "ninety-two",
+          "right": "92"
+        }
+      ],
+      "explanation": "Reading two-digit numbers."
+    },
+    {
+      "id": "l2_c1_tta_noi_016",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each calculation with its correct answer:",
+      "pairs": [
+        {
+          "left": "48 + 25",
+          "right": "73"
+        },
+        {
+          "left": "84 - 37",
+          "right": "47"
+        },
+        {
+          "left": "39 + 26",
+          "right": "65"
+        },
+        {
+          "left": "70 - 24",
+          "right": "46"
+        }
+      ],
+      "explanation": "Two-digit addition and subtraction."
+    },
+    {
+      "id": "l2_c1_tta_sx_014",
+      "subject": "tta",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order these numbers from SMALLEST to LARGEST:",
+      "items": [
+        "84",
+        "26",
+        "62",
+        "41"
+      ],
+      "answer": "26; 41; 62; 84",
+      "explanation": "26 < 41 < 62 < 84."
+    },
+    {
+      "id": "l2_c1_tta_sx_015",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order these numbers from LARGEST to SMALLEST:",
+      "items": [
+        "18",
+        "73",
+        "49",
+        "94"
+      ],
+      "answer": "94; 73; 49; 18",
+      "explanation": "94 > 73 > 49 > 18."
+    },
+    {
+      "id": "l2_c1_tta_sx_016",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Order these calculations from LARGEST to SMALLEST result:",
+      "items": [
+        "29 + 18",
+        "62 - 24",
+        "17 + 16",
+        "80 - 29"
+      ],
+      "answer": "80 - 29; 29 + 18; 62 - 24; 17 + 16",
+      "explanation": "51 > 47 > 38 > 33."
+    },
+    {
+      "id": "l2_c1_a_tn_076",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word is a NUMBER?",
+      "options": [
+        "eraser",
+        "seventeen",
+        "sister",
+        "brown"
+      ],
+      "answer": 1,
+      "explanation": "\"seventeen\" (17) is a number."
+    },
+    {
+      "id": "l2_c1_a_tn_077",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the correct verb: \"You ___ my good friend.\"",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 2,
+      "explanation": "\"You\" goes with \"are\"."
+    },
+    {
+      "id": "l2_c1_a_tn_078",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the right pronoun: \"___ is my brother, Minh.\"",
+      "options": [
+        "He",
+        "She",
+        "They",
+        "We"
+      ],
+      "answer": 0,
+      "explanation": "\"Minh\" is a boy -> use \"He\"."
+    },
+    {
+      "id": "l2_c1_a_tn_079",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "\"___ is this?\" - \"It is a schoolbag.\"",
+      "options": [
+        "Who",
+        "How",
+        "Where",
+        "What"
+      ],
+      "answer": 3,
+      "explanation": "\"What\" asks about an object."
+    },
+    {
+      "id": "l2_c1_a_tn_080",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "\"___ old is your sister?\" - \"She is ten.\"",
+      "options": [
+        "What",
+        "How",
+        "Who",
+        "Which"
+      ],
+      "answer": 1,
+      "explanation": "\"How old...?\" asks about age."
+    },
+    {
+      "id": "l2_c1_a_tn_081",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the plural form of \"notebook\":",
+      "options": [
+        "notebook",
+        "notebookes",
+        "notebooks",
+        "a notebooks"
+      ],
+      "answer": 2,
+      "explanation": "The plural of \"notebook\" is \"notebooks\"."
+    },
+    {
+      "id": "l2_c1_a_tn_082",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Fill in the blank: \"The apples ___ red.\"",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "\"The apples\" is plural, so use \"are\"."
+    },
+    {
+      "id": "l2_c1_a_tn_083",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "After school, I like ___ my bike in the park.",
+      "options": [
+        "singing",
+        "cooking",
+        "reading",
+        "riding"
+      ],
+      "answer": 3,
+      "explanation": "\"riding a bike\" means cycling."
+    },
+    {
+      "id": "l2_c1_a_tn_084",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which sentence is GRAMMATICALLY CORRECT?",
+      "options": [
+        "She are at school.",
+        "I is eight years old.",
+        "He is my English teacher.",
+        "They am happy."
+      ],
+      "answer": 2,
+      "explanation": "\"He is my English teacher.\" is correct."
+    },
+    {
+      "id": "l2_c1_a_chon_026",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL words that are SCHOOL supplies:",
+      "options": [
+        "pencil case",
+        "grandma",
+        "glue stick",
+        "ruler"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "pencil case, glue stick, ruler are school supplies; grandma is a family member."
+    },
+    {
+      "id": "l2_c1_a_chon_027",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL words that are COLORS:",
+      "options": [
+        "grey",
+        "purple",
+        "uncle",
+        "green"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "grey, purple, green are colors; uncle is a family member."
+    },
+    {
+      "id": "l2_c1_a_chon_028",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Select ALL sentences that are CORRECT:",
+      "options": [
+        "We are in class 2B.",
+        "I am a pupil.",
+        "You is my friend.",
+        "It is a yellow bus."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "\"You is my friend.\" is wrong (should be \"You are my friend.\")."
+    },
+    {
+      "id": "l2_c1_a_dt_037",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write \"am\", \"is\", or \"are\" in the blank: \"I ___ happy today.\"",
+      "answer": "am",
+      "acceptedAnswers": [
+        "am",
+        "Am"
+      ],
+      "explanation": "\"I\" goes with \"am\"."
+    },
+    {
+      "id": "l2_c1_a_dt_038",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Unscramble the letters to make a color word: Y - E - L - L - O - W",
+      "answer": "yellow",
+      "acceptedAnswers": [
+        "yellow",
+        "Yellow",
+        "YELLOW"
+      ],
+      "explanation": "Y-E-L-L-O-W spells yellow."
+    },
+    {
+      "id": "l2_c1_a_dt_039",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write \"am\", \"is\", or \"are\" in the blank: \"My friends ___ in the playground.\"",
+      "answer": "are",
+      "acceptedAnswers": [
+        "are",
+        "Are"
+      ],
+      "explanation": "\"My friends\" is plural, so use \"are\"."
+    },
+    {
+      "id": "l2_c1_a_dt_040",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Change the word \"mouse\" (con chuột) into its plural form:",
+      "answer": "mice",
+      "acceptedAnswers": [
+        "mice",
+        "Mice"
+      ],
+      "explanation": "The irregular plural of \"mouse\" is \"mice\"."
+    },
+    {
+      "id": "l2_c1_a_noi_022",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each English word with its Vietnamese meaning:",
+      "pairs": [
+        {
+          "left": "aunt",
+          "right": "cô / dì"
+        },
+        {
+          "left": "notebook",
+          "right": "quyển vở"
+        },
+        {
+          "left": "white",
+          "right": "màu trắng"
+        },
+        {
+          "left": "singing",
+          "right": "ca hát"
+        }
+      ],
+      "explanation": "Family, school, color, and hobby words."
+    },
+    {
+      "id": "l2_c1_a_noi_023",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each question with its matching answer:",
+      "pairs": [
+        {
+          "left": "What color is the pen?",
+          "right": "It is black."
+        },
+        {
+          "left": "Who is she?",
+          "right": "She is my aunt."
+        },
+        {
+          "left": "How old are you?",
+          "right": "I am seven."
+        },
+        {
+          "left": "What do you like doing?",
+          "right": "I like swimming."
+        }
+      ],
+      "explanation": "Basic Grade 2 Q&A."
+    },
+    {
+      "id": "l2_c1_a_sx_023",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Put the words in the right order to make a sentence:",
+      "items": [
+        "is",
+        "That",
+        "bag.",
+        "my"
+      ],
+      "answer": "That is my bag.",
+      "explanation": "Basic demonstrative sentence."
+    },
+    {
+      "id": "l2_c1_a_sx_024",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a complete sentence:",
+      "items": [
+        "like",
+        "I",
+        "playing",
+        "chess."
+      ],
+      "answer": "I like playing chess.",
+      "explanation": "Expressing a hobby."
     }
   ]
 }
