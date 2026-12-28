@@ -2220,13 +2220,13 @@
       "subject": "t",
       "type": "dt",
       "level": "NB-TH",
-      "question": "Tìm số tự nhiên x biết: x : 8 = 1 325. (Chỉ điền số)",
+      "question": "Tìm số tự nhiên y biết: y : 8 = 1 325. (Chỉ điền số)",
       "answer": "10600",
       "acceptedAnswers": [
         "10600",
         "10 600"
       ],
-      "explanation": "Muốn tìm số bị chia ta lấy thương nhân với số chia: x = 1 325 × 8 = 10 600."
+      "explanation": "Muốn tìm số bị chia ta lấy thương nhân với số chia: y = 1 325 × 8 = 10 600."
     },
     {
       "id": "l4_c1_t_dt_008",
@@ -2765,13 +2765,13 @@
       "subject": "t",
       "type": "dt",
       "level": "NB-TH",
-      "question": "Tìm x biết: x : 8 = 1 250. Điền giá trị của x (chỉ điền số): x = ___",
+      "question": "Tìm y biết: y : 8 = 1 250. Điền giá trị của y (chỉ điền số): y = ___",
       "answer": "10000",
       "acceptedAnswers": [
         "10000",
         "10 000"
       ],
-      "explanation": "x = 1 250 × 8 = 10 000."
+      "explanation": "y = 1 250 × 8 = 10 000."
     },
     {
       "id": "l4_c1_t_dt_053",

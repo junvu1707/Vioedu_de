@@ -645,7 +645,7 @@
       "subject": "t",
       "type": "tn",
       "level": "NB-TH",
-      "question": "Tìm phân số x tối giản biết: x : 4/9 = 3/2.",
+      "question": "Tìm phân số y tối giản biết: y : 4/9 = 3/2.",
       "options": [
         "27/8",
         "4/3",
@@ -653,7 +653,7 @@
         "3/4"
       ],
       "answer": 2,
-      "explanation": "Muốn tìm số bị chia x, ta lấy thương nhân với số chia: x = 3/2 × 4/9 = 12/18 = 2/3."
+      "explanation": "Muốn tìm số bị chia y, ta lấy thương nhân với số chia: y = 3/2 × 4/9 = 12/18 = 2/3."
     },
     {
       "id": "l4_c4_t_tn_043",
@@ -675,7 +675,7 @@
       "subject": "t",
       "type": "tn",
       "level": "VD",
-      "question": "Tìm phân số x tối giản thỏa mãn: (x - 3/4) × 5/6 = 5/8.",
+      "question": "Tìm phân số y tối giản thỏa mãn: (y - 3/4) × 5/6 = 5/8.",
       "options": [
         "3/4",
         "5/4",
@@ -683,7 +683,7 @@
         "3/2"
       ],
       "answer": 3,
-      "explanation": "Ta có x - 3/4 = 5/8 : 5/6 = 5/8 × 6/5 = 6/8 = 3/4 ⇒ x = 3/4 + 3/4 = 6/4 = 3/2."
+      "explanation": "Ta có y - 3/4 = 5/8 : 5/6 = 5/8 × 6/5 = 6/8 = 3/4 ⇒ y = 3/4 + 3/4 = 6/4 = 3/2."
     },
     {
       "id": "l4_c4_t_tn_045",
@@ -3202,23 +3202,23 @@
       "subject": "t",
       "type": "noi",
       "level": "NB-TH",
-      "question": "Nối mỗi phương trình tìm x với phân số ở cột trái với giá trị tối giản của x ở cột phải:",
+      "question": "Nối mỗi phương trình tìm y với phân số ở cột trái với giá trị tối giản của y ở cột phải:",
       "pairs": [
         {
-          "left": "x + 1/4 = 3/4",
-          "right": "x = 1/2"
+          "left": "y + 1/4 = 3/4",
+          "right": "y = 1/2"
         },
         {
-          "left": "x - 1/6 = 2/3",
-          "right": "x = 5/6"
+          "left": "y - 1/6 = 2/3",
+          "right": "y = 5/6"
         },
         {
-          "left": "x × 5/9 = 1/3",
-          "right": "x = 3/5"
+          "left": "y × 5/9 = 1/3",
+          "right": "y = 3/5"
         },
         {
-          "left": "x : 4/3 = 2/3",
-          "right": "x = 8/9"
+          "left": "y : 4/3 = 2/3",
+          "right": "y = 8/9"
         }
       ],
       "explanation": "3/4-1/4=1/2; 2/3+1/6=5/6; (1/3):(5/9)=3/5; (2/3)×(4/3)=8/9."
@@ -3634,15 +3634,15 @@
       "subject": "t",
       "type": "sx",
       "level": "VD",
-      "question": "Tìm giá trị x của từng phép tính rồi sắp xếp các phép tính sau theo thứ tự giá trị x TĂNG DẦN:",
+      "question": "Tìm giá trị y của từng phép tính rồi sắp xếp các phép tính sau theo thứ tự giá trị y TĂNG DẦN:",
       "items": [
-        "x = 5/6 : 5/4",
-        "x = 3/8 + 1/2",
-        "x = 7/12 - 1/4",
-        "x = 3/4 × 2/3"
+        "y = 5/6 : 5/4",
+        "y = 3/8 + 1/2",
+        "y = 7/12 - 1/4",
+        "y = 3/4 × 2/3"
       ],
-      "answer": "x = 7/12 - 1/4; x = 3/4 × 2/3; x = 5/6 : 5/4; x = 3/8 + 1/2",
-      "explanation": "Giá trị x lần lượt: 7/12 - 3/12 = 1/3; 3/4 × 2/3 = 1/2; 5/6 × 4/5 = 2/3; 3/8 + 4/8 = 7/8. Thứ tự tăng dần: 1/3 < 1/2 < 2/3 < 7/8."
+      "answer": "y = 7/12 - 1/4; y = 3/4 × 2/3; y = 5/6 : 5/4; y = 3/8 + 1/2",
+      "explanation": "Giá trị y lần lượt: 7/12 - 3/12 = 1/3; 3/4 × 2/3 = 1/2; 5/6 × 4/5 = 2/3; 3/8 + 4/8 = 7/8. Thứ tự tăng dần: 1/3 < 1/2 < 2/3 < 7/8."
     },
     {
       "id": "l4_c4_t_sx_010",
@@ -8581,12 +8581,12 @@
       "subject": "tta",
       "type": "dt",
       "level": "NB-TH",
-      "question": "Solve for the simplified fraction x (write as a/b): x × 5/8 = 5/12. x = ___",
+      "question": "Solve for the simplified fraction y (write as a/b): y × 5/8 = 5/12. y = ___",
       "answer": "2/3",
       "acceptedAnswers": [
         "2/3"
       ],
-      "explanation": "x = 5/12 : 5/8 = 5/12 × 8/5 = 8/12 = 2/3."
+      "explanation": "y = 5/12 : 5/8 = 5/12 × 8/5 = 8/12 = 2/3."
     },
     {
       "id": "l4_c4_tta_dt_018",
@@ -9078,23 +9078,23 @@
       "subject": "tta",
       "type": "noi",
       "level": "NB-TH",
-      "question": "Match each fraction equation on the left with the simplified value of x on the right:",
+      "question": "Match each fraction equation on the left with the simplified value of y on the right:",
       "pairs": [
         {
-          "left": "x + 1/5 = 3/5",
-          "right": "x = 2/5"
+          "left": "y + 1/5 = 3/5",
+          "right": "y = 2/5"
         },
         {
-          "left": "x - 1/4 = 5/8",
-          "right": "x = 7/8"
+          "left": "y - 1/4 = 5/8",
+          "right": "y = 7/8"
         },
         {
-          "left": "x × 4/9 = 1/3",
-          "right": "x = 3/4"
+          "left": "y × 4/9 = 1/3",
+          "right": "y = 3/4"
         },
         {
-          "left": "x : 5/3 = 1/2",
-          "right": "x = 5/6"
+          "left": "y : 5/3 = 1/2",
+          "right": "y = 5/6"
         }
       ],
       "explanation": "3/5-1/5=2/5; 5/8+2/8=7/8; (1/3):(4/9)=3/4; (1/2)×(5/3)=5/6."
@@ -9510,15 +9510,15 @@
       "subject": "tta",
       "type": "sx",
       "level": "VD",
-      "question": "Solve for x in each equation and arrange the equations in ASCENDING order of x:",
+      "question": "Solve for y in each equation and arrange the equations in ASCENDING order of y:",
       "items": [
-        "x - 1/6 = 1/2",
-        "x : 3/4 = 1",
-        "x + 1/2 = 3/4",
-        "x × 3/2 = 3/5"
+        "y - 1/6 = 1/2",
+        "y : 3/4 = 1",
+        "y + 1/2 = 3/4",
+        "y × 3/2 = 3/5"
       ],
-      "answer": "x + 1/2 = 3/4; x × 3/2 = 3/5; x - 1/6 = 1/2; x : 3/4 = 1",
-      "explanation": "Values of x: 3/4 - 1/2 = 1/4; 3/5 : 3/2 = 2/5; 1/2 + 1/6 = 2/3; 1 × 3/4 = 3/4. Ascending order: 1/4 < 2/5 < 2/3 < 3/4."
+      "answer": "y + 1/2 = 3/4; y × 3/2 = 3/5; y - 1/6 = 1/2; y : 3/4 = 1",
+      "explanation": "Values of y: 3/4 - 1/2 = 1/4; 3/5 : 3/2 = 2/5; 1/2 + 1/6 = 2/3; 1 × 3/4 = 3/4. Ascending order: 1/4 < 2/5 < 2/3 < 3/4."
     },
     {
       "id": "l4_c4_tta_sx_010",

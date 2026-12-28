@@ -3,25 +3,25 @@
   "grade": 4,
   "round": "c3",
   "roundName": "Vòng cấp Xã/Phường",
-  "totalQuestions": 1020,
+  "totalQuestions": 1260,
   "summary": {
     "bySubject": {
-      "t": 204,
-      "v": 170,
-      "tta": 136,
-      "a": 510
+      "t": 252,
+      "v": 210,
+      "tta": 168,
+      "a": 630
     },
     "byType": {
-      "tn": 408,
-      "chon": 153,
-      "dt": 221,
-      "noi": 119,
-      "sx": 119
+      "tn": 504,
+      "chon": 189,
+      "dt": 273,
+      "noi": 147,
+      "sx": 147
     },
     "byLevel": {
-      "NB-TH": 306,
-      "VD": 425,
-      "VDC": 289
+      "NB-TH": 364,
+      "VD": 516,
+      "VDC": 380
     }
   },
   "questions": [
@@ -16765,6 +16765,3948 @@
       ],
       "answer": "Despite the rain, the young artists carried on painting the village mural.",
       "explanation": "Kết hợp \"Despite + N\" và cụm động từ \"carry on + V-ing\"."
+    },
+    {
+      "id": "l4_c3_t_tn_086",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Làm tròn số 4 862 390 đến hàng trăm nghìn ta được số nào?",
+      "options": [
+        "4 800 000",
+        "4 900 000",
+        "4 860 000",
+        "5 000 000"
+      ],
+      "answer": 1,
+      "explanation": "Chữ số hàng chục nghìn là 6 (≥ 5) nên làm tròn lên thành 4 900 000."
+    },
+    {
+      "id": "l4_c3_t_tn_087",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Phân số nào dưới đây bằng phân số 3/5?",
+      "options": [
+        "18/30",
+        "12/25",
+        "9/20",
+        "15/35"
+      ],
+      "answer": 0,
+      "explanation": "Nhân cả tử và mẫu của 3/5 với 6 ta được 18/30."
+    },
+    {
+      "id": "l4_c3_t_tn_088",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Góc có số đo bằng 135° là góc gì?",
+      "options": [
+        "Góc nhọn",
+        "Góc vuông",
+        "Góc tù",
+        "Góc bẹt"
+      ],
+      "answer": 2,
+      "explanation": "Góc tù lớn hơn 90° và nhỏ hơn 180°, nên 135° là góc tù."
+    },
+    {
+      "id": "l4_c3_t_tn_089",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trung bình cộng của bốn số: 28, 34, 42 và 56 là bao nhiêu?",
+      "options": [
+        "38",
+        "42",
+        "44",
+        "40"
+      ],
+      "answer": 3,
+      "explanation": "Tổng bốn số là: 28 + 34 + 42 + 56 = 160. Trung bình cộng là: 160 : 4 = 40."
+    },
+    {
+      "id": "l4_c3_t_tn_090",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Một hình thoi có độ dài hai đường chéo là 18 cm và 14 cm. Diện tích hình thoi đó là bao nhiêu?",
+      "options": [
+        "126 cm²",
+        "252 cm²",
+        "64 cm²",
+        "136 cm²"
+      ],
+      "answer": 0,
+      "explanation": "Diện tích hình thoi = (18 × 14) : 2 = 252 : 2 = 126 (cm²)."
+    },
+    {
+      "id": "l4_c3_t_tn_091",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tổng của hai số là 146, hiệu của hai số là 28. Số bé là bao nhiêu?",
+      "options": [
+        "87",
+        "59",
+        "69",
+        "58"
+      ],
+      "answer": 1,
+      "explanation": "Số bé = (146 - 28) : 2 = 118 : 2 = 59."
+    },
+    {
+      "id": "l4_c3_t_tn_092",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Một mảnh đất hình bình hành có độ dài đáy 25 m, chiều cao 16 m. Diện tích mảnh đất đó là bao nhiêu?",
+      "options": [
+        "82 m²",
+        "200 m²",
+        "400 m²",
+        "420 m²"
+      ],
+      "answer": 2,
+      "explanation": "Diện tích hình bình hành = đáy × chiều cao = 25 × 16 = 400 (m²)."
+    },
+    {
+      "id": "l4_c3_t_tn_093",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Một kho có 3 tấn 6 tạ gạo. Ngày thứ nhất xuất 3/8 số gạo, ngày thứ hai xuất 1/3 số gạo còn lại. Hỏi sau hai ngày trong kho còn lại bao nhiêu ki-lô-gam gạo?",
+      "options": [
+        "1 350 kg",
+        "2 250 kg",
+        "1 600 kg",
+        "1 500 kg"
+      ],
+      "answer": 3,
+      "explanation": "3 tấn 6 tạ = 3 600 kg. Ngày 1 xuất: 3 600 × 3/8 = 1 350 kg, còn 2 250 kg. Ngày 2 xuất: 2 250 × 1/3 = 750 kg. Còn lại: 2 250 - 750 = 1 500 kg."
+    },
+    {
+      "id": "l4_c3_t_tn_094",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Tìm số tự nhiên y biết: y × 37 + y × 63 = 18 400.",
+      "options": [
+        "184",
+        "180",
+        "194",
+        "1 840"
+      ],
+      "answer": 0,
+      "explanation": "y × (37 + 63) = 18 400 -> y × 100 = 18 400 -> y = 184."
+    },
+    {
+      "id": "l4_c3_t_tn_095",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Năm 1428 thuộc thế kỉ thứ mấy?",
+      "options": [
+        "Thế kỉ XIV",
+        "Thế kỉ XV",
+        "Thế kỉ XVI",
+        "Thế kỉ XIII"
+      ],
+      "answer": 1,
+      "explanation": "Từ năm 1401 đến 1500 thuộc thế kỉ XV."
+    },
+    {
+      "id": "l4_c3_t_chon_035",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các phân số tối giản:",
+      "options": [
+        "7/12",
+        "15/25",
+        "11/18",
+        "14/21"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "7/12 và 11/18 có tử và mẫu không cùng chia hết cho số tự nhiên nào lớn hơn 1; 15/25 = 3/5; 14/21 = 2/3."
+    },
+    {
+      "id": "l4_c3_t_chon_036",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các số vừa chia hết cho 2, vừa chia hết cho 3:",
+      "options": [
+        "1 326",
+        "2 415",
+        "4 080",
+        "5 122"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "1 326 (chẵn, tổng 12) và 4 080 (chẵn, tổng 12) chia hết cho cả 2 và 3. 2 415 lẻ; 5 122 tổng 10 không chia hết cho 3."
+    },
+    {
+      "id": "l4_c3_t_chon_037",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các phép đổi đơn vị ĐÚNG:",
+      "options": [
+        "4 m² 5 dm² = 405 dm²",
+        "3 tấn 45 kg = 3 450 kg",
+        "2 giờ 15 phút = 135 phút",
+        "5 tạ 8 yến = 580 kg"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "4 m² 5 dm² = 405 dm²; 2 giờ 15 phút = 135 phút; 5 tạ 8 yến = 580 kg. Còn 3 tấn 45 kg = 3 045 kg."
+    },
+    {
+      "id": "l4_c3_t_chon_038",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các biểu thức có giá trị bằng 3/4:",
+      "options": [
+        "1/2 + 1/4",
+        "5/4 - 1/2",
+        "3/8 × 2",
+        "9/16 + 1/4"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "1/2 + 1/4 = 3/4; 5/4 - 1/2 = 3/4; 3/8 × 2 = 6/8 = 3/4. Còn 9/16 + 4/16 = 13/16."
+    },
+    {
+      "id": "l4_c3_t_dt_052",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 45 600 : 12 = ... (chỉ điền số)",
+      "answer": "3800",
+      "acceptedAnswers": [
+        "3800",
+        "3 800"
+      ],
+      "explanation": "45 600 : 12 = 3 800."
+    },
+    {
+      "id": "l4_c3_t_dt_053",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Một hình chữ nhật có chu vi là 96 cm, chiều dài hơn chiều rộng 12 cm. Diện tích hình chữ nhật đó là bao nhiêu xăng-ti-mét vuông? (chỉ điền số)",
+      "answer": "540",
+      "acceptedAnswers": [
+        "540"
+      ],
+      "explanation": "Nửa chu vi: 96 : 2 = 48 cm. Chiều dài: (48 + 12) : 2 = 30 cm. Chiều rộng: 30 - 12 = 18 cm. Diện tích: 30 × 18 = 540 cm²."
+    },
+    {
+      "id": "l4_c3_t_dt_054",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính nhanh: 25 × 74 × 4 = ... (chỉ điền số)",
+      "answer": "7400",
+      "acceptedAnswers": [
+        "7400",
+        "7 400"
+      ],
+      "explanation": "(25 × 4) × 74 = 100 × 74 = 7 400."
+    },
+    {
+      "id": "l4_c3_t_dt_055",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Trung bình cộng của 3 số là 45. Biết hai số đầu là 38 và 44. Tìm số thứ ba. (chỉ điền số)",
+      "answer": "53",
+      "acceptedAnswers": [
+        "53"
+      ],
+      "explanation": "Tổng 3 số: 45 × 3 = 135. Số thứ ba: 135 - (38 + 44) = 135 - 82 = 53."
+    },
+    {
+      "id": "l4_c3_t_dt_056",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tìm số tự nhiên y biết: y/12 = 15/36. Giá trị của y là bao nhiêu? (chỉ điền số)",
+      "answer": "5",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "explanation": "15/36 = 5/12, suy ra y = 5."
+    },
+    {
+      "id": "l4_c3_t_dt_057",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tìm số tiếp theo của dãy số: 2, 5, 11, 23, 47, ... (chỉ điền số)",
+      "answer": "95",
+      "acceptedAnswers": [
+        "95"
+      ],
+      "explanation": "Quy luật: số sau = số trước × 2 + 1. Vậy 47 × 2 + 1 = 95."
+    },
+    {
+      "id": "l4_c3_t_noi_018",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi phép tính ở cột trái với kết quả rút gọn ở cột phải:",
+      "pairs": [
+        {
+          "left": "2/5 + 1/10",
+          "right": "1/2"
+        },
+        {
+          "left": "7/6 - 1/3",
+          "right": "5/6"
+        },
+        {
+          "left": "3/4 × 8/9",
+          "right": "2/3"
+        },
+        {
+          "left": "7/8 - 1/4",
+          "right": "5/8"
+        }
+      ],
+      "explanation": "2/5+1/10=1/2; 7/6-1/3=5/6; 3/4×8/9=2/3; 7/8-1/4=5/8."
+    },
+    {
+      "id": "l4_c3_t_noi_019",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi đại lượng ở cột trái với giá trị bằng nó ở cột phải:",
+      "pairs": [
+        {
+          "left": "3 tạ 5 kg",
+          "right": "305 kg"
+        },
+        {
+          "left": "2 m² 40 dm²",
+          "right": "240 dm²"
+        },
+        {
+          "left": "4 phút 20 giây",
+          "right": "260 giây"
+        },
+        {
+          "left": "5 dm² 8 cm²",
+          "right": "508 cm²"
+        }
+      ],
+      "explanation": "1 tạ = 100 kg; 1 m² = 100 dm²; 1 phút = 60 giây; 1 dm² = 100 cm²."
+    },
+    {
+      "id": "l4_c3_t_sx_018",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các phân số sau theo thứ tự TĂNG DẦN (ngăn cách bởi dấu phẩy và khoảng trắng):",
+      "items": [
+        "5/6",
+        "2/3",
+        "1/2",
+        "7/12"
+      ],
+      "answer": "1/2, 7/12, 2/3, 5/6",
+      "explanation": "Quy đồng mẫu số 12: 6/12 < 7/12 < 8/12 < 10/12 -> 1/2, 7/12, 2/3, 5/6."
+    },
+    {
+      "id": "l4_c3_t_sx_019",
+      "subject": "t",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các số đo diện tích sau theo thứ tự GIẢM DẦN (ngăn cách bởi dấu phẩy và khoảng trắng):",
+      "items": [
+        "3 m² 5 dm²",
+        "350 dm²",
+        "30 050 cm²",
+        "3 m² 15 dm²"
+      ],
+      "answer": "350 dm², 3 m² 15 dm², 3 m² 5 dm², 30 050 cm²",
+      "explanation": "Đổi ra cm²: 35 000 > 31 500 > 30 500 > 30 050."
+    },
+    {
+      "id": "l4_c3_v_tn_069",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào sau đây là danh từ chỉ khái niệm trừu tượng?",
+      "options": [
+        "niềm vui",
+        "bàn học",
+        "dòng sông",
+        "cánh đồng"
+      ],
+      "answer": 0,
+      "explanation": "'niềm vui' là danh từ chỉ khái niệm/cảm xúc trừu tượng; các từ còn lại chỉ sự vật cụ thể."
+    },
+    {
+      "id": "l4_c3_v_tn_070",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trong câu: 'Bằng đôi tay khéo léo, bác thợ mộc đã chạm khắc nên bức tranh tuyệt đẹp.', bộ phận 'Bằng đôi tay khéo léo' là gì?",
+      "options": [
+        "Trạng ngữ chỉ thời gian",
+        "Trạng ngữ chỉ phương tiện",
+        "Chủ ngữ",
+        "Vị ngữ"
+      ],
+      "answer": 1,
+      "explanation": "'Bằng đôi tay khéo léo' trả lời câu hỏi 'Bằng gì?' -> trạng ngữ chỉ phương tiện."
+    },
+    {
+      "id": "l4_c3_v_tn_071",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào dưới đây là từ ghép PHÂN LOẠI?",
+      "options": [
+        "quần áo",
+        "bạn bè",
+        "xe đạp",
+        "núi non"
+      ],
+      "answer": 2,
+      "explanation": "'xe đạp' gồm tiếng chính 'xe' và tiếng phụ 'đạp' phân loại loại xe -> từ ghép phân loại."
+    },
+    {
+      "id": "l4_c3_v_tn_072",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Câu văn nào sau đây sử dụng cả biện pháp SO SÁNH và NHÂN HÓA?",
+      "options": [
+        "Mặt trời đỏ rực như hòn lửa khổng lồ.",
+        "Chú chuồn chuồn ớt chao liệng trên mặt hồ.",
+        "Những đám mây trắng xốp trôi lững lờ.",
+        "Chị gió nhẹ nhàng vuốt ve hàng tre như bàn tay mẹ dịu hiền."
+      ],
+      "answer": 3,
+      "explanation": "'Chị gió... vuốt ve' là nhân hóa; 'như bàn tay mẹ dịu hiền' là so sánh."
+    },
+    {
+      "id": "l4_c3_v_tn_073",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Dấu gạch ngang trong câu: 'Vườn quốc gia Cúc Phương – khu bảo tồn thiên nhiên nổi tiếng – thu hút rất nhiều du khách.' có tác dụng gì?",
+      "options": [
+        "Đánh dấu bộ phận chú thích, giải thích",
+        "Đánh dấu lời nói trực tiếp của nhân vật",
+        "Liệt kê các sự vật trong câu",
+        "Ngăn cách các vế trong câu ghép"
+      ],
+      "answer": 0,
+      "explanation": "Hai dấu gạch ngang tách phần chú thích 'khu bảo tồn thiên nhiên nổi tiếng'."
+    },
+    {
+      "id": "l4_c3_v_tn_074",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Thành ngữ nào nói về tinh thần đoàn kết, tương thân tương ái?",
+      "options": [
+        "Ăn quả nhớ kẻ trồng cây",
+        "Lá lành đùm lá rách",
+        "Nước chảy đá mòn",
+        "Đi một ngày đàng, học một sàng khôn"
+      ],
+      "answer": 1,
+      "explanation": "'Lá lành đùm lá rách' khuyên người may mắn giúp đỡ người gặp khó khăn."
+    },
+    {
+      "id": "l4_c3_v_tn_075",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Xác định chủ ngữ trong câu: 'Trên những cành bàng khẳng khiu, vài chồi non xanh biếc đã nhú lên.'",
+      "options": [
+        "Trên những cành bàng khẳng khiu",
+        "những cành bàng",
+        "vài chồi non xanh biếc",
+        "đã nhú lên"
+      ],
+      "answer": 2,
+      "explanation": "'Trên những cành bàng khẳng khiu' là trạng ngữ chỉ nơi chốn; chủ ngữ là 'vài chồi non xanh biếc'."
+    },
+    {
+      "id": "l4_c3_v_tn_076",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc đoạn văn: 'Dù đường đến bản xa xôi và nhiều dốc đá, thầy giáo trẻ vẫn ngày ngày vượt suối mang con chữ đến cho các em nhỏ vùng cao.' Phẩm chất nổi bật của thầy giáo là gì?",
+      "options": [
+        "Thông minh và nhanh nhẹn",
+        "Giản dị và tiết kiệm",
+        "Khiêm tốn và thật thà",
+        "Kiên trì, tận tụy và yêu thương học trò"
+      ],
+      "answer": 3,
+      "explanation": "Thầy vượt khó khăn ('vượt suối', 'dốc đá') để dạy chữ thể hiện sự kiên trì, tận tụy."
+    },
+    {
+      "id": "l4_c3_v_chon_035",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các TÍNH TỪ trong nhóm từ sau:",
+      "options": [
+        "rực rỡ",
+        "bay lượn",
+        "mênh mông",
+        "trong trẻo"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "'rực rỡ', 'mênh mông', 'trong trẻo' là tính từ; 'bay lượn' là động từ."
+    },
+    {
+      "id": "l4_c3_v_chon_036",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả:",
+      "options": [
+        "xao xuyến",
+        "sáng suốt",
+        "trau chuốt",
+        "dịu dàng"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Cả 4 từ 'xao xuyến', 'sáng suốt', 'trau chuốt', 'dịu dàng' đều viết đúng chính tả."
+    },
+    {
+      "id": "l4_c3_v_chon_037",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu có trạng ngữ chỉ NGUYÊN NHÂN:",
+      "options": [
+        "Nhờ chăm chỉ luyện tập, Lan đã đoạt giải Nhất.",
+        "Sáng sớm tinh mơ, cả xóm đã rộn ràng tiếng nói cười.",
+        "Vì trời đổ mưa lớn, buổi dã ngoại phải hoãn lại.",
+        "Để bảo vệ môi trường, chúng em tích cực trồng cây xanh."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'Nhờ chăm chỉ luyện tập' và 'Vì trời đổ mưa lớn' chỉ nguyên nhân. Câu 2 chỉ thời gian; câu 4 chỉ mục đích."
+    },
+    {
+      "id": "l4_c3_v_chon_038",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các TỪ LÁY trong nhóm sau:",
+      "options": [
+        "long lanh",
+        "chăm chỉ",
+        "tươi tốt",
+        "rì rào"
+      ],
+      "answers": [
+        0,
+        3
+      ],
+      "explanation": "'long lanh', 'rì rào' là từ láy; 'chăm chỉ', 'tươi tốt' là từ ghép."
+    },
+    {
+      "id": "l4_c3_v_dt_035",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền 's' hoặc 'x' vào chỗ trống: 'chim ...ẻ' (chỉ điền 1 chữ cái)",
+      "answer": "s",
+      "acceptedAnswers": [
+        "s",
+        "S"
+      ],
+      "explanation": "Viết đúng là 'chim sẻ'."
+    },
+    {
+      "id": "l4_c3_v_dt_036",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền tiếng còn thiếu vào câu tục ngữ: 'Có công mài sắt, có ngày nên ...' (chỉ điền 1 tiếng)",
+      "answer": "kim",
+      "acceptedAnswers": [
+        "kim"
+      ],
+      "explanation": "Câu tục ngữ: 'Có công mài sắt, có ngày nên kim'."
+    },
+    {
+      "id": "l4_c3_v_dt_037",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền từ trái nghĩa với 'tiết kiệm' vào chỗ trống: 'Không nên tiêu xài ...' (chỉ điền 1 từ gồm 2 tiếng)",
+      "answer": "hoang phí",
+      "acceptedAnswers": [
+        "hoang phí",
+        "lãng phí"
+      ],
+      "explanation": "Trái nghĩa với 'tiết kiệm' là 'hoang phí' hoặc 'lãng phí'."
+    },
+    {
+      "id": "l4_c3_v_dt_038",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền 'tr' hoặc 'ch' vào chỗ trống: '...ân trọng' (chỉ điền chữ cái)",
+      "answer": "tr",
+      "acceptedAnswers": [
+        "tr",
+        "TR"
+      ],
+      "explanation": "Viết đúng là 'trân trọng'."
+    },
+    {
+      "id": "l4_c3_v_noi_018",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi thành ngữ ở cột trái với ý nghĩa phù hợp ở cột phải:",
+      "pairs": [
+        {
+          "left": "Kề vai sát cánh",
+          "right": "Đoàn kết, đồng lòng vượt khó"
+        },
+        {
+          "left": "Thắng không kiêu, bại không nản",
+          "right": "Giữ thái độ bình tĩnh, kiên trì"
+        },
+        {
+          "left": "Uống nước nhớ nguồn",
+          "right": "Biết ơn người đã giúp đỡ, tạo dựng"
+        },
+        {
+          "left": "Chịu thương chịu khó",
+          "right": "Chăm chỉ, cần cù lao động"
+        }
+      ],
+      "explanation": "Ghép đúng ý nghĩa từng thành ngữ truyền thống."
+    },
+    {
+      "id": "l4_c3_v_noi_019",
+      "subject": "v",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Nối mỗi trạng ngữ ở cột trái với loại trạng ngữ ở cột phải:",
+      "pairs": [
+        {
+          "left": "Vào mùa xuân,",
+          "right": "Trạng ngữ chỉ thời gian"
+        },
+        {
+          "left": "Ngoài sân trường,",
+          "right": "Trạng ngữ chỉ nơi chốn"
+        },
+        {
+          "left": "Để đạt điểm cao,",
+          "right": "Trạng ngữ chỉ mục đích"
+        },
+        {
+          "left": "Do chủ quan,",
+          "right": "Trạng ngữ chỉ nguyên nhân"
+        }
+      ],
+      "explanation": "Phân biệt đúng 4 loại trạng ngữ thường gặp ở lớp 4."
+    },
+    {
+      "id": "l4_c3_v_sx_018",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các cụm từ sau thành câu có trạng ngữ hoàn chỉnh:",
+      "items": [
+        "cây cối",
+        "đâm chồi nảy lộc.",
+        "Khi mùa xuân về,",
+        "trong vườn"
+      ],
+      "answer": "Khi mùa xuân về, cây cối trong vườn đâm chồi nảy lộc.",
+      "explanation": "'Khi mùa xuân về, cây cối trong vườn đâm chồi nảy lộc.'"
+    },
+    {
+      "id": "l4_c3_v_sx_019",
+      "subject": "v",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các cụm từ sau thành câu tục ngữ đúng:",
+      "items": [
+        "chín nghề.",
+        "Một nghề",
+        "còn hơn",
+        "cho chín"
+      ],
+      "answer": "Một nghề cho chín còn hơn chín nghề.",
+      "explanation": "Câu tục ngữ: 'Một nghề cho chín còn hơn chín nghề.'"
+    },
+    {
+      "id": "l4_c3_tta_tn_052",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Round 3,648,200 to the nearest hundred thousand:",
+      "options": [
+        "3,600,000",
+        "3,700,000",
+        "3,650,000",
+        "4,000,000"
+      ],
+      "answer": 0,
+      "explanation": "The ten-thousands digit is 4 (< 5), so 3,648,200 rounds down to 3,600,000."
+    },
+    {
+      "id": "l4_c3_tta_tn_053",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "What is the average (mean) of 18, 24, 30, and 48?",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "35"
+      ],
+      "answer": 1,
+      "explanation": "(18 + 24 + 30 + 48) : 4 = 120 : 4 = 30."
+    },
+    {
+      "id": "l4_c3_tta_tn_054",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "A rhombus has diagonals of length 16 cm and 12 cm. What is its area?",
+      "options": [
+        "192 cm²",
+        "56 cm²",
+        "96 cm²",
+        "108 cm²"
+      ],
+      "answer": 2,
+      "explanation": "Area of rhombus = (16 × 12) : 2 = 192 : 2 = 96 cm²."
+    },
+    {
+      "id": "l4_c3_tta_tn_055",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Calculate: 2/3 + 1/6 = ?",
+      "options": [
+        "1/2",
+        "3/9",
+        "4/6",
+        "5/6"
+      ],
+      "answer": 3,
+      "explanation": "2/3 + 1/6 = 4/6 + 1/6 = 5/6."
+    },
+    {
+      "id": "l4_c3_tta_tn_056",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "The sum of two numbers is 130 and their difference is 26. What is the larger number?",
+      "options": [
+        "78",
+        "52",
+        "84",
+        "65"
+      ],
+      "answer": 0,
+      "explanation": "Larger number = (130 + 26) : 2 = 156 : 2 = 78."
+    },
+    {
+      "id": "l4_c3_tta_tn_057",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "A tank holds 2,400 liters of water. 3/8 of the water is used. How many liters are left?",
+      "options": [
+        "900 liters",
+        "1,500 liters",
+        "1,600 liters",
+        "1,200 liters"
+      ],
+      "answer": 1,
+      "explanation": "Used: 2,400 × 3/8 = 900 liters. Left: 2,400 - 900 = 1,500 liters."
+    },
+    {
+      "id": "l4_c3_tta_chon_018",
+      "subject": "tta",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL fractions equivalent to 2/3:",
+      "options": [
+        "8/12",
+        "10/18",
+        "14/21",
+        "16/24"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "8/12 = 2/3; 14/21 = 2/3; 16/24 = 2/3. 10/18 = 5/9."
+    },
+    {
+      "id": "l4_c3_tta_chon_019",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL numbers divisible by BOTH 3 and 5:",
+      "options": [
+        "1,350",
+        "2,415",
+        "3,020",
+        "4,110"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "1,350 (sum 9, ends in 0), 2,415 (sum 12, ends in 5), 4,110 (sum 6, ends in 0) are divisible by 3 and 5. 3,020 sum is 5."
+    },
+    {
+      "id": "l4_c3_tta_dt_035",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Convert 5 m² 9 dm² to dm². (number only)",
+      "answer": "509",
+      "acceptedAnswers": [
+        "509"
+      ],
+      "explanation": "1 m² = 100 dm², so 5 m² 9 dm² = 509 dm²."
+    },
+    {
+      "id": "l4_c3_tta_dt_036",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "A parallelogram has a base of 22 cm and a height of 15 cm. What is its area in cm²? (number only)",
+      "answer": "330",
+      "acceptedAnswers": [
+        "330"
+      ],
+      "explanation": "Area = 22 × 15 = 330 cm²."
+    },
+    {
+      "id": "l4_c3_tta_dt_037",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Find y: y × 45 + y × 55 = 6,700. (number only)",
+      "answer": "67",
+      "acceptedAnswers": [
+        "67"
+      ],
+      "explanation": "y × (45 + 55) = 6,700 -> y × 100 = 6,700 -> y = 67."
+    },
+    {
+      "id": "l4_c3_tta_dt_038",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Find the next number in the sequence: 3, 7, 15, 31, 63, ... (number only)",
+      "answer": "127",
+      "acceptedAnswers": [
+        "127"
+      ],
+      "explanation": "Rule: previous × 2 + 1 -> 63 × 2 + 1 = 127."
+    },
+    {
+      "id": "l4_c3_tta_noi_018",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each angle measure with its type:",
+      "pairs": [
+        {
+          "left": "45°",
+          "right": "Acute angle"
+        },
+        {
+          "left": "90°",
+          "right": "Right angle"
+        },
+        {
+          "left": "120°",
+          "right": "Obtuse angle"
+        },
+        {
+          "left": "180°",
+          "right": "Straight angle"
+        }
+      ],
+      "explanation": "Acute < 90°, Right = 90°, 90° < Obtuse < 180°, Straight = 180°."
+    },
+    {
+      "id": "l4_c3_tta_noi_019",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each fraction expression with its simplified result:",
+      "pairs": [
+        {
+          "left": "3/4 + 1/8",
+          "right": "7/8"
+        },
+        {
+          "left": "5/6 - 1/2",
+          "right": "1/3"
+        },
+        {
+          "left": "2/5 × 3/4",
+          "right": "3/10"
+        },
+        {
+          "left": "7/10 - 1/5",
+          "right": "1/2"
+        }
+      ],
+      "explanation": "3/4+1/8=7/8; 5/6-1/2=1/3; 2/5×3/4=3/10; 7/10-1/5=1/2."
+    },
+    {
+      "id": "l4_c3_tta_sx_018",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange the fractions in ASCENDING order (separated by a comma and a space):",
+      "items": [
+        "3/4",
+        "5/8",
+        "1/2",
+        "7/8"
+      ],
+      "answer": "1/2, 5/8, 3/4, 7/8",
+      "explanation": "4/8 < 5/8 < 6/8 < 7/8 -> 1/2, 5/8, 3/4, 7/8."
+    },
+    {
+      "id": "l4_c3_tta_sx_019",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange the words to make a correct math question:",
+      "items": [
+        "the",
+        "What",
+        "of",
+        "this",
+        "is",
+        "average",
+        "set?"
+      ],
+      "answer": "What is the average of this set?",
+      "explanation": "'What is the average of this set?'"
+    },
+    {
+      "id": "l4_c3_a_tn_205",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Where is he from? - He is from Australia. He is ___.",
+      "options": [
+        "Australian",
+        "American",
+        "Japanese",
+        "Malaysian"
+      ],
+      "answer": 0,
+      "explanation": "Người đến từ Australia là 'Australian'."
+    },
+    {
+      "id": "l4_c3_a_tn_206",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What time do you ___ up? - At six o'clock.",
+      "options": [
+        "go",
+        "get",
+        "have",
+        "do"
+      ],
+      "answer": 1,
+      "explanation": "Cụm động từ 'get up' (thức dậy)."
+    },
+    {
+      "id": "l4_c3_a_tn_207",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "My birthday is ___ the fifth of October.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "answer": 2,
+      "explanation": "Trước ngày cụ thể dùng giới từ 'on'."
+    },
+    {
+      "id": "l4_c3_a_tn_208",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the word whose underlined part is pronounced differently: 'play(ed)', 'watch(ed)', 'wash(ed)', 'cook(ed)'",
+      "options": [
+        "played",
+        "watched",
+        "washed",
+        "cooked"
+      ],
+      "answer": 0,
+      "explanation": "'played' có đuôi -ed phát âm là /d/; các từ còn lại phát âm là /t/."
+    },
+    {
+      "id": "l4_c3_a_tn_209",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Can your sister play the piano? - Yes, ___.",
+      "options": [
+        "she does",
+        "she is",
+        "she can't",
+        "she can"
+      ],
+      "answer": 3,
+      "explanation": "Câu hỏi bắt đầu bằng 'Can your sister...?' trả lời khẳng định là 'Yes, she can.'."
+    },
+    {
+      "id": "l4_c3_a_tn_210",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "I like ___ because I love painting pictures.",
+      "options": [
+        "Art",
+        "Music",
+        "Maths",
+        "Science"
+      ],
+      "answer": 0,
+      "explanation": "Thích vẽ tranh ('painting pictures') -> môn Mỹ thuật ('Art')."
+    },
+    {
+      "id": "l4_c3_a_tn_211",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Yesterday, my family ___ to the countryside to visit our grandparents.",
+      "options": [
+        "go",
+        "went",
+        "goes",
+        "going"
+      ],
+      "answer": 1,
+      "explanation": "'Yesterday' là dấu hiệu quá khứ đơn; quá khứ của 'go' là 'went'."
+    },
+    {
+      "id": "l4_c3_a_tn_212",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "___ do you have English? - I have it on Mondays, Wednesdays and Fridays.",
+      "options": [
+        "Where",
+        "What",
+        "When",
+        "Who"
+      ],
+      "answer": 2,
+      "explanation": "Hỏi thời gian/ngày có tiết học dùng 'When'."
+    },
+    {
+      "id": "l4_c3_a_tn_213",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "A cheetah is ___ than a horse.",
+      "options": [
+        "fast",
+        "the fastest",
+        "more fast",
+        "faster"
+      ],
+      "answer": 3,
+      "explanation": "So sánh hơn với tính từ ngắn 'fast' + 'than': 'faster'."
+    },
+    {
+      "id": "l4_c3_a_tn_214",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Why do you want to go to the bakery? - ___ I want to buy some bread.",
+      "options": [
+        "Because",
+        "So",
+        "But",
+        "And"
+      ],
+      "answer": 0,
+      "explanation": "Trả lời câu hỏi 'Why...?' dùng 'Because...'."
+    },
+    {
+      "id": "l4_c3_a_tn_215",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Look! The children ___ badminton in the schoolyard.",
+      "options": [
+        "play",
+        "are playing",
+        "played",
+        "is playing"
+      ],
+      "answer": 1,
+      "explanation": "'Look!' báo hiệu hiện tại tiếp diễn; 'The children' số nhiều dùng 'are playing'."
+    },
+    {
+      "id": "l4_c3_a_tn_216",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "What does your mother look like? - She has ___.",
+      "options": [
+        "a doctor",
+        "kind and friendly",
+        "long black hair",
+        "forty years old"
+      ],
+      "answer": 2,
+      "explanation": "Hỏi ngoại hình ('look like') -> 'She has long black hair.'."
+    },
+    {
+      "id": "l4_c3_a_tn_217",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "How ___ bottles of water would you like? - Two, please.",
+      "options": [
+        "much",
+        "old",
+        "often",
+        "many"
+      ],
+      "answer": 3,
+      "explanation": "'bottles' là danh từ đếm được số nhiều nên dùng 'How many'."
+    },
+    {
+      "id": "l4_c3_a_tn_218",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "My brother ___ at home last Sunday because he was at the swimming pool.",
+      "options": [
+        "wasn't",
+        "weren't",
+        "isn't",
+        "didn't"
+      ],
+      "answer": 0,
+      "explanation": "'last Sunday' quá khứ đơn; chủ ngữ 'My brother' số ít phủ định dùng 'wasn't'."
+    },
+    {
+      "id": "l4_c3_a_tn_219",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'She (A) goes (B) to the cinema (C) last night (D).'",
+      "options": [
+        "She",
+        "goes",
+        "to the cinema",
+        "last night"
+      ],
+      "answer": 1,
+      "explanation": "Có 'last night' (quá khứ đơn) nên 'goes' phải sửa thành 'went'."
+    },
+    {
+      "id": "l4_c3_a_tn_220",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the CORRECT sentence:",
+      "options": [
+        "How many sugar do you need?",
+        "My father is taller than my uncle.",
+        "Were you at the zoo yesterday? - Yes, I did.",
+        "She can speaks English very well."
+      ],
+      "answer": 1,
+      "explanation": "Câu 2 đúng. Câu 1 phải là 'How much sugar'; câu 3 'Yes, I was'; câu 4 'can speak'."
+    },
+    {
+      "id": "l4_c3_a_tn_221",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "My school is ___ the post office and the library.",
+      "options": [
+        "next",
+        "opposite",
+        "between",
+        "behind"
+      ],
+      "answer": 2,
+      "explanation": "Cấu trúc 'between A and B' (ở giữa A và B)."
+    },
+    {
+      "id": "l4_c3_a_tn_222",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Nam gets up at 6:00. He has breakfast at 6:30 and goes to school at 7:00.' How long is it from breakfast to school?",
+      "options": [
+        "30 minutes",
+        "1 hour",
+        "15 minutes",
+        "45 minutes"
+      ],
+      "answer": 0,
+      "explanation": "Từ 6:30 đến 7:00 là 30 phút (30 minutes)."
+    },
+    {
+      "id": "l4_c3_a_tn_223",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which sentence has the SAME meaning as 'Lan likes beef best.'?",
+      "options": [
+        "Lan doesn't like beef.",
+        "Beef is Lan's favourite food.",
+        "Lan never eats beef.",
+        "Lan's favourite drink is beef."
+      ],
+      "answer": 1,
+      "explanation": "'likes beef best' = 'Beef is Lan's favourite food.'."
+    },
+    {
+      "id": "l4_c3_a_tn_224",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "What did you do at the beach? - We ___ sandcastles and swam in the sea.",
+      "options": [
+        "build",
+        "building",
+        "built",
+        "builds"
+      ],
+      "answer": 2,
+      "explanation": "Quá khứ đơn của 'build' là 'built'."
+    },
+    {
+      "id": "l4_c3_a_tn_225",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "You ___ make noise in the library.",
+      "options": [
+        "should",
+        "can",
+        "are",
+        "shouldn't"
+      ],
+      "answer": 3,
+      "explanation": "Không nên gây ồn trong thư viện -> 'shouldn't'."
+    },
+    {
+      "id": "l4_c3_a_tn_226",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "The opposite of 'expensive' is ___.",
+      "options": [
+        "cheap",
+        "big",
+        "heavy",
+        "noisy"
+      ],
+      "answer": 0,
+      "explanation": "expensive (đắt) trái nghĩa với cheap (rẻ)."
+    },
+    {
+      "id": "l4_c3_a_tn_227",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "How often does Phong play chess? - He plays it ___ a week.",
+      "options": [
+        "two",
+        "twice",
+        "second",
+        "twices"
+      ],
+      "answer": 1,
+      "explanation": "Hai lần một tuần là 'twice a week'."
+    },
+    {
+      "id": "l4_c3_a_tn_228",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which question means 'Hôm qua bạn đã ở đâu?'",
+      "options": [
+        "Where are you yesterday?",
+        "What did you do yesterday?",
+        "Where were you yesterday?",
+        "When were you there?"
+      ],
+      "answer": 2,
+      "explanation": "'Where were you yesterday?' nghĩa là 'Hôm qua bạn đã ở đâu?'."
+    },
+    {
+      "id": "l4_c3_a_chon_069",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words for SCHOOL SUBJECTS:",
+      "options": [
+        "Science",
+        "History",
+        "Geography",
+        "Hospital"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Science, History, Geography là môn học; Hospital là bệnh viện."
+    },
+    {
+      "id": "l4_c3_a_chon_070",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words for NATIONALITIES:",
+      "options": [
+        "Vietnamese",
+        "Japanese",
+        "England",
+        "Malaysian"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Vietnamese, Japanese, Malaysian là quốc tịch; England là tên nước."
+    },
+    {
+      "id": "l4_c3_a_chon_071",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL irregular past tense verbs:",
+      "options": [
+        "went",
+        "visited",
+        "saw",
+        "took"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "went (go), saw (see), took (take) là động từ bất quy tắc; visited là có quy tắc."
+    },
+    {
+      "id": "l4_c3_a_chon_072",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL words for FOOD and DRINKS:",
+      "options": [
+        "noodles",
+        "lemonade",
+        "porridge",
+        "museum"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "noodles, lemonade, porridge là đồ ăn/thức uống; museum là bảo tàng."
+    },
+    {
+      "id": "l4_c3_a_chon_073",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL grammatically CORRECT sentences:",
+      "options": [
+        "We visited Ha Long Bay last summer.",
+        "She don't like drinking orange juice.",
+        "An elephant is bigger than a monkey.",
+        "There were many people at the festival."
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Câu 2 sai vì 'She' phải dùng 'doesn't like'."
+    },
+    {
+      "id": "l4_c3_a_chon_074",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL CORRECT comparative adjectives:",
+      "options": [
+        "stronger",
+        "more tall",
+        "shorter",
+        "younger"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "'tall' là tính từ ngắn nên so sánh hơn là 'taller', không dùng 'more tall'."
+    },
+    {
+      "id": "l4_c3_a_chon_075",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL sentences using prepositions CORRECTLY:",
+      "options": [
+        "My birthday is on June 1st.",
+        "I go to school at 7 o'clock.",
+        "We often go camping on autumn.",
+        "The pharmacy is opposite the cinema."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Câu 3 sai vì trước mùa dùng 'in autumn'."
+    },
+    {
+      "id": "l4_c3_a_chon_076",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL words describing PERSONALITY:",
+      "options": [
+        "friendly",
+        "kind",
+        "helpful",
+        "curly"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "friendly, kind, helpful tả tính cách; curly (xoăn) tả tóc/ngoại hình."
+    },
+    {
+      "id": "l4_c3_a_dt_103",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Fill in the missing letter: 'Febr_ary' (1 letter only)",
+      "answer": "u",
+      "acceptedAnswers": [
+        "u",
+        "U"
+      ],
+      "explanation": "February (tháng Hai)."
+    },
+    {
+      "id": "l4_c3_a_dt_104",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Complete the sentence: 'A nurse works in a ___.' (1 word)",
+      "answer": "hospital",
+      "acceptedAnswers": [
+        "hospital"
+      ],
+      "explanation": "Y tá (nurse) làm việc ở bệnh viện (hospital)."
+    },
+    {
+      "id": "l4_c3_a_dt_105",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the past tense of 'watch': 'We ___ a cartoon yesterday.' (1 word)",
+      "answer": "watched",
+      "acceptedAnswers": [
+        "watched"
+      ],
+      "explanation": "Quá khứ đơn của 'watch' là 'watched'."
+    },
+    {
+      "id": "l4_c3_a_dt_106",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in the blank: 'My sister is taller ___ me.' (1 word)",
+      "answer": "than",
+      "acceptedAnswers": [
+        "than"
+      ],
+      "explanation": "So sánh hơn dùng 'than'."
+    },
+    {
+      "id": "l4_c3_a_dt_107",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Complete with 'was' or 'were': 'Where ___ you last weekend?' (1 word)",
+      "answer": "were",
+      "acceptedAnswers": [
+        "were"
+      ],
+      "explanation": "Chủ ngữ 'you' ở quá khứ dùng 'were'."
+    },
+    {
+      "id": "l4_c3_a_dt_108",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in the blank: 'I want to buy some stamps. Let's go to the ___ office.' (1 word)",
+      "answer": "post",
+      "acceptedAnswers": [
+        "post"
+      ],
+      "explanation": "'post office' (bưu điện)."
+    },
+    {
+      "id": "l4_c3_a_dt_109",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Complete the sentence: 'How ___ is a bowl of pho? - It's 40,000 dong.' (1 word)",
+      "answer": "much",
+      "acceptedAnswers": [
+        "much"
+      ],
+      "explanation": "Hỏi giá tiền dùng 'How much'."
+    },
+    {
+      "id": "l4_c3_a_dt_110",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the past tense of 'have': 'I ___ a great time at the party.' (1 word)",
+      "answer": "had",
+      "acceptedAnswers": [
+        "had"
+      ],
+      "explanation": "Quá khứ đơn của 'have' là 'had'."
+    },
+    {
+      "id": "l4_c3_a_dt_111",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Complete the sentence with 'do' or 'did': 'What ___ your brother do last night?' (1 word)",
+      "answer": "did",
+      "acceptedAnswers": [
+        "did"
+      ],
+      "explanation": "'last night' là quá khứ đơn nên dùng trợ động từ 'did'."
+    },
+    {
+      "id": "l4_c3_a_dt_112",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in the comparative form of 'big': 'A whale is ___ than a dolphin.' (1 word)",
+      "answer": "bigger",
+      "acceptedAnswers": [
+        "bigger"
+      ],
+      "explanation": "'big' gấp đôi phụ âm cuối trước khi thêm '-er': 'bigger'."
+    },
+    {
+      "id": "l4_c3_a_dt_113",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in the blank: 'Why do you like English? - ___ I want to talk with foreign friends.' (1 word)",
+      "answer": "Because",
+      "acceptedAnswers": [
+        "Because",
+        "because"
+      ],
+      "explanation": "Trả lời câu hỏi 'Why' dùng 'Because'."
+    },
+    {
+      "id": "l4_c3_a_dt_114",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the plural form of 'tooth': 'Brush your ___ twice a day.' (1 word)",
+      "answer": "teeth",
+      "acceptedAnswers": [
+        "teeth"
+      ],
+      "explanation": "Số nhiều bất quy tắc của 'tooth' là 'teeth'."
+    },
+    {
+      "id": "l4_c3_a_noi_069",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each country with its nationality:",
+      "pairs": [
+        {
+          "left": "Vietnam",
+          "right": "Vietnamese"
+        },
+        {
+          "left": "Japan",
+          "right": "Japanese"
+        },
+        {
+          "left": "America",
+          "right": "American"
+        },
+        {
+          "left": "Malaysia",
+          "right": "Malaysian"
+        }
+      ],
+      "explanation": "Ghép tên quốc gia với quốc tịch tương ứng."
+    },
+    {
+      "id": "l4_c3_a_noi_070",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each base verb with its past simple form:",
+      "pairs": [
+        {
+          "left": "go",
+          "right": "went"
+        },
+        {
+          "left": "see",
+          "right": "saw"
+        },
+        {
+          "left": "eat",
+          "right": "ate"
+        },
+        {
+          "left": "buy",
+          "right": "bought"
+        }
+      ],
+      "explanation": "Các động từ bất quy tắc ở thì quá khứ đơn."
+    },
+    {
+      "id": "l4_c3_a_noi_071",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each place with the reason to go there:",
+      "pairs": [
+        {
+          "left": "bakery",
+          "right": "buy some bread"
+        },
+        {
+          "left": "pharmacy",
+          "right": "buy some medicine"
+        },
+        {
+          "left": "bookshop",
+          "right": "buy some notebooks"
+        },
+        {
+          "left": "cinema",
+          "right": "see a film"
+        }
+      ],
+      "explanation": "Ghép địa điểm với mục đích phù hợp."
+    },
+    {
+      "id": "l4_c3_a_noi_072",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each question with its suitable answer:",
+      "pairs": [
+        {
+          "left": "What time is it?",
+          "right": "It's seven fifteen."
+        },
+        {
+          "left": "When's your birthday?",
+          "right": "It's in May."
+        },
+        {
+          "left": "What can you do?",
+          "right": "I can ride a bike."
+        },
+        {
+          "left": "What's your hobby?",
+          "right": "I like collecting stamps."
+        }
+      ],
+      "explanation": "Ghép đúng mẫu câu hỏi giờ, sinh nhật, khả năng và sở thích."
+    },
+    {
+      "id": "l4_c3_a_noi_073",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each festival/day with its date:",
+      "pairs": [
+        {
+          "left": "New Year's Day",
+          "right": "January 1st"
+        },
+        {
+          "left": "Children's Day",
+          "right": "June 1st"
+        },
+        {
+          "left": "Teachers' Day",
+          "right": "November 20th"
+        },
+        {
+          "left": "Christmas",
+          "right": "December 25th"
+        }
+      ],
+      "explanation": "Các ngày lễ quen thuộc trong chương trình lớp 4."
+    },
+    {
+      "id": "l4_c3_a_noi_074",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each adjective with its comparative form:",
+      "pairs": [
+        {
+          "left": "tall",
+          "right": "taller"
+        },
+        {
+          "left": "thin",
+          "right": "thinner"
+        },
+        {
+          "left": "heavy",
+          "right": "heavier"
+        },
+        {
+          "left": "good",
+          "right": "better"
+        }
+      ],
+      "explanation": "tall -> taller; thin -> thinner; heavy -> heavier; good -> better."
+    },
+    {
+      "id": "l4_c3_a_noi_075",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each question with its short answer:",
+      "pairs": [
+        {
+          "left": "Were they at the zoo yesterday?",
+          "right": "Yes, they were."
+        },
+        {
+          "left": "Did she visit Hue last week?",
+          "right": "Yes, she did."
+        },
+        {
+          "left": "Can he play the guitar?",
+          "right": "No, he can't."
+        },
+        {
+          "left": "Does your dad like coffee?",
+          "right": "No, he doesn't."
+        }
+      ],
+      "explanation": "Ghép đúng thì và trợ động từ."
+    },
+    {
+      "id": "l4_c3_a_noi_076",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each English sentence with its Vietnamese meaning:",
+      "pairs": [
+        {
+          "left": "Where were you last weekend?",
+          "right": "Cuối tuần trước bạn đã ở đâu?"
+        },
+        {
+          "left": "What does your mother look like?",
+          "right": "Mẹ bạn trông như thế nào?"
+        },
+        {
+          "left": "Why do you want to go to the zoo?",
+          "right": "Tại sao bạn muốn đi sở thú?"
+        },
+        {
+          "left": "My house is opposite the park.",
+          "right": "Nhà tôi ở đối diện công viên."
+        }
+      ],
+      "explanation": "Các mẫu câu giao tiếp trọng tâm lớp 4."
+    },
+    {
+      "id": "l4_c3_a_sx_069",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "from",
+        "is",
+        "Singapore.",
+        "She"
+      ],
+      "answer": "She is from Singapore.",
+      "explanation": "'She is from Singapore.'"
+    },
+    {
+      "id": "l4_c3_a_sx_070",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a question:",
+      "items": [
+        "you",
+        "do",
+        "What time",
+        "to bed?",
+        "go"
+      ],
+      "answer": "What time do you go to bed?",
+      "explanation": "'What time do you go to bed?'"
+    },
+    {
+      "id": "l4_c3_a_sx_071",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "at",
+        "yesterday",
+        "We",
+        "the",
+        "were",
+        "aquarium",
+        "morning."
+      ],
+      "answer": "We were at the aquarium yesterday morning.",
+      "explanation": "'We were at the aquarium yesterday morning.'"
+    },
+    {
+      "id": "l4_c3_a_sx_072",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "than",
+        "is",
+        "My",
+        "my",
+        "brother",
+        "stronger",
+        "cousin."
+      ],
+      "answer": "My brother is stronger than my cousin.",
+      "explanation": "'My brother is stronger than my cousin.'"
+    },
+    {
+      "id": "l4_c3_a_sx_073",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a question:",
+      "items": [
+        "last",
+        "did",
+        "Where",
+        "go",
+        "summer?",
+        "you"
+      ],
+      "answer": "Where did you go last summer?",
+      "explanation": "'Where did you go last summer?'"
+    },
+    {
+      "id": "l4_c3_a_sx_074",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "would",
+        "some",
+        "I",
+        "like",
+        "orange",
+        "juice."
+      ],
+      "answer": "I would like some orange juice.",
+      "explanation": "'I would like some orange juice.'"
+    },
+    {
+      "id": "l4_c3_a_sx_075",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "to",
+        "Because",
+        "animals.",
+        "see",
+        "I",
+        "want",
+        "the"
+      ],
+      "answer": "Because I want to see the animals.",
+      "explanation": "'Because I want to see the animals.'"
+    },
+    {
+      "id": "l4_c3_a_sx_076",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a question:",
+      "items": [
+        "are",
+        "How",
+        "those",
+        "sandals?",
+        "much"
+      ],
+      "answer": "How much are those sandals?",
+      "explanation": "'How much are those sandals?'"
+    },
+    {
+      "id": "l4_c3_t_tn_096",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số 'hai mươi lăm triệu không trăm linh tám nghìn chín trăm' viết là:",
+      "options": [
+        "25 008 900",
+        "25 080 900",
+        "25 008 090",
+        "25 800 900"
+      ],
+      "answer": 0,
+      "explanation": "Lớp triệu có 25, lớp nghìn có 008, lớp đơn vị có 900 nên viết là 25 008 900."
+    },
+    {
+      "id": "l4_c3_t_tn_097",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Làm tròn số 4 863 520 đến hàng trăm nghìn ta được số nào?",
+      "options": [
+        "4 800 000",
+        "4 900 000",
+        "4 860 000",
+        "5 000 000"
+      ],
+      "answer": 1,
+      "explanation": "Chữ số hàng chục nghìn là 6 (>= 5) nên làm tròn lên thành 4 900 000."
+    },
+    {
+      "id": "l4_c3_t_tn_098",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Giá trị của biểu thức 47 × 38 + 47 × 62 là:",
+      "options": [
+        "470",
+        "4 600",
+        "4 700",
+        "47 000"
+      ],
+      "answer": 2,
+      "explanation": "47 × (38 + 62) = 47 × 100 = 4 700."
+    },
+    {
+      "id": "l4_c3_t_tn_099",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trung bình cộng của bốn số 28, 34, 42 và 56 là:",
+      "options": [
+        "38",
+        "39",
+        "42",
+        "40"
+      ],
+      "answer": 3,
+      "explanation": "(28 + 34 + 42 + 56) : 4 = 160 : 4 = 40."
+    },
+    {
+      "id": "l4_c3_t_tn_100",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Một hình thoi có độ dài hai đường chéo là 18 cm và 14 cm. Diện tích hình thoi đó là:",
+      "options": [
+        "126 cm²",
+        "252 cm²",
+        "64 cm²",
+        "128 cm²"
+      ],
+      "answer": 0,
+      "explanation": "Diện tích hình thoi = (18 × 14) : 2 = 252 : 2 = 126 cm²."
+    },
+    {
+      "id": "l4_c3_t_tn_101",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm số tự nhiên y biết: y × 24 = 1 152.",
+      "options": [
+        "46",
+        "48",
+        "52",
+        "54"
+      ],
+      "answer": 1,
+      "explanation": "y = 1 152 : 24 = 48."
+    },
+    {
+      "id": "l4_c3_t_tn_102",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Tổng hai số là 186, hiệu hai số là 38. Số lớn là:",
+      "options": [
+        "74",
+        "108",
+        "112",
+        "114"
+      ],
+      "answer": 2,
+      "explanation": "Số lớn = (186 + 38) : 2 = 224 : 2 = 112."
+    },
+    {
+      "id": "l4_c3_t_tn_103",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Phân số nào dưới đây bằng phân số 3/4?",
+      "options": [
+        "12/20",
+        "15/24",
+        "21/32",
+        "18/24"
+      ],
+      "answer": 3,
+      "explanation": "18/24 rút gọn cho 6 được 3/4."
+    },
+    {
+      "id": "l4_c3_t_tn_104",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Một mảnh vườn hình chữ nhật có chu vi 96 m, chiều dài hơn chiều rộng 12 m. Diện tích mảnh vườn đó là:",
+      "options": [
+        "540 m²",
+        "560 m²",
+        "576 m²",
+        "520 m²"
+      ],
+      "answer": 0,
+      "explanation": "Nửa chu vi = 96 : 2 = 48 m. Chiều dài = (48 + 12) : 2 = 30 m; chiều rộng = 18 m. Diện tích = 30 × 18 = 540 m²."
+    },
+    {
+      "id": "l4_c3_t_tn_105",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Năm 2024 thuộc thế kỉ thứ mấy?",
+      "options": [
+        "Thế kỉ XX",
+        "Thế kỉ XXI",
+        "Thế kỉ XXII",
+        "Thế kỉ XIX"
+      ],
+      "answer": 1,
+      "explanation": "Từ năm 2001 đến năm 2100 thuộc thế kỉ XXI."
+    },
+    {
+      "id": "l4_c3_t_chon_039",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các số chia hết cho cả 2 và 5:",
+      "options": [
+        "3 450",
+        "7 125",
+        "9 080",
+        "4 512"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Số chia hết cho cả 2 và 5 có chữ số tận cùng là 0: 3 450 và 9 080."
+    },
+    {
+      "id": "l4_c3_t_chon_040",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các phép đổi đơn vị ĐÚNG:",
+      "options": [
+        "3 tấn 45 kg = 3 045 kg",
+        "5 m² 8 dm² = 580 dm²",
+        "2 phút 15 giây = 135 giây",
+        "4 tạ 6 yến = 406 kg"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "3 tấn 45 kg = 3 045 kg; 2 phút 15 giây = 135 giây. Còn 5 m² 8 dm² = 508 dm²; 4 tạ 6 yến = 460 kg."
+    },
+    {
+      "id": "l4_c3_t_chon_041",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các phân số bé hơn 1:",
+      "options": [
+        "5/7",
+        "9/8",
+        "11/15",
+        "13/13"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Phân số có tử số bé hơn mẫu số thì bé hơn 1: 5/7 và 11/15."
+    },
+    {
+      "id": "l4_c3_t_chon_042",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các phát biểu ĐÚNG về hình bình hành:",
+      "options": [
+        "Có hai cặp cạnh đối diện song song và bằng nhau",
+        "Có bốn góc vuông",
+        "Diện tích bằng độ dài đáy nhân với chiều cao cùng đơn vị đo",
+        "Bốn cạnh luôn bằng nhau"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Hình bình hành có hai cặp cạnh đối diện song song, bằng nhau và diện tích = đáy × chiều cao."
+    },
+    {
+      "id": "l4_c3_t_dt_058",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 6 480 : 18 = ___ (chỉ điền số)",
+      "answer": "360",
+      "acceptedAnswers": [
+        "360"
+      ],
+      "explanation": "6 480 : 18 = 360."
+    },
+    {
+      "id": "l4_c3_t_dt_059",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền số thích hợp vào chỗ chấm: 7 m² 25 cm² = ___ cm² (chỉ điền số)",
+      "answer": "70025",
+      "acceptedAnswers": [
+        "70025",
+        "70 025"
+      ],
+      "explanation": "7 m² = 70 000 cm², cộng thêm 25 cm² được 70 025 cm²."
+    },
+    {
+      "id": "l4_c3_t_dt_060",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Trung bình cộng của 3 số là 45. Biết hai số đầu là 38 và 46. Số thứ ba là ___ (chỉ điền số)",
+      "answer": "51",
+      "acceptedAnswers": [
+        "51"
+      ],
+      "explanation": "Tổng 3 số = 45 × 3 = 135. Số thứ ba = 135 - (38 + 46) = 135 - 84 = 51."
+    },
+    {
+      "id": "l4_c3_t_dt_061",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Cho dãy số cách đều: 5; 9; 13; 17; ... Số thứ 20 của dãy là ___ (chỉ điền số)",
+      "answer": "81",
+      "acceptedAnswers": [
+        "81"
+      ],
+      "explanation": "Quy luật: số thứ n = 5 + (n - 1) × 4. Với n = 20: 5 + 19 × 4 = 5 + 76 = 81."
+    },
+    {
+      "id": "l4_c3_t_dt_062",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Hiện nay mẹ hơn con 28 tuổi. Sau 4 năm nữa, tổng số tuổi của hai mẹ con là 54 tuổi. Tuổi con hiện nay là ___ tuổi (chỉ điền số)",
+      "answer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "Tổng tuổi hiện nay = 54 - 4 × 2 = 46 tuổi. Tuổi con = (46 - 28) : 2 = 9 tuổi."
+    },
+    {
+      "id": "l4_c3_t_dt_063",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Một cửa hàng ngày đầu bán được 124 kg gạo, ngày thứ hai bán được nhiều hơn ngày đầu 36 kg, ngày thứ ba bán được bằng trung bình cộng của hai ngày đầu. Cả ba ngày bán được tất cả ___ kg gạo (chỉ điền số)",
+      "answer": "426",
+      "acceptedAnswers": [
+        "426"
+      ],
+      "explanation": "Ngày 2 = 124 + 36 = 160 kg; ngày 3 = (124 + 160) : 2 = 142 kg; cả 3 ngày = 124 + 160 + 142 = 426 kg."
+    },
+    {
+      "id": "l4_c3_t_noi_020",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi phép tính ở cột trái với kết quả đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "25 × 36",
+          "right": "900"
+        },
+        {
+          "left": "125 × 16",
+          "right": "2 000"
+        },
+        {
+          "left": "48 × 25",
+          "right": "1 200"
+        },
+        {
+          "left": "75 × 14",
+          "right": "1 050"
+        }
+      ],
+      "explanation": "25×36=900; 125×16=2 000; 48×25=1 200; 75×14=1 050."
+    },
+    {
+      "id": "l4_c3_t_noi_021",
+      "subject": "t",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Nối mỗi hình ở cột trái với công thức/giá trị diện tích đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "Hình vuông cạnh 13 cm",
+          "right": "169 cm²"
+        },
+        {
+          "left": "Hình chữ nhật 16 cm × 9 cm",
+          "right": "144 cm²"
+        },
+        {
+          "left": "Hình bình hành đáy 15 cm, cao 8 cm",
+          "right": "120 cm²"
+        },
+        {
+          "left": "Hình thoi hai đường chéo 18 cm và 10 cm",
+          "right": "90 cm²"
+        }
+      ],
+      "explanation": "13×13=169; 16×9=144; 15×8=120; (18×10):2=90."
+    },
+    {
+      "id": "l4_c3_t_sx_020",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các phân số sau theo thứ tự TỪ BÉ ĐẾN LỚN (ngăn cách bởi dấu phẩy và khoảng trắng):",
+      "items": [
+        "5/6",
+        "2/3",
+        "1/2",
+        "7/12"
+      ],
+      "answer": "1/2, 7/12, 2/3, 5/6",
+      "explanation": "Quy đồng mẫu số 12: 1/2 = 6/12 < 7/12 < 2/3 = 8/12 < 5/6 = 10/12."
+    },
+    {
+      "id": "l4_c3_t_sx_021",
+      "subject": "t",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các số đo sau theo thứ tự GIẢM DẦN (ngăn cách bởi dấu phẩy và khoảng trắng):",
+      "items": [
+        "3 tấn 50 kg",
+        "35 tạ",
+        "3 005 kg",
+        "30 tạ 8 yến"
+      ],
+      "answer": "35 tạ, 30 tạ 8 yến, 3 tấn 50 kg, 3 005 kg",
+      "explanation": "35 tạ = 3 500 kg > 30 tạ 8 yến = 3 080 kg > 3 tấn 50 kg = 3 050 kg > 3 005 kg."
+    },
+    {
+      "id": "l4_c3_v_tn_077",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào sau đây là ĐỘNG TỪ?",
+      "options": [
+        "rực rỡ",
+        "bình minh",
+        "bay lượn",
+        "dịu dàng"
+      ],
+      "answer": 2,
+      "explanation": "'bay lượn' chỉ hoạt động nên là động từ; 'rực rỡ', 'dịu dàng' là tính từ; 'bình minh' là danh từ."
+    },
+    {
+      "id": "l4_c3_v_tn_078",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Thành ngữ nào nói về lòng kiên trì, nhẫn nại?",
+      "options": [
+        "Chân cứng đá mềm",
+        "Ăn quả nhớ kẻ trồng cây",
+        "Lá lành đùm lá rách",
+        "Có công mài sắt, có ngày nên kim"
+      ],
+      "answer": 3,
+      "explanation": "'Có công mài sắt, có ngày nên kim' khuyên con người kiên trì, nhẫn nại sẽ thành công."
+    },
+    {
+      "id": "l4_c3_v_tn_079",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Trong câu 'Những chú chim sơn ca đang cất tiếng hót vang lừng trên bầu trời xanh.', bộ phận CHỦ NGỮ là:",
+      "options": [
+        "Những chú chim sơn ca",
+        "Những chú chim",
+        "đang cất tiếng hót",
+        "trên bầu trời xanh"
+      ],
+      "answer": 0,
+      "explanation": "Trả lời cho câu hỏi 'Con gì?' là 'Những chú chim sơn ca'."
+    },
+    {
+      "id": "l4_c3_v_tn_080",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Câu nào dưới đây sử dụng biện pháp NHÂN HÓA?",
+      "options": [
+        "Mặt trời đỏ rực như hòn lửa.",
+        "Chị gió nhẹ nhàng ru hàng tre ngủ say.",
+        "Cánh đồng lúa chín vàng ươm.",
+        "Dòng sông uốn lượn quanh co."
+      ],
+      "answer": 1,
+      "explanation": "Gọi gió là 'chị' và dùng hoạt động của người ('ru ... ngủ say') là biện pháp nhân hóa."
+    },
+    {
+      "id": "l4_c3_v_tn_081",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào viết SAI chính tả trong các từ sau?",
+      "options": [
+        "giản dị",
+        "xôn xao",
+        "chung thực",
+        "sắc sảo"
+      ],
+      "answer": 2,
+      "explanation": "Viết đúng phải là 'trung thực', không viết 'chung thực'."
+    },
+    {
+      "id": "l4_c3_v_tn_082",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Dấu gạch ngang trong câu: 'Hà Nội – thủ đô ngàn năm văn hiến – luôn rực rỡ sắc hoa.' có tác dụng gì?",
+      "options": [
+        "Đánh dấu lời nói trực tiếp của nhân vật",
+        "Đánh dấu các ý trong một đoạn liệt kê",
+        "Nối các từ nằm trong một liên danh",
+        "Đánh dấu phần chú thích trong câu"
+      ],
+      "answer": 3,
+      "explanation": "Cặp dấu gạch ngang tách phần chú thích 'thủ đô ngàn năm văn hiến' cho 'Hà Nội'."
+    },
+    {
+      "id": "l4_c3_v_tn_083",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Dòng nào chỉ gồm các từ láy?",
+      "options": [
+        "long lanh, lấp lánh, rộn ràng",
+        "lung linh, rì rào, tươi tốt",
+        "xanh xao, thẳng thắn, cây cối",
+        "chăm chỉ, hiền lành, đất nước"
+      ],
+      "answer": 0,
+      "explanation": "'long lanh, lấp lánh, rộn ràng' đều là từ láy; các dòng còn lại chứa từ ghép ('tươi tốt', 'cây cối', 'đất nước')."
+    },
+    {
+      "id": "l4_c3_v_tn_084",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Từ 'nhân hậu' có nghĩa là gì?",
+      "options": [
+        "Có nhiều tài năng xuất chúng",
+        "Có lòng thương người và ăn ở hiền lành, tốt bụng",
+        "Luôn giữ đúng lời hứa với mọi người",
+        "Dũng cảm vượt qua mọi khó khăn"
+      ],
+      "answer": 1,
+      "explanation": "'Nhân hậu' nghĩa là có lòng thương người và ăn ở hiền lành, tốt bụng."
+    },
+    {
+      "id": "l4_c3_v_chon_039",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các TÍNH TỪ trong các từ dưới đây:",
+      "options": [
+        "mênh mông",
+        "trong vắt",
+        "chạy bộ",
+        "hiền hòa"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "'mênh mông', 'trong vắt', 'hiền hòa' là tính từ; 'chạy bộ' là động từ."
+    },
+    {
+      "id": "l4_c3_v_chon_040",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả:",
+      "options": [
+        "chăm chỉ",
+        "xinh xắn",
+        "dành dụm",
+        "sử lý"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "'xử lí' (hoặc 'xử lý') mới đúng chính tả, không viết 'sử lý'."
+    },
+    {
+      "id": "l4_c3_v_chon_041",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các câu thuộc kiểu câu kể 'Ai thế nào?':",
+      "options": [
+        "Bầu trời mùa thu cao vời vợi.",
+        "Các bạn học sinh đang trồng cây xanh.",
+        "Bông hoa hồng mới nở thật tươi tắn.",
+        "Bố em là kĩ sư xây dựng."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Hai câu 'Bầu trời mùa thu cao vời vợi.' và 'Bông hoa hồng mới nở thật tươi tắn.' miêu tả đặc điểm, trạng thái (Ai thế nào?)."
+    },
+    {
+      "id": "l4_c3_v_chon_042",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các thành ngữ, tục ngữ nói về lòng dũng cảm:",
+      "options": [
+        "Gan vàng dạ sắt",
+        "Vào sinh ra tử",
+        "Nước chảy đá mòn",
+        "Dám nghĩ dám làm"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "'Gan vàng dạ sắt', 'Vào sinh ra tử', 'Dám nghĩ dám làm' đều ca ngợi lòng dũng cảm; 'Nước chảy đá mòn' nói về sự kiên trì."
+    },
+    {
+      "id": "l4_c3_v_dt_039",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền từ thích hợp hoàn thành câu tục ngữ: 'Đói cho sạch, rách cho ___.' (chỉ điền 1 từ)",
+      "answer": "thơm",
+      "acceptedAnswers": [
+        "thơm"
+      ],
+      "explanation": "Câu tục ngữ đầy đủ là: 'Đói cho sạch, rách cho thơm.'"
+    },
+    {
+      "id": "l4_c3_v_dt_040",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền tiếng chứa âm đầu 'tr' hoặc 'ch' thích hợp vào chỗ chấm: 'Chim ___ào mào hót líu lo.' (chỉ điền 1 chữ cái hoặc cặp chữ cái còn thiếu)",
+      "answer": "ch",
+      "acceptedAnswers": [
+        "ch"
+      ],
+      "explanation": "Tên loài chim viết đúng là 'chào mào'."
+    },
+    {
+      "id": "l4_c3_v_dt_041",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền từ trái nghĩa với 'trung thực' vào chỗ chấm: 'Chúng ta cần tránh thói ___ dối.' (chỉ điền 1 từ)",
+      "answer": "gian",
+      "acceptedAnswers": [
+        "gian"
+      ],
+      "explanation": "'gian dối' trái nghĩa với 'trung thực'."
+    },
+    {
+      "id": "l4_c3_v_dt_042",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Trong câu 'Ngoài sân, lũ trẻ đang nô đùa vui vẻ.', danh từ riêng hay danh từ chung là từ 'sân'? Điền 'danh từ chung' hoặc 'danh từ riêng':",
+      "answer": "danh từ chung",
+      "acceptedAnswers": [
+        "danh từ chung"
+      ],
+      "explanation": "'sân' là danh từ chỉ sự vật chung, không viết hoa tên riêng."
+    },
+    {
+      "id": "l4_c3_v_noi_020",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi từ ở cột trái với từ đồng nghĩa ở cột phải:",
+      "pairs": [
+        {
+          "left": "dũng cảm",
+          "right": "gan dạ"
+        },
+        {
+          "left": "cần cù",
+          "right": "siêng năng"
+        },
+        {
+          "left": "nhân hậu",
+          "right": "hiền từ"
+        },
+        {
+          "left": "thông minh",
+          "right": "sáng dạ"
+        }
+      ],
+      "explanation": "Các cặp từ đồng nghĩa quen thuộc trong vốn từ lớp 4."
+    },
+    {
+      "id": "l4_c3_v_noi_021",
+      "subject": "v",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Nối mỗi vế câu tục ngữ ở cột trái với vế còn lại ở cột phải:",
+      "pairs": [
+        {
+          "left": "Đi một ngày đàng,",
+          "right": "học một sàng khôn."
+        },
+        {
+          "left": "Lá lành",
+          "right": "đùm lá rách."
+        },
+        {
+          "left": "Uống nước",
+          "right": "nhớ nguồn."
+        },
+        {
+          "left": "Thắng không kiêu,",
+          "right": "bại không nản."
+        }
+      ],
+      "explanation": "Các câu tục ngữ, thành ngữ truyền thống Việt Nam."
+    },
+    {
+      "id": "l4_c3_v_sx_020",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các cụm từ sau thành câu hoàn chỉnh:",
+      "items": [
+        "cánh đồng.",
+        "Mùa xuân,",
+        "trên",
+        "nở rộ",
+        "hoa cải vàng"
+      ],
+      "answer": "Mùa xuân, hoa cải vàng nở rộ trên cánh đồng.",
+      "explanation": "Câu hoàn chỉnh: 'Mùa xuân, hoa cải vàng nở rộ trên cánh đồng.'"
+    },
+    {
+      "id": "l4_c3_v_sx_021",
+      "subject": "v",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các cụm từ sau thành câu tục ngữ đúng:",
+      "items": [
+        "dữ",
+        "gặp",
+        "Ở hiền",
+        "lành,",
+        "ở",
+        "gặp dữ."
+      ],
+      "answer": "Ở hiền gặp lành, ở dữ gặp dữ.",
+      "explanation": "Câu tục ngữ đầy đủ: 'Ở hiền gặp lành, ở dữ gặp dữ.'"
+    },
+    {
+      "id": "l4_c3_tta_tn_058",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is the value of the digit 6 in 3,642,810?",
+      "options": [
+        "6,000",
+        "60,000",
+        "600,000",
+        "6,000,000"
+      ],
+      "answer": 2,
+      "explanation": "In 3,642,810, the digit 6 is in the hundred-thousands place, so its value is 600,000."
+    },
+    {
+      "id": "l4_c3_tta_tn_059",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which angle is GREATER than 90° and LESS than 180°?",
+      "options": [
+        "Acute angle",
+        "Right angle",
+        "Straight angle",
+        "Obtuse angle"
+      ],
+      "answer": 3,
+      "explanation": "An obtuse angle measures between 90° and 180°."
+    },
+    {
+      "id": "l4_c3_tta_tn_060",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Find the average of 24, 36, 45, and 55.",
+      "options": [
+        "40",
+        "38",
+        "42",
+        "44"
+      ],
+      "answer": 0,
+      "explanation": "(24 + 36 + 45 + 55) / 4 = 160 / 4 = 40."
+    },
+    {
+      "id": "l4_c3_tta_tn_061",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "The sum of two numbers is 94 and their difference is 26. What is the smaller number?",
+      "options": [
+        "32",
+        "34",
+        "36",
+        "60"
+      ],
+      "answer": 1,
+      "explanation": "Smaller number = (94 - 26) / 2 = 68 / 2 = 34."
+    },
+    {
+      "id": "l4_c3_tta_tn_062",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "A parallelogram has a base of 18 cm and a height of 11 cm. What is its area?",
+      "options": [
+        "99 cm²",
+        "58 cm²",
+        "198 cm²",
+        "208 cm²"
+      ],
+      "answer": 2,
+      "explanation": "Area of a parallelogram = base × height = 18 × 11 = 198 cm²."
+    },
+    {
+      "id": "l4_c3_tta_tn_063",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Calculate: 3/8 + 5/16 = ?",
+      "options": [
+        "8/24",
+        "13/16",
+        "9/16",
+        "11/16"
+      ],
+      "answer": 3,
+      "explanation": "3/8 + 5/16 = 6/16 + 5/16 = 11/16."
+    },
+    {
+      "id": "l4_c3_tta_chon_020",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL numbers that are divisible by 9:",
+      "options": [
+        "2,457",
+        "3,182",
+        "5,049",
+        "4,125"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Sum of digits: 2+4+5+7 = 18 (divisible by 9); 5+0+4+9 = 18 (divisible by 9)."
+    },
+    {
+      "id": "l4_c3_tta_chon_021",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL fractions equivalent to 2/5:",
+      "options": [
+        "6/15",
+        "8/25",
+        "14/35",
+        "10/30"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "6/15 = 2/5 and 14/35 = 2/5."
+    },
+    {
+      "id": "l4_c3_tta_dt_039",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Convert: 4 tons 60 kg = ___ kg (number only)",
+      "answer": "4060",
+      "acceptedAnswers": [
+        "4060",
+        "4,060"
+      ],
+      "explanation": "4 tons = 4,000 kg; 4,000 + 60 = 4,060 kg."
+    },
+    {
+      "id": "l4_c3_tta_dt_040",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Find y: y : 15 = 28 (number only)",
+      "answer": "420",
+      "acceptedAnswers": [
+        "420"
+      ],
+      "explanation": "y = 28 × 15 = 420."
+    },
+    {
+      "id": "l4_c3_tta_dt_041",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "A rectangle has an area of 216 cm² and a width of 12 cm. What is its perimeter in cm? (number only)",
+      "answer": "60",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "explanation": "Length = 216 / 12 = 18 cm. Perimeter = (18 + 12) × 2 = 60 cm."
+    },
+    {
+      "id": "l4_c3_tta_dt_042",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Find the next number in the sequence: 3, 6, 12, 24, 48, ___ (number only)",
+      "answer": "96",
+      "acceptedAnswers": [
+        "96"
+      ],
+      "explanation": "Each term is multiplied by 2: 48 × 2 = 96."
+    },
+    {
+      "id": "l4_c3_tta_noi_020",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each expression on the left with its value on the right:",
+      "pairs": [
+        {
+          "left": "35 × 20",
+          "right": "700"
+        },
+        {
+          "left": "1,440 : 12",
+          "right": "120"
+        },
+        {
+          "left": "50 × 18",
+          "right": "900"
+        },
+        {
+          "left": "2,250 : 25",
+          "right": "90"
+        }
+      ],
+      "explanation": "35×20=700; 1,440:12=120; 50×18=900; 2,250:25=90."
+    },
+    {
+      "id": "l4_c3_tta_noi_021",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each fraction operation on the left with its result on the right:",
+      "pairs": [
+        {
+          "left": "1/4 + 2/4",
+          "right": "3/4"
+        },
+        {
+          "left": "5/6 - 1/3",
+          "right": "1/2"
+        },
+        {
+          "left": "2/5 + 3/10",
+          "right": "7/10"
+        },
+        {
+          "left": "1 - 3/8",
+          "right": "5/8"
+        }
+      ],
+      "explanation": "1/4+2/4=3/4; 5/6-2/6=3/6=1/2; 4/10+3/10=7/10; 8/8-3/8=5/8."
+    },
+    {
+      "id": "l4_c3_tta_sx_020",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange the fractions in ASCENDING order (separated by comma and space):",
+      "items": [
+        "7/8",
+        "3/4",
+        "1/2",
+        "5/8"
+      ],
+      "answer": "1/2, 5/8, 3/4, 7/8",
+      "explanation": "1/2 = 4/8 < 5/8 < 3/4 = 6/8 < 7/8."
+    },
+    {
+      "id": "l4_c3_tta_sx_021",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange the words to make a correct math question:",
+      "items": [
+        "two",
+        "is",
+        "the",
+        "What",
+        "average",
+        "of",
+        "numbers?",
+        "these"
+      ],
+      "answer": "What is the average of these two numbers?",
+      "explanation": "'What is the average of these two numbers?'"
+    },
+    {
+      "id": "l4_c3_a_tn_229",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Where are you from? - I'm from ___.",
+      "options": [
+        "Japan",
+        "Japanese",
+        "American",
+        "Australian"
+      ],
+      "answer": 0,
+      "explanation": "'from' đi với tên quốc gia ('Japan'), không đi với quốc tịch."
+    },
+    {
+      "id": "l4_c3_a_tn_230",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What time do you go to bed? - I go to bed ___ nine thirty.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "answer": 1,
+      "explanation": "Trước giờ cụ thể dùng giới từ 'at'."
+    },
+    {
+      "id": "l4_c3_a_tn_231",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What day is it today? - It's ___.",
+      "options": [
+        "May",
+        "morning",
+        "Wednesday",
+        "summer"
+      ],
+      "answer": 2,
+      "explanation": "'What day is it today?' hỏi thứ trong tuần -> 'Wednesday'."
+    },
+    {
+      "id": "l4_c3_a_tn_232",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "When's your birthday? - It's on the ___ of October.",
+      "options": [
+        "twelve",
+        "two",
+        "twenty",
+        "twelfth"
+      ],
+      "answer": 3,
+      "explanation": "Ngày trong tháng dùng số thứ tự: 'the twelfth of October'."
+    },
+    {
+      "id": "l4_c3_a_tn_233",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Can your brother ride a bike? - Yes, ___.",
+      "options": [
+        "he can",
+        "he does",
+        "he is",
+        "she can"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi 'Can your brother...?' trả lời 'Yes, he can.'"
+    },
+    {
+      "id": "l4_c3_a_tn_234",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Where is the bakery? - It's ___ the bookshop and the cinema.",
+      "options": [
+        "next",
+        "between",
+        "opposite to",
+        "behind of"
+      ],
+      "answer": 1,
+      "explanation": "Cấu trúc 'between A and B' (ở giữa A và B)."
+    },
+    {
+      "id": "l4_c3_a_tn_235",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What subjects do you have today? - I have Maths and ___.",
+      "options": [
+        "classroom",
+        "Monday",
+        "Science",
+        "teacher"
+      ],
+      "answer": 2,
+      "explanation": "'Science' là môn học."
+    },
+    {
+      "id": "l4_c3_a_tn_236",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the odd one out:",
+      "options": [
+        "nurse",
+        "farmer",
+        "driver",
+        "hospital"
+      ],
+      "answer": 3,
+      "explanation": "'hospital' là nơi làm việc; các từ còn lại là nghề nghiệp."
+    },
+    {
+      "id": "l4_c3_a_tn_237",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Where were you yesterday afternoon? - I ___ at the swimming pool.",
+      "options": [
+        "was",
+        "am",
+        "were",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "Thì quá khứ đơn với chủ ngữ 'I' dùng 'was'."
+    },
+    {
+      "id": "l4_c3_a_tn_238",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "What did Mai do last Sunday? - She ___ her grandparents in the countryside.",
+      "options": [
+        "visit",
+        "visited",
+        "visits",
+        "visiting"
+      ],
+      "answer": 1,
+      "explanation": "Có 'last Sunday' nên động từ chia ở quá khứ đơn: 'visited'."
+    },
+    {
+      "id": "l4_c3_a_tn_239",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "What does your father look like? - He is ___ and slim.",
+      "options": [
+        "friendly",
+        "kind",
+        "tall",
+        "clever"
+      ],
+      "answer": 2,
+      "explanation": "'What does ... look like?' hỏi về ngoại hình -> 'tall and slim'."
+    },
+    {
+      "id": "l4_c3_a_tn_240",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "How much ___ these blue jeans? - They're 250,000 dong.",
+      "options": [
+        "is",
+        "does",
+        "do",
+        "are"
+      ],
+      "answer": 3,
+      "explanation": "'jeans' luôn ở dạng số nhiều nên dùng 'are'."
+    },
+    {
+      "id": "l4_c3_a_tn_241",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Why do you want to go to the bookshop? - ___ I want to buy some comic books.",
+      "options": [
+        "Because",
+        "But",
+        "So",
+        "And"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi 'Why...?' trả lời bằng 'Because...'."
+    },
+    {
+      "id": "l4_c3_a_tn_242",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "My sister is a ___. She works in a primary school.",
+      "options": [
+        "cook",
+        "teacher",
+        "pilot",
+        "doctor"
+      ],
+      "answer": 1,
+      "explanation": "Làm việc ở trường tiểu học ('primary school') là 'teacher'."
+    },
+    {
+      "id": "l4_c3_a_tn_243",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Would you like some orange juice? - ___, please.",
+      "options": [
+        "Yes, I am",
+        "No, I don't",
+        "Yes, please",
+        "Yes, I do"
+      ],
+      "answer": 2,
+      "explanation": "Đáp lại lời mời lịch sự 'Would you like...?' dùng 'Yes, please.'"
+    },
+    {
+      "id": "l4_c3_a_tn_244",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "What's the weather like in Ha Noi today? - It's ___ and windy.",
+      "options": [
+        "cloud",
+        "sun",
+        "rain",
+        "cloudy"
+      ],
+      "answer": 3,
+      "explanation": "Sau 'It's' cần tính từ chỉ thời tiết: 'cloudy'."
+    },
+    {
+      "id": "l4_c3_a_tn_245",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the CORRECT sentence:",
+      "options": [
+        "My brother goes to school on foot every day.",
+        "My brother go to school by foot every day.",
+        "My brother going to school on foot every day.",
+        "My brother goes to school in foot every day."
+      ],
+      "answer": 0,
+      "explanation": "'My brother' (ngôi thứ 3 số ít) đi với 'goes', và đi bộ là 'on foot'."
+    },
+    {
+      "id": "l4_c3_a_tn_246",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which sentence has the SAME meaning as 'My mother is taller than my aunt.'?",
+      "options": [
+        "My aunt is taller than my mother.",
+        "My aunt is shorter than my mother.",
+        "My mother is as tall as my aunt.",
+        "My aunt is the tallest."
+      ],
+      "answer": 1,
+      "explanation": "Mẹ cao hơn cô/dì đồng nghĩa với cô/dì thấp hơn mẹ ('shorter than')."
+    },
+    {
+      "id": "l4_c3_a_tn_247",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the underlined mistake: 'We (A) go to (B) the zoo (C) with our friends (D) yesterday.'",
+      "options": [
+        "with",
+        "the",
+        "go",
+        "yesterday"
+      ],
+      "answer": 2,
+      "explanation": "Có 'yesterday' nên động từ 'go' phải sửa thành 'went'."
+    },
+    {
+      "id": "l4_c3_a_tn_248",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which word has a DIFFERENT stress or vowel sound? Find the odd pronunciation for the 'oo' part:",
+      "options": [
+        "book",
+        "cook",
+        "foot",
+        "moon"
+      ],
+      "answer": 3,
+      "explanation": "'moon' phát âm là /uː/, còn 'book, cook, foot' phát âm là /ʊ/."
+    },
+    {
+      "id": "l4_c3_a_tn_249",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Nam gets up at 6:00. He has breakfast at 6:30 and goes to school at 7:00. His first lesson starts at 7:30.' How long does it take from breakfast to his first lesson?",
+      "options": [
+        "1 hour",
+        "45 minutes",
+        "30 minutes",
+        "1 hour 30 minutes"
+      ],
+      "answer": 0,
+      "explanation": "Từ 6:30 đến 7:30 là 1 giờ ('1 hour')."
+    },
+    {
+      "id": "l4_c3_a_tn_250",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which question is used to ask about someone's job?",
+      "options": [
+        "Where does your uncle work?",
+        "What does your uncle do?",
+        "What does your uncle look like?",
+        "How old is your uncle?"
+      ],
+      "answer": 1,
+      "explanation": "'What does ... do?' dùng để hỏi nghề nghiệp."
+    },
+    {
+      "id": "l4_c3_a_tn_251",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Look at the sign 'NO SWIMMING'. What does it mean?",
+      "options": [
+        "You can swim here.",
+        "You should swim fast.",
+        "You mustn't swim here.",
+        "Swimming is free here."
+      ],
+      "answer": 2,
+      "explanation": "'NO SWIMMING' nghĩa là cấm bơi ở đây ('mustn't swim here')."
+    },
+    {
+      "id": "l4_c3_a_tn_252",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the best response: 'Excuse me, how can I get to the post office?'",
+      "options": [
+        "It's on Sunday.",
+        "Yes, I like the post office.",
+        "I'm going to the post office.",
+        "Go straight ahead and turn left."
+      ],
+      "answer": 3,
+      "explanation": "Trả lời câu hỏi chỉ đường: 'Go straight ahead and turn left.'"
+    },
+    {
+      "id": "l4_c3_a_chon_077",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words that are DRINKS:",
+      "options": [
+        "lemonade",
+        "milk tea",
+        "sandwich",
+        "mineral water"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "lemonade, milk tea, mineral water là đồ uống; sandwich là đồ ăn."
+    },
+    {
+      "id": "l4_c3_a_chon_078",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words describing JOBS:",
+      "options": [
+        "policeman",
+        "factory",
+        "architect",
+        "dentist"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "policeman, architect, dentist là nghề nghiệp; factory là nhà máy."
+    },
+    {
+      "id": "l4_c3_a_chon_079",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL irregular PAST TENSE verbs:",
+      "options": [
+        "went",
+        "played",
+        "saw",
+        "took"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "went (go), saw (see), took (take) là động từ quá khứ bất quy tắc; played thêm -ed."
+    },
+    {
+      "id": "l4_c3_a_chon_080",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL words used to describe WEATHER:",
+      "options": [
+        "sunny",
+        "stormy",
+        "foggy",
+        "noisy"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "sunny, stormy, foggy tả thời tiết; noisy nghĩa là ồn ào."
+    },
+    {
+      "id": "l4_c3_a_chon_081",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL grammatically CORRECT sentences:",
+      "options": [
+        "She has English on Tuesdays and Thursdays.",
+        "They was at the beach last weekend.",
+        "What time does your father go to work?",
+        "I didn't went to the cinema yesterday."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Câu 2 sai 'was' (phải là 'were'); câu 4 sai 'didn't went' (phải là 'didn't go')."
+    },
+    {
+      "id": "l4_c3_a_chon_082",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL pairs of ANTONYMS (từ trái nghĩa):",
+      "options": [
+        "tall - short",
+        "big - large",
+        "young - old",
+        "fast - slow"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "'big - large' là từ đồng nghĩa; các cặp còn lại là từ trái nghĩa."
+    },
+    {
+      "id": "l4_c3_a_chon_083",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL sentences using prepositions CORRECTLY:",
+      "options": [
+        "The bakery is opposite the park.",
+        "We have IT in Friday morning.",
+        "Turn right at the corner.",
+        "My birthday is on July."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'Friday morning' dùng 'on'; tháng 'July' dùng 'in'."
+    },
+    {
+      "id": "l4_c3_a_chon_084",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL questions asking about PAST events:",
+      "options": [
+        "Where were you last night?",
+        "What did you do at the party?",
+        "Are you watching TV now?",
+        "Did she visit Hue last summer?"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Các câu có 'were', 'did' hỏi về sự việc trong quá khứ."
+    },
+    {
+      "id": "l4_c3_a_dt_115",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Fill in the nationality: 'Linda is from England. She is ___.' (1 word)",
+      "answer": "English",
+      "acceptedAnswers": [
+        "English"
+      ],
+      "explanation": "Quốc tịch của người nước Anh (England) là 'English'."
+    },
+    {
+      "id": "l4_c3_a_dt_116",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the missing month: 'January, February, ___, April' (1 word)",
+      "answer": "March",
+      "acceptedAnswers": [
+        "March"
+      ],
+      "explanation": "Tháng 3 là 'March'."
+    },
+    {
+      "id": "l4_c3_a_dt_117",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Fill in one word: 'What ___ is it? - It's a quarter past seven.' (1 word)",
+      "answer": "time",
+      "acceptedAnswers": [
+        "time"
+      ],
+      "explanation": "Câu hỏi giờ: 'What time is it?'"
+    },
+    {
+      "id": "l4_c3_a_dt_118",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Fill in one preposition: 'My school is ___ to the post office.' (1 word)",
+      "answer": "next",
+      "acceptedAnswers": [
+        "next"
+      ],
+      "explanation": "Cụm giới từ 'next to' (bên cạnh)."
+    },
+    {
+      "id": "l4_c3_a_dt_119",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the past tense of 'go': 'Last summer, my family ___ to Da Nang.' (1 word)",
+      "answer": "went",
+      "acceptedAnswers": [
+        "went"
+      ],
+      "explanation": "Quá khứ của 'go' là 'went'."
+    },
+    {
+      "id": "l4_c3_a_dt_120",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in the comparative form of 'big': 'An elephant is ___ than a monkey.' (1 word)",
+      "answer": "bigger",
+      "acceptedAnswers": [
+        "bigger"
+      ],
+      "explanation": "So sánh hơn của 'big' là 'bigger' (gấp đôi phụ âm g)."
+    },
+    {
+      "id": "l4_c3_a_dt_121",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in one word: 'A doctor works in a ___.' (1 word)",
+      "answer": "hospital",
+      "acceptedAnswers": [
+        "hospital"
+      ],
+      "explanation": "Bác sĩ làm việc trong bệnh viện ('hospital')."
+    },
+    {
+      "id": "l4_c3_a_dt_122",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in one word: 'What's your favourite ___? - I like chicken and rice.' (1 word)",
+      "answer": "food",
+      "acceptedAnswers": [
+        "food"
+      ],
+      "explanation": "Hỏi món ăn yêu thích: 'What's your favourite food?'"
+    },
+    {
+      "id": "l4_c3_a_dt_123",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the plural form of 'child': 'There are twenty ___ in the playground.' (1 word)",
+      "answer": "children",
+      "acceptedAnswers": [
+        "children"
+      ],
+      "explanation": "Số nhiều bất quy tắc của 'child' là 'children'."
+    },
+    {
+      "id": "l4_c3_a_dt_124",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in the missing verb: 'Tom ___ born in 2015.' (1 word)",
+      "answer": "was",
+      "acceptedAnswers": [
+        "was"
+      ],
+      "explanation": "'was born' nghĩa là được sinh ra (chủ ngữ số ít 'Tom')."
+    },
+    {
+      "id": "l4_c3_a_dt_125",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the ordinal number for 'twenty-one': 'It's on the ___ of May.' (no hyphen or with hyphen)",
+      "answer": "twenty-first",
+      "acceptedAnswers": [
+        "twenty-first",
+        "21st"
+      ],
+      "explanation": "Số thứ tự của 21 là 'twenty-first' (21st)."
+    },
+    {
+      "id": "l4_c3_a_dt_126",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in one word: 'I want to buy some stamps, so I am going to the ___ office.' (1 word)",
+      "answer": "post",
+      "acceptedAnswers": [
+        "post"
+      ],
+      "explanation": "Mua tem ở bưu điện ('post office')."
+    },
+    {
+      "id": "l4_c3_a_noi_077",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each country with its nationality:",
+      "pairs": [
+        {
+          "left": "Viet Nam",
+          "right": "Vietnamese"
+        },
+        {
+          "left": "Malaysia",
+          "right": "Malaysian"
+        },
+        {
+          "left": "Thailand",
+          "right": "Thai"
+        },
+        {
+          "left": "Singapore",
+          "right": "Singaporean"
+        }
+      ],
+      "explanation": "Tên quốc gia và quốc tịch tương ứng."
+    },
+    {
+      "id": "l4_c3_a_noi_078",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each job with its workplace:",
+      "pairs": [
+        {
+          "left": "teacher",
+          "right": "school"
+        },
+        {
+          "left": "nurse",
+          "right": "hospital"
+        },
+        {
+          "left": "farmer",
+          "right": "farm"
+        },
+        {
+          "left": "worker",
+          "right": "factory"
+        }
+      ],
+      "explanation": "Nghề nghiệp và nơi làm việc tương ứng."
+    },
+    {
+      "id": "l4_c3_a_noi_079",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each question with its suitable answer:",
+      "pairs": [
+        {
+          "left": "What time do you get up?",
+          "right": "At six o'clock."
+        },
+        {
+          "left": "When's your birthday?",
+          "right": "It's in August."
+        },
+        {
+          "left": "Where were you yesterday?",
+          "right": "I was at home."
+        },
+        {
+          "left": "How much is this T-shirt?",
+          "right": "It's 90,000 dong."
+        }
+      ],
+      "explanation": "Ghép câu hỏi với câu trả lời phù hợp."
+    },
+    {
+      "id": "l4_c3_a_noi_080",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each present verb with its past form:",
+      "pairs": [
+        {
+          "left": "go",
+          "right": "went"
+        },
+        {
+          "left": "eat",
+          "right": "ate"
+        },
+        {
+          "left": "drink",
+          "right": "drank"
+        },
+        {
+          "left": "see",
+          "right": "saw"
+        }
+      ],
+      "explanation": "Các động từ bất quy tắc thì quá khứ đơn."
+    },
+    {
+      "id": "l4_c3_a_noi_081",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each place with the activity you do there:",
+      "pairs": [
+        {
+          "left": "bakery",
+          "right": "buy some bread"
+        },
+        {
+          "left": "pharmacy",
+          "right": "buy some medicine"
+        },
+        {
+          "left": "cinema",
+          "right": "see a film"
+        },
+        {
+          "left": "zoo",
+          "right": "see the animals"
+        }
+      ],
+      "explanation": "Ghép địa điểm với hoạt động tương ứng."
+    },
+    {
+      "id": "l4_c3_a_noi_082",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each animal with its description:",
+      "pairs": [
+        {
+          "left": "kangaroo",
+          "right": "can jump very high"
+        },
+        {
+          "left": "elephant",
+          "right": "has a long trunk"
+        },
+        {
+          "left": "giraffe",
+          "right": "has a very long neck"
+        },
+        {
+          "left": "penguin",
+          "right": "lives in cold places and swims well"
+        }
+      ],
+      "explanation": "Đặc điểm nhận dạng các loài động vật."
+    },
+    {
+      "id": "l4_c3_a_noi_083",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each English sentence with its Vietnamese meaning:",
+      "pairs": [
+        {
+          "left": "Go straight ahead and turn right.",
+          "right": "Đi thẳng về phía trước rồi rẽ phải."
+        },
+        {
+          "left": "What did you do at the festival?",
+          "right": "Bạn đã làm gì ở lễ hội?"
+        },
+        {
+          "left": "My sister has long black hair.",
+          "right": "Chị gái tôi có mái tóc đen dài."
+        },
+        {
+          "left": "I'd like some beef and rice, please.",
+          "right": "Cho tôi ít thịt bò và cơm nhé."
+        }
+      ],
+      "explanation": "Ghép câu tiếng Anh với nghĩa tiếng Việt chính xác."
+    },
+    {
+      "id": "l4_c3_a_noi_084",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each comparative phrase with its opposite:",
+      "pairs": [
+        {
+          "left": "taller than",
+          "right": "shorter than"
+        },
+        {
+          "left": "older than",
+          "right": "younger than"
+        },
+        {
+          "left": "bigger than",
+          "right": "smaller than"
+        },
+        {
+          "left": "cheaper than",
+          "right": "more expensive than"
+        }
+      ],
+      "explanation": "Các cặp so sánh hơn trái nghĩa nhau."
+    },
+    {
+      "id": "l4_c3_a_sx_077",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "from",
+        "is",
+        "Australia.",
+        "My",
+        "new",
+        "friend"
+      ],
+      "answer": "My new friend is from Australia.",
+      "explanation": "'My new friend is from Australia.'"
+    },
+    {
+      "id": "l4_c3_a_sx_078",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange into a question:",
+      "items": [
+        "do",
+        "time",
+        "have",
+        "What",
+        "you",
+        "breakfast?"
+      ],
+      "answer": "What time do you have breakfast?",
+      "explanation": "'What time do you have breakfast?'"
+    },
+    {
+      "id": "l4_c3_a_sx_079",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "on",
+        "Maths",
+        "We",
+        "Mondays",
+        "Fridays.",
+        "have",
+        "and"
+      ],
+      "answer": "We have Maths on Mondays and Fridays.",
+      "explanation": "'We have Maths on Mondays and Fridays.'"
+    },
+    {
+      "id": "l4_c3_a_sx_080",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a question:",
+      "items": [
+        "your",
+        "does",
+        "What",
+        "uncle",
+        "look",
+        "like?"
+      ],
+      "answer": "What does your uncle look like?",
+      "explanation": "'What does your uncle look like?'"
+    },
+    {
+      "id": "l4_c3_a_sx_081",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "the",
+        "visited",
+        "last",
+        "They",
+        "aquarium",
+        "weekend."
+      ],
+      "answer": "They visited the aquarium last weekend.",
+      "explanation": "'They visited the aquarium last weekend.'"
+    },
+    {
+      "id": "l4_c3_a_sx_082",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a question:",
+      "items": [
+        "you",
+        "to",
+        "Why",
+        "do",
+        "want",
+        "to",
+        "go",
+        "the",
+        "bakery?"
+      ],
+      "answer": "Why do you want to go to the bakery?",
+      "explanation": "'Why do you want to go to the bakery?'"
+    },
+    {
+      "id": "l4_c3_a_sx_083",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "The",
+        "opposite",
+        "supermarket",
+        "is",
+        "the",
+        "bus",
+        "stop."
+      ],
+      "answer": "The supermarket is opposite the bus stop.",
+      "explanation": "'The supermarket is opposite the bus stop.'"
+    },
+    {
+      "id": "l4_c3_a_sx_084",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange into a sentence:",
+      "items": [
+        "is",
+        "more",
+        "than",
+        "The",
+        "jacket",
+        "expensive",
+        "the",
+        "cap."
+      ],
+      "answer": "The jacket is more expensive than the cap.",
+      "explanation": "'The jacket is more expensive than the cap.'"
     }
   ]
 }
