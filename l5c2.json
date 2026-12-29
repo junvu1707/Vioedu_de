@@ -3,25 +3,25 @@
   "grade": 5,
   "round": "c2",
   "roundName": "Vòng cấp Trường – Lớp 5",
-  "totalQuestions": 720,
+  "totalQuestions": 960,
   "summary": {
     "bySubject": {
-      "t": 144,
-      "v": 120,
-      "tta": 96,
-      "a": 360
+      "t": 192,
+      "v": 160,
+      "tta": 128,
+      "a": 480
     },
     "byType": {
-      "tn": 288,
-      "chon": 108,
-      "dt": 156,
-      "noi": 84,
-      "sx": 84
+      "tn": 384,
+      "chon": 144,
+      "dt": 208,
+      "noi": 112,
+      "sx": 112
     },
     "byLevel": {
-      "NB-TH": 192,
-      "VD": 283,
-      "VDC": 245
+      "NB-TH": 256,
+      "VD": 375,
+      "VDC": 329
     }
   },
   "questions": [
@@ -11866,6 +11866,3969 @@
       ],
       "answer": "Next summer, we will visit the old buildings in Hue.",
       "explanation": "Time expression + subject + will + base verb + object + place."
+    },
+    {
+      "id": "l5_c2_t_tn_061",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số thập phân gồm 34 đơn vị, 5 phần trăm và 8 phần nghìn được viết là:",
+      "options": [
+        "34,058",
+        "34,58",
+        "34,508",
+        "340,58"
+      ],
+      "answer": 0,
+      "explanation": "34 đơn vị, 0 phần mười, 5 phần trăm, 8 phần nghìn viết là 34,058."
+    },
+    {
+      "id": "l5_c2_t_tn_062",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tính nhẩm: 14,25 × 100 = ?",
+      "options": [
+        "142,5",
+        "1425",
+        "0,1425",
+        "14 250"
+      ],
+      "answer": 1,
+      "explanation": "Nhân một số thập phân với 100 ta chuyển dấu phẩy sang phải 2 chữ số: 1425."
+    },
+    {
+      "id": "l5_c2_t_tn_063",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Một hình tam giác có độ dài đáy 12 cm và chiều cao 7 cm. Diện tích hình tam giác đó là:",
+      "options": [
+        "84 cm²",
+        "19 cm²",
+        "42 cm²",
+        "38 cm²"
+      ],
+      "answer": 2,
+      "explanation": "Diện tích tam giác: (12 × 7) : 2 = 42 cm²."
+    },
+    {
+      "id": "l5_c2_t_tn_064",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Một hình thang có đáy lớn 18 cm, đáy bé 12 cm và chiều cao 9 cm. Diện tích hình thang đó là:",
+      "options": [
+        "270 cm²",
+        "162 cm²",
+        "108 cm²",
+        "135 cm²"
+      ],
+      "answer": 3,
+      "explanation": "Diện tích hình thang: (18 + 12) × 9 : 2 = 135 cm²."
+    },
+    {
+      "id": "l5_c2_t_tn_065",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính: 8,4 × 2,5 = ?",
+      "options": [
+        "21",
+        "20,1",
+        "21,5",
+        "18,9"
+      ],
+      "answer": 0,
+      "explanation": "8,4 × 2,5 = 21."
+    },
+    {
+      "id": "l5_c2_t_tn_066",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm x biết: x × 4,5 = 27",
+      "options": [
+        "0,6",
+        "6",
+        "12,15",
+        "60"
+      ],
+      "answer": 1,
+      "explanation": "x = 27 : 4,5 = 6."
+    },
+    {
+      "id": "l5_c2_t_tn_067",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Một người đi xe đạp trong 2 giờ đi được 27 km. Với vận tốc đó, trong 3 giờ người đó đi được bao nhiêu ki-lô-mét?",
+      "options": [
+        "42 km",
+        "39 km",
+        "40,5 km",
+        "36,5 km"
+      ],
+      "answer": 2,
+      "explanation": "Trong 1 giờ đi được: 27 : 2 = 13,5 km. Trong 3 giờ đi được: 13,5 × 3 = 40,5 km."
+    },
+    {
+      "id": "l5_c2_t_tn_068",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Tính tổng dãy phân số quy luật: S = 1/(1×2) + 1/(2×3) + 1/(3×4) + ... + 1/(9×10)",
+      "options": [
+        "10/11",
+        "1/10",
+        "8/9",
+        "9/10"
+      ],
+      "answer": 3,
+      "explanation": "S = (1 - 1/2) + (1/2 - 1/3) + ... + (1/9 - 1/10) = 1 - 1/10 = 9/10."
+    },
+    {
+      "id": "l5_c2_t_tn_069",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Một cửa hàng có 2,4 tấn gạo. Ngày đầu bán 3/8 số gạo, ngày thứ hai bán 0,5 tấn gạo. Hỏi cửa hàng còn lại bao nhiêu ki-lô-gam gạo?",
+      "options": [
+        "1000 kg",
+        "1100 kg",
+        "900 kg",
+        "1200 kg"
+      ],
+      "answer": 0,
+      "explanation": "2,4 tấn = 2400 kg; 0,5 tấn = 500 kg. Ngày đầu bán: 2400 × 3/8 = 900 kg. Còn lại: 2400 - 900 - 500 = 1000 kg."
+    },
+    {
+      "id": "l5_c2_t_tn_070",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Một thửa ruộng hình thang có tổng hai đáy là 120 m, chiều cao bằng 2/5 tổng hai đáy. Trung bình cứ 100 m² thu hoạch được 65 kg thóc. Hỏi cả thửa ruộng thu hoạch được bao nhiêu tạ thóc?",
+      "options": [
+        "187,2 tạ",
+        "18,72 tạ",
+        "1,872 tạ",
+        "15,6 tạ"
+      ],
+      "answer": 1,
+      "explanation": "Chiều cao: 120 × 2/5 = 48 m. Diện tích: 120 × 48 : 2 = 2880 m². Số thóc: 2880 : 100 × 65 = 1872 kg = 18,72 tạ."
+    },
+    {
+      "id": "l5_c2_t_chon_025",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các số thập phân bằng nhau:",
+      "options": [
+        "6,08",
+        "6,080",
+        "6,80",
+        "6,0800"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Thêm chữ số 0 vào bên phải phần thập phân không làm thay đổi giá trị; còn 6,80 ≠ 6,08."
+    },
+    {
+      "id": "l5_c2_t_chon_026",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các biểu thức có giá trị bằng 7,5:",
+      "options": [
+        "15 : 2",
+        "2,5 × 3",
+        "30 × 0,25",
+        "10 - 3,5"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "15 : 2 = 7,5; 2,5 × 3 = 7,5; 30 × 0,25 = 7,5; còn 10 - 3,5 = 6,5."
+    },
+    {
+      "id": "l5_c2_t_chon_027",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các cách viết đúng giá trị của 3 ha 450 m²:",
+      "options": [
+        "30 450 m²",
+        "3,045 ha",
+        "3,45 ha",
+        "304,5 dam²"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "3 ha 450 m² = 30 450 m² = 3,045 ha = 304,5 dam² (vì 1 dam² = 100 m²)."
+    },
+    {
+      "id": "l5_c2_t_chon_028",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Một hình tam giác vuông có hai cạnh góc vuông dài 1,5 m và 0,8 m. Chọn TẤT CẢ các khẳng định đúng:",
+      "options": [
+        "Diện tích tam giác là 0,6 m²",
+        "Diện tích tam giác là 60 dm²",
+        "Diện tích tam giác là 1,2 m²",
+        "Nếu gấp đôi cả hai cạnh góc vuông thì diện tích tăng 4 lần"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "S = (1,5 × 0,8) : 2 = 0,6 m² = 60 dm². Gấp đôi mỗi cạnh thì S tăng 2 × 2 = 4 lần."
+    },
+    {
+      "id": "l5_c2_t_dt_037",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Viết số thập phân thích hợp: 7 m 25 cm = ... m. (Chỉ điền số)",
+      "answer": "7,25",
+      "acceptedAnswers": [
+        "7,25",
+        "7.25"
+      ],
+      "explanation": "7 m 25 cm = 7,25 m."
+    },
+    {
+      "id": "l5_c2_t_dt_038",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính: 36,72 : 4,5 = ? (Chỉ điền số)",
+      "answer": "8,16",
+      "acceptedAnswers": [
+        "8,16",
+        "8.16"
+      ],
+      "explanation": "36,72 : 4,5 = 8,16."
+    },
+    {
+      "id": "l5_c2_t_dt_039",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tìm y biết: y : 0,5 + y × 8 = 64. (Chỉ điền số)",
+      "answer": "6,4",
+      "acceptedAnswers": [
+        "6,4",
+        "6.4"
+      ],
+      "explanation": "y : 0,5 = y × 2. Vậy y × (2 + 8) = 64 -> y × 10 = 64 -> y = 6,4."
+    },
+    {
+      "id": "l5_c2_t_dt_040",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Một hình thang có diện tích 216 cm², chiều cao 12 cm và đáy bé bằng 4/5 đáy lớn. Tính độ dài đáy lớn theo cm. (Chỉ điền số)",
+      "answer": "20",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "explanation": "Tổng hai đáy: 216 × 2 : 12 = 36 cm. Tổng số phần: 4 + 5 = 9 phần. Đáy lớn: 36 : 9 × 5 = 20 cm."
+    },
+    {
+      "id": "l5_c2_t_dt_041",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Mua 5 quyển vở hết 42 500 đồng. Hỏi mua 12 quyển vở như thế hết bao nhiêu tiền (đơn vị đồng)? (Chỉ điền số)",
+      "answer": "102000",
+      "acceptedAnswers": [
+        "102000",
+        "102 000"
+      ],
+      "explanation": "Giá 1 quyển: 42 500 : 5 = 8 500 đồng. Giá 12 quyển: 8 500 × 12 = 102 000 đồng."
+    },
+    {
+      "id": "l5_c2_t_dt_042",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tính giá trị biểu thức: 1/(2×3) + 1/(3×4) + 1/(4×5) + 1/(5×6). (Điền phân số tối giản dạng a/b)",
+      "answer": "1/3",
+      "acceptedAnswers": [
+        "1/3"
+      ],
+      "explanation": "1/2 - 1/3 + 1/3 - 1/4 + 1/4 - 1/5 + 1/5 - 1/6 = 1/2 - 1/6 = 2/6 = 1/3."
+    },
+    {
+      "id": "l5_c2_t_noi_013",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi số thập phân ở cột trái với phân số tối giản tương ứng ở cột phải:",
+      "pairs": [
+        {
+          "left": "0,4",
+          "right": "2/5"
+        },
+        {
+          "left": "0,125",
+          "right": "1/8"
+        },
+        {
+          "left": "0,35",
+          "right": "7/20"
+        },
+        {
+          "left": "1,25",
+          "right": "5/4"
+        }
+      ],
+      "explanation": "Chuyển số thập phân thành phân số rồi rút gọn."
+    },
+    {
+      "id": "l5_c2_t_noi_014",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi phép tính số thập phân ở cột trái với kết quả đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "3,6 × 0,5",
+          "right": "1,8"
+        },
+        {
+          "left": "4,5 : 0,5",
+          "right": "9"
+        },
+        {
+          "left": "2,4 × 0,25",
+          "right": "0,6"
+        },
+        {
+          "left": "1,5 : 0,1",
+          "right": "15"
+        }
+      ],
+      "explanation": "Nhân với 0,5 là chia 2; chia cho 0,5 là nhân 2; nhân 0,25 là chia 4."
+    },
+    {
+      "id": "l5_c2_t_sx_013",
+      "subject": "t",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các số đo sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
+      "items": [
+        "2,05 ha",
+        "25 000 m²",
+        "2 ha 50 m²",
+        "2,15 ha"
+      ],
+      "answer": "2 ha 50 m²; 2,05 ha; 2,15 ha; 25 000 m²",
+      "explanation": "Đổi ra m²: 20 050 m² < 20 500 m² < 21 500 m² < 25 000 m²."
+    },
+    {
+      "id": "l5_c2_t_sx_014",
+      "subject": "t",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Xếp kết quả các biểu thức sau theo thứ tự TỪ LỚN ĐẾN BÉ:",
+      "items": [
+        "4,8 : 0,4",
+        "3,5 × 4",
+        "15,2 - 2,7",
+        "6,5 + 4,9"
+      ],
+      "answer": "3,5 × 4; 15,2 - 2,7; 4,8 : 0,4; 6,5 + 4,9",
+      "explanation": "Giá trị lần lượt: 14 > 12,5 > 12 > 11,4."
+    },
+    {
+      "id": "l5_c2_v_tn_049",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
+      "options": [
+        "trắp bút",
+        "chấp bút",
+        "chắp bút",
+        "trấp bút"
+      ],
+      "answer": 2,
+      "explanation": "'chắp bút' (viết, soạn thảo) viết là 'chắp bút'."
+    },
+    {
+      "id": "l5_c2_v_tn_050",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào dưới đây là ĐẠI TỪ thay thế?",
+      "options": [
+        "học sinh",
+        "lắng nghe",
+        "chăm chỉ",
+        "thế"
+      ],
+      "answer": 3,
+      "explanation": "'thế' là đại từ dùng để thay thế cho hoạt động, tính chất hoặc sự việc."
+    },
+    {
+      "id": "l5_c2_v_tn_051",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Cặp kết từ trong câu: \"Không những Lan học giỏi mà bạn ấy còn hát rất hay.\" biểu thị quan hệ gì?",
+      "options": [
+        "Tăng tiến",
+        "Tương phản",
+        "Nguyên nhân – kết quả",
+        "Giả thiết – kết quả"
+      ],
+      "answer": 0,
+      "explanation": "Cặp kết từ 'Không những ... mà ... còn ...' biểu thị quan hệ tăng tiến."
+    },
+    {
+      "id": "l5_c2_v_tn_052",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Thành ngữ nào nói về sự đoàn kết, gắn bó?",
+      "options": [
+        "Nước đến chân mới nhảy",
+        "Đồng tâm hiệp lực",
+        "Đứng núi này trông núi nọ",
+        "Ếch ngồi đáy giếng"
+      ],
+      "answer": 1,
+      "explanation": "'Đồng tâm hiệp lực' nghĩa là cùng một lòng, chung sức làm việc."
+    },
+    {
+      "id": "l5_c2_v_tn_053",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Dấu gạch ngang trong câu: \"— Cháu chào bà ạ! — Lan lễ phép nói.\" có tác dụng gì?",
+      "options": [
+        "Nối các từ ngữ trong một liên danh",
+        "Đánh dấu các ý liệt kê",
+        "Đánh dấu chỗ bắt đầu lời nói của nhân vật",
+        "Kết thúc câu cảm"
+      ],
+      "answer": 2,
+      "explanation": "Dấu gạch ngang đầu dòng dùng để đánh dấu lời nói trực tiếp của nhân vật."
+    },
+    {
+      "id": "l5_c2_v_tn_054",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trong khổ thơ: \"Nghe xao động nắng trưa / Nghe bàn chân đỡ mỏi / Nghe gọi về tuổi thơ\" (Xuân Quỳnh), biện pháp nghệ thuật nổi bật là gì?",
+      "options": [
+        "So sánh",
+        "Chơi chữ",
+        "Nói quá",
+        "Điệp ngữ"
+      ],
+      "answer": 3,
+      "explanation": "Điệp từ 'Nghe' được lặp lại ở đầu ba dòng thơ liên tiếp để nhấn mạnh cảm xúc."
+    },
+    {
+      "id": "l5_c2_v_tn_055",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Từ \"lá\" trong câu nào dưới đây mang nghĩa CHUYỂN?",
+      "options": [
+        "Em viết một lá thư gửi thăm ông bà.",
+        "Gió thổi làm lá bàng rơi đầy sân.",
+        "Mẹ hái lá chè xanh để nấu nước.",
+        "Sâu ăn thủng hết lá rau cải."
+      ],
+      "answer": 0,
+      "explanation": "'lá thư' mang nghĩa chuyển (vật mỏng, nhẹ giống hình chiếc lá)."
+    },
+    {
+      "id": "l5_c2_v_tn_056",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc đoạn văn: \"Mùa đông, cây bàng trút hết lá, chỉ còn những cành khẳng khiu vươn lên trời xám. Nhưng ẩn sâu trong lớp vỏ xù xì ấy là nhựa sống âm thầm chờ xuân sang.\" Ý chính của đoạn văn là gì?",
+      "options": [
+        "Cây bàng vào mùa đông rất yếu ớt và sắp chết.",
+        "Cây bàng tuy trụi lá mùa đông nhưng vẫn ấp ủ sức sống chờ mùa xuân.",
+        "Mùa đông trời rất lạnh và có tuyết rơi.",
+        "Lá bàng mùa đông có màu xanh biếc."
+      ],
+      "answer": 1,
+      "explanation": "Câu thứ hai nêu rõ nhựa sống vẫn âm thầm chờ xuân sang."
+    },
+    {
+      "id": "l5_c2_v_chon_025",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả:",
+      "options": [
+        "trau dồi",
+        "xáp nhập",
+        "cọ xát",
+        "độc giả"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "'trau dồi', 'cọ xát', 'độc giả' viết đúng; đúng phải là 'sáp nhập' (không viết 'xáp nhập')."
+    },
+    {
+      "id": "l5_c2_v_chon_026",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các câu ghép có quan hệ NGUYÊN NHÂN – KẾT QUẢ:",
+      "options": [
+        "Vì trời đổ mưa lớn nên trận bóng bị hoãn.",
+        "Tuy nhà nghèo nhưng Minh luôn học giỏi.",
+        "Do chủ quan nên đội bạn đã để thua.",
+        "Nếu em chăm chỉ thì kết quả sẽ tốt hơn."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'Vì ... nên ...' và 'Do ... nên ...' biểu thị quan hệ nguyên nhân – kết quả."
+    },
+    {
+      "id": "l5_c2_v_chon_027",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ đồng nghĩa với từ \"dũng cảm\":",
+      "options": [
+        "gan dạ",
+        "anh dũng",
+        "hèn nhát",
+        "can đảm"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "'gan dạ', 'anh dũng', 'can đảm' đều đồng nghĩa với 'dũng cảm'."
+    },
+    {
+      "id": "l5_c2_v_chon_028",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu sử dụng biện pháp nhân hóa:",
+      "options": [
+        "Bác đồng hồ cần mẫn đếm từng giây trôi qua.",
+        "Những giọt sương long lanh như hạt ngọc.",
+        "Chị mây trắng thong thả dạo chơi trên bầu trời.",
+        "Cánh đồng lúa rộng mênh mông."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Gọi đồng hồ là 'bác', mây là 'chị' và gán hành động của người là nhân hóa."
+    },
+    {
+      "id": "l5_c2_v_dt_025",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền tiếng còn thiếu vào thành ngữ: \"Chị ngã em ___.\" (Chỉ điền 1 tiếng)",
+      "answer": "nâng",
+      "acceptedAnswers": [
+        "nâng",
+        "Nâng"
+      ],
+      "explanation": "Thành ngữ: 'Chị ngã em nâng'."
+    },
+    {
+      "id": "l5_c2_v_dt_026",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Viết lại từ viết ĐÚNG chính tả trong ngoặc: (sáp nhập / xáp nhập) hai lớp học lại với nhau:",
+      "answer": "sáp nhập",
+      "acceptedAnswers": [
+        "sáp nhập",
+        "Sáp nhập"
+      ],
+      "explanation": "Từ chuẩn chính tả là 'sáp nhập'."
+    },
+    {
+      "id": "l5_c2_v_dt_027",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền dấu câu thích hợp vào chỗ trống để ngăn cách các vế trong câu ghép có cấu tạo phức tạp: \"Mùa xuân, cây cối đâm chồi nảy lộc___ mùa hạ, hoa phượng nở đỏ rực sân trường.\" (Chỉ điền ký hiệu dấu câu)",
+      "answer": ";",
+      "acceptedAnswers": [
+        ";"
+      ],
+      "explanation": "Dùng dấu chấm phẩy (;) để ngăn cách các vế câu ghép đẳng lập đã có dấu phẩy bên trong."
+    },
+    {
+      "id": "l5_c2_v_dt_028",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tìm cặp kết từ trong câu: \"Mặc dù đường xa nhưng các bạn vẫn đến lớp đầy đủ.\" (Ghi dạng: Từ1 - Từ2)",
+      "answer": "Mặc dù - nhưng",
+      "acceptedAnswers": [
+        "Mặc dù - nhưng",
+        "mặc dù - nhưng",
+        "Mặc dù... nhưng"
+      ],
+      "explanation": "Cặp kết từ biểu thị quan hệ tương phản là 'Mặc dù - nhưng'."
+    },
+    {
+      "id": "l5_c2_v_noi_013",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi từ viết đúng ở cột trái với nghĩa phù hợp ở cột phải:",
+      "pairs": [
+        {
+          "left": "độc giả",
+          "right": "người đọc sách, báo"
+        },
+        {
+          "left": "thính giả",
+          "right": "người nghe đài, nhạc"
+        },
+        {
+          "left": "bàng quan",
+          "right": "thờ ơ, đứng ngoài cuộc"
+        },
+        {
+          "left": "trau dồi",
+          "right": "rèn luyện cho tốt hơn"
+        }
+      ],
+      "explanation": "Nghĩa của các từ Hán Việt và từ dễ nhầm chính tả."
+    },
+    {
+      "id": "l5_c2_v_noi_014",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi câu ở cột trái với biện pháp tu từ tương ứng ở cột phải:",
+      "pairs": [
+        {
+          "left": "Mặt trời như quả cầu lửa.",
+          "right": "So sánh"
+        },
+        {
+          "left": "Chú gà trống cất tiếng gọi bình minh.",
+          "right": "Nhân hóa"
+        },
+        {
+          "left": "Đi một bước, nhìn một bước, nhớ một bước.",
+          "right": "Điệp ngữ"
+        },
+        {
+          "left": "Thân em vừa trắng lại vừa tròn.",
+          "right": "Ẩn dụ / đố vui"
+        }
+      ],
+      "explanation": "Nhận diện các biện pháp tu từ."
+    },
+    {
+      "id": "l5_c2_v_sx_013",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các cụm từ sau thành câu ghép tăng tiến:",
+      "items": [
+        "còn",
+        "Bạn Mai",
+        "chăm ngoan",
+        "không những",
+        "mà",
+        "học giỏi."
+      ],
+      "answer": "Bạn Mai không những chăm ngoan mà còn học giỏi.",
+      "explanation": "Cặp kết từ 'không những ... mà còn ...'."
+    },
+    {
+      "id": "l5_c2_v_sx_014",
+      "subject": "v",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các cụm từ sau thành câu ghép tương phản hoàn chỉnh:",
+      "items": [
+        "nhưng",
+        "Tuy",
+        "rất sớm.",
+        "nhà ở xa",
+        "Nam",
+        "vẫn đi học"
+      ],
+      "answer": "Tuy nhà ở xa nhưng Nam vẫn đi học rất sớm.",
+      "explanation": "Cặp kết từ 'Tuy ... nhưng ...'."
+    },
+    {
+      "id": "l5_c2_tta_tn_037",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which decimal is equal to 3/4?",
+      "options": [
+        "0.34",
+        "0.25",
+        "0.75",
+        "0.8"
+      ],
+      "answer": 2,
+      "explanation": "3 ÷ 4 = 0.75."
+    },
+    {
+      "id": "l5_c2_tta_tn_038",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Calculate: 4.5 + 3.75 = ?",
+      "options": [
+        "7.25",
+        "7.8",
+        "8.15",
+        "8.25"
+      ],
+      "answer": 3,
+      "explanation": "4.50 + 3.75 = 8.25."
+    },
+    {
+      "id": "l5_c2_tta_tn_039",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "A triangle has a base of 14 cm and a height of 9 cm. What is its area?",
+      "options": [
+        "63 cm²",
+        "126 cm²",
+        "23 cm²",
+        "46 cm²"
+      ],
+      "answer": 0,
+      "explanation": "Area = (14 × 9) / 2 = 63 cm²."
+    },
+    {
+      "id": "l5_c2_tta_tn_040",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "A trapezoid has two bases of 10 m and 16 m, and a height of 8 m. What is its area?",
+      "options": [
+        "208 m²",
+        "104 m²",
+        "128 m²",
+        "84 m²"
+      ],
+      "answer": 1,
+      "explanation": "Area = (10 + 16) × 8 / 2 = 104 m²."
+    },
+    {
+      "id": "l5_c2_tta_tn_041",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "The ratio of boys to girls in a club is 3 : 5. If there are 40 members in total, how many girls are there?",
+      "options": [
+        "15",
+        "24",
+        "25",
+        "16"
+      ],
+      "answer": 2,
+      "explanation": "Total parts: 3 + 5 = 8. Girls: 40 / 8 × 5 = 25."
+    },
+    {
+      "id": "l5_c2_tta_tn_042",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "A car travels 135 km in 2.5 hours. What is its average speed in km/h?",
+      "options": [
+        "52 km/h",
+        "48 km/h",
+        "56 km/h",
+        "54 km/h"
+      ],
+      "answer": 3,
+      "explanation": "Speed = 135 / 2.5 = 54 km/h."
+    },
+    {
+      "id": "l5_c2_tta_chon_013",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL expressions that equal 2.4:",
+      "options": [
+        "12 / 5",
+        "0.6 × 4",
+        "4.8 / 0.2",
+        "7.1 - 4.7"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "12/5 = 2.4; 0.6 × 4 = 2.4; 7.1 - 4.7 = 2.4; 4.8 / 0.2 = 24."
+    },
+    {
+      "id": "l5_c2_tta_chon_014",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VDC",
+      "question": "A rectangular park is 250 m long and 160 m wide. Select ALL true statements:",
+      "options": [
+        "Its area is 40,000 m².",
+        "Its area is 4 ha.",
+        "Its perimeter is 820 m.",
+        "Its area is 40 ha."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Area = 250 × 160 = 40,000 m² = 4 ha. Perimeter = (250 + 160) × 2 = 820 m."
+    },
+    {
+      "id": "l5_c2_tta_dt_025",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Convert: 3.5 ha = ___ m². (Number only)",
+      "answer": "35000",
+      "acceptedAnswers": [
+        "35000",
+        "35,000"
+      ],
+      "explanation": "1 ha = 10,000 m², so 3.5 ha = 35,000 m²."
+    },
+    {
+      "id": "l5_c2_tta_dt_026",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Solve for x: x × 0.8 = 12. (Number only)",
+      "answer": "15",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "explanation": "x = 12 / 0.8 = 15."
+    },
+    {
+      "id": "l5_c2_tta_dt_027",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "A triangle has an area of 54 cm² and a base of 12 cm. What is its height in cm? (Number only)",
+      "answer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "Height = (54 × 2) / 12 = 9 cm."
+    },
+    {
+      "id": "l5_c2_tta_dt_028",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "If 6 notebooks cost 54,000 dong, how much do 10 notebooks cost in dong? (Number only)",
+      "answer": "90000",
+      "acceptedAnswers": [
+        "90000",
+        "90,000"
+      ],
+      "explanation": "1 notebook = 9,000 dong; 10 notebooks = 90,000 dong."
+    },
+    {
+      "id": "l5_c2_tta_noi_013",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Pair each percentage or fraction on the left with its decimal equivalent on the right:",
+      "pairs": [
+        {
+          "left": "1/8",
+          "right": "0.125"
+        },
+        {
+          "left": "2/5",
+          "right": "0.4"
+        },
+        {
+          "left": "7/20",
+          "right": "0.35"
+        },
+        {
+          "left": "3/8",
+          "right": "0.375"
+        }
+      ],
+      "explanation": "Divide numerator by denominator."
+    },
+    {
+      "id": "l5_c2_tta_noi_014",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each shape formula on the left with its area on the right:",
+      "pairs": [
+        {
+          "left": "Triangle: base 10, height 6",
+          "right": "30"
+        },
+        {
+          "left": "Square: side 7",
+          "right": "49"
+        },
+        {
+          "left": "Rectangle: 9 by 5",
+          "right": "45"
+        },
+        {
+          "left": "Trapezoid: bases 6, 8; height 4",
+          "right": "28"
+        }
+      ],
+      "explanation": "Apply area formulas."
+    },
+    {
+      "id": "l5_c2_tta_sx_013",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order these decimals from SMALLEST to LARGEST:",
+      "items": [
+        "4.09",
+        "4.1",
+        "3.98",
+        "4.019"
+      ],
+      "answer": "3.98; 4.019; 4.09; 4.1",
+      "explanation": "3.98 < 4.019 < 4.09 < 4.1."
+    },
+    {
+      "id": "l5_c2_tta_sx_014",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Order these values from LARGEST to SMALLEST:",
+      "items": [
+        "0.85",
+        "4/5",
+        "0.75",
+        "9/10"
+      ],
+      "answer": "9/10; 0.85; 4/5; 0.75",
+      "explanation": "0.9 > 0.85 > 0.8 (4/5) > 0.75."
+    },
+    {
+      "id": "l5_c2_a_tn_145",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "We should plant more trees to protect the ___.",
+      "options": [
+        "environment",
+        "homework",
+        "traffic",
+        "subject"
+      ],
+      "answer": 0,
+      "explanation": "Planting trees protects the environment."
+    },
+    {
+      "id": "l5_c2_a_tn_146",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "I think our school ___ a green festival next month.",
+      "options": [
+        "has",
+        "will have",
+        "had",
+        "is having"
+      ],
+      "answer": 1,
+      "explanation": "'I think' + 'next month' uses future simple: 'will have'."
+    },
+    {
+      "id": "l5_c2_a_tn_147",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "You ___ wear a helmet when you ride a motorbike.",
+      "options": [
+        "can't",
+        "mustn't",
+        "must",
+        "shouldn't"
+      ],
+      "answer": 2,
+      "explanation": "Traffic safety rule: 'must wear a helmet'."
+    },
+    {
+      "id": "l5_c2_a_tn_148",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "My grandfather ___ live on a farm when he was young.",
+      "options": [
+        "use to",
+        "uses to",
+        "using to",
+        "used to"
+      ],
+      "answer": 3,
+      "explanation": "Past habit: 'used to + base verb'."
+    },
+    {
+      "id": "l5_c2_a_tn_149",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "While I was reading a book, the phone ___.",
+      "options": [
+        "rang",
+        "rings",
+        "ring",
+        "was ringing"
+      ],
+      "answer": 0,
+      "explanation": "Short interrupting action in the past takes past simple: 'rang'."
+    },
+    {
+      "id": "l5_c2_a_tn_150",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "At 8 p.m. yesterday, my parents ___ TV in the living room.",
+      "options": [
+        "watch",
+        "were watching",
+        "watched",
+        "are watching"
+      ],
+      "answer": 1,
+      "explanation": "Specific time in the past ('At 8 p.m. yesterday') uses past continuous: 'were watching'."
+    },
+    {
+      "id": "l5_c2_a_tn_151",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the odd one out:",
+      "options": [
+        "recycle",
+        "reuse",
+        "rubbish",
+        "reduce"
+      ],
+      "answer": 2,
+      "explanation": "'rubbish' is a noun; 'recycle', 'reuse', 'reduce' are verbs."
+    },
+    {
+      "id": "l5_c2_a_tn_152",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "If it rains tomorrow, we ___ stay at home.",
+      "options": [
+        "were",
+        "would",
+        "did",
+        "will"
+      ],
+      "answer": 3,
+      "explanation": "First conditional: If + present simple, S + will + V."
+    },
+    {
+      "id": "l5_c2_a_tn_153",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "She likes joining outdoor activities, ___?",
+      "options": [
+        "doesn't she",
+        "does she",
+        "isn't she",
+        "didn't she"
+      ],
+      "answer": 0,
+      "explanation": "Positive present simple with 'She likes' -> tag question 'doesn't she?'."
+    },
+    {
+      "id": "l5_c2_a_tn_154",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "They have been ___ trees in the school garden for two hours.",
+      "options": [
+        "plant",
+        "planting",
+        "planted",
+        "plants"
+      ],
+      "answer": 1,
+      "explanation": "Present perfect continuous: 'have been + V-ing' -> 'planting'."
+    },
+    {
+      "id": "l5_c2_a_tn_155",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Turn off the lights when you leave the room to ___ electricity.",
+      "options": [
+        "waste",
+        "throw",
+        "save",
+        "pollute"
+      ],
+      "answer": 2,
+      "explanation": "'save electricity'."
+    },
+    {
+      "id": "l5_c2_a_tn_156",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "There is too much ___ on the streets during rush hour.",
+      "options": [
+        "island",
+        "forest",
+        "river",
+        "traffic"
+      ],
+      "answer": 3,
+      "explanation": "'traffic' during rush hour."
+    },
+    {
+      "id": "l5_c2_a_tn_157",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "You haven't finished your project yet, ___?",
+      "options": [
+        "have you",
+        "haven't you",
+        "do you",
+        "did you"
+      ],
+      "answer": 0,
+      "explanation": "Negative 'haven't finished' -> positive tag 'have you?'."
+    },
+    {
+      "id": "l5_c2_a_tn_158",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word has the underlined 'th' pronounced differently: (th)ink, (th)ree, (th)anks, (th)ey?",
+      "options": [
+        "think",
+        "they",
+        "thanks",
+        "three"
+      ],
+      "answer": 1,
+      "explanation": "'they' has voiced /ð/, while 'think', 'three', 'thanks' have voiceless /θ/."
+    },
+    {
+      "id": "l5_c2_a_tn_159",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "If we ___ plastic bags, we will help protect the oceans.",
+      "options": [
+        "will reuse",
+        "reused",
+        "reuse",
+        "reusing"
+      ],
+      "answer": 2,
+      "explanation": "First conditional: 'If we reuse..., we will...'."
+    },
+    {
+      "id": "l5_c2_a_tn_160",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Did your brother ___ to collect stamps when he was in Grade 3?",
+      "options": [
+        "used",
+        "uses",
+        "using",
+        "use"
+      ],
+      "answer": 3,
+      "explanation": "In questions with 'Did', use 'use to' without '-d'."
+    },
+    {
+      "id": "l5_c2_a_tn_161",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'If she will study hard, she will pass the English contest.'",
+      "options": [
+        "will study",
+        "If",
+        "hard",
+        "will pass"
+      ],
+      "answer": 0,
+      "explanation": "In the 'If' clause of a first conditional, use present simple 'studies', not 'will study'."
+    },
+    {
+      "id": "l5_c2_a_tn_162",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'Nam was doing his homework when his friend comes.'",
+      "options": [
+        "was doing",
+        "comes",
+        "when",
+        "homework"
+      ],
+      "answer": 1,
+      "explanation": "Past interrupting action requires past simple 'came', not 'comes'."
+    },
+    {
+      "id": "l5_c2_a_tn_163",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'They are going to the zoo tomorrow, aren't he?'",
+      "options": [
+        "are going",
+        "to the zoo",
+        "aren't he",
+        "tomorrow"
+      ],
+      "answer": 2,
+      "explanation": "Subject is 'They', so the tag question must be 'aren't they?'."
+    },
+    {
+      "id": "l5_c2_a_tn_164",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Lan: 'Shall we join the school clean-up day this Sunday?' – Minh: '___'",
+      "options": [
+        "No, I didn't.",
+        "I cleaned my room yesterday.",
+        "It's on Sunday.",
+        "Yes, that's a great idea!"
+      ],
+      "answer": 3,
+      "explanation": "Responding to a suggestion 'Shall we...?': 'Yes, that's a great idea!'."
+    },
+    {
+      "id": "l5_c2_a_tn_165",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the sentence closest in meaning to: 'Don't throw rubbish into the river.'",
+      "options": [
+        "You mustn't throw rubbish into the river.",
+        "You should throw rubbish into the river.",
+        "You can throw rubbish into the river.",
+        "You used to throw rubbish into the river."
+      ],
+      "answer": 0,
+      "explanation": "A negative imperative 'Don't...' corresponds to 'You mustn't...'."
+    },
+    {
+      "id": "l5_c2_a_tn_166",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Our school Green Club has been collecting old paper since September. Every Friday afternoon, members sort paper and plastic bottles for recycling.' When do members sort paper?",
+      "options": [
+        "Every Monday morning",
+        "Every Friday afternoon",
+        "Every Sunday evening",
+        "Once a month"
+      ],
+      "answer": 1,
+      "explanation": "The text says: 'Every Friday afternoon, members sort paper...'."
+    },
+    {
+      "id": "l5_c2_a_tn_167",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the correct question for: 'We will travel to Hoi An by train next summer.'",
+      "options": [
+        "How did you travel to Hoi An?",
+        "Where will you go next summer?",
+        "How will you travel to Hoi An next summer?",
+        "When will you travel by train?"
+      ],
+      "answer": 2,
+      "explanation": "'by train' asks about means of transport in future simple: 'How will you travel...?'."
+    },
+    {
+      "id": "l5_c2_a_tn_168",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Tom used to walk to school, ___ now he rides his bike.",
+      "options": [
+        "so",
+        "and",
+        "because",
+        "but"
+      ],
+      "answer": 3,
+      "explanation": "Contrast between past habit and present: 'but'."
+    },
+    {
+      "id": "l5_c2_a_chon_049",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL words related to protecting the environment:",
+      "options": [
+        "recycle",
+        "plant trees",
+        "pollute",
+        "save water"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "'pollute' harms the environment; the others protect it."
+    },
+    {
+      "id": "l5_c2_a_chon_050",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL traffic safety items or rules:",
+      "options": [
+        "helmet",
+        "zebra crossing",
+        "traffic lights",
+        "littering"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "'helmet', 'zebra crossing', and 'traffic lights' relate to traffic safety."
+    },
+    {
+      "id": "l5_c2_a_chon_051",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL sentences in the future simple tense:",
+      "options": [
+        "We will visit the museum tomorrow.",
+        "She was reading at 7 p.m. yesterday.",
+        "I won't forget your birthday.",
+        "Will they join the sports day?"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "'will visit', 'won't forget', and 'Will ... join' are future simple."
+    },
+    {
+      "id": "l5_c2_a_chon_052",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL sentences using 'used to' CORRECTLY:",
+      "options": [
+        "I used to play hide-and-seek.",
+        "She didn't use to like vegetables.",
+        "He used to lived in Hue.",
+        "Did you use to go fishing?"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "After 'used to', use base verb 'live', not 'lived'."
+    },
+    {
+      "id": "l5_c2_a_chon_053",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL extracurricular activities at school:",
+      "options": [
+        "English Club",
+        "football match",
+        "tree planting day",
+        "toothache"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "'toothache' is an illness, not an extracurricular activity."
+    },
+    {
+      "id": "l5_c2_a_chon_054",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Select ALL grammatically CORRECT tag questions:",
+      "options": [
+        "You like music, don't you?",
+        "He can swim, can't he?",
+        "They are students, isn't they?",
+        "She didn't go out, did she?"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Option 2 should be 'aren't they?', not 'isn't they?'."
+    },
+    {
+      "id": "l5_c2_a_chon_055",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Select ALL correct first conditional sentences:",
+      "options": [
+        "If we save paper, we will save trees.",
+        "If it is sunny, we will go camping.",
+        "If he will come, I will be happy.",
+        "If you hurry, you won't miss the bus."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Option 2 is wrong because the 'If' clause cannot use 'will'."
+    },
+    {
+      "id": "l5_c2_a_chon_056",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Select ALL sentences with past continuous + past simple used correctly:",
+      "options": [
+        "I was walking home when it started to rain.",
+        "While she was cooking, her brother arrived.",
+        "They were playing chess when the bell rings.",
+        "He was sleeping when I called him."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Option 2 mixes past continuous with present 'rings'; it should be 'rang'."
+    },
+    {
+      "id": "l5_c2_a_dt_073",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'tái chế' (1 word):",
+      "answer": "recycle",
+      "acceptedAnswers": [
+        "recycle",
+        "Recycle"
+      ],
+      "explanation": "'Tái chế' in English is 'recycle'."
+    },
+    {
+      "id": "l5_c2_a_dt_074",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Complete with ONE word: 'We ___ go to Nha Trang next week.' (future simple)",
+      "answer": "will",
+      "acceptedAnswers": [
+        "will",
+        "Will"
+      ],
+      "explanation": "Future simple uses 'will'."
+    },
+    {
+      "id": "l5_c2_a_dt_075",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Complete with ONE word: 'She ___ to live in Ha Noi, but now she lives in Da Nang.'",
+      "answer": "used",
+      "acceptedAnswers": [
+        "used",
+        "Used"
+      ],
+      "explanation": "Past habit: 'used to'."
+    },
+    {
+      "id": "l5_c2_a_dt_076",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Fill in ONE word: 'You ___ cross the street when the traffic light is red.' (prohibition)",
+      "answer": "mustn't",
+      "acceptedAnswers": [
+        "mustn't",
+        "cannot",
+        "can't",
+        "shouldn't"
+      ],
+      "explanation": "'mustn't' expresses prohibition."
+    },
+    {
+      "id": "l5_c2_a_dt_077",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Complete the tag question (2 words): 'Nam is a good student, ___ ___?'",
+      "answer": "isn't he",
+      "acceptedAnswers": [
+        "isn't he"
+      ],
+      "explanation": "Positive 'Nam is' -> negative tag 'isn't he?'."
+    },
+    {
+      "id": "l5_c2_a_dt_078",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the correct form of 'rain': 'While we were playing outside, it suddenly ___.' (1 word)",
+      "answer": "rained",
+      "acceptedAnswers": [
+        "rained",
+        "Rained"
+      ],
+      "explanation": "Past simple interrupting action: 'rained'."
+    },
+    {
+      "id": "l5_c2_a_dt_079",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Complete with ONE word: 'They have ___ waiting for the school bus for 15 minutes.'",
+      "answer": "been",
+      "acceptedAnswers": [
+        "been",
+        "Been"
+      ],
+      "explanation": "Present perfect continuous: 'have been waiting'."
+    },
+    {
+      "id": "l5_c2_a_dt_080",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the English word for 'mũ bảo hiểm' (1 word):",
+      "answer": "helmet",
+      "acceptedAnswers": [
+        "helmet",
+        "Helmet"
+      ],
+      "explanation": "'Mũ bảo hiểm' in English is 'helmet'."
+    },
+    {
+      "id": "l5_c2_a_dt_081",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Complete the first conditional (1 word): 'If she ___ hard, she will win the prize.' (use 'work')",
+      "answer": "works",
+      "acceptedAnswers": [
+        "works",
+        "Works"
+      ],
+      "explanation": "Present simple with 'she' in If-clause: 'works'."
+    },
+    {
+      "id": "l5_c2_a_dt_082",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Complete the tag question (2 words): 'They didn't go camping, ___ ___?'",
+      "answer": "did they",
+      "acceptedAnswers": [
+        "did they"
+      ],
+      "explanation": "Negative 'didn't go' -> positive tag 'did they?'."
+    },
+    {
+      "id": "l5_c2_a_dt_083",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the correct form of 'do': 'What were you ___ at 9 o'clock last night?' (1 word)",
+      "answer": "doing",
+      "acceptedAnswers": [
+        "doing",
+        "Doing"
+      ],
+      "explanation": "Past continuous question: 'were you doing'."
+    },
+    {
+      "id": "l5_c2_a_dt_084",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fix the mistake (write 1 word): 'He used to playing football after school.'",
+      "answer": "play",
+      "acceptedAnswers": [
+        "play",
+        "Play"
+      ],
+      "explanation": "After 'used to', use the base verb 'play'."
+    },
+    {
+      "id": "l5_c2_a_noi_049",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each environmental word on the left with its Vietnamese meaning on the right:",
+      "pairs": [
+        {
+          "left": "rubbish",
+          "right": "rác thải"
+        },
+        {
+          "left": "plastic bottle",
+          "right": "chai nhựa"
+        },
+        {
+          "left": "reuse",
+          "right": "tái sử dụng"
+        },
+        {
+          "left": "air pollution",
+          "right": "ô nhiễm không khí"
+        }
+      ],
+      "explanation": "Environment vocabulary."
+    },
+    {
+      "id": "l5_c2_a_noi_050",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each traffic sign/word on the left with its meaning on the right:",
+      "pairs": [
+        {
+          "left": "red light",
+          "right": "stop"
+        },
+        {
+          "left": "green light",
+          "right": "go"
+        },
+        {
+          "left": "zebra crossing",
+          "right": "cross the street safely"
+        },
+        {
+          "left": "helmet",
+          "right": "protect your head"
+        }
+      ],
+      "explanation": "Traffic safety vocabulary."
+    },
+    {
+      "id": "l5_c2_a_noi_051",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each statement on the left with its correct tag question on the right:",
+      "pairs": [
+        {
+          "left": "She is a doctor,",
+          "right": "isn't she?"
+        },
+        {
+          "left": "They play chess,",
+          "right": "don't they?"
+        },
+        {
+          "left": "He can't swim,",
+          "right": "can he?"
+        },
+        {
+          "left": "You will come,",
+          "right": "won't you?"
+        }
+      ],
+      "explanation": "Tag question matching."
+    },
+    {
+      "id": "l5_c2_a_noi_052",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each 'If' clause on the left with the matching main clause on the right:",
+      "pairs": [
+        {
+          "left": "If we plant more trees,",
+          "right": "the air will be fresher."
+        },
+        {
+          "left": "If you study hard,",
+          "right": "you will get good marks."
+        },
+        {
+          "left": "If it rains,",
+          "right": "we will stay indoors."
+        },
+        {
+          "left": "If she eats too much candy,",
+          "right": "she will have a toothache."
+        }
+      ],
+      "explanation": "First conditional sentences."
+    },
+    {
+      "id": "l5_c2_a_noi_053",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each school club on the left with its main activity on the right:",
+      "pairs": [
+        {
+          "left": "Art Club",
+          "right": "painting pictures"
+        },
+        {
+          "left": "Music Club",
+          "right": "singing and playing guitar"
+        },
+        {
+          "left": "Sports Club",
+          "right": "playing football and badminton"
+        },
+        {
+          "left": "Book Club",
+          "right": "reading and discussing stories"
+        }
+      ],
+      "explanation": "Extracurricular school clubs."
+    },
+    {
+      "id": "l5_c2_a_noi_054",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each time marker on the left with the tense it commonly signals on the right:",
+      "pairs": [
+        {
+          "left": "next Sunday",
+          "right": "Future simple"
+        },
+        {
+          "left": "at 7 p.m. yesterday",
+          "right": "Past continuous"
+        },
+        {
+          "left": "for two hours (and still now)",
+          "right": "Present perfect continuous"
+        },
+        {
+          "left": "every morning",
+          "right": "Present simple"
+        }
+      ],
+      "explanation": "Time markers and tenses."
+    },
+    {
+      "id": "l5_c2_a_noi_055",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each past habit on the left with its present contrast on the right:",
+      "pairs": [
+        {
+          "left": "I used to cry a lot,",
+          "right": "but now I am brave."
+        },
+        {
+          "left": "He used to walk to school,",
+          "right": "but now he goes by bike."
+        },
+        {
+          "left": "They used to live in a village,",
+          "right": "but now they live in a city."
+        },
+        {
+          "left": "She used to hate milk,",
+          "right": "but now she drinks it daily."
+        }
+      ],
+      "explanation": "'used to' contrasting past and present."
+    },
+    {
+      "id": "l5_c2_a_noi_056",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each question on the left with its appropriate reply on the right:",
+      "pairs": [
+        {
+          "left": "What will you do this weekend?",
+          "right": "I'll visit my grandparents."
+        },
+        {
+          "left": "What were you doing at 5 p.m.?",
+          "right": "I was watering the plants."
+        },
+        {
+          "left": "How long have you been waiting?",
+          "right": "For about ten minutes."
+        },
+        {
+          "left": "Did you use to play chess?",
+          "right": "Yes, I did."
+        }
+      ],
+      "explanation": "Matching questions and answers across tenses."
+    },
+    {
+      "id": "l5_c2_a_sx_049",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange the words into a complete sentence:",
+      "items": [
+        "will",
+        "We",
+        "tomorrow.",
+        "clean",
+        "the classroom"
+      ],
+      "answer": "We will clean the classroom tomorrow.",
+      "explanation": "Future simple: Subject + will + base verb + object + time."
+    },
+    {
+      "id": "l5_c2_a_sx_050",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange the words into a complete sentence:",
+      "items": [
+        "used to",
+        "My dad",
+        "in",
+        "swim",
+        "this river."
+      ],
+      "answer": "My dad used to swim in this river.",
+      "explanation": "Subject + used to + base verb + place."
+    },
+    {
+      "id": "l5_c2_a_sx_051",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange the words into a complete sentence:",
+      "items": [
+        "must",
+        "You",
+        "wear",
+        "on a motorbike.",
+        "a helmet"
+      ],
+      "answer": "You must wear a helmet on a motorbike.",
+      "explanation": "Subject + must + base verb + object + place."
+    },
+    {
+      "id": "l5_c2_a_sx_052",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange the words into a complete tag question:",
+      "items": [
+        "likes",
+        "She",
+        "English,",
+        "she?",
+        "doesn't"
+      ],
+      "answer": "She likes English, doesn't she?",
+      "explanation": "Statement + comma + tag question."
+    },
+    {
+      "id": "l5_c2_a_sx_053",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange the words into a complete sentence:",
+      "items": [
+        "was",
+        "I",
+        "reading",
+        "when",
+        "rang.",
+        "the bell"
+      ],
+      "answer": "I was reading when the bell rang.",
+      "explanation": "Past continuous + when + past simple."
+    },
+    {
+      "id": "l5_c2_a_sx_054",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange the words into a complete conditional sentence:",
+      "items": [
+        "we",
+        "If",
+        "will",
+        "save water,",
+        "protect the Earth.",
+        "we"
+      ],
+      "answer": "If we save water, we will protect the Earth.",
+      "explanation": "If + S + V, S + will + V."
+    },
+    {
+      "id": "l5_c2_a_sx_055",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange the words into a complete sentence:",
+      "items": [
+        "have been",
+        "They",
+        "playing",
+        "for an hour.",
+        "football"
+      ],
+      "answer": "They have been playing football for an hour.",
+      "explanation": "Present perfect continuous: have been + V-ing."
+    },
+    {
+      "id": "l5_c2_a_sx_056",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange the words into a complete question:",
+      "items": [
+        "will",
+        "What",
+        "next",
+        "you",
+        "do",
+        "weekend?"
+      ],
+      "answer": "What will you do next weekend?",
+      "explanation": "Wh-word + will + subject + base verb + time?"
+    },
+    {
+      "id": "l5_c2_t_tn_071",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số thập phân 305,072 có phần thập phân là bao nhiêu phần nghìn?",
+      "options": [
+        "72 phần nghìn",
+        "72 phần trăm",
+        "720 phần nghìn",
+        "7 phần nghìn"
+      ],
+      "answer": 0,
+      "explanation": "Phần thập phân là 0,072 tức là 72 phần nghìn."
+    },
+    {
+      "id": "l5_c2_t_tn_072",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tính nhẩm: 56,8 : 100 = ?",
+      "options": [
+        "5,68",
+        "0,568",
+        "568",
+        "0,0568"
+      ],
+      "answer": 1,
+      "explanation": "Chia một số thập phân cho 100 ta chuyển dấu phẩy sang trái 2 chữ số: 0,568."
+    },
+    {
+      "id": "l5_c2_t_tn_073",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Một hình thang có độ dài hai đáy lần lượt là 14 cm và 10 cm, chiều cao 6 cm. Diện tích hình thang đó là:",
+      "options": [
+        "144 cm²",
+        "48 cm²",
+        "72 cm²",
+        "84 cm²"
+      ],
+      "answer": 2,
+      "explanation": "Diện tích hình thang: (14 + 10) × 6 : 2 = 72 cm²."
+    },
+    {
+      "id": "l5_c2_t_tn_074",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính: 6,25 × 4,8 = ?",
+      "options": [
+        "32",
+        "300",
+        "28,5",
+        "30"
+      ],
+      "answer": 3,
+      "explanation": "6,25 × 4,8 = 30."
+    },
+    {
+      "id": "l5_c2_t_tn_075",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm y biết: y : 3,2 = 7,5",
+      "options": [
+        "24",
+        "2,4",
+        "240",
+        "22,5"
+      ],
+      "answer": 0,
+      "explanation": "y = 7,5 × 3,2 = 24."
+    },
+    {
+      "id": "l5_c2_t_tn_076",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Một hình tam giác có diện tích 75 cm² và chiều cao 10 cm. Độ dài đáy của tam giác đó là:",
+      "options": [
+        "7,5 cm",
+        "15 cm",
+        "30 cm",
+        "12,5 cm"
+      ],
+      "answer": 1,
+      "explanation": "Độ dài đáy: 75 × 2 : 10 = 15 cm."
+    },
+    {
+      "id": "l5_c2_t_tn_077",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tỉ số giữa số sách giáo khoa và số sách tham khảo trên giá là 4/7. Biết có 28 quyển sách giáo khoa. Hỏi có bao nhiêu quyển sách tham khảo?",
+      "options": [
+        "16 quyển",
+        "42 quyển",
+        "49 quyển",
+        "56 quyển"
+      ],
+      "answer": 2,
+      "explanation": "Số sách tham khảo: 28 : 4 × 7 = 49 quyển."
+    },
+    {
+      "id": "l5_c2_t_tn_078",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Tính nhanh: 12,5 × 3,7 + 12,5 × 6,3 = ?",
+      "options": [
+        "100",
+        "12,5",
+        "1250",
+        "125"
+      ],
+      "answer": 3,
+      "explanation": "12,5 × (3,7 + 6,3) = 12,5 × 10 = 125."
+    },
+    {
+      "id": "l5_c2_t_tn_079",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Một mảnh đất hình chữ nhật có chu vi 140 m, chiều rộng bằng 3/4 chiều dài. Diện tích mảnh đất đó bằng bao nhiêu héc-ta?",
+      "options": [
+        "0,12 ha",
+        "1,2 ha",
+        "12 ha",
+        "0,24 ha"
+      ],
+      "answer": 0,
+      "explanation": "Nửa chu vi: 70 m. Dài: 70 : 7 × 4 = 40 m; Rộng: 30 m. S = 40 × 30 = 1200 m² = 0,12 ha."
+    },
+    {
+      "id": "l5_c2_t_tn_080",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Tính tổng dãy phân số: A = 2/(1×3) + 2/(3×5) + 2/(5×7) + 2/(7×9)",
+      "options": [
+        "7/9",
+        "8/9",
+        "4/9",
+        "1/9"
+      ],
+      "answer": 1,
+      "explanation": "A = (1 - 1/3) + (1/3 - 1/5) + (1/5 - 1/7) + (1/7 - 1/9) = 1 - 1/9 = 8/9."
+    },
+    {
+      "id": "l5_c2_t_chon_029",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các số thập phân lớn hơn 5,4 và bé hơn 5,6:",
+      "options": [
+        "5,45",
+        "5,39",
+        "5,58",
+        "5,61"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "5,4 < 5,45 < 5,6 và 5,4 < 5,58 < 5,6."
+    },
+    {
+      "id": "l5_c2_t_chon_030",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các biểu thức có giá trị bằng 15:",
+      "options": [
+        "6 : 0,4",
+        "3,75 × 4",
+        "1,5 : 0,1",
+        "20 - 6,5"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "6 : 0,4 = 15; 3,75 × 4 = 15; 1,5 : 0,1 = 15; còn 20 - 6,5 = 13,5."
+    },
+    {
+      "id": "l5_c2_t_chon_031",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các cách đổi đúng của 4 tấn 25 kg:",
+      "options": [
+        "4,025 tấn",
+        "4025 kg",
+        "4,25 tấn",
+        "402,5 yến"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "4 tấn 25 kg = 4025 kg = 4,025 tấn = 402,5 yến."
+    },
+    {
+      "id": "l5_c2_t_chon_032",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Một hình thang có đáy lớn 20 cm, đáy bé 12 cm, chiều cao 10 cm. Chọn TẤT CẢ các phát biểu đúng:",
+      "options": [
+        "Tổng độ dài hai đáy là 32 cm",
+        "Diện tích hình thang là 160 cm²",
+        "Trung bình cộng hai đáy là 16 cm",
+        "Diện tích hình thang là 320 cm²"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Tổng hai đáy: 32 cm; TBC hai đáy: 16 cm; S = 16 × 10 = 160 cm²."
+    },
+    {
+      "id": "l5_c2_t_dt_043",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Viết số thập phân: 9 yến 6 kg = ... yến. (Chỉ điền số)",
+      "answer": "9,6",
+      "acceptedAnswers": [
+        "9,6",
+        "9.6"
+      ],
+      "explanation": "6 kg = 0,6 yến, nên 9 yến 6 kg = 9,6 yến."
+    },
+    {
+      "id": "l5_c2_t_dt_044",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tính: 28,35 : 3,5 = ? (Chỉ điền số)",
+      "answer": "8,1",
+      "acceptedAnswers": [
+        "8,1",
+        "8.1"
+      ],
+      "explanation": "28,35 : 3,5 = 8,1."
+    },
+    {
+      "id": "l5_c2_t_dt_045",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tìm x biết: x × 0,25 + x × 0,75 = 19,8. (Chỉ điền số)",
+      "answer": "19,8",
+      "acceptedAnswers": [
+        "19,8",
+        "19.8"
+      ],
+      "explanation": "x × (0,25 + 0,75) = 19,8 -> x × 1 = 19,8 -> x = 19,8."
+    },
+    {
+      "id": "l5_c2_t_dt_046",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Một vườn hoa hình tam giác có đáy 24 m, chiều cao bằng 3/4 độ dài đáy. Tính diện tích vườn hoa đó theo m². (Chỉ điền số)",
+      "answer": "216",
+      "acceptedAnswers": [
+        "216"
+      ],
+      "explanation": "Chiều cao: 24 × 3/4 = 18 m. Diện tích: 24 × 18 : 2 = 216 m²."
+    },
+    {
+      "id": "l5_c2_t_dt_047",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Một ô tô đi trong 3 giờ được 162 km. Hỏi trong 5 giờ ô tô đó đi được bao nhiêu ki-lô-mét (với cùng vận tốc)? (Chỉ điền số)",
+      "answer": "270",
+      "acceptedAnswers": [
+        "270"
+      ],
+      "explanation": "Trong 1 giờ đi: 162 : 3 = 54 km. Trong 5 giờ đi: 54 × 5 = 270 km."
+    },
+    {
+      "id": "l5_c2_t_dt_048",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tính: 3/(1×4) + 3/(4×7) + 3/(7×10) + 3/(10×13). (Điền phân số tối giản dạng a/b)",
+      "answer": "12/13",
+      "acceptedAnswers": [
+        "12/13"
+      ],
+      "explanation": "1 - 1/4 + 1/4 - 1/7 + 1/7 - 1/10 + 1/10 - 1/13 = 1 - 1/13 = 12/13."
+    },
+    {
+      "id": "l5_c2_t_noi_015",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi phân số ở cột trái với số thập phân bằng nó ở cột phải:",
+      "pairs": [
+        {
+          "left": "3/5",
+          "right": "0,6"
+        },
+        {
+          "left": "3/8",
+          "right": "0,375"
+        },
+        {
+          "left": "9/20",
+          "right": "0,45"
+        },
+        {
+          "left": "7/4",
+          "right": "1,75"
+        }
+      ],
+      "explanation": "Chia tử số cho mẫu số để chuyển thành số thập phân."
+    },
+    {
+      "id": "l5_c2_t_noi_016",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi hình ở cột trái với diện tích tương ứng ở cột phải:",
+      "pairs": [
+        {
+          "left": "Tam giác đáy 8 cm, cao 5 cm",
+          "right": "20 cm²"
+        },
+        {
+          "left": "Hình thang hai đáy 6 cm, 8 cm; cao 4 cm",
+          "right": "28 cm²"
+        },
+        {
+          "left": "Hình vuông cạnh 9 cm",
+          "right": "81 cm²"
+        },
+        {
+          "left": "Hình chữ nhật dài 11 cm, rộng 3 cm",
+          "right": "33 cm²"
+        }
+      ],
+      "explanation": "Áp dụng công thức tính diện tích các hình."
+    },
+    {
+      "id": "l5_c2_t_sx_015",
+      "subject": "t",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các số đo khối lượng sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
+      "items": [
+        "1,25 tấn",
+        "12 tạ 8 kg",
+        "1240 kg",
+        "1 tấn 3 yến"
+      ],
+      "answer": "1 tấn 3 yến; 12 tạ 8 kg; 1240 kg; 1,25 tấn",
+      "explanation": "Đổi ra kg: 1030 kg < 1208 kg < 1240 kg < 1250 kg."
+    },
+    {
+      "id": "l5_c2_t_sx_016",
+      "subject": "t",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Xếp các giá trị sau theo thứ tự TỪ LỚN ĐẾN BÉ:",
+      "items": [
+        "0,85",
+        "7/8",
+        "4/5",
+        "0,825"
+      ],
+      "answer": "7/8; 0,85; 0,825; 4/5",
+      "explanation": "Đổi ra số thập phân: 0,875 (7/8) > 0,85 > 0,825 > 0,8 (4/5)."
+    },
+    {
+      "id": "l5_c2_v_tn_057",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào sau đây viết ĐÚNG chính tả?",
+      "options": [
+        "xữ lí",
+        "sử lí",
+        "xử lí",
+        "sữ lí"
+      ],
+      "answer": 2,
+      "explanation": "'xử lí' (giải quyết) viết với âm đầu 'x' và thanh hỏi."
+    },
+    {
+      "id": "l5_c2_v_tn_058",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trong câu: \"Cậu học trò ấy rất thông minh, ai cũng quý mến cậu ấy.\", từ \"ấy\" thuộc từ loại nào?",
+      "options": [
+        "Danh từ",
+        "Động từ",
+        "Kết từ",
+        "Đại từ"
+      ],
+      "answer": 3,
+      "explanation": "'ấy' là đại từ chỉ định."
+    },
+    {
+      "id": "l5_c2_v_tn_059",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Câu ghép: \"Vì bạn Hùng chăm chỉ luyện tập nên bạn ấy đã đoạt giải Nhất.\" có quan hệ ý nghĩa gì?",
+      "options": [
+        "Nguyên nhân – kết quả",
+        "Tương phản",
+        "Tăng tiến",
+        "Giả thiết – kết quả"
+      ],
+      "answer": 0,
+      "explanation": "Cặp kết từ 'Vì ... nên ...' biểu thị quan hệ nguyên nhân – kết quả."
+    },
+    {
+      "id": "l5_c2_v_tn_060",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Thành ngữ nào khuyên chúng ta không nên nản lòng khi gặp thất bại?",
+      "options": [
+        "Nước đổ đầu vịt",
+        "Thất bại là mẹ thành công",
+        "Ăn cháo đá bát",
+        "Đẽo cày giữa đường"
+      ],
+      "answer": 1,
+      "explanation": "'Thất bại là mẹ thành công' khuyên biết rút kinh nghiệm từ thất bại để vươn lên."
+    },
+    {
+      "id": "l5_c2_v_tn_061",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Dấu phẩy trong câu: \"Ngoài đồng, lúa chín vàng, hương thơm ngào ngạt.\" có tác dụng gì?",
+      "options": [
+        "Kết thúc câu hỏi",
+        "Ngăn cách lời nói trực tiếp",
+        "Ngăn cách trạng ngữ và các vế câu ghép",
+        "Báo hiệu sự liệt kê"
+      ],
+      "answer": 2,
+      "explanation": "Dấu phẩy thứ nhất ngăn cách trạng ngữ 'Ngoài đồng'; dấu phẩy thứ hai ngăn cách hai vế câu ghép."
+    },
+    {
+      "id": "l5_c2_v_tn_062",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Trong câu thơ: \"Tre giữ làng, giữ nước, giữ mái nhà tranh, giữ đồng lúa chín.\" (Thép Mới), biện pháp nghệ thuật nào được sử dụng?",
+      "options": [
+        "So sánh",
+        "Chơi chữ",
+        "Nói quá",
+        "Điệp từ"
+      ],
+      "answer": 3,
+      "explanation": "Điệp từ 'giữ' lặp lại 4 lần nhấn mạnh vai trò bảo vệ quê hương của cây tre."
+    },
+    {
+      "id": "l5_c2_v_tn_063",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Từ \"chân\" trong câu nào dưới đây mang nghĩa GỐC?",
+      "options": [
+        "Cầu thủ bị đau chân sau pha tranh bóng.",
+        "Chân núi mờ sương vào buổi sáng sớm.",
+        "Chiếc bàn gỗ có bốn chân rất chắc chắn.",
+        "Chân trời phía xa ửng hồng."
+      ],
+      "answer": 0,
+      "explanation": "'đau chân' chỉ bộ phận cơ thể của người/động vật (nghĩa gốc)."
+    },
+    {
+      "id": "l5_c2_v_tn_064",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc đoạn văn: \"Mùa thu, hồ Gươm như một chiếc gương lớn soi bóng tháp Rùa cổ kính. Mặt nước xanh biếc, gợn sóng lăn tăn.\" Đoạn văn miêu tả hồ Gươm như thế nào?",
+      "options": [
+        "Ồn ào, tấp nập xe cộ",
+        "Trong xanh, tĩnh lặng và cổ kính",
+        "Khô cạn vào mùa thu",
+        "Đục ngầu sau cơn bão"
+      ],
+      "answer": 1,
+      "explanation": "Hình ảnh 'như một chiếc gương lớn', 'tháp Rùa cổ kính', 'mặt nước xanh biếc' gợi vẻ trong xanh, tĩnh lặng, cổ kính."
+    },
+    {
+      "id": "l5_c2_v_chon_029",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả:",
+      "options": [
+        "rực rỡ",
+        "giữ gìn",
+        "dành giật",
+        "sáng xủa"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "'rực rỡ', 'giữ gìn', 'dành giật' viết đúng; 'sáng xủa' sai (đúng là 'sáng sủa')."
+    },
+    {
+      "id": "l5_c2_v_chon_030",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các câu ghép có quan hệ TƯƠNG PHẢN:",
+      "options": [
+        "Tuy trời mưa to nhưng chúng em vẫn đến lớp đúng giờ.",
+        "Mặc dù nhà xa nhưng Lan không bao giờ đi học muộn.",
+        "Vì chăm học nên bạn ấy đạt điểm cao.",
+        "Không những Minh vẽ đẹp mà bạn ấy còn đàn hay."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "'Tuy ... nhưng ...' và 'Mặc dù ... nhưng ...' biểu thị quan hệ tương phản."
+    },
+    {
+      "id": "l5_c2_v_chon_031",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các cặp từ TRÁI NGHĨA:",
+      "options": [
+        "cần cù – lười biếng",
+        "hòa bình – chiến tranh",
+        "bao la – rộng lớn",
+        "đoàn kết – chia rẽ"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "'bao la – rộng lớn' là cặp từ đồng nghĩa; 3 cặp còn lại trái nghĩa."
+    },
+    {
+      "id": "l5_c2_v_chon_032",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu có sử dụng biện pháp SO SÁNH:",
+      "options": [
+        "Tiếng suối trong như tiếng hát xa.",
+        "Trẻ em như búp trên cành.",
+        "Ông mặt trời nhô lên sau dãy núi.",
+        "Hàng dừa nghiêng mình soi bóng xuống dòng kênh."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Hai câu đầu dùng từ 'như' để so sánh; hai câu sau dùng nhân hóa."
+    },
+    {
+      "id": "l5_c2_v_dt_029",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền tiếng còn thiếu vào thành ngữ: \"Lá rụng về ___.\" (Chỉ điền 1 tiếng)",
+      "answer": "cội",
+      "acceptedAnswers": [
+        "cội",
+        "Cội"
+      ],
+      "explanation": "Thành ngữ: 'Lá rụng về cội'."
+    },
+    {
+      "id": "l5_c2_v_dt_030",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Viết lại từ viết ĐÚNG chính tả trong ngoặc: (cọ xát / cọ sát) để rút kinh nghiệm thực tế:",
+      "answer": "cọ xát",
+      "acceptedAnswers": [
+        "cọ xát",
+        "Cọ xát"
+      ],
+      "explanation": "Từ chuẩn chính tả là 'cọ xát'."
+    },
+    {
+      "id": "l5_c2_v_dt_031",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền kết từ thích hợp vào chỗ trống: \"Chẳng những bạn ấy hát hay ___ bạn ấy còn múa rất dẻo.\" (Chỉ điền 1 từ)",
+      "answer": "mà",
+      "acceptedAnswers": [
+        "mà",
+        "Mà"
+      ],
+      "explanation": "Cặp kết từ tăng tiến: 'Chẳng những ... mà ... còn ...'."
+    },
+    {
+      "id": "l5_c2_v_dt_032",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tìm chủ ngữ của vế thứ nhất trong câu ghép: \"Gió thổi mạnh nên những chiếc lá vàng bay xào xạc.\" (Ghi đúng từ/cụm từ)",
+      "answer": "Gió",
+      "acceptedAnswers": [
+        "Gió",
+        "gió"
+      ],
+      "explanation": "Vế thứ nhất là 'Gió thổi mạnh', chủ ngữ là 'Gió'."
+    },
+    {
+      "id": "l5_c2_v_noi_015",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi thành ngữ ở cột trái với ý nghĩa phù hợp ở cột phải:",
+      "pairs": [
+        {
+          "left": "Kề vai sát cánh",
+          "right": "Đoàn kết, chung sức"
+        },
+        {
+          "left": "Tôn sư trọng đạo",
+          "right": "Kính trọng thầy cô giáo"
+        },
+        {
+          "left": "Kính trên nhường dưới",
+          "right": "Lễ phép, biết nhường nhịn"
+        },
+        {
+          "left": "Uống nước nhớ nguồn",
+          "right": "Biết ơn cội nguồn"
+        }
+      ],
+      "explanation": "Ý nghĩa của các thành ngữ, tục ngữ."
+    },
+    {
+      "id": "l5_c2_v_noi_016",
+      "subject": "v",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi dấu câu ở cột trái với tác dụng phù hợp ở cột phải:",
+      "pairs": [
+        {
+          "left": "Dấu gạch ngang (—)",
+          "right": "Đánh dấu lời nói nhân vật hoặc ý liệt kê"
+        },
+        {
+          "left": "Dấu chấm phẩy (;)",
+          "right": "Ngăn cách các vế câu ghép phức tạp"
+        },
+        {
+          "left": "Dấu ngoặc kép (\" \")",
+          "right": "Đánh dấu lời dẫn trực tiếp"
+        },
+        {
+          "left": "Dấu chấm than (!)",
+          "right": "Kết thúc câu cảm hoặc câu khiến"
+        }
+      ],
+      "explanation": "Công dụng của các dấu câu."
+    },
+    {
+      "id": "l5_c2_v_sx_015",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các cụm từ sau thành câu ghép nguyên nhân – kết quả:",
+      "items": [
+        "nên",
+        "Vì",
+        "cây cối",
+        "tươi tốt.",
+        "trời mưa đều"
+      ],
+      "answer": "Vì trời mưa đều nên cây cối tươi tốt.",
+      "explanation": "Cặp kết từ 'Vì ... nên ...'."
+    },
+    {
+      "id": "l5_c2_v_sx_016",
+      "subject": "v",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các cụm từ sau thành câu văn có trạng ngữ hoàn chỉnh:",
+      "items": [
+        "thả diều",
+        "Vào mỗi buổi chiều,",
+        "lũ trẻ",
+        "rủ nhau",
+        "bên triền đê."
+      ],
+      "answer": "Vào mỗi buổi chiều, lũ trẻ rủ nhau thả diều bên triền đê.",
+      "explanation": "Trạng ngữ 'Vào mỗi buổi chiều,' đứng đầu câu."
+    },
+    {
+      "id": "l5_c2_tta_tn_043",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which digit is in the tenths place in 42.758?",
+      "options": [
+        "4",
+        "2",
+        "7",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "The first digit after the decimal point (7) is in the tenths place."
+    },
+    {
+      "id": "l5_c2_tta_tn_044",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Calculate: 9.2 - 3.65 = ?",
+      "options": [
+        "5.45",
+        "5.65",
+        "6.55",
+        "5.55"
+      ],
+      "answer": 3,
+      "explanation": "9.20 - 3.65 = 5.55."
+    },
+    {
+      "id": "l5_c2_tta_tn_045",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "What is 3.25 × 8?",
+      "options": [
+        "26",
+        "24",
+        "28",
+        "25.6"
+      ],
+      "answer": 0,
+      "explanation": "3.25 × 8 = 26."
+    },
+    {
+      "id": "l5_c2_tta_tn_046",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "A trapezoid has bases of 15 cm and 9 cm, and a height of 10 cm. What is its area?",
+      "options": [
+        "240 cm²",
+        "120 cm²",
+        "135 cm²",
+        "90 cm²"
+      ],
+      "answer": 1,
+      "explanation": "Area = (15 + 9) × 10 / 2 = 120 cm²."
+    },
+    {
+      "id": "l5_c2_tta_tn_047",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "The ratio of red marbles to blue marbles is 2 : 7. If there are 45 marbles in total, how many blue marbles are there?",
+      "options": [
+        "10",
+        "30",
+        "35",
+        "14"
+      ],
+      "answer": 2,
+      "explanation": "Total parts: 2 + 7 = 9. Blue marbles: 45 / 9 × 7 = 35."
+    },
+    {
+      "id": "l5_c2_tta_tn_048",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "A cyclist rides 54 km in 3 hours. At the same speed, how far will he ride in 5 hours?",
+      "options": [
+        "72 km",
+        "81 km",
+        "108 km",
+        "90 km"
+      ],
+      "answer": 3,
+      "explanation": "Speed = 54 / 3 = 18 km/h. Distance in 5 hours = 18 × 5 = 90 km."
+    },
+    {
+      "id": "l5_c2_tta_chon_015",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL expressions equal to 4.5:",
+      "options": [
+        "9 / 2",
+        "1.5 × 3",
+        "9.0 - 4.5",
+        "0.9 × 50"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "9/2 = 4.5; 1.5 × 3 = 4.5; 9.0 - 4.5 = 4.5; 0.9 × 50 = 45."
+    },
+    {
+      "id": "l5_c2_tta_chon_016",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VDC",
+      "question": "A right triangle has two perpendicular sides of 12 cm and 5 cm. Select ALL true statements:",
+      "options": [
+        "Its area is 30 cm².",
+        "Its area is 0.3 dm².",
+        "Its area is 60 cm².",
+        "Doubling both sides multiplies the area by 4."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Area = (12 × 5) / 2 = 30 cm² = 0.3 dm²."
+    },
+    {
+      "id": "l5_c2_tta_dt_029",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Convert: 2.4 km = ___ m. (Number only)",
+      "answer": "2400",
+      "acceptedAnswers": [
+        "2400",
+        "2,400"
+      ],
+      "explanation": "2.4 × 1,000 = 2,400 m."
+    },
+    {
+      "id": "l5_c2_tta_dt_030",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Solve for y: y / 1.5 = 12. (Number only)",
+      "answer": "18",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "explanation": "y = 12 × 1.5 = 18."
+    },
+    {
+      "id": "l5_c2_tta_dt_031",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "A trapezoid has an area of 90 m², a height of 9 m, and one base of 8 m. Find the other base in meters. (Number only)",
+      "answer": "12",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "explanation": "Sum of bases = 90 × 2 / 9 = 20 m. Other base = 20 - 8 = 12 m."
+    },
+    {
+      "id": "l5_c2_tta_dt_032",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "If 4 pens cost 36,000 dong, how much do 9 pens cost in dong? (Number only)",
+      "answer": "81000",
+      "acceptedAnswers": [
+        "81000",
+        "81,000"
+      ],
+      "explanation": "1 pen = 9,000 dong; 9 pens = 81,000 dong."
+    },
+    {
+      "id": "l5_c2_tta_noi_015",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each metric unit conversion on the left with its value on the right:",
+      "pairs": [
+        {
+          "left": "1.5 ha",
+          "right": "15,000 m²"
+        },
+        {
+          "left": "3.2 tons",
+          "right": "3,200 kg"
+        },
+        {
+          "left": "450 g",
+          "right": "0.45 kg"
+        },
+        {
+          "left": "65 cm",
+          "right": "0.65 m"
+        }
+      ],
+      "explanation": "Decimal unit conversions."
+    },
+    {
+      "id": "l5_c2_tta_noi_016",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Pair each equation on the left with its solution on the right:",
+      "pairs": [
+        {
+          "left": "y × 2.5 = 10",
+          "right": "y = 4"
+        },
+        {
+          "left": "y / 0.4 = 15",
+          "right": "y = 6"
+        },
+        {
+          "left": "y + 1.8 = 5",
+          "right": "y = 3.2"
+        },
+        {
+          "left": "9.5 - y = 2.5",
+          "right": "y = 7"
+        }
+      ],
+      "explanation": "Solve each decimal equation."
+    },
+    {
+      "id": "l5_c2_tta_sx_015",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Order these decimals from LARGEST to SMALLEST:",
+      "items": [
+        "7.15",
+        "7.5",
+        "7.09",
+        "7.45"
+      ],
+      "answer": "7.5; 7.45; 7.15; 7.09",
+      "explanation": "7.5 > 7.45 > 7.15 > 7.09."
+    },
+    {
+      "id": "l5_c2_tta_sx_016",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Order these values from SMALLEST to LARGEST:",
+      "items": [
+        "3/5",
+        "0.65",
+        "5/8",
+        "0.58"
+      ],
+      "answer": "0.58; 3/5; 5/8; 0.65",
+      "explanation": "0.58 < 0.6 (3/5) < 0.625 (5/8) < 0.65."
+    },
+    {
+      "id": "l5_c2_a_tn_169",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Don't forget to put rubbish into the ___.",
+      "options": [
+        "bin",
+        "library",
+        "street",
+        "river"
+      ],
+      "answer": 0,
+      "explanation": "Put rubbish into the bin."
+    },
+    {
+      "id": "l5_c2_a_tn_170",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Next week, our class ___ a tree-planting festival.",
+      "options": [
+        "organises",
+        "will organise",
+        "organised",
+        "is organising"
+      ],
+      "answer": 1,
+      "explanation": "'Next week' uses future simple: 'will organise'."
+    },
+    {
+      "id": "l5_c2_a_tn_171",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Pedestrians should use the ___ when crossing a busy street.",
+      "options": [
+        "car park",
+        "playground",
+        "zebra crossing",
+        "bridge"
+      ],
+      "answer": 2,
+      "explanation": "Use the zebra crossing to cross the street safely."
+    },
+    {
+      "id": "l5_c2_a_tn_172",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "My mother ___ walk to school when she was a child.",
+      "options": [
+        "use to",
+        "is used to",
+        "uses to",
+        "used to"
+      ],
+      "answer": 3,
+      "explanation": "Past habit: 'used to walk'."
+    },
+    {
+      "id": "l5_c2_a_tn_173",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "When I came home, my sister ___ her homework.",
+      "options": [
+        "was doing",
+        "does",
+        "did",
+        "is doing"
+      ],
+      "answer": 0,
+      "explanation": "Action in progress in the past when another action happened: 'was doing'."
+    },
+    {
+      "id": "l5_c2_a_tn_174",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What ___ you doing at 7:30 yesterday evening?",
+      "options": [
+        "was",
+        "were",
+        "are",
+        "did"
+      ],
+      "answer": 1,
+      "explanation": "Past continuous with 'you': 'were you doing'."
+    },
+    {
+      "id": "l5_c2_a_tn_175",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the odd one out:",
+      "options": [
+        "bus",
+        "subway",
+        "pavement",
+        "train"
+      ],
+      "answer": 2,
+      "explanation": "'pavement' is part of a street; the others are transport."
+    },
+    {
+      "id": "l5_c2_a_tn_176",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "If we ___ water, there will be enough for everyone.",
+      "options": [
+        "saving",
+        "saved",
+        "will save",
+        "save"
+      ],
+      "answer": 3,
+      "explanation": "First conditional: 'If we save..., there will be...'."
+    },
+    {
+      "id": "l5_c2_a_tn_177",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Your brother plays badminton very well, ___?",
+      "options": [
+        "doesn't he",
+        "does he",
+        "isn't he",
+        "won't he"
+      ],
+      "answer": 0,
+      "explanation": "Positive present simple with 'Your brother plays' -> 'doesn't he?'."
+    },
+    {
+      "id": "l5_c2_a_tn_178",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "She has been ___ English for three years.",
+      "options": [
+        "learn",
+        "learning",
+        "learned",
+        "learns"
+      ],
+      "answer": 1,
+      "explanation": "Present perfect continuous: 'has been learning'."
+    },
+    {
+      "id": "l5_c2_a_tn_179",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Factories shouldn't pour waste into rivers because it causes ___.",
+      "options": [
+        "noise",
+        "air conditioning",
+        "water pollution",
+        "traffic jam"
+      ],
+      "answer": 2,
+      "explanation": "Pouring waste into rivers causes water pollution."
+    },
+    {
+      "id": "l5_c2_a_tn_180",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Students ___ run in the school corridors; it's dangerous.",
+      "options": [
+        "must",
+        "can",
+        "should",
+        "mustn't"
+      ],
+      "answer": 3,
+      "explanation": "Prohibition: 'mustn't run'."
+    },
+    {
+      "id": "l5_c2_a_tn_181",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "They will visit Ha Long Bay next month, ___?",
+      "options": [
+        "won't they",
+        "will they",
+        "don't they",
+        "aren't they"
+      ],
+      "answer": 0,
+      "explanation": "Positive 'They will' -> negative tag 'won't they?'."
+    },
+    {
+      "id": "l5_c2_a_tn_182",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word has the underlined 'oo' pronounced differently: b(oo)k, l(oo)k, c(oo)k, sch(oo)l?",
+      "options": [
+        "book",
+        "school",
+        "cook",
+        "look"
+      ],
+      "answer": 1,
+      "explanation": "'school' has long /uː/, while 'book', 'look', 'cook' have short /ʊ/."
+    },
+    {
+      "id": "l5_c2_a_tn_183",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "If Tuan doesn't hurry, he ___ the school bus.",
+      "options": [
+        "misses",
+        "missed",
+        "will miss",
+        "missing"
+      ],
+      "answer": 2,
+      "explanation": "First conditional main clause: 'will miss'."
+    },
+    {
+      "id": "l5_c2_a_tn_184",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "I ___ to be afraid of the dark, but now I'm not.",
+      "options": [
+        "use",
+        "am used",
+        "using",
+        "used"
+      ],
+      "answer": 3,
+      "explanation": "'used to be'."
+    },
+    {
+      "id": "l5_c2_a_tn_185",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'If we will recycle more paper, we will save many trees.'",
+      "options": [
+        "will recycle",
+        "If",
+        "more paper",
+        "will save"
+      ],
+      "answer": 0,
+      "explanation": "Use present simple 'recycle' in the If-clause."
+    },
+    {
+      "id": "l5_c2_a_tn_186",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'We were playing football when it starts to rain.'",
+      "options": [
+        "were playing",
+        "starts",
+        "when",
+        "to rain"
+      ],
+      "answer": 1,
+      "explanation": "Past interrupting action requires 'started', not 'starts'."
+    },
+    {
+      "id": "l5_c2_a_tn_187",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake: 'She can speak three languages, can she?'",
+      "options": [
+        "can speak",
+        "three languages",
+        "can",
+        "she"
+      ],
+      "answer": 2,
+      "explanation": "Positive 'can speak' requires negative tag 'can't she?'."
+    },
+    {
+      "id": "l5_c2_a_tn_188",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Mai: 'Why don't we go to school by bike to reduce air pollution?' – Nam: '___'",
+      "options": [
+        "Yes, I do.",
+        "I rode a bike yesterday.",
+        "It's 2 kilometres.",
+        "Good idea! Let's do that."
+      ],
+      "answer": 3,
+      "explanation": "Agreeing to a 'Why don't we...?' suggestion."
+    },
+    {
+      "id": "l5_c2_a_tn_189",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the sentence closest in meaning to: 'It is necessary for you to fasten your seatbelt.'",
+      "options": [
+        "You must fasten your seatbelt.",
+        "You mustn't fasten your seatbelt.",
+        "You used to fasten your seatbelt.",
+        "You won't fasten your seatbelt."
+      ],
+      "answer": 0,
+      "explanation": "'It is necessary for you to...' = 'You must...'."
+    },
+    {
+      "id": "l5_c2_a_tn_190",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Yesterday afternoon, while Linh was watering the flowers in the garden, she saw a colourful butterfly. She took a photo of it immediately.' What was Linh doing when she saw the butterfly?",
+      "options": [
+        "She was taking a photo.",
+        "She was watering the flowers.",
+        "She was doing her homework.",
+        "She was cleaning the house."
+      ],
+      "answer": 1,
+      "explanation": "The text states: 'while Linh was watering the flowers..., she saw a colourful butterfly.'"
+    },
+    {
+      "id": "l5_c2_a_tn_191",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the correct question for: 'We have been cleaning the park since 8 a.m.'",
+      "options": [
+        "When did you clean the park?",
+        "Where are you cleaning?",
+        "How long have you been cleaning the park?",
+        "Who cleaned the park?"
+      ],
+      "answer": 2,
+      "explanation": "'since 8 a.m.' answers 'How long have you been...?'."
+    },
+    {
+      "id": "l5_c2_a_tn_192",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "He didn't use to eat spicy food, ___ now he loves it.",
+      "options": [
+        "so",
+        "or",
+        "because",
+        "but"
+      ],
+      "answer": 3,
+      "explanation": "Contrast between past and present: 'but'."
+    },
+    {
+      "id": "l5_c2_a_chon_057",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL words related to the '3Rs' of environment protection:",
+      "options": [
+        "reduce",
+        "reuse",
+        "recycle",
+        "repeat"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "The 3Rs are Reduce, Reuse, Recycle."
+    },
+    {
+      "id": "l5_c2_a_chon_058",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL words related to road and traffic:",
+      "options": [
+        "traffic jam",
+        "seatbelt",
+        "pavement",
+        "blackboard"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "'blackboard' is a classroom object; the others relate to traffic."
+    },
+    {
+      "id": "l5_c2_a_chon_059",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL sentences in the past continuous tense:",
+      "options": [
+        "I was sleeping at 10 p.m. last night.",
+        "They were playing chess when I arrived.",
+        "She will travel to Hue tomorrow.",
+        "He was watching a film at that time."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "'was sleeping', 'were playing', 'was watching' are past continuous."
+    },
+    {
+      "id": "l5_c2_a_chon_060",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL correct sentences about future plans or predictions:",
+      "options": [
+        "I will help you with your project.",
+        "She won't be late for school.",
+        "We will went to the park tomorrow.",
+        "Will it rain this afternoon?"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Option 2 is wrong because 'will' takes base verb 'go', not 'went'."
+    },
+    {
+      "id": "l5_c2_a_chon_061",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL good ways to protect our hometown environment:",
+      "options": [
+        "plant more trees",
+        "use cloth bags instead of plastic bags",
+        "burn plastic rubbish",
+        "turn off unused lights"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Burning plastic rubbish pollutes the air."
+    },
+    {
+      "id": "l5_c2_a_chon_062",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Select ALL grammatically CORRECT tag questions:",
+      "options": [
+        "It's a sunny day, isn't it?",
+        "You won't tell anyone, will you?",
+        "Minh likes football, don't he?",
+        "They were at the party, weren't they?"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Option 2 is wrong because 'Minh' takes 'doesn't he?', not 'don't he?'."
+    },
+    {
+      "id": "l5_c2_a_chon_063",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Select ALL correct first conditional sentences:",
+      "options": [
+        "If you water the plants, they will grow well.",
+        "If we don't hurry, we will miss the train.",
+        "If she will pass the test, her parents will be proud.",
+        "If it doesn't rain, we will play outside."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Option 2 uses 'will' in the If-clause, which is incorrect."
+    },
+    {
+      "id": "l5_c2_a_chon_064",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Select ALL sentences using 'have/has been + V-ing' correctly:",
+      "options": [
+        "I have been reading this book for two hours.",
+        "She has been practicing the piano since 4 p.m.",
+        "They has been waiting for us.",
+        "We have been living here for five years."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Option 2 is wrong because 'They' takes 'have', not 'has'."
+    },
+    {
+      "id": "l5_c2_a_dt_085",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for 'môi trường' (1 word):",
+      "answer": "environment",
+      "acceptedAnswers": [
+        "environment",
+        "Environment"
+      ],
+      "explanation": "'Môi trường' in English is 'environment'."
+    },
+    {
+      "id": "l5_c2_a_dt_086",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Complete with ONE word: 'I think it ___ rain this evening.' (future simple)",
+      "answer": "will",
+      "acceptedAnswers": [
+        "will",
+        "Will"
+      ],
+      "explanation": "Future simple uses 'will'."
+    },
+    {
+      "id": "l5_c2_a_dt_087",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Complete with ONE word: 'Did you ___ to live in the countryside?'",
+      "answer": "use",
+      "acceptedAnswers": [
+        "use",
+        "Use"
+      ],
+      "explanation": "In questions with 'Did', use 'use to'."
+    },
+    {
+      "id": "l5_c2_a_dt_088",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Fill in ONE word: 'Students ___ wear uniforms on Mondays.' (obligation)",
+      "answer": "must",
+      "acceptedAnswers": [
+        "must",
+        "should",
+        "Must",
+        "Should"
+      ],
+      "explanation": "'must' expresses obligation."
+    },
+    {
+      "id": "l5_c2_a_dt_089",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Complete the tag question (2 words): 'You can ride a horse, ___ ___?'",
+      "answer": "can't you",
+      "acceptedAnswers": [
+        "can't you"
+      ],
+      "explanation": "Positive 'You can' -> negative tag 'can't you?'."
+    },
+    {
+      "id": "l5_c2_a_dt_090",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the correct past form of 'ring': 'While I was having dinner, the doorbell ___.' (1 word)",
+      "answer": "rang",
+      "acceptedAnswers": [
+        "rang",
+        "Rang"
+      ],
+      "explanation": "Past simple of 'ring' is 'rang'."
+    },
+    {
+      "id": "l5_c2_a_dt_091",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Complete with ONE word: 'She has been ___ (study) French since last year.'",
+      "answer": "studying",
+      "acceptedAnswers": [
+        "studying",
+        "Studying"
+      ],
+      "explanation": "Present perfect continuous: 'has been studying'."
+    },
+    {
+      "id": "l5_c2_a_dt_092",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the English word for 'giao thông' (1 word):",
+      "answer": "traffic",
+      "acceptedAnswers": [
+        "traffic",
+        "Traffic"
+      ],
+      "explanation": "'Giao thông' in English is 'traffic'."
+    },
+    {
+      "id": "l5_c2_a_dt_093",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Complete the first conditional (1 word): 'If we ___ (plant) more trees, the city will be greener.'",
+      "answer": "plant",
+      "acceptedAnswers": [
+        "plant",
+        "Plant"
+      ],
+      "explanation": "Present simple in If-clause with 'we': 'plant'."
+    },
+    {
+      "id": "l5_c2_a_dt_094",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Complete the tag question (2 words): 'Hoa doesn't like coffee, ___ ___?'",
+      "answer": "does she",
+      "acceptedAnswers": [
+        "does she"
+      ],
+      "explanation": "Negative 'Hoa doesn't' -> positive tag 'does she?'."
+    },
+    {
+      "id": "l5_c2_a_dt_095",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Write the correct form of 'be': 'My friends ___ playing badminton at 5 p.m. yesterday.' (1 word)",
+      "answer": "were",
+      "acceptedAnswers": [
+        "were",
+        "Were"
+      ],
+      "explanation": "Past continuous with plural 'My friends': 'were'."
+    },
+    {
+      "id": "l5_c2_a_dt_096",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fix the mistake (write 1 word): 'If he run fast, he will catch the bus.'",
+      "answer": "runs",
+      "acceptedAnswers": [
+        "runs",
+        "Runs"
+      ],
+      "explanation": "Singular subject 'he' in present simple takes 'runs'."
+    },
+    {
+      "id": "l5_c2_a_noi_057",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each green action on the left with its Vietnamese meaning on the right:",
+      "pairs": [
+        {
+          "left": "plant trees",
+          "right": "trồng cây"
+        },
+        {
+          "left": "pick up litter",
+          "right": "nhặt rác"
+        },
+        {
+          "left": "save energy",
+          "right": "tiết kiệm năng lượng"
+        },
+        {
+          "left": "protect wildlife",
+          "right": "bảo vệ động vật hoang dã"
+        }
+      ],
+      "explanation": "Environmental protection phrases."
+    },
+    {
+      "id": "l5_c2_a_noi_058",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each traffic rule on the left with its meaning on the right:",
+      "pairs": [
+        {
+          "left": "fasten your seatbelt",
+          "right": "thắt dây an toàn"
+        },
+        {
+          "left": "obey traffic rules",
+          "right": "tuân thủ luật giao thông"
+        },
+        {
+          "left": "ride slowly",
+          "right": "đi xe chậm"
+        },
+        {
+          "left": "look both ways",
+          "right": "quan sát hai bên"
+        }
+      ],
+      "explanation": "Traffic safety phrases."
+    },
+    {
+      "id": "l5_c2_a_noi_059",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each statement on the left with its tag question on the right:",
+      "pairs": [
+        {
+          "left": "You are in Grade 5,",
+          "right": "aren't you?"
+        },
+        {
+          "left": "He wasn't at home,",
+          "right": "was he?"
+        },
+        {
+          "left": "They went to Hue,",
+          "right": "didn't they?"
+        },
+        {
+          "left": "She won't be late,",
+          "right": "will she?"
+        }
+      ],
+      "explanation": "Tag question rules."
+    },
+    {
+      "id": "l5_c2_a_noi_060",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each 'If' clause on the left with its result on the right:",
+      "pairs": [
+        {
+          "left": "If we turn off the tap,",
+          "right": "we will save water."
+        },
+        {
+          "left": "If you eat healthy food,",
+          "right": "you will stay strong."
+        },
+        {
+          "left": "If the light is red,",
+          "right": "you must stop."
+        },
+        {
+          "left": "If he studies hard,",
+          "right": "he will get a scholarship."
+        }
+      ],
+      "explanation": "First conditional sentences."
+    },
+    {
+      "id": "l5_c2_a_noi_061",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each past continuous clause on the left with the interrupting event on the right:",
+      "pairs": [
+        {
+          "left": "I was walking to school",
+          "right": "when I met my teacher."
+        },
+        {
+          "left": "She was cooking dinner",
+          "right": "when the lights went out."
+        },
+        {
+          "left": "They were watching TV",
+          "right": "when their dad came home."
+        },
+        {
+          "left": "He was riding his bike",
+          "right": "when it started to rain."
+        }
+      ],
+      "explanation": "Past continuous + when + past simple."
+    },
+    {
+      "id": "l5_c2_a_noi_062",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each verb on the left with its opposite on the right:",
+      "pairs": [
+        {
+          "left": "save",
+          "right": "waste"
+        },
+        {
+          "left": "protect",
+          "right": "destroy"
+        },
+        {
+          "left": "turn on",
+          "right": "turn off"
+        },
+        {
+          "left": "arrive",
+          "right": "leave"
+        }
+      ],
+      "explanation": "Opposite verbs."
+    },
+    {
+      "id": "l5_c2_a_noi_063",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each 'used to' sentence on the left with its meaning on the right:",
+      "pairs": [
+        {
+          "left": "I used to live in a village.",
+          "right": "Now I live in a city."
+        },
+        {
+          "left": "She used to have short hair.",
+          "right": "Now her hair is long."
+        },
+        {
+          "left": "We used to walk to school.",
+          "right": "Now we go by bus."
+        },
+        {
+          "left": "He used to hate carrots.",
+          "right": "Now he eats them every day."
+        }
+      ],
+      "explanation": "'used to' describes past states or habits that changed."
+    },
+    {
+      "id": "l5_c2_a_noi_064",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each question on the left with its best answer on the right:",
+      "pairs": [
+        {
+          "left": "How long have you been learning English?",
+          "right": "For four years."
+        },
+        {
+          "left": "What will you do if it rains?",
+          "right": "I'll play chess indoors."
+        },
+        {
+          "left": "What were you doing at 8 p.m.?",
+          "right": "I was reading a comic."
+        },
+        {
+          "left": "You like recycling, don't you?",
+          "right": "Yes, I do."
+        }
+      ],
+      "explanation": "Matching questions and answers."
+    },
+    {
+      "id": "l5_c2_a_sx_057",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange the words into a complete sentence:",
+      "items": [
+        "will",
+        "Next Sunday,",
+        "visit",
+        "our grandparents.",
+        "we"
+      ],
+      "answer": "Next Sunday, we will visit our grandparents.",
+      "explanation": "Time + Subject + will + base verb + object."
+    },
+    {
+      "id": "l5_c2_a_sx_058",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange the words into a complete sentence:",
+      "items": [
+        "used to",
+        "Grandma",
+        "tell",
+        "stories.",
+        "us"
+      ],
+      "answer": "Grandma used to tell us stories.",
+      "explanation": "Subject + used to + verb + indirect object + direct object."
+    },
+    {
+      "id": "l5_c2_a_sx_059",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange the words into a complete sentence:",
+      "items": [
+        "mustn't",
+        "You",
+        "cross",
+        "on a red light.",
+        "the street"
+      ],
+      "answer": "You mustn't cross the street on a red light.",
+      "explanation": "Subject + mustn't + base verb + object + prepositional phrase."
+    },
+    {
+      "id": "l5_c2_a_sx_060",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange the words into a complete tag question:",
+      "items": [
+        "is",
+        "The",
+        "clean,",
+        "park",
+        "it?",
+        "isn't"
+      ],
+      "answer": "The park is clean, isn't it?",
+      "explanation": "Statement + comma + tag question."
+    },
+    {
+      "id": "l5_c2_a_sx_061",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange the words into a complete sentence:",
+      "items": [
+        "was",
+        "She",
+        "cooking",
+        "when",
+        "arrived.",
+        "I"
+      ],
+      "answer": "She was cooking when I arrived.",
+      "explanation": "Past continuous + when + past simple."
+    },
+    {
+      "id": "l5_c2_a_sx_062",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange the words into a complete conditional sentence:",
+      "items": [
+        "he",
+        "If",
+        "will",
+        "runs fast,",
+        "win the race.",
+        "he"
+      ],
+      "answer": "If he runs fast, he will win the race.",
+      "explanation": "If + S + V, S + will + V."
+    },
+    {
+      "id": "l5_c2_a_sx_063",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange the words into a complete sentence:",
+      "items": [
+        "has been",
+        "It",
+        "raining",
+        "since",
+        "morning.",
+        "this"
+      ],
+      "answer": "It has been raining since this morning.",
+      "explanation": "Present perfect continuous."
+    },
+    {
+      "id": "l5_c2_a_sx_064",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange the words into a complete question:",
+      "items": [
+        "were",
+        "What",
+        "doing",
+        "you",
+        "at 9 p.m.?"
+      ],
+      "answer": "What were you doing at 9 p.m.?",
+      "explanation": "Wh-word + were + subject + V-ing + time?"
     }
   ]
 }

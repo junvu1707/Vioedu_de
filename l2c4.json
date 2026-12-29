@@ -3,25 +3,25 @@
   "grade": 2,
   "round": "c4",
   "roundName": "Vòng cấp Tỉnh/Thành phố",
-  "totalQuestions": 237,
+  "totalQuestions": 597,
   "summary": {
     "bySubject": {
-      "t": 47,
-      "v": 40,
-      "tta": 31,
-      "a": 119
+      "t": 119,
+      "v": 100,
+      "tta": 79,
+      "a": 299
     },
     "byType": {
-      "tn": 94,
-      "chon": 36,
-      "dt": 52,
-      "noi": 27,
-      "sx": 28
+      "tn": 238,
+      "chon": 90,
+      "dt": 130,
+      "noi": 69,
+      "sx": 70
     },
     "byLevel": {
-      "NB-TH": 63,
-      "VD": 96,
-      "VDC": 78
+      "NB-TH": 153,
+      "VD": 228,
+      "VDC": 216
     }
   },
   "questions": [
@@ -3885,6 +3885,5858 @@
       ],
       "answer": "Can he ride a horse?",
       "explanation": "Can question."
+    },
+    {
+      "id": "l2_c4_t_tn_020",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Kết quả của phép tính 468 + 275 là bao nhiêu?",
+      "options": [
+        "743",
+        "733",
+        "643",
+        "753"
+      ],
+      "answer": 0,
+      "explanation": "8 + 5 = 13 (viết 3 nhớ 1); 6 + 7 + 1 = 14 (viết 4 nhớ 1); 4 + 2 + 1 = 7 ⇒ 743."
+    },
+    {
+      "id": "l2_c4_t_tn_021",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Đổi đơn vị đo độ dài: 4 m 6 dm bằng bao nhiêu xăng-ti-mét?",
+      "options": [
+        "406 cm",
+        "460 cm",
+        "46 cm",
+        "640 cm"
+      ],
+      "answer": 1,
+      "explanation": "4 m = 400 cm; 6 dm = 60 cm ⇒ 400 + 60 = 460 cm."
+    },
+    {
+      "id": "l2_c4_t_tn_022",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Hình nào dưới đây có dạng khối cầu?",
+      "options": [
+        "Hộp sữa đặc",
+        "Viên gạch",
+        "Quả bóng đá",
+        "Cái phễu"
+      ],
+      "answer": 2,
+      "explanation": "Quả bóng đá có dạng khối cầu; hộp sữa đặc là khối trụ."
+    },
+    {
+      "id": "l2_c4_t_tn_023",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm x biết: x - 148 = 325 + 97",
+      "options": [
+        "560",
+        "580",
+        "470",
+        "570"
+      ],
+      "answer": 3,
+      "explanation": "325 + 97 = 422 ⇒ x = 422 + 148 = 570."
+    },
+    {
+      "id": "l2_c4_t_tn_024",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính nhanh giá trị biểu thức: 136 + 245 + 64 + 155",
+      "options": [
+        "600",
+        "610",
+        "590",
+        "500"
+      ],
+      "answer": 0,
+      "explanation": "(136 + 64) + (245 + 155) = 200 + 400 = 600."
+    },
+    {
+      "id": "l2_c4_t_tn_025",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Mỗi can đựng 5 l dầu. Hỏi 8 can như thế đựng được bao nhiêu lít dầu?",
+      "options": [
+        "35 l",
+        "40 l",
+        "45 l",
+        "13 l"
+      ],
+      "answer": 1,
+      "explanation": "Số lít dầu ở 8 can là: 5 × 8 = 40 (l)."
+    },
+    {
+      "id": "l2_c4_t_tn_026",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Một đường gấp khúc gồm 3 đoạn thẳng có độ dài lần lượt là 2 dm 4 cm, 35 cm và 1 dm 6 cm. Nếu cắt bớt mỗi đoạn đi 5 cm thì đường gấp khúc còn lại dài bao nhiêu xăng-ti-mét?",
+      "options": [
+        "70 cm",
+        "75 cm",
+        "60 cm",
+        "65 cm"
+      ],
+      "answer": 2,
+      "explanation": "Đổi: 2 dm 4 cm = 24 cm; 1 dm 6 cm = 16 cm. Tổng ban đầu: 24 + 35 + 16 = 75 (cm). Cắt 3 đoạn, mỗi đoạn 5 cm là bớt 5 × 3 = 15 (cm). Còn lại: 75 - 15 = 60 (cm)."
+    },
+    {
+      "id": "l2_c4_t_tn_027",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "An có 48 viên bi. Bình có ít hơn An 12 viên bi. Chi có nhiều hơn Bình 19 viên bi. Hỏi cả ba bạn có tất cả bao nhiêu viên bi?",
+      "options": [
+        "149 viên bi",
+        "129 viên bi",
+        "119 viên bi",
+        "139 viên bi"
+      ],
+      "answer": 3,
+      "explanation": "Bình có: 48 - 12 = 36 (viên). Chi có: 36 + 19 = 55 (viên). Cả ba bạn có: 48 + 36 + 55 = 139 (viên bi)."
+    },
+    {
+      "id": "l2_c4_t_tn_028",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Cho dãy số theo quy luật: 3, 6, 11, 18, 27, ... Số thích hợp điền vào chỗ chấm tiếp theo là:",
+      "options": [
+        "38",
+        "36",
+        "39",
+        "40"
+      ],
+      "answer": 0,
+      "explanation": "Hiệu hai số liên tiếp lần lượt là 3, 5, 7, 9, nên tiếp theo cộng thêm 11: 27 + 11 = 38."
+    },
+    {
+      "id": "l2_c4_t_tn_029",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Ngày 25 tháng 4 là thứ Ba. Hỏi ngày 4 tháng 5 cùng năm đó là thứ mấy? (Biết tháng 4 có 30 ngày)",
+      "options": [
+        "Thứ Tư",
+        "Thứ Năm",
+        "Thứ Sáu",
+        "Chủ nhật"
+      ],
+      "answer": 1,
+      "explanation": "Từ 25/4 đến 30/4 có 5 ngày, thêm 4 ngày tháng 5 là 9 ngày. 9 = 7 + 2; thứ Ba cộng thêm 2 ngày là thứ Năm."
+    },
+    {
+      "id": "l2_c4_t_chon_009",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các phép tính có kết quả lớn hơn 500:",
+      "options": [
+        "285 + 230",
+        "810 - 325",
+        "199 + 302",
+        "750 - 250"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "285 + 230 = 515 (> 500); 810 - 325 = 485 (< 500); 199 + 302 = 501 (> 500); 750 - 250 = 500 (không lớn hơn 500)."
+    },
+    {
+      "id": "l2_c4_t_chon_010",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các đồng hồ chỉ thời gian mà kim phút chỉ đúng vào số 6:",
+      "options": [
+        "10 giờ 30 phút",
+        "3 giờ 15 phút",
+        "1 giờ rưỡi",
+        "8 giờ 45 phút"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Kim phút chỉ số 6 ứng với 30 phút (hay giờ rưỡi): 10 giờ 30 phút và 1 giờ rưỡi."
+    },
+    {
+      "id": "l2_c4_t_chon_011",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các số có ba chữ số khác nhau mà tổng các chữ số bằng 6 và chữ số hàng trăm là 3:",
+      "options": [
+        "312",
+        "303",
+        "321",
+        "330"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Chữ số hàng trăm là 3 nên tổng hai chữ số còn lại là 3. Vì các chữ số phải khác nhau nên chỉ có cặp (1, 2) hoặc (2, 1), tạo thành 312 và 321 (303 và 330 bị trùng chữ số 3)."
+    },
+    {
+      "id": "l2_c4_t_chon_012",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các khẳng định ĐÚNG về cân nặng:",
+      "options": [
+        "2 kg gạo nặng hơn 1 kg 900 g đường",
+        "500 g + 500 g = 1 kg",
+        "3 kg 50 g = 350 g",
+        "4 kg nhẹ hơn 3 800 g"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "2 kg = 2 000 g > 1 900 g (đúng); 500 g + 500 g = 1 000 g = 1 kg (đúng); 3 kg 50 g = 3 050 g (sai); 4 kg = 4 000 g > 3 800 g (sai)."
+    },
+    {
+      "id": "l2_c4_t_dt_013",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 704 - 258 = ? (Chỉ điền số)",
+      "answer": "446",
+      "acceptedAnswers": [
+        "446"
+      ],
+      "explanation": "704 - 258 = 446."
+    },
+    {
+      "id": "l2_c4_t_dt_014",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tìm số thích hợp điền vào chỗ trống: 2 × 9 + 185 = ___ (Chỉ điền số)",
+      "answer": "203",
+      "acceptedAnswers": [
+        "203"
+      ],
+      "explanation": "2 × 9 = 18; 18 + 185 = 203."
+    },
+    {
+      "id": "l2_c4_t_dt_015",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Một cửa hàng buổi sáng bán được 145 kg gạo, buổi chiều bán được nhiều hơn buổi sáng 38 kg gạo. Cả ngày cửa hàng đó bán được bao nhiêu ki-lô-gam gạo? (Chỉ điền số)",
+      "answer": "328",
+      "acceptedAnswers": [
+        "328",
+        "328 kg"
+      ],
+      "explanation": "Buổi chiều bán: 145 + 38 = 183 (kg). Cả ngày bán: 145 + 183 = 328 (kg)."
+    },
+    {
+      "id": "l2_c4_t_dt_016",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Trên một đoạn thẳng lấy 5 điểm phân biệt (tính cả hai đầu mút). Hỏi có tất cả bao nhiêu đoạn thẳng được tạo thành từ 5 điểm đó? (Chỉ điền số)",
+      "answer": "10",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "explanation": "Số đoạn thẳng là: 4 + 3 + 2 + 1 = 10 (đoạn thẳng)."
+    },
+    {
+      "id": "l2_c4_t_dt_017",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Một hình tam giác được chia thành 3 hình tam giác nhỏ bằng 2 đoạn thẳng kẻ từ một đỉnh xuống cạnh đối diện (không trùng nhau). Hỏi trong hình vẽ có tất cả bao nhiêu hình tam giác? (Chỉ điền số)",
+      "answer": "6",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "explanation": "Có 3 tam giác đơn, 2 tam giác ghép đôi và 1 tam giác lớn gồm cả 3 phần: 3 + 2 + 1 = 6 (hình tam giác)."
+    },
+    {
+      "id": "l2_c4_t_dt_018",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tìm một số biết rằng nếu lấy số đó cộng với 127 rồi trừ đi 49 thì được số nhỏ nhất có ba chữ số khác nhau. Số cần tìm là bao nhiêu? (Chỉ điền số)",
+      "answer": "24",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "explanation": "Số nhỏ nhất có ba chữ số khác nhau là 102. Ta có: ? + 127 - 49 = 102 ⇒ ? + 78 = 102 ⇒ ? = 102 - 78 = 24."
+    },
+    {
+      "id": "l2_c4_t_noi_005",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi biểu thức ở cột trái với giá trị tương ứng ở cột phải:",
+      "pairs": [
+        {
+          "left": "5 × 7 + 165",
+          "right": "200"
+        },
+        {
+          "left": "820 - 345",
+          "right": "475"
+        },
+        {
+          "left": "45 : 5 + 91",
+          "right": "100"
+        },
+        {
+          "left": "284 + 319",
+          "right": "603"
+        }
+      ],
+      "explanation": "5 × 7 + 165 = 35 + 165 = 200; 820 - 345 = 475; 45 : 5 + 91 = 9 + 91 = 100; 284 + 319 = 603."
+    },
+    {
+      "id": "l2_c4_t_noi_006",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi đại lượng ở cột trái với giá trị bằng nó ở cột phải:",
+      "pairs": [
+        {
+          "left": "3 m 4 cm",
+          "right": "304 cm"
+        },
+        {
+          "left": "5 dm 8 cm",
+          "right": "58 cm"
+        },
+        {
+          "left": "2 giờ 15 phút",
+          "right": "135 phút"
+        },
+        {
+          "left": "1 kg 250 g",
+          "right": "1 250 g"
+        }
+      ],
+      "explanation": "3 m = 300 cm + 4 cm = 304 cm; 5 dm = 50 cm + 8 cm = 58 cm; 2 × 60 + 15 = 135 phút; 1 kg = 1 000 g + 250 g = 1 250 g."
+    },
+    {
+      "id": "l2_c4_t_sx_005",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các số đo độ dài sau theo thứ tự TỪ BÉ ĐẾN LỚN:",
+      "items": [
+        "1 m 5 cm",
+        "9 dm 8 cm",
+        "12 dm",
+        "89 cm"
+      ],
+      "answer": "89 cm; 9 dm 8 cm; 1 m 5 cm; 12 dm",
+      "explanation": "Đổi sang cm: 89 cm < 98 cm (9 dm 8 cm) < 105 cm (1 m 5 cm) < 120 cm (12 dm)."
+    },
+    {
+      "id": "l2_c4_t_sx_006",
+      "subject": "t",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các biểu thức sau theo thứ tự giá trị TỪ LỚN ĐẾN BÉ:",
+      "items": [
+        "2 × 8 + 304",
+        "450 - 118",
+        "35 : 5 + 315",
+        "200 + 129"
+      ],
+      "answer": "450 - 118; 200 + 129; 35 : 5 + 315; 2 × 8 + 304",
+      "explanation": "450 - 118 = 332 > 200 + 129 = 329 > 35 : 5 + 315 = 322 > 2 × 8 + 304 = 320."
+    },
+    {
+      "id": "l2_c4_v_tn_017",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào dưới đây là từ chỉ ĐẶC ĐIỂM?",
+      "options": [
+        "Bàn học",
+        "Chạy nhảy",
+        "Lấp lánh",
+        "Quyển vở"
+      ],
+      "answer": 2,
+      "explanation": "'Lấp lánh' là từ chỉ đặc điểm; 'bàn học', 'quyển vở' chỉ sự vật; 'chạy nhảy' chỉ hoạt động."
+    },
+    {
+      "id": "l2_c4_v_tn_018",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Câu 'Đàn chim sẻ ríu rít chuyền cành ngoài sân.' thuộc kiểu câu nào?",
+      "options": [
+        "Ai là gì?",
+        "Câu hỏi",
+        "Ai thế nào?",
+        "Ai làm gì?"
+      ],
+      "answer": 3,
+      "explanation": "Bộ phận trả lời cho câu hỏi 'Làm gì?' là 'ríu rít chuyền cành ngoài sân' nên đây là câu kiểu 'Ai làm gì?'."
+    },
+    {
+      "id": "l2_c4_v_tn_019",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Dòng nào dưới đây viết ĐÚNG chính tả tất cả các từ?",
+      "options": [
+        "gọn ghẽ, ngẫm nghĩ, kiên trì",
+        "gọn gẽ, ngẫm ngĩ, kiêng trì",
+        "cọn ghẽ, ngẩm nghĩ, qiên trì",
+        "gọn ghẽ, ngẫm ngĩ, kên trì"
+      ],
+      "answer": 0,
+      "explanation": "Quy tắc chính tả: g ghép đứng trước e/ê/i là 'gh' (gọn ghẽ), ng đứng trước i là 'ngh' (ngẫm nghĩ), 'kiên trì' viết 'k' trước 'iê'."
+    },
+    {
+      "id": "l2_c4_v_tn_020",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: 'Buổi sáng, mặt hồ phẳng lặng như ___.'",
+      "options": [
+        "tấm gươn",
+        "tấm gương",
+        "tấm rương",
+        "tấm dươn"
+      ],
+      "answer": 1,
+      "explanation": "Từ đúng là 'tấm gương'."
+    },
+    {
+      "id": "l2_c4_v_tn_021",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Câu tục ngữ 'Có công mài sắt, có ngày nên kim' khuyên chúng ta điều gì?",
+      "options": [
+        "Phải biết tiết kiệm tiền bạc",
+        "Phải biết giúp đỡ bạn bè",
+        "Phải kiên trì, nhẫn nại thì sẽ thành công",
+        "Phải giữ gìn đồ dùng học tập"
+      ],
+      "answer": 2,
+      "explanation": "Câu tục ngữ khuyên con người kiên trì rèn luyện, không nản lòng sẽ đạt kết quả tốt."
+    },
+    {
+      "id": "l2_c4_v_tn_022",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc đoạn văn sau và chọn ý chính phù hợp nhất:\n'Mùa thu, bầu trời cao và trong xanh hơn. Gió heo may thổi nhè nhẹ làm những chiếc lá bàng chuyển sang màu đỏ rực. Sáng sớm, sương mỏng giăng trên ngọn cỏ khiến khu vườn thêm yên bình.'",
+      "options": [
+        "Tả cảnh sinh hoạt nhộn nhịp của khu phố",
+        "Giới thiệu cách trồng cây bàng trong vườn",
+        "Kể lại một buổi đi học dưới trời mưa",
+        "Tả vẻ đẹp dịu dàng, yên bình của thiên nhiên vào mùa thu"
+      ],
+      "answer": 3,
+      "explanation": "Đoạn văn miêu tả bầu trời, gió heo may, lá bàng đỏ và sương sớm mùa thu."
+    },
+    {
+      "id": "l2_c4_v_tn_023",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Câu nào dưới đây sử dụng dấu phẩy ĐÚNG để ngăn cách các từ cùng chỉ hoạt động?",
+      "options": [
+        "Trong giờ ra chơi, các bạn nhảy dây, đá cầu, đuổi bắt.",
+        "Em bé đang ăn, cơm và uống sữa.",
+        "Cô giáo giảng bài, rất hay.",
+        "Bầu trời hôm nay, trong xanh quá."
+      ],
+      "answer": 0,
+      "explanation": "'nhảy dây, đá cầu, đuổi bắt' là các từ cùng chỉ hoạt động được ngăn cách bằng dấu phẩy."
+    },
+    {
+      "id": "l2_c4_v_tn_024",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Giải câu đố sau:\n'Cây gì thân đốt thẳng băng\nMỗi năm thêm tuổi, lại tăng thêm dài\nRuột ngọt chẳng giống cây ngoài\nÉp ra nước mát ai ai cũng mê?'\nĐó là cây gì?",
+      "options": [
+        "Cây tre",
+        "Cây mía",
+        "Cây dừa",
+        "Cây ngô"
+      ],
+      "answer": 1,
+      "explanation": "Cây mía có thân đốt thẳng, ruột ngọt, thường ép lấy nước mía giải khát."
+    },
+    {
+      "id": "l2_c4_v_chon_009",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ chỉ SỰ VẬT trong các từ sau:",
+      "options": [
+        "dòng sông",
+        "chăm chỉ",
+        "chiếc cặp",
+        "bay lượn"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'dòng sông' và 'chiếc cặp' là từ chỉ sự vật; 'chăm chỉ' chỉ đặc điểm; 'bay lượn' chỉ hoạt động."
+    },
+    {
+      "id": "l2_c4_v_chon_010",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các cặp từ TRÁI NGHĨA nhau:",
+      "options": [
+        "siêng năng - lười biếng",
+        "dũng cảm - gan dạ",
+        "rộng rãi - chật hẹp",
+        "ấm áp - ấm cúng"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'siêng năng - lười biếng' và 'rộng rãi - chật hẹp' là các cặp từ trái nghĩa; hai cặp còn lại gần nghĩa nhau."
+    },
+    {
+      "id": "l2_c4_v_chon_011",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG chính tả:",
+      "options": [
+        "xinh xắn",
+        "sao xuyến",
+        "trung thực",
+        "chong sáng"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'xinh xắn' và 'trung thực' viết đúng; viết đúng của hai từ còn lại là 'xao xuyến' và 'trong sáng'."
+    },
+    {
+      "id": "l2_c4_v_chon_012",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu thuộc kiểu câu 'Ai thế nào?':",
+      "options": [
+        "Cánh đồng lúa chín vàng ươm.",
+        "Bác nông dân đang gặt lúa.",
+        "Nước suối trong vắt và mát rượi.",
+        "Mẹ em là bác sĩ."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'vàng ươm' và 'trong vắt và mát rượi' nêu đặc điểm (Ai thế nào?); 'đang gặt lúa' là 'Ai làm gì?'; 'là bác sĩ' là 'Ai là gì?'."
+    },
+    {
+      "id": "l2_c4_v_dt_009",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền 1 tiếng thích hợp để hoàn thành thành ngữ: 'Nước chảy ___ mòn.' (Chỉ điền 1 từ)",
+      "answer": "đá",
+      "acceptedAnswers": [
+        "đá"
+      ],
+      "explanation": "Thành ngữ đúng là 'Nước chảy đá mòn'."
+    },
+    {
+      "id": "l2_c4_v_dt_010",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền chữ 'l' hoặc 'n' thích hợp vào chỗ trống trong từ: '___ung linh' (Chỉ điền 1 chữ cái)",
+      "answer": "l",
+      "acceptedAnswers": [
+        "l",
+        "L"
+      ],
+      "explanation": "Từ đúng là 'lung linh'."
+    },
+    {
+      "id": "l2_c4_v_dt_011",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền từ trái nghĩa với từ 'chậm chạp' để hoàn thành câu: 'Chú thỏ chạy rất ___.' (Chỉ điền 1 từ)",
+      "answer": "nhanh",
+      "acceptedAnswers": [
+        "nhanh",
+        "nhanh nhẹn"
+      ],
+      "explanation": "Trái nghĩa với 'chậm chạp' là 'nhanh' (hoặc 'nhanh nhẹn')."
+    },
+    {
+      "id": "l2_c4_v_dt_012",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền 1 tiếng viết đúng chính tả (chứa 'tr' hoặc 'ch') vào chỗ trống: 'Con đường ___ải dài tít tắp.' (Chỉ điền 1 từ)",
+      "answer": "trải",
+      "acceptedAnswers": [
+        "trải"
+      ],
+      "explanation": "Từ đúng là 'trải dài'."
+    },
+    {
+      "id": "l2_c4_v_noi_005",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi từ ở cột trái với từ ĐỒNG NGHĨA ở cột phải:",
+      "pairs": [
+        {
+          "left": "siêng năng",
+          "right": "chăm chỉ"
+        },
+        {
+          "left": "bao la",
+          "right": "mênh mông"
+        },
+        {
+          "left": "dũng cảm",
+          "right": "can đảm"
+        },
+        {
+          "left": "nhân hậu",
+          "right": "hiền lành"
+        }
+      ],
+      "explanation": "Các cặp từ đồng nghĩa tương ứng: siêng năng - chăm chỉ; bao la - mênh mông; dũng cảm - can đảm; nhân hậu - hiền lành."
+    },
+    {
+      "id": "l2_c4_v_noi_006",
+      "subject": "v",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Nối mỗi câu ở cột trái với kiểu câu phù hợp ở cột phải:",
+      "pairs": [
+        {
+          "left": "Bạn Lan là lớp trưởng.",
+          "right": "Ai là gì?"
+        },
+        {
+          "left": "Chú mèo đang vờn cuộn len.",
+          "right": "Ai làm gì?"
+        },
+        {
+          "left": "Hoa phượng đỏ rực góc sân.",
+          "right": "Ai thế nào?"
+        },
+        {
+          "left": "Hôm nay trời có nắng không?",
+          "right": "Câu hỏi"
+        }
+      ],
+      "explanation": "Xác định đúng kiểu câu dựa vào bộ phận vị ngữ và dấu câu."
+    },
+    {
+      "id": "l2_c4_v_sx_005",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các cụm từ sau thành câu miêu tả hoạt động của chú sóc:",
+      "items": [
+        "trên cành cây.",
+        "nhảy nhót",
+        "Những chú sóc",
+        "nhanh thoăn thoắt"
+      ],
+      "answer": "Những chú sóc nhảy nhót nhanh thoăn thoắt trên cành cây.",
+      "explanation": "Chủ ngữ 'Những chú sóc' đứng đầu, tiếp theo là hoạt động và nơi chốn."
+    },
+    {
+      "id": "l2_c4_v_sx_006",
+      "subject": "v",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các mảnh ghép sau thành một câu tục ngữ đúng:",
+      "items": [
+        "chẳng mất tiền mua,",
+        "vừa lòng nhau.",
+        "Lời nói",
+        "lựa lời mà nói cho"
+      ],
+      "answer": "Lời nói chẳng mất tiền mua, lựa lời mà nói cho vừa lòng nhau.",
+      "explanation": "Câu ca dao/tục ngữ quen thuộc: 'Lời nói chẳng mất tiền mua, lựa lời mà nói cho vừa lòng nhau.'"
+    },
+    {
+      "id": "l2_c4_tta_tn_012",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is the sum of 248 and 376?",
+      "options": [
+        "614",
+        "524",
+        "624",
+        "634"
+      ],
+      "answer": 2,
+      "explanation": "248 + 376 = 624."
+    },
+    {
+      "id": "l2_c4_tta_tn_013",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "How many centimeters are there in 6 dm 9 cm?",
+      "options": [
+        "609 cm",
+        "690 cm",
+        "96 cm",
+        "69 cm"
+      ],
+      "answer": 3,
+      "explanation": "6 dm = 60 cm, so 60 + 9 = 69 cm."
+    },
+    {
+      "id": "l2_c4_tta_tn_014",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "A broken line has three segments of lengths 18 cm, 25 cm, and 17 cm. What is its total length?",
+      "options": [
+        "60 cm",
+        "50 cm",
+        "70 cm",
+        "55 cm"
+      ],
+      "answer": 0,
+      "explanation": "18 + 25 + 17 = 60 cm."
+    },
+    {
+      "id": "l2_c4_tta_tn_015",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Lan has 45 stickers. Hoa has 16 fewer stickers than Lan. How many stickers do they have altogether?",
+      "options": [
+        "61",
+        "74",
+        "106",
+        "76"
+      ],
+      "answer": 1,
+      "explanation": "Hoa has 45 - 16 = 29 stickers. Altogether: 45 + 29 = 74 stickers."
+    },
+    {
+      "id": "l2_c4_tta_tn_016",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the missing number in the pattern: 4, 9, 15, 22, 30, ___",
+      "options": [
+        "38",
+        "40",
+        "39",
+        "41"
+      ],
+      "answer": 2,
+      "explanation": "Differences increase by 1 each time: +5, +6, +7, +8, +9 ⇒ 30 + 9 = 39."
+    },
+    {
+      "id": "l2_c4_tta_tn_017",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "A bottle holds 2 liters of water. Another big jar holds 7 times as much as the bottle. If 5 liters are poured out from the big jar, how many liters of water are left in the jar?",
+      "options": [
+        "11 liters",
+        "14 liters",
+        "19 liters",
+        "9 liters"
+      ],
+      "answer": 3,
+      "explanation": "Big jar holds 2 × 7 = 14 liters. After pouring out 5 liters: 14 - 5 = 9 liters left."
+    },
+    {
+      "id": "l2_c4_tta_chon_005",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL expressions that equal 100:",
+      "options": [
+        "37 + 63",
+        "150 - 40",
+        "5 × 20",
+        "48 + 52"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "37 + 63 = 100; 150 - 40 = 110; 5 × 20 = 100; 48 + 52 = 100."
+    },
+    {
+      "id": "l2_c4_tta_chon_006",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL true statements about time and shapes:",
+      "options": [
+        "1 hour = 60 minutes",
+        "A quadrilateral has 3 sides",
+        "2 days = 48 hours",
+        "A sphere has flat faces"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "1 hour = 60 minutes and 2 days = 48 hours are true. A quadrilateral has 4 sides, and a sphere has no flat faces."
+    },
+    {
+      "id": "l2_c4_tta_dt_009",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Calculate: 512 - 187 = ? (Number only)",
+      "answer": "325",
+      "acceptedAnswers": [
+        "325"
+      ],
+      "explanation": "512 - 187 = 325."
+    },
+    {
+      "id": "l2_c4_tta_dt_010",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Find x: x + 239 = 600. (Number only)",
+      "answer": "361",
+      "acceptedAnswers": [
+        "361"
+      ],
+      "explanation": "x = 600 - 239 = 361."
+    },
+    {
+      "id": "l2_c4_tta_dt_011",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tom has 32 marbles. Jack has 14 more marbles than Tom. How many marbles does Jack need to give Tom so that both have the same number of marbles? (Number only)",
+      "answer": "7",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "explanation": "Jack has 14 more than Tom. Giving half of 14 (14 : 2 = 7) makes both equal (39 each)."
+    },
+    {
+      "id": "l2_c4_tta_dt_012",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "There are 5 baskets. Each basket has 6 apples. Minh eats 4 apples. How many apples are left? (Number only)",
+      "answer": "26",
+      "acceptedAnswers": [
+        "26"
+      ],
+      "explanation": "Total apples: 5 × 6 = 30. Left: 30 - 4 = 26."
+    },
+    {
+      "id": "l2_c4_tta_noi_005",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each expression on the left with its value on the right:",
+      "pairs": [
+        {
+          "left": "2 × 9",
+          "right": "18"
+        },
+        {
+          "left": "45 : 5",
+          "right": "9"
+        },
+        {
+          "left": "120 + 80",
+          "right": "200"
+        },
+        {
+          "left": "95 - 37",
+          "right": "58"
+        }
+      ],
+      "explanation": "2 × 9 = 18; 45 : 5 = 9; 120 + 80 = 200; 95 - 37 = 58."
+    },
+    {
+      "id": "l2_c4_tta_noi_006",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each English math term with its equivalent value or meaning:",
+      "pairs": [
+        {
+          "left": "Half of 50",
+          "right": "25"
+        },
+        {
+          "left": "3 meters",
+          "right": "300 cm"
+        },
+        {
+          "left": "1 week",
+          "right": "7 days"
+        },
+        {
+          "left": "Largest 2-digit number",
+          "right": "99"
+        }
+      ],
+      "explanation": "50 : 2 = 25; 3 m = 300 cm; 1 week = 7 days; largest 2-digit number is 99."
+    },
+    {
+      "id": "l2_c4_tta_sx_005",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange the numbers in order from SMALLEST to LARGEST:",
+      "items": [
+        "408",
+        "395",
+        "480",
+        "359"
+      ],
+      "answer": "359; 395; 408; 480",
+      "explanation": "359 < 395 < 408 < 480."
+    },
+    {
+      "id": "l2_c4_tta_sx_006",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Order the steps to solve: 'Mai has 28 candies. Nam has 12 more candies than Mai. How many candies do they have altogether?'",
+      "items": [
+        "Add Mai's candies and Nam's candies",
+        "Find Nam's candies: 28 + 12 = 40",
+        "Conclude they have 68 candies altogether"
+      ],
+      "answer": "Find Nam's candies: 28 + 12 = 40; Add Mai's candies and Nam's candies; Conclude they have 68 candies altogether",
+      "explanation": "First find Nam's candies, then add both, then state the answer."
+    },
+    {
+      "id": "l2_c4_a_tn_049",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the correct word: 'There ___ two books on the desk.'",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "'two books' is plural, so we use 'There are'."
+    },
+    {
+      "id": "l2_c4_a_tn_050",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the correct pronoun: '___ is my sister. Her name is Linh.'",
+      "options": [
+        "He",
+        "She",
+        "It",
+        "They"
+      ],
+      "answer": 1,
+      "explanation": "'Her name' refers to a female, so we use 'She'."
+    },
+    {
+      "id": "l2_c4_a_tn_051",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word is the opposite of 'noisy'?",
+      "options": [
+        "loud",
+        "fast",
+        "quiet",
+        "heavy"
+      ],
+      "answer": 2,
+      "explanation": "The opposite of 'noisy' is 'quiet'."
+    },
+    {
+      "id": "l2_c4_a_tn_052",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the correct answer: 'Can a penguin fly?'",
+      "options": [
+        "Yes, it can.",
+        "No, it isn't.",
+        "Yes, it is.",
+        "No, it can't."
+      ],
+      "answer": 3,
+      "explanation": "Penguins cannot fly, so the correct short answer is 'No, it can't.'"
+    },
+    {
+      "id": "l2_c4_a_tn_053",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Where do you sleep at night?",
+      "options": [
+        "In the bedroom",
+        "In the bathroom",
+        "In the kitchen",
+        "In the garden"
+      ],
+      "answer": 0,
+      "explanation": "We sleep in the bedroom."
+    },
+    {
+      "id": "l2_c4_a_tn_054",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the correct preposition: 'The cat is hiding ___ the box.' (inside)",
+      "options": [
+        "on",
+        "in",
+        "under",
+        "behind"
+      ],
+      "answer": 1,
+      "explanation": "'in' means inside."
+    },
+    {
+      "id": "l2_c4_a_tn_055",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the correct verb form: 'My father ___ to work by bus every morning.'",
+      "options": [
+        "go",
+        "going",
+        "goes",
+        "to go"
+      ],
+      "answer": 2,
+      "explanation": "'My father' is third-person singular in present simple, so use 'goes'."
+    },
+    {
+      "id": "l2_c4_a_tn_056",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the correct question word: '___ is your birthday? - It's in May.'",
+      "options": [
+        "What",
+        "Where",
+        "Who",
+        "When"
+      ],
+      "answer": 3,
+      "explanation": "We use 'When' to ask about time."
+    },
+    {
+      "id": "l2_c4_a_tn_057",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the correct word: 'My dog ___ a long tail and soft fur.'",
+      "options": [
+        "has",
+        "have",
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "'My dog' (singular) takes 'has'."
+    },
+    {
+      "id": "l2_c4_a_tn_058",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Odd one out (which word is different from the others?):",
+      "options": [
+        "apple",
+        "carrot",
+        "banana",
+        "orange"
+      ],
+      "answer": 1,
+      "explanation": "Apple, banana, and orange are fruits; carrot is a vegetable."
+    },
+    {
+      "id": "l2_c4_a_tn_059",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "She don't like milk.",
+        "She doesn't likes milk.",
+        "She doesn't like milk.",
+        "She not like milk."
+      ],
+      "answer": 2,
+      "explanation": "Third-person singular negative in present simple: 'doesn't + base verb'."
+    },
+    {
+      "id": "l2_c4_a_tn_060",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Look at the dialogue:\nNam: '___'\nMai: 'I'm eight years old.'",
+      "options": [
+        "How are you?",
+        "Where are you from?",
+        "What is your name?",
+        "How old are you?"
+      ],
+      "answer": 3,
+      "explanation": "'How old are you?' asks about age."
+    },
+    {
+      "id": "l2_c4_a_tn_061",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the correct word: 'The giraffe has a very ___ neck.'",
+      "options": [
+        "long",
+        "short",
+        "round",
+        "small"
+      ],
+      "answer": 0,
+      "explanation": "A giraffe is famous for its long neck."
+    },
+    {
+      "id": "l2_c4_a_tn_062",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word has the underlined sound pronounced differently? (u in 'sun', 'bus', 'run', 'ruler')",
+      "options": [
+        "sun",
+        "ruler",
+        "run",
+        "bus"
+      ],
+      "answer": 1,
+      "explanation": "'ruler' has /uː/, while 'sun', 'bus', 'run' have /ʌ/."
+    },
+    {
+      "id": "l2_c4_a_tn_063",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake in this sentence: 'There are a big blackboard and ten desks in my classroom.'",
+      "options": [
+        "and ten",
+        "a big",
+        "There are",
+        "in my"
+      ],
+      "answer": 2,
+      "explanation": "With 'There is/are' followed by a singular noun first ('a big blackboard'), we use 'There is'."
+    },
+    {
+      "id": "l2_c4_a_tn_064",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read and answer: 'Ben has a green bike. He rides it to the park on Sundays with his brother, Tim.' When does Ben ride his bike to the park?",
+      "options": [
+        "Every morning",
+        "On Mondays",
+        "On Saturdays",
+        "On Sundays"
+      ],
+      "answer": 3,
+      "explanation": "The text says 'on Sundays'."
+    },
+    {
+      "id": "l2_c4_a_tn_065",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the best word to complete: 'It's raining outside. Don't forget to take your ___!'",
+      "options": [
+        "umbrella",
+        "sunglasses",
+        "swimsuit",
+        "ice cream"
+      ],
+      "answer": 0,
+      "explanation": "You need an umbrella when it is raining."
+    },
+    {
+      "id": "l2_c4_a_tn_066",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the correct reply: 'Thank you very much for helping me!'",
+      "options": [
+        "I'm sorry.",
+        "You're welcome.",
+        "Yes, please.",
+        "See you later."
+      ],
+      "answer": 1,
+      "explanation": "'You're welcome.' is the polite response to 'Thank you'."
+    },
+    {
+      "id": "l2_c4_a_tn_067",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read carefully: 'A cow gives us milk. A hen gives us eggs. A sheep gives us wool.' Which animal gives us wool?",
+      "options": [
+        "A cow",
+        "A hen",
+        "A sheep",
+        "A duck"
+      ],
+      "answer": 2,
+      "explanation": "The passage states: 'A sheep gives us wool.'"
+    },
+    {
+      "id": "l2_c4_a_tn_068",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the correct sentence with NO grammar error:",
+      "options": [
+        "Do your brother play football?",
+        "Does your brother plays football?",
+        "Is your brother play football?",
+        "Does your brother play football?"
+      ],
+      "answer": 3,
+      "explanation": "'Does + singular subject + base verb?' is correct."
+    },
+    {
+      "id": "l2_c4_a_tn_069",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which pair of words are NOT opposites?",
+      "options": [
+        "clean - tidy",
+        "happy - sad",
+        "hot - cold",
+        "fast - slow"
+      ],
+      "answer": 0,
+      "explanation": "'clean' and 'tidy' have similar meanings, not opposites."
+    },
+    {
+      "id": "l2_c4_a_tn_070",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete the sentence: 'Anna is thirsty. She wants to ___ some water.'",
+      "options": [
+        "eat",
+        "drink",
+        "read",
+        "draw"
+      ],
+      "answer": 1,
+      "explanation": "When someone is thirsty, they drink water."
+    },
+    {
+      "id": "l2_c4_a_tn_071",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the correct word: 'My mother works in a hospital. She helps sick people. She is a ___.'",
+      "options": [
+        "teacher",
+        "farmer",
+        "doctor",
+        "driver"
+      ],
+      "answer": 2,
+      "explanation": "A doctor works in a hospital and helps sick people."
+    },
+    {
+      "id": "l2_c4_a_tn_072",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Today is Wednesday. Yesterday was ___ and tomorrow will be Thursday.'",
+      "options": [
+        "Monday",
+        "Sunday",
+        "Friday",
+        "Tuesday"
+      ],
+      "answer": 3,
+      "explanation": "The day before Wednesday is Tuesday."
+    },
+    {
+      "id": "l2_c4_a_chon_017",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL words that are ANIMALS:",
+      "options": [
+        "elephant",
+        "window",
+        "monkey",
+        "pencil"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'elephant' and 'monkey' are animals."
+    },
+    {
+      "id": "l2_c4_a_chon_018",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL sentences that use 'am / is / are' CORRECTLY:",
+      "options": [
+        "I am a student.",
+        "They is my friends.",
+        "She is happy today.",
+        "We are in Class 2A."
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "'They is' is wrong (should be 'They are'); the other three are correct."
+    },
+    {
+      "id": "l2_c4_a_chon_019",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Tick ALL words in the list below that name COLOURS:",
+      "options": [
+        "purple",
+        "circle",
+        "orange",
+        "square"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'purple' and 'orange' are colours; 'circle' and 'square' are shapes."
+    },
+    {
+      "id": "l2_c4_a_chon_020",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL questions that ask about PLACE:",
+      "options": [
+        "Where is my ruler?",
+        "Who is that boy?",
+        "Where do you live?",
+        "What time is it?"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Questions starting with 'Where' ask about place."
+    },
+    {
+      "id": "l2_c4_a_chon_021",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL plural nouns spelled CORRECTLY:",
+      "options": [
+        "two boxes",
+        "three childs",
+        "four apples",
+        "five foots"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'boxes' and 'apples' are correct; irregular plurals are 'children' and 'feet'."
+    },
+    {
+      "id": "l2_c4_a_chon_022",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL sentences that are grammatically CORRECT:",
+      "options": [
+        "He can swims very fast.",
+        "My cats have blue eyes.",
+        "There isn't any milk in the glass.",
+        "Does they like ice cream?"
+      ],
+      "answers": [
+        1,
+        2
+      ],
+      "explanation": "'can + base verb' (not swims); 'Do they' (not Does they). So only 1 and 2 are correct."
+    },
+    {
+      "id": "l2_c4_a_chon_023",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL things you usually find in a SCHOOL BAG:",
+      "options": [
+        "notebook",
+        "refrigerator",
+        "eraser",
+        "crayon"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "A notebook, eraser, and crayon fit in a school bag; a refrigerator does not."
+    },
+    {
+      "id": "l2_c4_a_chon_024",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL pairs that are ANTONYMS (opposites):",
+      "options": [
+        "open - close",
+        "big - large",
+        "day - night",
+        "heavy - light"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "'big - large' are synonyms; the other three pairs are opposites."
+    },
+    {
+      "id": "l2_c4_a_dt_025",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Fill in 1 word: 'I ___ seven years old.'",
+      "answer": "am",
+      "acceptedAnswers": [
+        "am"
+      ],
+      "explanation": "The pronoun 'I' goes with 'am'."
+    },
+    {
+      "id": "l2_c4_a_dt_026",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Fill in 1 word (the missing day): 'Monday, Tuesday, ___, Thursday.'",
+      "answer": "Wednesday",
+      "acceptedAnswers": [
+        "Wednesday",
+        "wednesday"
+      ],
+      "explanation": "Wednesday comes between Tuesday and Thursday."
+    },
+    {
+      "id": "l2_c4_a_dt_027",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the English word for the number 15 (1 word):",
+      "answer": "fifteen",
+      "acceptedAnswers": [
+        "fifteen",
+        "Fifteen"
+      ],
+      "explanation": "15 in English is 'fifteen'."
+    },
+    {
+      "id": "l2_c4_a_dt_028",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in 1 word: '___ there a clock on the wall? - Yes, there is.'",
+      "answer": "Is",
+      "acceptedAnswers": [
+        "Is",
+        "is"
+      ],
+      "explanation": "Singular 'a clock' uses 'Is there...?'."
+    },
+    {
+      "id": "l2_c4_a_dt_029",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in 1 preposition: 'The books are ___ the table.' (on top of)",
+      "answer": "on",
+      "acceptedAnswers": [
+        "on"
+      ],
+      "explanation": "'on' means on top of a surface."
+    },
+    {
+      "id": "l2_c4_a_dt_030",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in the correct verb form (1 word): 'Peter ___ (watch) cartoons every evening.'",
+      "answer": "watches",
+      "acceptedAnswers": [
+        "watches"
+      ],
+      "explanation": "With 'Peter' in present simple, 'watch' becomes 'watches'."
+    },
+    {
+      "id": "l2_c4_a_dt_031",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in the opposite of 'old' (for things, 1 word): 'My shoes are old, but your shoes are ___.'",
+      "answer": "new",
+      "acceptedAnswers": [
+        "new"
+      ],
+      "explanation": "The opposite of 'old' for things is 'new'."
+    },
+    {
+      "id": "l2_c4_a_dt_032",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in 1 word to complete the question: '___ many crayons do you have? - I have ten.'",
+      "answer": "How",
+      "acceptedAnswers": [
+        "How",
+        "how"
+      ],
+      "explanation": "'How many' is used to ask about countable quantities."
+    },
+    {
+      "id": "l2_c4_a_dt_033",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Read and fill in 1 word: 'Lucy likes drawing. She uses colored pencils and paper. Her favorite subject is ___.'",
+      "answer": "Art",
+      "acceptedAnswers": [
+        "Art",
+        "art"
+      ],
+      "explanation": "Drawing with colored pencils is part of Art."
+    },
+    {
+      "id": "l2_c4_a_dt_034",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fix the underlined mistake (write 1 correct word): 'My sister *have* a cute rabbit.'",
+      "answer": "has",
+      "acceptedAnswers": [
+        "has"
+      ],
+      "explanation": "'My sister' is singular, so 'have' must be 'has'."
+    },
+    {
+      "id": "l2_c4_a_dt_035",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in 1 word: 'Birds have wings, so they can ___.'",
+      "answer": "fly",
+      "acceptedAnswers": [
+        "fly"
+      ],
+      "explanation": "Birds use wings to fly."
+    },
+    {
+      "id": "l2_c4_a_dt_036",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in 1 word: 'We wear warm coats and scarves in ___.' (the coldest season)",
+      "answer": "winter",
+      "acceptedAnswers": [
+        "winter",
+        "Winter"
+      ],
+      "explanation": "Winter is the coldest season."
+    },
+    {
+      "id": "l2_c4_a_noi_017",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each animal with its sound or characteristic:",
+      "pairs": [
+        {
+          "left": "Dog",
+          "right": "Barks"
+        },
+        {
+          "left": "Cat",
+          "right": "Meows"
+        },
+        {
+          "left": "Duck",
+          "right": "Quacks"
+        },
+        {
+          "left": "Frog",
+          "right": "Croaks"
+        }
+      ],
+      "explanation": "Dog barks, cat meows, duck quacks, frog croaks."
+    },
+    {
+      "id": "l2_c4_a_noi_018",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each question with the best answer:",
+      "pairs": [
+        {
+          "left": "What's your name?",
+          "right": "My name is Minh."
+        },
+        {
+          "left": "How are you?",
+          "right": "I'm fine, thank you."
+        },
+        {
+          "left": "How old are you?",
+          "right": "I'm eight."
+        },
+        {
+          "left": "Where are you from?",
+          "right": "I'm from Vietnam."
+        }
+      ],
+      "explanation": "Standard Grade 2 greeting Q&A pairs."
+    },
+    {
+      "id": "l2_c4_a_noi_019",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each job with the place where they work:",
+      "pairs": [
+        {
+          "left": "Teacher",
+          "right": "School"
+        },
+        {
+          "left": "Doctor",
+          "right": "Hospital"
+        },
+        {
+          "left": "Farmer",
+          "right": "Farm"
+        },
+        {
+          "left": "Chef",
+          "right": "Restaurant"
+        }
+      ],
+      "explanation": "Teacher - School, Doctor - Hospital, Farmer - Farm, Chef - Restaurant."
+    },
+    {
+      "id": "l2_c4_a_noi_020",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each word with its opposite:",
+      "pairs": [
+        {
+          "left": "Big",
+          "right": "Small"
+        },
+        {
+          "left": "Happy",
+          "right": "Sad"
+        },
+        {
+          "left": "Hot",
+          "right": "Cold"
+        },
+        {
+          "left": "Fast",
+          "right": "Slow"
+        }
+      ],
+      "explanation": "Big - Small, Happy - Sad, Hot - Cold, Fast - Slow."
+    },
+    {
+      "id": "l2_c4_a_noi_021",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each subject with the correct verb phrase:",
+      "pairs": [
+        {
+          "left": "I",
+          "right": "am ready"
+        },
+        {
+          "left": "He",
+          "right": "is tall"
+        },
+        {
+          "left": "They",
+          "right": "are playing"
+        },
+        {
+          "left": "A bird",
+          "right": "has wings"
+        }
+      ],
+      "explanation": "I am ready; He is tall; They are playing; A bird has wings."
+    },
+    {
+      "id": "l2_c4_a_noi_022",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each weather condition with a suitable item:",
+      "pairs": [
+        {
+          "left": "Sunny",
+          "right": "Sunglasses"
+        },
+        {
+          "left": "Rainy",
+          "right": "Raincoat"
+        },
+        {
+          "left": "Snowy",
+          "right": "Gloves"
+        },
+        {
+          "left": "Windy",
+          "right": "Kite"
+        }
+      ],
+      "explanation": "Sunny - Sunglasses, Rainy - Raincoat, Snowy - Gloves, Windy - Kite."
+    },
+    {
+      "id": "l2_c4_a_noi_023",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each verb with the correct noun:",
+      "pairs": [
+        {
+          "left": "Read",
+          "right": "a storybook"
+        },
+        {
+          "left": "Ride",
+          "right": "a bicycle"
+        },
+        {
+          "left": "Play",
+          "right": "badminton"
+        },
+        {
+          "left": "Listen to",
+          "right": "music"
+        }
+      ],
+      "explanation": "Read a storybook; Ride a bicycle; Play badminton; Listen to music."
+    },
+    {
+      "id": "l2_c4_a_noi_024",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each Wh-word with what it asks about:",
+      "pairs": [
+        {
+          "left": "Who",
+          "right": "A person"
+        },
+        {
+          "left": "Where",
+          "right": "A place"
+        },
+        {
+          "left": "When",
+          "right": "A time"
+        },
+        {
+          "left": "How many",
+          "right": "A number"
+        }
+      ],
+      "explanation": "Who - person, Where - place, When - time, How many - number."
+    },
+    {
+      "id": "l2_c4_a_sx_017",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Reorder the words to make a sentence about a school bag:",
+      "items": [
+        "is",
+        "My",
+        "blue.",
+        "backpack"
+      ],
+      "answer": "My backpack is blue.",
+      "explanation": "Subject 'My backpack' + verb 'is' + adjective 'blue.'"
+    },
+    {
+      "id": "l2_c4_a_sx_018",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Put the words in order to talk about family:",
+      "items": [
+        "two",
+        "have",
+        "I",
+        "sisters."
+      ],
+      "answer": "I have two sisters.",
+      "explanation": "Subject 'I' + verb 'have' + object 'two sisters.'"
+    },
+    {
+      "id": "l2_c4_a_sx_019",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Make a sentence about position using these words:",
+      "items": [
+        "under",
+        "The",
+        "is",
+        "ball",
+        "the chair."
+      ],
+      "answer": "The ball is under the chair.",
+      "explanation": "Subject 'The ball' + 'is' + prepositional phrase 'under the chair.'"
+    },
+    {
+      "id": "l2_c4_a_sx_020",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Form a 'Can' question from the given words:",
+      "items": [
+        "you",
+        "swim?",
+        "Can"
+      ],
+      "answer": "Can you swim?",
+      "explanation": "Modal 'Can' + subject 'you' + base verb 'swim?'"
+    },
+    {
+      "id": "l2_c4_a_sx_021",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Unscramble the words to describe quantity in a box:",
+      "items": [
+        "in",
+        "There",
+        "five",
+        "pencils",
+        "are",
+        "the box."
+      ],
+      "answer": "There are five pencils in the box.",
+      "explanation": "Structure: There are + plural noun + place."
+    },
+    {
+      "id": "l2_c4_a_sx_022",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Build a sentence about a daily morning habit:",
+      "items": [
+        "every",
+        "brushes",
+        "teeth",
+        "his",
+        "Tom",
+        "morning."
+      ],
+      "answer": "Tom brushes his teeth every morning.",
+      "explanation": "Present simple with time expression at the end."
+    },
+    {
+      "id": "l2_c4_a_sx_023",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange the words to ask about an animal preference:",
+      "items": [
+        "your",
+        "favorite",
+        "What",
+        "animal?",
+        "is"
+      ],
+      "answer": "What is your favorite animal?",
+      "explanation": "Wh-question: What + is + your favorite animal?"
+    },
+    {
+      "id": "l2_c4_a_sx_024",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Organize the words into a negative sentence about drinks:",
+      "items": [
+        "doesn't",
+        "milk",
+        "like",
+        "My",
+        "brother",
+        "tea."
+      ],
+      "answer": "My brother doesn't like milk tea.",
+      "explanation": "Negative present simple: My brother doesn't like milk tea."
+    },
+    {
+      "id": "l2_c4_t_tn_030",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số liền trước của số tròn trăm lớn nhất có ba chữ số là số nào?",
+      "options": [
+        "899",
+        "900",
+        "901",
+        "998"
+      ],
+      "answer": 0,
+      "explanation": "Số tròn trăm lớn nhất có ba chữ số là 900; số liền trước của 900 là 899."
+    },
+    {
+      "id": "l2_c4_t_tn_031",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Phép trừ 815 - 347 cho kết quả bằng bao nhiêu?",
+      "options": [
+        "478",
+        "468",
+        "568",
+        "458"
+      ],
+      "answer": 1,
+      "explanation": "15 - 7 = 8 (nhớ 1); 11 - 5 = 6 (nhớ 1); 8 - 4 = 4 ⇒ 468."
+    },
+    {
+      "id": "l2_c4_t_tn_032",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trong các đồ vật sau, đồ vật nào có dạng khối trụ?",
+      "options": [
+        "Viên bi ve",
+        "Quả cam",
+        "Lon nước ngọt",
+        "Hộp phấn hình lập phương"
+      ],
+      "answer": 2,
+      "explanation": "Lon nước ngọt có hai đáy là hai hình tròn bằng nhau và mặt cong xung quanh, là khối trụ."
+    },
+    {
+      "id": "l2_c4_t_tn_033",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm y biết: 600 - y = 218 + 94",
+      "options": [
+        "312",
+        "298",
+        "388",
+        "288"
+      ],
+      "answer": 3,
+      "explanation": "218 + 94 = 312 ⇒ y = 600 - 312 = 288."
+    },
+    {
+      "id": "l2_c4_t_tn_034",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Bác Tâm rót đều 35 l mật ong vào các can loại 5 l. Hỏi bác Tâm cần bao nhiêu cái can như thế?",
+      "options": [
+        "7 can",
+        "6 can",
+        "8 can",
+        "5 can"
+      ],
+      "answer": 0,
+      "explanation": "Số can cần dùng là: 35 : 5 = 7 (can)."
+    },
+    {
+      "id": "l2_c4_t_tn_035",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính giá trị biểu thức bằng cách thuận tiện: 428 + 165 - 228 + 35",
+      "options": [
+        "410",
+        "400",
+        "390",
+        "420"
+      ],
+      "answer": 1,
+      "explanation": "(428 - 228) + (165 + 35) = 200 + 200 = 400."
+    },
+    {
+      "id": "l2_c4_t_tn_036",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Một sợi dây dài 1 m. Người ta cắt lấy 3 đoạn bằng nhau, mỗi đoạn dài 2 dm 5 cm. Hỏi đoạn dây còn lại dài bao nhiêu xăng-ti-mét?",
+      "options": [
+        "75 cm",
+        "35 cm",
+        "25 cm",
+        "15 cm"
+      ],
+      "answer": 2,
+      "explanation": "1 m = 100 cm; 2 dm 5 cm = 25 cm. Cắt 3 đoạn hết: 25 × 3 = 75 (cm). Còn lại: 100 - 75 = 25 (cm)."
+    },
+    {
+      "id": "l2_c4_t_tn_037",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Thùng thứ nhất có 64 kg gạo. Nếu chuyển 12 kg gạo từ thùng thứ nhất sang thùng thứ hai thì hai thùng có số gạo bằng nhau. Hỏi lúc đầu thùng thứ hai có bao nhiêu ki-lô-gam gạo?",
+      "options": [
+        "42 kg",
+        "52 kg",
+        "38 kg",
+        "40 kg"
+      ],
+      "answer": 3,
+      "explanation": "Sau khi chuyển, thùng thứ nhất còn: 64 - 12 = 52 (kg), bằng thùng thứ hai lúc sau. Vậy lúc đầu thùng thứ hai có: 52 - 12 = 40 (kg)."
+    },
+    {
+      "id": "l2_c4_t_tn_038",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Cho dãy số: 2, 5, 9, 14, 20, 27, ... Số tiếp theo của dãy là:",
+      "options": [
+        "35",
+        "34",
+        "36",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "Quy luật cộng tăng dần: +3, +4, +5, +6, +7 ⇒ tiếp theo +8: 27 + 8 = 35."
+    },
+    {
+      "id": "l2_c4_t_tn_039",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Hiện nay tổng số tuổi của hai anh em là 18 tuổi. Hỏi 4 năm nữa, tổng số tuổi của hai anh em là bao nhiêu?",
+      "options": [
+        "22 tuổi",
+        "26 tuổi",
+        "24 tuổi",
+        "20 tuổi"
+      ],
+      "answer": 1,
+      "explanation": "Sau 4 năm, mỗi người tăng thêm 4 tuổi nên tổng tăng: 4 + 4 = 8 (tuổi). Tổng mới: 18 + 8 = 26 (tuổi)."
+    },
+    {
+      "id": "l2_c4_t_chon_013",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các số lẻ nằm giữa 498 và 504:",
+      "options": [
+        "499",
+        "500",
+        "501",
+        "503"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Các số giữa 498 và 504 là 499, 500, 501, 502, 503; trong đó các số lẻ là 499, 501, 503."
+    },
+    {
+      "id": "l2_c4_t_chon_014",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các phép tính có kết quả bằng 18:",
+      "options": [
+        "2 × 9",
+        "45 : 5",
+        "90 - 72",
+        "5 × 4"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "2 × 9 = 18; 45 : 5 = 9; 90 - 72 = 18; 5 × 4 = 20."
+    },
+    {
+      "id": "l2_c4_t_chon_015",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các hình TỨ GIÁC trong mô tả dưới đây:",
+      "options": [
+        "Hình có 4 cạnh và 4 đỉnh",
+        "Hình có 3 cạnh và 3 đỉnh",
+        "Hình chữ nhật",
+        "Hình vuông"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Hình tứ giác là hình có 4 cạnh và 4 đỉnh; hình chữ nhật và hình vuông đều là hình tứ giác."
+    },
+    {
+      "id": "l2_c4_t_chon_016",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các phép đổi đơn vị ĐÚNG:",
+      "options": [
+        "7 m 3 cm = 703 cm",
+        "4 dm 5 cm = 450 mm",
+        "2 kg 80 g = 280 g",
+        "1 giờ 40 phút = 100 phút"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "7 m 3 cm = 703 cm (đúng); 4 dm 5 cm = 45 cm = 450 mm (đúng); 2 kg 80 g = 2 080 g (sai); 60 + 40 = 100 phút (đúng)."
+    },
+    {
+      "id": "l2_c4_t_dt_019",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 359 + 464 = ? (Chỉ điền số)",
+      "answer": "823",
+      "acceptedAnswers": [
+        "823"
+      ],
+      "explanation": "359 + 464 = 823."
+    },
+    {
+      "id": "l2_c4_t_dt_020",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tìm số bị trừ biết hiệu là 275 và số trừ là 186. (Chỉ điền số)",
+      "answer": "461",
+      "acceptedAnswers": [
+        "461"
+      ],
+      "explanation": "Số bị trừ = hiệu + số trừ = 275 + 186 = 461."
+    },
+    {
+      "id": "l2_c4_t_dt_021",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Một đường gấp khúc ABCD có AB = 15 cm, BC = 2 dm, CD = 28 cm. Độ dài đường gấp khúc ABCD là bao nhiêu xăng-ti-mét? (Chỉ điền số)",
+      "answer": "63",
+      "acceptedAnswers": [
+        "63",
+        "63 cm"
+      ],
+      "explanation": "Đổi 2 dm = 20 cm. Độ dài: 15 + 20 + 28 = 63 (cm)."
+    },
+    {
+      "id": "l2_c4_t_dt_022",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Từ 3 chữ số 2, 0, 7 có thể lập được bao nhiêu số có ba chữ số khác nhau? (Chỉ điền số)",
+      "answer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "explanation": "Hàng trăm khác 0 nên có 2 cách chọn (2 hoặc 7): 207, 270, 702, 720 ⇒ 4 số."
+    },
+    {
+      "id": "l2_c4_t_dt_023",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Có 25 bạn xếp thành một hàng dọc. Đếm từ đầu hàng, bạn Minh đứng ở vị trí thứ 9. Hỏi đếm từ cuối hàng lên thì bạn Minh đứng ở vị trí thứ mấy? (Chỉ điền số)",
+      "answer": "17",
+      "acceptedAnswers": [
+        "17"
+      ],
+      "explanation": "Phía sau Minh có: 25 - 9 = 16 (bạn). Đếm từ cuối hàng lên, Minh đứng thứ: 16 + 1 = 17."
+    },
+    {
+      "id": "l2_c4_t_dt_024",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Một hình chữ nhật được chia đôi thành 2 hình vuông bằng nhau. Sau đó mỗi hình vuông lại được kẻ thêm 1 đường chéo. Hỏi tất cả có bao nhiêu hình tam giác? (Chỉ điền số)",
+      "answer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "explanation": "Mỗi hình vuông có 1 đường chéo tạo thành 2 hình tam giác riêng biệt; 2 hình vuông tạo thành 2 × 2 = 4 (hình tam giác)."
+    },
+    {
+      "id": "l2_c4_t_noi_007",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Nối mỗi đồng hồ ở cột trái với cách đọc giờ buổi chiều tương ứng ở cột phải:",
+      "pairs": [
+        {
+          "left": "13 giờ 30 phút",
+          "right": "1 giờ rưỡi chiều"
+        },
+        {
+          "left": "15 giờ 15 phút",
+          "right": "3 giờ 15 phút chiều"
+        },
+        {
+          "left": "17 giờ",
+          "right": "5 giờ chiều"
+        },
+        {
+          "left": "20 giờ 45 phút",
+          "right": "8 giờ 45 phút tối"
+        }
+      ],
+      "explanation": "Quy đổi giờ 24 giờ sang giờ 12 giờ buổi chiều/tối."
+    },
+    {
+      "id": "l2_c4_t_noi_008",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Nối mỗi bài toán ngắn ở cột trái với đáp số đúng ở cột phải:",
+      "pairs": [
+        {
+          "left": "Gấp 7 lên 5 lần",
+          "right": "35"
+        },
+        {
+          "left": "Giảm 40 đi 5 lần",
+          "right": "8"
+        },
+        {
+          "left": "Số lớn nhất có 2 chữ số khác nhau",
+          "right": "98"
+        },
+        {
+          "left": "Tổng của 125 và 75",
+          "right": "200"
+        }
+      ],
+      "explanation": "7 × 5 = 35; 40 : 5 = 8; số lớn nhất có 2 chữ số khác nhau là 98; 125 + 75 = 200."
+    },
+    {
+      "id": "l2_c4_t_sx_007",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các khối lượng sau theo thứ tự TỪ NHẸ ĐẾN NẶNG:",
+      "items": [
+        "1 kg 20 g",
+        "950 g",
+        "2 kg",
+        "1 kg 500 g"
+      ],
+      "answer": "950 g; 1 kg 20 g; 1 kg 500 g; 2 kg",
+      "explanation": "Đổi sang gam: 950 g < 1 020 g < 1 500 g < 2 000 g."
+    },
+    {
+      "id": "l2_c4_t_sx_008",
+      "subject": "t",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các bước giải bài toán hai bước 'Lớp 2A trồng 24 cây, lớp 2B trồng nhiều hơn lớp 2A 6 cây. Hỏi cả hai lớp trồng bao nhiêu cây?':",
+      "items": [
+        "Cộng số cây của hai lớp: 24 + 30 = 54 (cây)",
+        "Tìm số cây lớp 2B trồng: 24 + 6 = 30 (cây)",
+        "Đáp số: 54 cây"
+      ],
+      "answer": "Tìm số cây lớp 2B trồng: 24 + 6 = 30 (cây); Cộng số cây của hai lớp: 24 + 30 = 54 (cây); Đáp số: 54 cây",
+      "explanation": "Bước 1 tìm số cây lớp 2B, bước 2 tính tổng hai lớp, bước 3 nêu đáp số."
+    },
+    {
+      "id": "l2_c4_v_tn_025",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Từ nào dưới đây là từ chỉ HOẠT ĐỘNG?",
+      "options": [
+        "Xanh biếc",
+        "Bút chì",
+        "Tưới cây",
+        "Cao vút"
+      ],
+      "answer": 2,
+      "explanation": "'Tưới cây' là từ chỉ hoạt động; 'xanh biếc', 'cao vút' chỉ đặc điểm; 'bút chì' chỉ sự vật."
+    },
+    {
+      "id": "l2_c4_v_tn_026",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Câu 'Quyển sách Tiếng Việt 2 là người bạn thân thiết của em.' thuộc kiểu câu nào?",
+      "options": [
+        "Câu cảm",
+        "Ai làm gì?",
+        "Ai thế nào?",
+        "Ai là gì?"
+      ],
+      "answer": 3,
+      "explanation": "Câu có từ 'là' nối chủ ngữ với bộ phận giới thiệu, thuộc kiểu 'Ai là gì?'."
+    },
+    {
+      "id": "l2_c4_v_tn_027",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Nhóm từ nào sau đây không mắc lỗi chính tả?",
+      "options": [
+        "nghỉ ngơi, ghé thăm, kể chuyện",
+        "ngỉ ngơi, gé thăm, cể chuyện",
+        "nghỉ ngơi, gé thăm, qể chuyện",
+        "ngỉ ngơi, ghé thăm, kễ chuyện"
+      ],
+      "answer": 0,
+      "explanation": "Trước 'i' viết 'ngh' (nghỉ ngơi), trước 'e' viết 'gh' (ghé thăm), trước 'ê' viết 'k' (kể chuyện)."
+    },
+    {
+      "id": "l2_c4_v_tn_028",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Từ nào viết ĐÚNG chính tả để điền vào chỗ trống: 'Cánh đồng lúa chín ___ cả một vùng trời.'",
+      "options": [
+        "vàn ươm",
+        "vàng ươm",
+        "vàng ươn",
+        "vàn ươn"
+      ],
+      "answer": 1,
+      "explanation": "Từ đúng là 'vàng ươm'."
+    },
+    {
+      "id": "l2_c4_v_tn_029",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Câu tục ngữ 'Uống nước nhớ nguồn' nhắc nhở chúng ta điều gì?",
+      "options": [
+        "Phải biết tiết kiệm nước sạch",
+        "Phải chăm chỉ tập thể dục mỗi ngày",
+        "Phải biết ơn những người đã giúp đỡ, tạo dựng cho mình",
+        "Phải giữ gìn vệ sinh môi trường"
+      ],
+      "answer": 2,
+      "explanation": "'Uống nước nhớ nguồn' khuyên con người sống phải có lòng biết ơn."
+    },
+    {
+      "id": "l2_c4_v_tn_030",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc đoạn văn sau và cho biết vì sao chú gà trống được mọi người yêu quý:\n'Sáng nào cũng vậy, khi ông mặt trời chưa kịp ló rạng, chú gà trống đã cất tiếng gáy vang lừng đánh thức cả xóm nhỏ dậy đi làm, đi học.'",
+      "options": [
+        "Vì chú có bộ lông sặc sỡ",
+        "Vì chú chạy rất nhanh",
+        "Vì chú biết bắt sâu cho vườn rau",
+        "Vì chú chăm chỉ gọi mọi người thức dậy đúng giờ"
+      ],
+      "answer": 3,
+      "explanation": "Đoạn văn nêu rõ chú gà trống gáy vang đánh thức cả xóm dậy đi làm, đi học."
+    },
+    {
+      "id": "l2_c4_v_tn_031",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Dòng nào dưới đây dùng dấu chấm hỏi ĐÚNG quy tắc?",
+      "options": [
+        "Bạn có thích đọc truyện tranh không?",
+        "Chao ôi, bông hoa này đẹp quá?",
+        "Hôm nay bạn đi học bằng gì.",
+        "Em rất thích môn Toán?"
+      ],
+      "answer": 0,
+      "explanation": "Câu 'Bạn có thích đọc truyện tranh không?' là câu hỏi nên kết thúc bằng dấu chấm hỏi."
+    },
+    {
+      "id": "l2_c4_v_tn_032",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Giải câu đố sau:\n'Mình tròn da trắng như vôi\nGặp nước thì tan, viết lên bảng đen?'\nĐó là vật gì?",
+      "options": [
+        "Cục tẩy",
+        "Viên phấn",
+        "Bút sáp",
+        "Thước kẻ"
+      ],
+      "answer": 1,
+      "explanation": "Viên phấn trắng dùng để viết lên bảng đen."
+    },
+    {
+      "id": "l2_c4_v_chon_013",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các từ chỉ ĐẶC ĐIỂM trong danh sách sau:",
+      "options": [
+        "tròn trịa",
+        "nhảy múa",
+        "ngọt ngào",
+        "cái chổi"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'tròn trịa' và 'ngọt ngào' chỉ đặc điểm; 'nhảy múa' chỉ hoạt động; 'cái chổi' chỉ sự vật."
+    },
+    {
+      "id": "l2_c4_v_chon_014",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Đánh dấu TẤT CẢ các cặp từ có ý nghĩa tương đồng:",
+      "options": [
+        "hiền lành - nhân hậu",
+        "nhanh nhẹn - chậm rãi",
+        "chăm chỉ - cần cù",
+        "vui vẻ - buồn bã"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'hiền lành - nhân hậu' và 'chăm chỉ - cần cù' là đồng nghĩa; hai cặp kia trái nghĩa."
+    },
+    {
+      "id": "l2_c4_v_chon_015",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Đánh dấu TẤT CẢ các từ không sai chính tả:",
+      "options": [
+        "sạch sẽ",
+        "xạch xẽ",
+        "nắng nóng",
+        "lắng nóng"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'sạch sẽ' và 'nắng nóng' viết đúng chính tả."
+    },
+    {
+      "id": "l2_c4_v_chon_016",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu thuộc kiểu câu 'Ai làm gì?':",
+      "options": [
+        "Mẹ đang nấu cơm trong bếp.",
+        "Bầu trời buổi chiều thật mát mẻ.",
+        "Các bạn học sinh đang quét sân trường.",
+        "Chú cún con rất thông minh."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'đang nấu cơm trong bếp' và 'đang quét sân trường' là hoạt động (Ai làm gì?)."
+    },
+    {
+      "id": "l2_c4_v_dt_013",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền 1 tiếng thích hợp vào chỗ trống trong thành ngữ: 'Chị ngã ___ nâng.' (Chỉ điền 1 từ)",
+      "answer": "em",
+      "acceptedAnswers": [
+        "em"
+      ],
+      "explanation": "Thành ngữ đúng là 'Chị ngã em nâng'."
+    },
+    {
+      "id": "l2_c4_v_dt_014",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền chữ 's' hoặc 'x' thích hợp vào chỗ trống trong từ: '___anh biếc' (Chỉ điền 1 chữ cái)",
+      "answer": "x",
+      "acceptedAnswers": [
+        "x",
+        "X"
+      ],
+      "explanation": "Từ đúng là 'xanh biếc'."
+    },
+    {
+      "id": "l2_c4_v_dt_015",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền từ trái nghĩa với từ 'sáng' để hoàn thành câu: 'Ban đêm trời rất ___.' (Chỉ điền 1 từ)",
+      "answer": "tối",
+      "acceptedAnswers": [
+        "tối"
+      ],
+      "explanation": "Trái nghĩa với 'sáng' là 'tối'."
+    },
+    {
+      "id": "l2_c4_v_dt_016",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền 1 tiếng có vần 'gi' hoặc 'r' hoặc 'd' viết đúng chính tả: 'Cô giáo ___ảng bài rất dễ hiểu.' (Chỉ điền 1 từ)",
+      "answer": "giảng",
+      "acceptedAnswers": [
+        "giảng"
+      ],
+      "explanation": "Từ đúng là 'giảng bài'."
+    },
+    {
+      "id": "l2_c4_v_noi_007",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Ghép mỗi từ bên trái với từ có nghĩa ĐỐI LẬP bên phải:",
+      "pairs": [
+        {
+          "left": "cao",
+          "right": "thấp"
+        },
+        {
+          "left": "mới",
+          "right": "cũ"
+        },
+        {
+          "left": "nóng",
+          "right": "lạnh"
+        },
+        {
+          "left": "dài",
+          "right": "ngắn"
+        }
+      ],
+      "explanation": "Các cặp từ trái nghĩa: cao - thấp, mới - cũ, nóng - lạnh, dài - ngắn."
+    },
+    {
+      "id": "l2_c4_v_noi_008",
+      "subject": "v",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Nối mỗi bộ phận ở cột trái với từ chỉ đúng loại ở cột phải:",
+      "pairs": [
+        {
+          "left": "học sinh",
+          "right": "Từ chỉ sự vật"
+        },
+        {
+          "left": "đọc sách",
+          "right": "Từ chỉ hoạt động"
+        },
+        {
+          "left": "thông minh",
+          "right": "Từ chỉ đặc điểm"
+        },
+        {
+          "left": "Ôi, đẹp quá!",
+          "right": "Câu bộc lộ cảm xúc"
+        }
+      ],
+      "explanation": "Phân loại đúng sự vật, hoạt động, đặc điểm và câu cảm xúc."
+    },
+    {
+      "id": "l2_c4_v_sx_007",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các mảnh ghép sau thành câu tả cảnh buổi sáng:",
+      "items": [
+        "trên lá.",
+        "Những giọt sương",
+        "lấp lánh",
+        "đọng"
+      ],
+      "answer": "Những giọt sương đọng lấp lánh trên lá.",
+      "explanation": "Chủ ngữ 'Những giọt sương' + hoạt động/trạng thái + vị trí."
+    },
+    {
+      "id": "l2_c4_v_sx_008",
+      "subject": "v",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các mảnh ghép sau thành câu khuyên nhủ hoàn chỉnh:",
+      "items": [
+        "và đoàn kết.",
+        "Chúng em",
+        "yêu thương",
+        "luôn biết"
+      ],
+      "answer": "Chúng em luôn biết yêu thương và đoàn kết.",
+      "explanation": "Câu hoàn chỉnh: 'Chúng em luôn biết yêu thương và đoàn kết.'"
+    },
+    {
+      "id": "l2_c4_tta_tn_018",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is 742 minus 285?",
+      "options": [
+        "557",
+        "467",
+        "457",
+        "447"
+      ],
+      "answer": 2,
+      "explanation": "742 - 285 = 457."
+    },
+    {
+      "id": "l2_c4_tta_tn_019",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which unit is best to measure the weight of a watermelon?",
+      "options": [
+        "cm",
+        "minute",
+        "liter",
+        "kg"
+      ],
+      "answer": 3,
+      "explanation": "Kilogram (kg) measures weight."
+    },
+    {
+      "id": "l2_c4_tta_tn_020",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "A ribbon is 85 cm long. Mai cuts off 2 dm 7 cm from it. How long is the remaining ribbon?",
+      "options": [
+        "58 cm",
+        "68 cm",
+        "52 cm",
+        "62 cm"
+      ],
+      "answer": 0,
+      "explanation": "2 dm 7 cm = 27 cm. Remaining: 85 - 27 = 58 cm."
+    },
+    {
+      "id": "l2_c4_tta_tn_021",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Minh has 38 books. Nam has 15 more books than Minh. How many books do they have in total?",
+      "options": [
+        "53",
+        "91",
+        "81",
+        "61"
+      ],
+      "answer": 1,
+      "explanation": "Nam has 38 + 15 = 53 books. Total: 38 + 53 = 91 books."
+    },
+    {
+      "id": "l2_c4_tta_tn_022",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Look at the number pattern: 1, 2, 4, 7, 11, 16, ___. What is the next number?",
+      "options": [
+        "21",
+        "23",
+        "22",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "Add 1, 2, 3, 4, 5, then +6: 16 + 6 = 22."
+    },
+    {
+      "id": "l2_c4_tta_tn_023",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "There are 40 students in a line. Starting from the front, Hoa is 12th. How many students are behind Hoa?",
+      "options": [
+        "30",
+        "29",
+        "27",
+        "28"
+      ],
+      "answer": 3,
+      "explanation": "40 - 12 = 28 students behind Hoa."
+    },
+    {
+      "id": "l2_c4_tta_chon_007",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL numbers that are GREATER than 450 and LESS than 520:",
+      "options": [
+        "449",
+        "485",
+        "519",
+        "525"
+      ],
+      "answers": [
+        1,
+        2
+      ],
+      "explanation": "485 and 519 lie between 450 and 520."
+    },
+    {
+      "id": "l2_c4_tta_chon_008",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL expressions that have the SAME value as 5 × 6:",
+      "options": [
+        "15 + 15",
+        "40 - 10",
+        "2 × 15",
+        "3 × 9"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "5 × 6 = 30; 15 + 15 = 30; 40 - 10 = 30; 2 × 15 = 30; 3 × 9 = 27."
+    },
+    {
+      "id": "l2_c4_tta_dt_013",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Calculate: 368 + 195 = ? (Number only)",
+      "answer": "563",
+      "acceptedAnswers": [
+        "563"
+      ],
+      "explanation": "368 + 195 = 563."
+    },
+    {
+      "id": "l2_c4_tta_dt_014",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Find y: 450 - y = 176. (Number only)",
+      "answer": "274",
+      "acceptedAnswers": [
+        "274"
+      ],
+      "explanation": "y = 450 - 176 = 274."
+    },
+    {
+      "id": "l2_c4_tta_dt_015",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "A farmer has 8 boxes of eggs. Each box has 5 eggs. He sells 14 eggs. How many eggs are left? (Number only)",
+      "answer": "26",
+      "acceptedAnswers": [
+        "26"
+      ],
+      "explanation": "Total eggs: 8 × 5 = 40. Left: 40 - 14 = 26."
+    },
+    {
+      "id": "l2_c4_tta_dt_016",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "What is the difference between the largest 3-digit number and 800? (Number only)",
+      "answer": "199",
+      "acceptedAnswers": [
+        "199"
+      ],
+      "explanation": "Largest 3-digit number is 999. 999 - 800 = 199."
+    },
+    {
+      "id": "l2_c4_tta_noi_007",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each shape description with its name:",
+      "pairs": [
+        {
+          "left": "3 sides and 3 corners",
+          "right": "Triangle"
+        },
+        {
+          "left": "4 equal sides and 4 square corners",
+          "right": "Square"
+        },
+        {
+          "left": "No flat faces, shaped like a ball",
+          "right": "Sphere"
+        },
+        {
+          "left": "2 flat circular bases",
+          "right": "Cylinder"
+        }
+      ],
+      "explanation": "Triangle (3 sides), Square (4 equal sides), Sphere (ball), Cylinder (2 circular bases)."
+    },
+    {
+      "id": "l2_c4_tta_noi_008",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Pair each math expression on the left with its correct answer:",
+      "pairs": [
+        {
+          "left": "2 × 8 + 14",
+          "right": "30"
+        },
+        {
+          "left": "35 : 5 + 28",
+          "right": "35"
+        },
+        {
+          "left": "100 - 46",
+          "right": "54"
+        },
+        {
+          "left": "250 + 150",
+          "right": "400"
+        }
+      ],
+      "explanation": "2 × 8 + 14 = 30; 35 : 5 + 28 = 35; 100 - 46 = 54; 250 + 150 = 400."
+    },
+    {
+      "id": "l2_c4_tta_sx_007",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange the lengths from SHORTEST to LONGEST:",
+      "items": [
+        "1 m",
+        "85 cm",
+        "9 dm",
+        "1 m 10 cm"
+      ],
+      "answer": "85 cm; 9 dm; 1 m; 1 m 10 cm",
+      "explanation": "85 cm < 90 cm (9 dm) < 100 cm (1 m) < 110 cm (1 m 10 cm)."
+    },
+    {
+      "id": "l2_c4_tta_sx_008",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Order the steps to find the remaining water: 'A tank has 60 liters of water. Two buckets of 5 liters each are taken out.'",
+      "items": [
+        "Subtract 10 from 60 to get 50 liters",
+        "Find water taken out: 5 × 2 = 10 liters",
+        "Conclude 50 liters are left"
+      ],
+      "answer": "Find water taken out: 5 × 2 = 10 liters; Subtract 10 from 60 to get 50 liters; Conclude 50 liters are left",
+      "explanation": "First multiply 5 × 2, then subtract from 60, then conclude."
+    },
+    {
+      "id": "l2_c4_a_tn_073",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the correct word: '___ is a ruler on the table.'",
+      "options": [
+        "There",
+        "They",
+        "These",
+        "Those"
+      ],
+      "answer": 0,
+      "explanation": "'There is a ruler...' introduces a singular item."
+    },
+    {
+      "id": "l2_c4_a_tn_074",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the correct pronoun: 'Look at Peter! ___ is riding a bike.'",
+      "options": [
+        "She",
+        "He",
+        "It",
+        "We"
+      ],
+      "answer": 1,
+      "explanation": "Peter is a boy's name, so use 'He'."
+    },
+    {
+      "id": "l2_c4_a_tn_075",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What colour is a ripe banana?",
+      "options": [
+        "Blue",
+        "Black",
+        "Yellow",
+        "Purple"
+      ],
+      "answer": 2,
+      "explanation": "A ripe banana is yellow."
+    },
+    {
+      "id": "l2_c4_a_tn_076",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the correct answer: 'Do you like ice cream?'",
+      "options": [
+        "Yes, I am.",
+        "No, I isn't.",
+        "No, I doesn't.",
+        "Yes, I do."
+      ],
+      "answer": 3,
+      "explanation": "Questions starting with 'Do you...?' are answered with 'Yes, I do.' or 'No, I don't.'"
+    },
+    {
+      "id": "l2_c4_a_tn_077",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which animal has a very long trunk?",
+      "options": [
+        "An elephant",
+        "A rabbit",
+        "A duck",
+        "A cat"
+      ],
+      "answer": 0,
+      "explanation": "An elephant has a long trunk."
+    },
+    {
+      "id": "l2_c4_a_tn_078",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the correct preposition: 'The clock is ___ the wall.'",
+      "options": [
+        "in",
+        "on",
+        "under",
+        "between"
+      ],
+      "answer": 1,
+      "explanation": "A clock hangs 'on' the wall."
+    },
+    {
+      "id": "l2_c4_a_tn_079",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the correct verb form: 'Linda ___ her homework every evening.'",
+      "options": [
+        "do",
+        "doing",
+        "does",
+        "to do"
+      ],
+      "answer": 2,
+      "explanation": "'Linda' is singular in present simple, so use 'does'."
+    },
+    {
+      "id": "l2_c4_a_tn_080",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right question word: '___ is that girl? - She is my cousin.'",
+      "options": [
+        "What",
+        "Where",
+        "When",
+        "Who"
+      ],
+      "answer": 3,
+      "explanation": "'Who' asks about a person."
+    },
+    {
+      "id": "l2_c4_a_tn_081",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the correct word: 'We ___ two English lessons on Monday.'",
+      "options": [
+        "have",
+        "has",
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "'We' takes 'have'."
+    },
+    {
+      "id": "l2_c4_a_tn_082",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Odd one out (which word does NOT belong to the group?):",
+      "options": [
+        "shirt",
+        "bread",
+        "shoes",
+        "skirt"
+      ],
+      "answer": 1,
+      "explanation": "Shirt, skirt, and shoes are clothes; bread is food."
+    },
+    {
+      "id": "l2_c4_a_tn_083",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which sentence uses 'don't / doesn't' properly?",
+      "options": [
+        "They doesn't play chess.",
+        "They not play chess.",
+        "They don't play chess.",
+        "They isn't play chess."
+      ],
+      "answer": 2,
+      "explanation": "Plural subject 'They' uses 'don't + base verb'."
+    },
+    {
+      "id": "l2_c4_a_tn_084",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Complete the mini-dialogue:\nHoa: 'What time do you go to bed?'\nMinh: '___'",
+      "options": [
+        "Yes, I do.",
+        "In the kitchen.",
+        "By bicycle.",
+        "At nine o'clock."
+      ],
+      "answer": 3,
+      "explanation": "'What time...?' is answered with a time like 'At nine o'clock.'"
+    },
+    {
+      "id": "l2_c4_a_tn_085",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the best word: 'I use a ___ to draw a straight line.'",
+      "options": [
+        "ruler",
+        "rubber",
+        "glue",
+        "scissors"
+      ],
+      "answer": 0,
+      "explanation": "A ruler is used to draw straight lines."
+    },
+    {
+      "id": "l2_c4_a_tn_086",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word has a DIFFERENT vowel sound? ('cat', 'hat', 'map', 'cake')",
+      "options": [
+        "cat",
+        "cake",
+        "map",
+        "hat"
+      ],
+      "answer": 1,
+      "explanation": "'cake' has /eɪ/, while 'cat', 'hat', 'map' have /æ/."
+    },
+    {
+      "id": "l2_c4_a_tn_087",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Find the mistake in this sentence: 'My brother can plays the piano very well.'",
+      "options": [
+        "My brother",
+        "the piano",
+        "can plays",
+        "very well"
+      ],
+      "answer": 2,
+      "explanation": "After 'can', use the base verb 'play' (not 'plays')."
+    },
+    {
+      "id": "l2_c4_a_tn_088",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read and answer: 'Every Sunday, Mia helps her mom water the flowers in the garden. Then she feeds her white cat.' What does Mia do after watering the flowers?",
+      "options": [
+        "She goes to school.",
+        "She rides her bike.",
+        "She cooks dinner.",
+        "She feeds her white cat."
+      ],
+      "answer": 3,
+      "explanation": "The text says: 'Then she feeds her white cat.'"
+    },
+    {
+      "id": "l2_c4_a_tn_089",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the best word: 'Put on your ___! It is very cold and snowy outside.'",
+      "options": [
+        "coat",
+        "shorts",
+        "T-shirt",
+        "sandals"
+      ],
+      "answer": 0,
+      "explanation": "We wear a coat when it is cold and snowy."
+    },
+    {
+      "id": "l2_c4_a_tn_090",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the polite response: 'I'm sorry I broke your pencil.'",
+      "options": [
+        "Nice to meet you.",
+        "That's okay.",
+        "Happy birthday!",
+        "Goodbye."
+      ],
+      "answer": 1,
+      "explanation": "'That's okay.' is the polite reply to an apology."
+    },
+    {
+      "id": "l2_c4_a_tn_091",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Bees make honey. Cows give milk. Ducks lay eggs.' Which animal makes honey?",
+      "options": [
+        "Cows",
+        "Ducks",
+        "Bees",
+        "Hens"
+      ],
+      "answer": 2,
+      "explanation": "The text states: 'Bees make honey.'"
+    },
+    {
+      "id": "l2_c4_a_tn_092",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the sentence with NO grammar mistake:",
+      "options": [
+        "There is any apples in the basket.",
+        "Is there any apples in the basket?",
+        "Are there an apple in the basket?",
+        "Are there any apples in the basket?"
+      ],
+      "answer": 3,
+      "explanation": "'apples' is plural, so 'Are there any apples...?' is correct."
+    },
+    {
+      "id": "l2_c4_a_tn_093",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Identify the pair of words with OPPOSITE meanings:",
+      "options": [
+        "clean - dirty",
+        "fast - quick",
+        "small - little",
+        "happy - glad"
+      ],
+      "answer": 0,
+      "explanation": "'clean' and 'dirty' are opposites; the other pairs are synonyms."
+    },
+    {
+      "id": "l2_c4_a_tn_094",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete the sentence: 'John is very hungry. He wants to ___ a sandwich.'",
+      "options": [
+        "drink",
+        "eat",
+        "listen",
+        "sleep"
+      ],
+      "answer": 1,
+      "explanation": "When hungry, we eat food like a sandwich."
+    },
+    {
+      "id": "l2_c4_a_tn_095",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the correct word: 'Mr. Binh grows rice and vegetables on his farm. He is a ___.'",
+      "options": [
+        "pilot",
+        "nurse",
+        "farmer",
+        "singer"
+      ],
+      "answer": 2,
+      "explanation": "A farmer grows rice and vegetables on a farm."
+    },
+    {
+      "id": "l2_c4_a_tn_096",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'July is after June. August is after July.' Which month comes BEFORE July?",
+      "options": [
+        "May",
+        "September",
+        "August",
+        "June"
+      ],
+      "answer": 3,
+      "explanation": "Since July is after June, June comes before July."
+    },
+    {
+      "id": "l2_c4_a_chon_025",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL items in the list that are FRUITS:",
+      "options": [
+        "mango",
+        "chair",
+        "grape",
+        "table"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'mango' and 'grape' are fruits."
+    },
+    {
+      "id": "l2_c4_a_chon_026",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Choose ALL sentences that use 'have / has' CORRECTLY:",
+      "options": [
+        "I have a new kite.",
+        "She have two dolls.",
+        "He has a blue cap.",
+        "They has many toys."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'I have' and 'He has' are correct; 'She' needs 'has' and 'They' needs 'have'."
+    },
+    {
+      "id": "l2_c4_a_chon_027",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Tick ALL words that name BODY PARTS:",
+      "options": [
+        "shoulder",
+        "sweater",
+        "knee",
+        "window"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'shoulder' and 'knee' are body parts."
+    },
+    {
+      "id": "l2_c4_a_chon_028",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL questions that ask about TIME or DAY:",
+      "options": [
+        "What day is it today?",
+        "Where is my hat?",
+        "What time is it?",
+        "Who is your teacher?"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'What day is it today?' and 'What time is it?' ask about day/time."
+    },
+    {
+      "id": "l2_c4_a_chon_029",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Pick ALL adjectives describing WEATHER:",
+      "options": [
+        "sunny",
+        "windy",
+        "hungry",
+        "rainy"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "'sunny', 'windy', and 'rainy' describe weather; 'hungry' describes a feeling."
+    },
+    {
+      "id": "l2_c4_a_chon_030",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Mark ALL sentences written with proper English grammar:",
+      "options": [
+        "The dog is sleeping under the tree.",
+        "She don't have a bike.",
+        "Can you speak English?",
+        "There are a book on my bed."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "0 and 2 are correct; 1 should be 'doesn't', and 3 should be 'There is'."
+    },
+    {
+      "id": "l2_c4_a_chon_031",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL rooms in a HOUSE:",
+      "options": [
+        "living room",
+        "playground",
+        "kitchen",
+        "library"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Living room and kitchen are rooms in a house."
+    },
+    {
+      "id": "l2_c4_a_chon_032",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL pairs that have SIMILAR meanings (synonyms):",
+      "options": [
+        "big - large",
+        "hot - cold",
+        "happy - glad",
+        "tall - short"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'big - large' and 'happy - glad' are synonyms."
+    },
+    {
+      "id": "l2_c4_a_dt_037",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Fill in 1 word: 'She ___ my best friend.'",
+      "answer": "is",
+      "acceptedAnswers": [
+        "is"
+      ],
+      "explanation": "'She' goes with 'is'."
+    },
+    {
+      "id": "l2_c4_a_dt_038",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Fill in 1 word (the missing month): 'January, ___, March.'",
+      "answer": "February",
+      "acceptedAnswers": [
+        "February",
+        "february"
+      ],
+      "explanation": "February comes between January and March."
+    },
+    {
+      "id": "l2_c4_a_dt_039",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Spell the number 12 in English (1 word):",
+      "answer": "twelve",
+      "acceptedAnswers": [
+        "twelve",
+        "Twelve"
+      ],
+      "explanation": "12 in English is 'twelve'."
+    },
+    {
+      "id": "l2_c4_a_dt_040",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in 1 word: '___ are four chairs in the dining room.'",
+      "answer": "There",
+      "acceptedAnswers": [
+        "There",
+        "there"
+      ],
+      "explanation": "'There are' is used for plural nouns."
+    },
+    {
+      "id": "l2_c4_a_dt_041",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in 1 preposition: 'The ball is ___ the two boxes.' (in the middle of two things)",
+      "answer": "between",
+      "acceptedAnswers": [
+        "between"
+      ],
+      "explanation": "'between' means in the middle of two things."
+    },
+    {
+      "id": "l2_c4_a_dt_042",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in the correct verb form (1 word): 'My mother ___ (cook) dinner at 6 p.m. every day.'",
+      "answer": "cooks",
+      "acceptedAnswers": [
+        "cooks"
+      ],
+      "explanation": "'My mother' is singular in present simple, so 'cook' becomes 'cooks'."
+    },
+    {
+      "id": "l2_c4_a_dt_043",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in the opposite of 'fast' (1 word): 'A rabbit is fast, but a turtle is ___.'",
+      "answer": "slow",
+      "acceptedAnswers": [
+        "slow"
+      ],
+      "explanation": "The opposite of 'fast' is 'slow'."
+    },
+    {
+      "id": "l2_c4_a_dt_044",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in 1 word to complete the question: '___ old is your grandfather? - He is seventy.'",
+      "answer": "How",
+      "acceptedAnswers": [
+        "How",
+        "how"
+      ],
+      "explanation": "'How old' asks about age."
+    },
+    {
+      "id": "l2_c4_a_dt_045",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Read and fill in 1 word: 'Kevin loves singing and playing the guitar. His favorite subject is ___.'",
+      "answer": "Music",
+      "acceptedAnswers": [
+        "Music",
+        "music"
+      ],
+      "explanation": "Singing and playing instruments belong to Music."
+    },
+    {
+      "id": "l2_c4_a_dt_046",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fix the underlined mistake (write 1 correct word): 'Tom *don't* like carrots.'",
+      "answer": "doesn't",
+      "acceptedAnswers": [
+        "doesn't"
+      ],
+      "explanation": "'Tom' is singular, so use 'doesn't'."
+    },
+    {
+      "id": "l2_c4_a_dt_047",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in 1 word: 'Fish live in the water and they can ___.'",
+      "answer": "swim",
+      "acceptedAnswers": [
+        "swim"
+      ],
+      "explanation": "Fish swim in water."
+    },
+    {
+      "id": "l2_c4_a_dt_048",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in 1 word: 'We celebrate Tet and see flowers blooming in ___.' (the first season of the year)",
+      "answer": "spring",
+      "acceptedAnswers": [
+        "spring",
+        "Spring"
+      ],
+      "explanation": "Spring is the season when Tet happens and flowers bloom."
+    },
+    {
+      "id": "l2_c4_a_noi_025",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each number with its English word:",
+      "pairs": [
+        {
+          "left": "11",
+          "right": "eleven"
+        },
+        {
+          "left": "13",
+          "right": "thirteen"
+        },
+        {
+          "left": "18",
+          "right": "eighteen"
+        },
+        {
+          "left": "20",
+          "right": "twenty"
+        }
+      ],
+      "explanation": "11 - eleven, 13 - thirteen, 18 - eighteen, 20 - twenty."
+    },
+    {
+      "id": "l2_c4_a_noi_026",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each school object with its use:",
+      "pairs": [
+        {
+          "left": "Pen",
+          "right": "For writing"
+        },
+        {
+          "left": "Eraser",
+          "right": "For rubbing out"
+        },
+        {
+          "left": "Scissors",
+          "right": "For cutting paper"
+        },
+        {
+          "left": "Backpack",
+          "right": "For carrying books"
+        }
+      ],
+      "explanation": "Each school object matches its function."
+    },
+    {
+      "id": "l2_c4_a_noi_027",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each vehicle with where it travels:",
+      "pairs": [
+        {
+          "left": "Airplane",
+          "right": "In the sky"
+        },
+        {
+          "left": "Boat",
+          "right": "On the water"
+        },
+        {
+          "left": "Train",
+          "right": "On the railway"
+        },
+        {
+          "left": "Car",
+          "right": "On the road"
+        }
+      ],
+      "explanation": "Airplane - sky, Boat - water, Train - railway, Car - road."
+    },
+    {
+      "id": "l2_c4_a_noi_028",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Pair each adjective with its antonym:",
+      "pairs": [
+        {
+          "left": "Clean",
+          "right": "Dirty"
+        },
+        {
+          "left": "Empty",
+          "right": "Full"
+        },
+        {
+          "left": "Easy",
+          "right": "Difficult"
+        },
+        {
+          "left": "Young",
+          "right": "Old"
+        }
+      ],
+      "explanation": "Clean - Dirty, Empty - Full, Easy - Difficult, Young - Old."
+    },
+    {
+      "id": "l2_c4_a_noi_029",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each pronoun with the correct negative verb:",
+      "pairs": [
+        {
+          "left": "I",
+          "right": "am not"
+        },
+        {
+          "left": "She",
+          "right": "is not"
+        },
+        {
+          "left": "We",
+          "right": "are not"
+        },
+        {
+          "left": "He",
+          "right": "cannot"
+        }
+      ],
+      "explanation": "I am not; She is not; We are not; He cannot."
+    },
+    {
+      "id": "l2_c4_a_noi_030",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each meal with the time of day:",
+      "pairs": [
+        {
+          "left": "Breakfast",
+          "right": "Morning"
+        },
+        {
+          "left": "Lunch",
+          "right": "Noon"
+        },
+        {
+          "left": "Dinner",
+          "right": "Evening"
+        },
+        {
+          "left": "Midnight snack",
+          "right": "Night"
+        }
+      ],
+      "explanation": "Breakfast - Morning, Lunch - Noon, Dinner - Evening, Midnight snack - Night."
+    },
+    {
+      "id": "l2_c4_a_noi_031",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each action with the correct place:",
+      "pairs": [
+        {
+          "left": "Borrow books",
+          "right": "Library"
+        },
+        {
+          "left": "Buy food",
+          "right": "Supermarket"
+        },
+        {
+          "left": "Watch animals",
+          "right": "Zoo"
+        },
+        {
+          "left": "Fly a kite",
+          "right": "Park"
+        }
+      ],
+      "explanation": "Borrow books - Library, Buy food - Supermarket, Watch animals - Zoo, Fly a kite - Park."
+    },
+    {
+      "id": "l2_c4_a_noi_032",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each question with its short answer:",
+      "pairs": [
+        {
+          "left": "Are you happy?",
+          "right": "Yes, I am."
+        },
+        {
+          "left": "Can she dance?",
+          "right": "Yes, she can."
+        },
+        {
+          "left": "Do they swim?",
+          "right": "Yes, they do."
+        },
+        {
+          "left": "Is it raining?",
+          "right": "No, it isn't."
+        }
+      ],
+      "explanation": "Each auxiliary verb matches its short answer."
+    },
+    {
+      "id": "l2_c4_a_sx_025",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Put these words together to describe a pet's colour:",
+      "items": [
+        "white.",
+        "is",
+        "cat",
+        "My"
+      ],
+      "answer": "My cat is white.",
+      "explanation": "Subject 'My cat' + 'is' + 'white.'"
+    },
+    {
+      "id": "l2_c4_a_sx_026",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Put the words in order to tell your age:",
+      "items": [
+        "eight",
+        "am",
+        "years",
+        "I",
+        "old."
+      ],
+      "answer": "I am eight years old.",
+      "explanation": "I + am + eight years old."
+    },
+    {
+      "id": "l2_c4_a_sx_027",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Arrange the words to describe a classroom:",
+      "items": [
+        "desk.",
+        "on",
+        "The",
+        "notebook",
+        "is",
+        "the"
+      ],
+      "answer": "The notebook is on the desk.",
+      "explanation": "Subject 'The notebook' + 'is' + 'on the desk.'"
+    },
+    {
+      "id": "l2_c4_a_sx_028",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Form a 'Do' question about hobbies:",
+      "items": [
+        "like",
+        "you",
+        "Do",
+        "drawing?"
+      ],
+      "answer": "Do you like drawing?",
+      "explanation": "Do + you + like + drawing?"
+    },
+    {
+      "id": "l2_c4_a_sx_029",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Unscramble the words to say what is in the kitchen:",
+      "items": [
+        "a",
+        "is",
+        "fridge",
+        "There",
+        "the kitchen.",
+        "in"
+      ],
+      "answer": "There is a fridge in the kitchen.",
+      "explanation": "There is + singular noun + place."
+    },
+    {
+      "id": "l2_c4_a_sx_030",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Build a sentence about Sunday activities:",
+      "items": [
+        "football",
+        "plays",
+        "on",
+        "Nam",
+        "Sundays."
+      ],
+      "answer": "Nam plays football on Sundays.",
+      "explanation": "Subject 'Nam' + 'plays football' + 'on Sundays.'"
+    },
+    {
+      "id": "l2_c4_a_sx_031",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange the words to ask about location:",
+      "items": [
+        "my",
+        "Where",
+        "new",
+        "shoes?",
+        "are"
+      ],
+      "answer": "Where are my new shoes?",
+      "explanation": "Where + are + my new shoes?"
+    },
+    {
+      "id": "l2_c4_a_sx_032",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange the words to state what a penguin cannot do:",
+      "items": [
+        "cannot",
+        "A",
+        "fly",
+        "high.",
+        "penguin"
+      ],
+      "answer": "A penguin cannot fly high.",
+      "explanation": "Subject 'A penguin' + 'cannot' + 'fly high.'"
+    },
+    {
+      "id": "l2_c4_t_tn_040",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Số gồm 6 trăm, 0 chục và 9 đơn vị được viết là:",
+      "options": [
+        "609",
+        "690",
+        "906",
+        "6009"
+      ],
+      "answer": 0,
+      "explanation": "6 trăm = 600, 0 chục = 0, 9 đơn vị = 9 ⇒ 609."
+    },
+    {
+      "id": "l2_c4_t_tn_041",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Tổng của 576 và 189 bằng bao nhiêu?",
+      "options": [
+        "755",
+        "765",
+        "665",
+        "775"
+      ],
+      "answer": 1,
+      "explanation": "6 + 9 = 15 (nhớ 1); 7 + 8 + 1 = 16 (nhớ 1); 5 + 1 + 1 = 7 ⇒ 765."
+    },
+    {
+      "id": "l2_c4_t_tn_042",
+      "subject": "t",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Một ngày có 24 giờ. Hỏi 2 ngày có tất cả bao nhiêu giờ?",
+      "options": [
+        "44 giờ",
+        "36 giờ",
+        "48 giờ",
+        "26 giờ"
+      ],
+      "answer": 2,
+      "explanation": "24 + 24 = 48 (giờ)."
+    },
+    {
+      "id": "l2_c4_t_tn_043",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tìm thừa số chưa biết trong phép nhân: 5 × ? = 45",
+      "options": [
+        "8",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": 3,
+      "explanation": "45 : 5 = 9."
+    },
+    {
+      "id": "l2_c4_t_tn_044",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Mẹ mua 2 túi cam, mỗi túi cân nặng 3 kg, và thêm 1 quả bưởi nặng 1 kg 500 g. Hỏi mẹ đã mua tất cả bao nhiêu gam hoa quả?",
+      "options": [
+        "7 500 g",
+        "6 500 g",
+        "7 050 g",
+        "4 500 g"
+      ],
+      "answer": 0,
+      "explanation": "2 túi cam nặng 3 × 2 = 6 kg = 6 000 g. Thêm 1 kg 500 g = 1 500 g ⇒ 6 000 + 1 500 = 7 500 g."
+    },
+    {
+      "id": "l2_c4_t_tn_045",
+      "subject": "t",
+      "type": "tn",
+      "level": "VD",
+      "question": "Tính hợp lý giá trị biểu thức: 317 + 285 - 117 + 15",
+      "options": [
+        "490",
+        "500",
+        "510",
+        "400"
+      ],
+      "answer": 1,
+      "explanation": "(317 - 117) + (285 + 15) = 200 + 300 = 500."
+    },
+    {
+      "id": "l2_c4_t_tn_046",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Một phép chia có số chia là 5, thương là 9. Nếu giữ nguyên số chia và tăng số bị chia thêm 10 đơn vị thì thương mới bằng bao nhiêu?",
+      "options": [
+        "12",
+        "10",
+        "11",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Số bị chia ban đầu: 9 × 5 = 45. Sau khi tăng 10: 45 + 10 = 55. Thương mới: 55 : 5 = 11."
+    },
+    {
+      "id": "l2_c4_t_tn_047",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Bạn Hà có 36 quyển vở, bạn Lan có ít hơn bạn Hà 8 quyển vở. Hỏi bạn Hà phải cho bạn Lan bao nhiêu quyển vở để số vở của hai bạn bằng nhau?",
+      "options": [
+        "6 quyển",
+        "8 quyển",
+        "2 quyển",
+        "4 quyển"
+      ],
+      "answer": 3,
+      "explanation": "Hà hơn Lan 8 quyển, nên Hà cho Lan một nửa số hơn đó: 8 : 2 = 4 (quyển), khi đó mỗi bạn có 32 quyển."
+    },
+    {
+      "id": "l2_c4_t_tn_048",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Quan sát quy luật dãy số: 1, 3, 7, 13, 21, 31, ... Số tiếp theo cần điền là:",
+      "options": [
+        "43",
+        "41",
+        "42",
+        "45"
+      ],
+      "answer": 0,
+      "explanation": "Khoảng cách tăng thêm 2 mỗi bước: +2, +4, +6, +8, +10 ⇒ tiếp theo +12: 31 + 12 = 43."
+    },
+    {
+      "id": "l2_c4_t_tn_049",
+      "subject": "t",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Bác thợ mộc cưa một khúc gỗ dài 3 m thành các đoạn ngắn dài 5 dm. Hỏi bác thợ mộc phải cưa mấy lần?",
+      "options": [
+        "6 lần",
+        "5 lần",
+        "4 lần",
+        "7 lần"
+      ],
+      "answer": 1,
+      "explanation": "3 m = 30 dm. Số đoạn gỗ thu được: 30 : 5 = 6 (đoạn). Để cắt thành 6 đoạn cần 6 - 1 = 5 (lần cưa)."
+    },
+    {
+      "id": "l2_c4_t_chon_017",
+      "subject": "t",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Chọn TẤT CẢ các số chẵn có ba chữ số lớn hơn 993:",
+      "options": [
+        "994",
+        "995",
+        "996",
+        "998"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Các số lớn hơn 993 là 994, 995, 996, 997, 998, 999; trong đó số chẵn ở danh sách là 994, 996, 998."
+    },
+    {
+      "id": "l2_c4_t_chon_018",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các biểu thức có giá trị bằng 25:",
+      "options": [
+        "5 × 5",
+        "100 - 75",
+        "12 + 14",
+        "50 : 2"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "5 × 5 = 25; 100 - 75 = 25; 12 + 14 = 26; 50 : 2 = 25."
+    },
+    {
+      "id": "l2_c4_t_chon_019",
+      "subject": "t",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các tháng có ĐÚNG 30 ngày trong năm:",
+      "options": [
+        "Tháng 4",
+        "Tháng 5",
+        "Tháng 6",
+        "Tháng 9"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Các tháng có 30 ngày là tháng 4, 6, 9, 11; tháng 5 có 31 ngày."
+    },
+    {
+      "id": "l2_c4_t_chon_020",
+      "subject": "t",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các nhận định ĐÚNG về hình khối và độ dài:",
+      "options": [
+        "Khối cầu không có mặt phẳng nào",
+        "1 km = 1 000 m",
+        "Đường gấp khúc gồm 2 đoạn thẳng 3 dm và 40 cm có tổng độ dài 43 cm",
+        "Khối lập phương có 6 mặt đều là hình vuông"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "3 dm + 40 cm = 30 cm + 40 cm = 70 cm (không phải 43 cm); ba khẳng định còn lại đều đúng."
+    },
+    {
+      "id": "l2_c4_t_dt_025",
+      "subject": "t",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Tính: 932 - 478 = ? (Chỉ điền số)",
+      "answer": "454",
+      "acceptedAnswers": [
+        "454"
+      ],
+      "explanation": "932 - 478 = 454."
+    },
+    {
+      "id": "l2_c4_t_dt_026",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Tìm x biết: x : 5 = 8 (Chỉ điền số)",
+      "answer": "40",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "explanation": "x = 8 × 5 = 40."
+    },
+    {
+      "id": "l2_c4_t_dt_027",
+      "subject": "t",
+      "type": "dt",
+      "level": "VD",
+      "question": "Một thùng dầu chứa 42 l, người ta rót ra 6 can, mỗi can 5 l. Hỏi trong thùng còn lại bao nhiêu lít dầu? (Chỉ điền số)",
+      "answer": "12",
+      "acceptedAnswers": [
+        "12",
+        "12 l"
+      ],
+      "explanation": "Số dầu rót ra: 5 × 6 = 30 (l). Còn lại: 42 - 30 = 12 (l)."
+    },
+    {
+      "id": "l2_c4_t_dt_028",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Có bao nhiêu số có hai chữ số mà chữ số hàng chục gấp đôi chữ số hàng đơn vị? (Chỉ điền số)",
+      "answer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "explanation": "Các số đó là 21, 42, 63, 84 ⇒ có 4 số."
+    },
+    {
+      "id": "l2_c4_t_dt_029",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Một hình chữ nhật được ghép bởi 3 hình vuông cạnh 4 cm xếp liền nhau thành một hàng ngang. Chu vi của hình chữ nhật đó là bao nhiêu xăng-ti-mét? (Chỉ điền số)",
+      "answer": "32",
+      "acceptedAnswers": [
+        "32",
+        "32 cm"
+      ],
+      "explanation": "Chiều dài: 4 × 3 = 12 (cm), chiều rộng: 4 cm. Chu vi: (12 + 4) × 2 = 32 (cm)."
+    },
+    {
+      "id": "l2_c4_t_dt_030",
+      "subject": "t",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Tổng của hai số là 85. Nếu tăng số hạng thứ nhất thêm 17 đơn vị và giảm số hạng thứ hai đi 9 đơn vị thì tổng mới bằng bao nhiêu? (Chỉ điền số)",
+      "answer": "93",
+      "acceptedAnswers": [
+        "93"
+      ],
+      "explanation": "Tổng mới = 85 + 17 - 9 = 93."
+    },
+    {
+      "id": "l2_c4_t_noi_009",
+      "subject": "t",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Ghép mỗi số viết bằng chữ ở cột trái với cách viết bằng số ở cột phải:",
+      "pairs": [
+        {
+          "left": "Năm trăm linh tám",
+          "right": "508"
+        },
+        {
+          "left": "Bảy trăm sáu mươi",
+          "right": "760"
+        },
+        {
+          "left": "Chín trăm chín mươi chín",
+          "right": "999"
+        },
+        {
+          "left": "Một nghìn",
+          "right": "1 000"
+        }
+      ],
+      "explanation": "Đọc và viết đúng các số trong phạm vi 1 000."
+    },
+    {
+      "id": "l2_c4_t_noi_010",
+      "subject": "t",
+      "type": "noi",
+      "level": "VD",
+      "question": "Tìm cặp phép tính - đáp số tương ứng giữa hai cột:",
+      "pairs": [
+        {
+          "left": "2 × 7 + 86",
+          "right": "100"
+        },
+        {
+          "left": "50 : 5 + 45",
+          "right": "55"
+        },
+        {
+          "left": "320 - 175",
+          "right": "145"
+        },
+        {
+          "left": "418 + 282",
+          "right": "700"
+        }
+      ],
+      "explanation": "2×7+86=100; 50:5+45=55; 320-175=145; 418+282=700."
+    },
+    {
+      "id": "l2_c4_t_sx_009",
+      "subject": "t",
+      "type": "sx",
+      "level": "VD",
+      "question": "Xếp các số có ba chữ số sau theo chiều TĂNG DẦN:",
+      "items": [
+        "608",
+        "599",
+        "680",
+        "589"
+      ],
+      "answer": "589; 599; 608; 680",
+      "explanation": "589 < 599 < 608 < 680."
+    },
+    {
+      "id": "l2_c4_t_sx_010",
+      "subject": "t",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các khoảng thời gian sau theo thứ tự TỪ NGẮN ĐẾN DÀI:",
+      "items": [
+        "1 giờ 20 phút",
+        "75 phút",
+        "2 giờ",
+        "1 giờ rưỡi"
+      ],
+      "answer": "75 phút; 1 giờ 20 phút; 1 giờ rưỡi; 2 giờ",
+      "explanation": "Đổi sang phút: 75 phút < 80 phút (1 giờ 20 phút) < 90 phút (1 giờ rưỡi) < 120 phút (2 giờ)."
+    },
+    {
+      "id": "l2_c4_v_tn_033",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Trong các từ sau, từ nào chỉ ĐỒ DÙNG HỌC TẬP?",
+      "options": [
+        "Cây phượng",
+        "Chạy bộ",
+        "Thước kẻ",
+        "Trắng tinh"
+      ],
+      "answer": 2,
+      "explanation": "'Thước kẻ' là đồ dùng học tập; 'cây phượng' là cây cối; 'chạy bộ' là hoạt động; 'trắng tinh' là đặc điểm."
+    },
+    {
+      "id": "l2_c4_v_tn_034",
+      "subject": "v",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Câu 'Mặt hồ buổi sớm phẳng lặng như gương.' thuộc mẫu câu nào?",
+      "options": [
+        "Ai là gì?",
+        "Ai làm gì?",
+        "Câu đề nghị",
+        "Ai thế nào?"
+      ],
+      "answer": 3,
+      "explanation": "'phẳng lặng như gương' nêu đặc điểm của mặt hồ nên thuộc mẫu câu 'Ai thế nào?'."
+    },
+    {
+      "id": "l2_c4_v_tn_035",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Dãy từ nào dưới đây gồm toàn các từ viết ĐÚNG chính tả?",
+      "options": [
+        "kỷ niệm, gồ ghề, nghiêng ngả",
+        "kỷ nịm, gồ gề, ngiêng ngả",
+        "cỷ niệm, gồ ghề, nghiêng ngả",
+        "kỷ niệm, gồ ghề, ngiêng ngã"
+      ],
+      "answer": 0,
+      "explanation": "'kỷ niệm', 'gồ ghề', 'nghiêng ngả' đều viết đúng chính tả."
+    },
+    {
+      "id": "l2_c4_v_tn_036",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Chọn từ đúng chính tả điền vào chỗ trống: 'Những bông hoa cúc ___ dưới ánh nắng thu.'",
+      "options": [
+        "rực rở",
+        "rực rỡ",
+        "dực rỡ",
+        "giực rỡ"
+      ],
+      "answer": 1,
+      "explanation": "Từ đúng là 'rực rỡ' (viết với 'r' và dấu ngã ở tiếng 'rỡ')."
+    },
+    {
+      "id": "l2_c4_v_tn_037",
+      "subject": "v",
+      "type": "tn",
+      "level": "VD",
+      "question": "Câu tục ngữ 'Tốt gỗ hơn tốt nước sơn' muốn khuyên chúng ta điều gì?",
+      "options": [
+        "Phải biết sơn sửa đồ gỗ trong nhà",
+        "Phải chọn quần áo thật đẹp khi đi học",
+        "Nên coi trọng phẩm chất bên trong hơn vẻ bề ngoài",
+        "Không nên dùng đồ gỗ cũ"
+      ],
+      "answer": 2,
+      "explanation": "Câu tục ngữ nhấn mạnh giá trị đạo đức, phẩm chất bên trong quan trọng hơn hình thức bên ngoài."
+    },
+    {
+      "id": "l2_c4_v_tn_038",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Đọc đoạn văn ngắn sau và cho biết bạn nhỏ cảm thấy thế nào khi về thăm quê:\n'Mỗi dịp hè về thăm bà ngoại, em thích nhất là được theo bà ra vườn hái nhãn và nghe tiếng ve râm ran. Không khí ở quê thật trong lành khiến em thấy lòng nhẹ nhõm, vui tươi lạ thường.'",
+      "options": [
+        "Buồn bã vì phải xa trường lớp",
+        "Mệt mỏi khi đi hái nhãn",
+        "Lo lắng vì trời nắng nóng",
+        "Vui tươi, nhẹ nhõm và thích thú"
+      ],
+      "answer": 3,
+      "explanation": "Đoạn văn nêu rõ bạn nhỏ thích thú và thấy lòng nhẹ nhõm, vui tươi."
+    },
+    {
+      "id": "l2_c4_v_tn_039",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Dấu chấm than (!) trong câu 'Ôi, chú mèo con mới đáng yêu làm sao!' có tác dụng gì?",
+      "options": [
+        "Dùng để bộc lộ cảm xúc ngạc nhiên, yêu thích",
+        "Dùng để hỏi người khác",
+        "Dùng để liệt kê các sự vật",
+        "Dùng để kết thúc câu kể bình thường"
+      ],
+      "answer": 0,
+      "explanation": "Câu cảm có từ 'Ôi', 'làm sao' kết thúc bằng dấu chấm than để bộc lộ cảm xúc."
+    },
+    {
+      "id": "l2_c4_v_tn_040",
+      "subject": "v",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Giải câu đố dân gian:\n'Thân em xưa ở bụi tre\nMùa đông xếp lại, mùa hè mở ra?'\nĐó là cái gì?",
+      "options": [
+        "Cái nón lá",
+        "Cái quạt giấy",
+        "Cái chiếu cói",
+        "Cái rổ tre"
+      ],
+      "answer": 1,
+      "explanation": "Quạt giấy làm bằng nan tre và giấy, mùa hè mở ra quạt mát, mùa đông gấp lại."
+    },
+    {
+      "id": "l2_c4_v_chon_017",
+      "subject": "v",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Đánh dấu TẤT CẢ các từ gọi tên ĐỘNG VẬT dưới đây:",
+      "options": [
+        "chim bồ câu",
+        "quyển sách",
+        "chú sóc",
+        "xanh mượt"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'chim bồ câu' và 'chú sóc' là từ chỉ con vật."
+    },
+    {
+      "id": "l2_c4_v_chon_018",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Đánh dấu TẤT CẢ các cặp từ có nghĩa TRÁI NGƯỢC nhau:",
+      "options": [
+        "khỏe mạnh - ốm yếu",
+        "chậm chạp - lề mề",
+        "sâu - nông",
+        "sáng sủa - rạng rỡ"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'khỏe mạnh - ốm yếu' và 'sâu - nông' là trái nghĩa; hai cặp kia gần nghĩa."
+    },
+    {
+      "id": "l2_c4_v_chon_019",
+      "subject": "v",
+      "type": "chon",
+      "level": "VD",
+      "question": "Chọn TẤT CẢ các từ viết ĐÚNG quy tắc 'c/k', 'g/gh', 'ng/ngh':",
+      "options": [
+        "nghe ngóng",
+        "ghế gỗ",
+        "kì diệu",
+        "qả cam"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "'nghe ngóng', 'ghế gỗ', 'kì diệu' đều viết đúng; 'qả cam' sai (phải là 'quả cam')."
+    },
+    {
+      "id": "l2_c4_v_chon_020",
+      "subject": "v",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Chọn TẤT CẢ các câu thuộc mẫu câu 'Ai là gì?':",
+      "options": [
+        "Bố em là kỹ sư xây dựng.",
+        "Đàn cá đang bơi lội tung tăng.",
+        "Hà Nội là thủ đô của nước Việt Nam.",
+        "Bông hồng tỏa hương thơm ngát."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Câu có từ 'là' giới thiệu sự vật/nghề nghiệp: 'Bố em là kỹ sư xây dựng.' và 'Hà Nội là thủ đô của nước Việt Nam.'"
+    },
+    {
+      "id": "l2_c4_v_dt_017",
+      "subject": "v",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Điền 1 tiếng thích hợp để hoàn chỉnh thành ngữ: 'Một con ngựa đau, cả tàu ___ cỏ.' (Chỉ điền 1 từ)",
+      "answer": "bỏ",
+      "acceptedAnswers": [
+        "bỏ"
+      ],
+      "explanation": "Thành ngữ đúng là 'Một con ngựa đau, cả tàu bỏ cỏ'."
+    },
+    {
+      "id": "l2_c4_v_dt_018",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền chữ 'ch' hoặc 'tr' vào chỗ trống trong từ: '___ân thành' (Chỉ điền 1 phụ âm ghép)",
+      "answer": "ch",
+      "acceptedAnswers": [
+        "ch",
+        "Ch"
+      ],
+      "explanation": "Từ đúng là 'chân thành'."
+    },
+    {
+      "id": "l2_c4_v_dt_019",
+      "subject": "v",
+      "type": "dt",
+      "level": "VD",
+      "question": "Điền từ đồng nghĩa với 'dũng cảm' vào chỗ trống: 'Chú bộ đội rất ___.' (Chỉ điền 1 từ)",
+      "answer": "gan dạ",
+      "acceptedAnswers": [
+        "gan dạ",
+        "can đảm",
+        "anh dũng"
+      ],
+      "explanation": "Đồng nghĩa với 'dũng cảm' là 'gan dạ' (hoặc 'can đảm', 'anh dũng')."
+    },
+    {
+      "id": "l2_c4_v_dt_020",
+      "subject": "v",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Điền 1 tiếng viết đúng chính tả (chứa 's' hoặc 'x') vào chỗ trống: 'Dòng sông chảy ___iết.' (Chỉ điền 1 từ)",
+      "answer": "xiết",
+      "acceptedAnswers": [
+        "xiết"
+      ],
+      "explanation": "Từ đúng là 'chảy xiết'."
+    },
+    {
+      "id": "l2_c4_v_noi_009",
+      "subject": "v",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Ghép mỗi con vật ở cột trái với tiếng kêu đặc trưng ở cột phải:",
+      "pairs": [
+        {
+          "left": "Con vịt",
+          "right": "Cạp cạp"
+        },
+        {
+          "left": "Con mèo",
+          "right": "Meo meo"
+        },
+        {
+          "left": "Con gà trống",
+          "right": "Ò ó o"
+        },
+        {
+          "left": "Con lợn",
+          "right": "Ủn ỉn"
+        }
+      ],
+      "explanation": "Vịt kêu cạp cạp, mèo kêu meo meo, gà trống gáy ò ó o, lợn kêu ủn ỉn."
+    },
+    {
+      "id": "l2_c4_v_noi_010",
+      "subject": "v",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Ghép mỗi trường hợp ở cột trái với dấu câu thích hợp ở cột phải:",
+      "pairs": [
+        {
+          "left": "Kết thúc câu kể: 'Em đi học.'",
+          "right": "Dấu chấm (.)"
+        },
+        {
+          "left": "Kết thúc câu hỏi: 'Bạn tên là gì'",
+          "right": "Dấu chấm hỏi (?)"
+        },
+        {
+          "left": "Kết thúc câu cảm: 'Đẹp quá'",
+          "right": "Dấu chấm than (!)"
+        },
+        {
+          "left": "Ngăn cách từ liệt kê: 'sách ___ vở ___ bút'",
+          "right": "Dấu phẩy (,)"
+        }
+      ],
+      "explanation": "Phân biệt công dụng của dấu chấm, dấu chấm hỏi, dấu chấm than và dấu phẩy."
+    },
+    {
+      "id": "l2_c4_v_sx_009",
+      "subject": "v",
+      "type": "sx",
+      "level": "VD",
+      "question": "Sắp xếp các mảnh ghép sau thành câu tả bạn nhỏ đang học bài:",
+      "items": [
+        "bên bàn học.",
+        "chăm chỉ",
+        "Bạn Minh",
+        "đang ngồi đọc sách"
+      ],
+      "answer": "Bạn Minh đang ngồi đọc sách chăm chỉ bên bàn học.",
+      "explanation": "Chủ ngữ 'Bạn Minh' + hoạt động 'đang ngồi đọc sách chăm chỉ' + vị trí 'bên bàn học.'"
+    },
+    {
+      "id": "l2_c4_v_sx_010",
+      "subject": "v",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Sắp xếp các mảnh ghép sau thành câu tục ngữ về tình bạn:",
+      "items": [
+        "hơn",
+        "Một mặt người",
+        "mười mặt của."
+      ],
+      "answer": "Một mặt người hơn mười mặt của.",
+      "explanation": "Tục ngữ: 'Một mặt người hơn mười mặt của.'"
+    },
+    {
+      "id": "l2_c4_tta_tn_024",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Find the product of 5 and 8:",
+      "options": [
+        "13",
+        "35",
+        "40",
+        "45"
+      ],
+      "answer": 2,
+      "explanation": "5 × 8 = 40."
+    },
+    {
+      "id": "l2_c4_tta_tn_025",
+      "subject": "tta",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "How many minutes are there in 2 hours?",
+      "options": [
+        "100 minutes",
+        "60 minutes",
+        "90 minutes",
+        "120 minutes"
+      ],
+      "answer": 3,
+      "explanation": "1 hour = 60 minutes, so 2 hours = 120 minutes."
+    },
+    {
+      "id": "l2_c4_tta_tn_026",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "A rope is 1 m long. Ben cuts it into 5 equal pieces. How many centimeters long is each piece?",
+      "options": [
+        "20 cm",
+        "25 cm",
+        "15 cm",
+        "50 cm"
+      ],
+      "answer": 0,
+      "explanation": "1 m = 100 cm. 100 : 5 = 20 cm."
+    },
+    {
+      "id": "l2_c4_tta_tn_027",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VD",
+      "question": "Anna has 63 candies. She gives 18 candies to her sister and 15 candies to her brother. How many candies does Anna have left?",
+      "options": [
+        "33",
+        "30",
+        "40",
+        "45"
+      ],
+      "answer": 1,
+      "explanation": "63 - 18 - 15 = 30 candies left."
+    },
+    {
+      "id": "l2_c4_tta_tn_028",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "What number should replace the question mark? 100, 92, 84, 76, ?",
+      "options": [
+        "66",
+        "70",
+        "68",
+        "64"
+      ],
+      "answer": 2,
+      "explanation": "Subtract 8 each step: 76 - 8 = 68."
+    },
+    {
+      "id": "l2_c4_tta_tn_029",
+      "subject": "tta",
+      "type": "tn",
+      "level": "VDC",
+      "question": "A shop sells 24 kg of apples in the morning. In the afternoon, it sells 9 kg more than in the morning. How many kilograms of apples does the shop sell all day?",
+      "options": [
+        "33 kg",
+        "67 kg",
+        "47 kg",
+        "57 kg"
+      ],
+      "answer": 3,
+      "explanation": "Afternoon: 24 + 9 = 33 kg. All day: 24 + 33 = 57 kg."
+    },
+    {
+      "id": "l2_c4_tta_chon_009",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL numbers that are EVEN and greater than 200:",
+      "options": [
+        "198",
+        "204",
+        "315",
+        "420"
+      ],
+      "answers": [
+        1,
+        3
+      ],
+      "explanation": "204 and 420 are even and > 200."
+    },
+    {
+      "id": "l2_c4_tta_chon_010",
+      "subject": "tta",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Pick ALL true statements about measurement units:",
+      "options": [
+        "1 m = 10 dm",
+        "1 kg = 500 g",
+        "1 dm = 10 cm",
+        "1 day = 12 hours"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "1 m = 10 dm and 1 dm = 10 cm are true; 1 kg = 1 000 g and 1 day = 24 hours."
+    },
+    {
+      "id": "l2_c4_tta_dt_017",
+      "subject": "tta",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Subtract: 800 - 345 = ? (Number only)",
+      "answer": "455",
+      "acceptedAnswers": [
+        "455"
+      ],
+      "explanation": "800 - 345 = 455."
+    },
+    {
+      "id": "l2_c4_tta_dt_018",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VD",
+      "question": "Find n: n × 2 = 18. (Number only)",
+      "answer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "n = 18 : 2 = 9."
+    },
+    {
+      "id": "l2_c4_tta_dt_019",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "There are 45 students in Class 2A. 27 of them are girls. How many MORE girls than boys are there in Class 2A? (Number only)",
+      "answer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "explanation": "Boys: 45 - 27 = 18. More girls than boys: 27 - 18 = 9."
+    },
+    {
+      "id": "l2_c4_tta_dt_020",
+      "subject": "tta",
+      "type": "dt",
+      "level": "VDC",
+      "question": "A broken line has 4 equal segments, each 7 cm long. What is its total length in centimeters? (Number only)",
+      "answer": "28",
+      "acceptedAnswers": [
+        "28",
+        "28 cm"
+      ],
+      "explanation": "7 × 4 = 28 cm."
+    },
+    {
+      "id": "l2_c4_tta_noi_009",
+      "subject": "tta",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Connect each English number word with its digit form:",
+      "pairs": [
+        {
+          "left": "Three hundred and five",
+          "right": "305"
+        },
+        {
+          "left": "Four hundred and fifty",
+          "right": "450"
+        },
+        {
+          "left": "Seven hundred and twelve",
+          "right": "712"
+        },
+        {
+          "left": "Nine hundred",
+          "right": "900"
+        }
+      ],
+      "explanation": "Match standard 3-digit number names."
+    },
+    {
+      "id": "l2_c4_tta_noi_010",
+      "subject": "tta",
+      "type": "noi",
+      "level": "VD",
+      "question": "Link each word problem clue on the left with its math operation on the right:",
+      "pairs": [
+        {
+          "left": "Altogether / In total",
+          "right": "Addition (+)"
+        },
+        {
+          "left": "Left / Remaining",
+          "right": "Subtraction (-)"
+        },
+        {
+          "left": "Equal groups of 5",
+          "right": "Multiplication (×)"
+        },
+        {
+          "left": "Share equally into 2",
+          "right": "Division (:)"
+        }
+      ],
+      "explanation": "Key math vocabulary for operations."
+    },
+    {
+      "id": "l2_c4_tta_sx_009",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VD",
+      "question": "Put these weights in order from HEAVIEST to LIGHTEST:",
+      "items": [
+        "3 kg",
+        "2 kg 800 g",
+        "1 900 g",
+        "3 kg 50 g"
+      ],
+      "answer": "3 kg 50 g; 3 kg; 2 kg 800 g; 1 900 g",
+      "explanation": "3 050 g > 3 000 g > 2 800 g > 1 900 g."
+    },
+    {
+      "id": "l2_c4_tta_sx_010",
+      "subject": "tta",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Order the steps to find a missing addend in '? + 145 = 320':",
+      "items": [
+        "Calculate 320 - 145 = 175",
+        "Identify the sum (320) and known addend (145)",
+        "Write the final answer: 175"
+      ],
+      "answer": "Identify the sum (320) and known addend (145); Calculate 320 - 145 = 175; Write the final answer: 175",
+      "explanation": "First identify sum and addend, then subtract, then conclude."
+    },
+    {
+      "id": "l2_c4_a_tn_097",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Complete the sentence: 'This is my brother. ___ name is David.'",
+      "options": [
+        "His",
+        "Her",
+        "My",
+        "Its"
+      ],
+      "answer": 0,
+      "explanation": "For a boy ('my brother'), we use 'His'."
+    },
+    {
+      "id": "l2_c4_a_tn_098",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Which word means a place where you borrow books?",
+      "options": [
+        "Hospital",
+        "Library",
+        "Bakery",
+        "Park"
+      ],
+      "answer": 1,
+      "explanation": "We borrow books from a library."
+    },
+    {
+      "id": "l2_c4_a_tn_099",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the correct verb: 'I ___ a student in Class 2B.'",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 2,
+      "explanation": "'I' goes with 'am'."
+    },
+    {
+      "id": "l2_c4_a_tn_100",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "What is the plural form of 'child'?",
+      "options": [
+        "childs",
+        "childrens",
+        "childes",
+        "children"
+      ],
+      "answer": 3,
+      "explanation": "The irregular plural of 'child' is 'children'."
+    },
+    {
+      "id": "l2_c4_a_tn_101",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Choose the correct answer: 'Is your backpack pink?'",
+      "options": [
+        "Yes, it is.",
+        "Yes, I am.",
+        "No, it aren't.",
+        "No, they isn't."
+      ],
+      "answer": 0,
+      "explanation": "Questions with 'Is your backpack...?' are answered with 'Yes, it is.' or 'No, it isn't.'"
+    },
+    {
+      "id": "l2_c4_a_tn_102",
+      "subject": "a",
+      "type": "tn",
+      "level": "NB-TH",
+      "question": "Where do you brush your teeth and wash your face?",
+      "options": [
+        "In the garage",
+        "In the bathroom",
+        "In the living room",
+        "In the dining room"
+      ],
+      "answer": 1,
+      "explanation": "We brush our teeth in the bathroom."
+    },
+    {
+      "id": "l2_c4_a_tn_103",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the right verb form: 'The sun ___ in the east every morning.'",
+      "options": [
+        "rise",
+        "rising",
+        "rises",
+        "to rise"
+      ],
+      "answer": 2,
+      "explanation": "'The sun' is singular in present simple, so use 'rises'."
+    },
+    {
+      "id": "l2_c4_a_tn_104",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Select the best Wh-word: '___ do you go to school? - By bus.'",
+      "options": [
+        "What",
+        "Where",
+        "Who",
+        "How"
+      ],
+      "answer": 3,
+      "explanation": "'How' asks about means of transport."
+    },
+    {
+      "id": "l2_c4_a_tn_105",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the correct word: 'There ___ some milk in the bottle.'",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "were"
+      ],
+      "answer": 0,
+      "explanation": "'milk' is uncountable, so we use 'There is'."
+    },
+    {
+      "id": "l2_c4_a_tn_106",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word does NOT belong to the group of seasons?",
+      "options": [
+        "spring",
+        "sunny",
+        "summer",
+        "autumn"
+      ],
+      "answer": 1,
+      "explanation": "Spring, summer, and autumn are seasons; sunny is a weather adjective."
+    },
+    {
+      "id": "l2_c4_a_tn_107",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Pick the grammatically accurate sentence:",
+      "options": [
+        "My friends likes music.",
+        "My friend like music.",
+        "My friends like music.",
+        "My friend liking music."
+      ],
+      "answer": 2,
+      "explanation": "Plural subject 'My friends' takes base verb 'like'."
+    },
+    {
+      "id": "l2_c4_a_tn_108",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Read the dialogue:\nLan: 'How many pencils do you have?'\nVy: '___'",
+      "options": [
+        "They are blue.",
+        "It is a pencil.",
+        "On the desk.",
+        "I have six."
+      ],
+      "answer": 3,
+      "explanation": "'How many...?' asks for a quantity."
+    },
+    {
+      "id": "l2_c4_a_tn_109",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Choose the best word: 'A ___ has black and white stripes and looks like a horse.'",
+      "options": [
+        "zebra",
+        "lion",
+        "monkey",
+        "hippo"
+      ],
+      "answer": 0,
+      "explanation": "A zebra has black and white stripes."
+    },
+    {
+      "id": "l2_c4_a_tn_110",
+      "subject": "a",
+      "type": "tn",
+      "level": "VD",
+      "question": "Which word has a DIFFERENT starting sound? ('chair', 'cheese', 'chicken', 'school')",
+      "options": [
+        "chair",
+        "school",
+        "chicken",
+        "cheese"
+      ],
+      "answer": 1,
+      "explanation": "'school' starts with /sk/, while 'chair', 'cheese', 'chicken' start with /tʃ/."
+    },
+    {
+      "id": "l2_c4_a_tn_111",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Spot the error in this sentence: 'How many apple are there in the fridge?'",
+      "options": [
+        "How many",
+        "are there",
+        "apple",
+        "in the fridge"
+      ],
+      "answer": 2,
+      "explanation": "After 'How many', use a plural noun: 'apples'."
+    },
+    {
+      "id": "l2_c4_a_tn_112",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read and answer: 'Sam wakes up at 6:30 a.m. He eats bread and eggs for breakfast, then walks to school with his friend Leo.' How does Sam go to school?",
+      "options": [
+        "By car",
+        "By bike",
+        "By bus",
+        "On foot"
+      ],
+      "answer": 3,
+      "explanation": "'walks to school' means going on foot."
+    },
+    {
+      "id": "l2_c4_a_tn_113",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete the sentence: 'The library is very ___. Please don't shout!'",
+      "options": [
+        "quiet",
+        "noisy",
+        "dirty",
+        "heavy"
+      ],
+      "answer": 0,
+      "explanation": "A library is quiet, so we shouldn't shout."
+    },
+    {
+      "id": "l2_c4_a_tn_114",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the best reply: 'Would you like some orange juice?'",
+      "options": [
+        "You're welcome.",
+        "Yes, please.",
+        "I'm eight.",
+        "Good night."
+      ],
+      "answer": 1,
+      "explanation": "'Yes, please.' is the polite way to accept an offer."
+    },
+    {
+      "id": "l2_c4_a_tn_115",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Tom is taller than Nick. Nick is taller than Ben.' Who is the shortest boy?",
+      "options": [
+        "Tom",
+        "Nick",
+        "Ben",
+        "Sam"
+      ],
+      "answer": 2,
+      "explanation": "Tom > Nick > Ben, so Ben is the shortest."
+    },
+    {
+      "id": "l2_c4_a_tn_116",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Identify the sentence with NO mistake:",
+      "options": [
+        "She is wear a red dress.",
+        "She wearing a red dress.",
+        "She are wearing a red dress.",
+        "She is wearing a red dress."
+      ],
+      "answer": 3,
+      "explanation": "Present continuous: 'She is wearing...'."
+    },
+    {
+      "id": "l2_c4_a_tn_117",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Which pair of words has OPPOSITE meanings?",
+      "options": [
+        "ask - answer",
+        "start - begin",
+        "look - see",
+        "speak - talk"
+      ],
+      "answer": 0,
+      "explanation": "'ask' and 'answer' are opposites; the others are similar in meaning."
+    },
+    {
+      "id": "l2_c4_a_tn_118",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Complete: 'It's dark in the room. Please turn ___ the light.'",
+      "options": [
+        "off",
+        "on",
+        "under",
+        "out"
+      ],
+      "answer": 1,
+      "explanation": "We 'turn on' the light when it is dark."
+    },
+    {
+      "id": "l2_c4_a_tn_119",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Choose the right job: 'Ms. Hoa teaches English to children at a primary school. She is a ___.'",
+      "options": [
+        "doctor",
+        "chef",
+        "teacher",
+        "driver"
+      ],
+      "answer": 2,
+      "explanation": "Someone who teaches at a school is a teacher."
+    },
+    {
+      "id": "l2_c4_a_tn_120",
+      "subject": "a",
+      "type": "tn",
+      "level": "VDC",
+      "question": "Read: 'Saturday and Sunday are the weekend. The other five days are weekdays.' Which day is a weekday?",
+      "options": [
+        "Saturday",
+        "Sunday",
+        "Holiday",
+        "Friday"
+      ],
+      "answer": 3,
+      "explanation": "Friday is one of the five weekdays."
+    },
+    {
+      "id": "l2_c4_a_chon_033",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Select ALL words that name DRINKS:",
+      "options": [
+        "milk",
+        "sandwich",
+        "juice",
+        "pizza"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'milk' and 'juice' are drinks."
+    },
+    {
+      "id": "l2_c4_a_chon_034",
+      "subject": "a",
+      "type": "chon",
+      "level": "NB-TH",
+      "question": "Tick ALL sentences that use 'can / can't' CORRECTLY:",
+      "options": [
+        "A bird can fly.",
+        "A fish can't walk.",
+        "A dog can flies.",
+        "Cats can't climb trees."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "A bird can fly and a fish can't walk are true and grammatical."
+    },
+    {
+      "id": "l2_c4_a_chon_035",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Choose ALL words that are FAMILY MEMBERS:",
+      "options": [
+        "uncle",
+        "notebook",
+        "aunt",
+        "window"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'uncle' and 'aunt' are family members."
+    },
+    {
+      "id": "l2_c4_a_chon_036",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Select ALL questions asking about QUANTITY:",
+      "options": [
+        "How many books are there?",
+        "How old are you?",
+        "How many brothers do you have?",
+        "Where is the cat?"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'How many...?' asks about quantity."
+    },
+    {
+      "id": "l2_c4_a_chon_037",
+      "subject": "a",
+      "type": "chon",
+      "level": "VD",
+      "question": "Tick ALL words that name DAYS OF THE WEEK:",
+      "options": [
+        "Tuesday",
+        "October",
+        "Friday",
+        "December"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Tuesday and Friday are days of the week; October and December are months."
+    },
+    {
+      "id": "l2_c4_a_chon_038",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Select ALL sentences with CORRECT plural forms:",
+      "options": [
+        "There are five mice in the barn.",
+        "I see two sheeps on the hill.",
+        "He has ten teeth.",
+        "Look at those three womans."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'mice' and 'teeth' are correct irregular plurals (sheep stays sheep, woman -> women)."
+    },
+    {
+      "id": "l2_c4_a_chon_039",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Choose ALL items you wear on your FEET:",
+      "options": [
+        "socks",
+        "gloves",
+        "sneakers",
+        "scarf"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Socks and sneakers are worn on feet."
+    },
+    {
+      "id": "l2_c4_a_chon_040",
+      "subject": "a",
+      "type": "chon",
+      "level": "VDC",
+      "question": "Pick ALL pairs that are ANTONYMS:",
+      "options": [
+        "buy - sell",
+        "smile - grin",
+        "push - pull",
+        "quick - fast"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "'buy - sell' and 'push - pull' are opposites."
+    },
+    {
+      "id": "l2_c4_a_dt_049",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Fill in 1 word: 'They ___ playing in the yard.'",
+      "answer": "are",
+      "acceptedAnswers": [
+        "are"
+      ],
+      "explanation": "'They' goes with 'are'."
+    },
+    {
+      "id": "l2_c4_a_dt_050",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "Write the missing day (1 word): 'Thursday, Friday, ___, Sunday.'",
+      "answer": "Saturday",
+      "acceptedAnswers": [
+        "Saturday",
+        "saturday"
+      ],
+      "explanation": "Saturday comes between Friday and Sunday."
+    },
+    {
+      "id": "l2_c4_a_dt_051",
+      "subject": "a",
+      "type": "dt",
+      "level": "NB-TH",
+      "question": "How do you spell 20 in English? (Write 1 word)",
+      "answer": "twenty",
+      "acceptedAnswers": [
+        "twenty",
+        "Twenty"
+      ],
+      "explanation": "20 in English is 'twenty'."
+    },
+    {
+      "id": "l2_c4_a_dt_052",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in 1 word: '___ you have a pet dog? - Yes, I do.'",
+      "answer": "Do",
+      "acceptedAnswers": [
+        "Do",
+        "do"
+      ],
+      "explanation": "Questions with 'you' and 'have' use 'Do'."
+    },
+    {
+      "id": "l2_c4_a_dt_053",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Fill in 1 preposition: 'My shoes are ___ the bed.' (below)",
+      "answer": "under",
+      "acceptedAnswers": [
+        "under"
+      ],
+      "explanation": "'under' means below something."
+    },
+    {
+      "id": "l2_c4_a_dt_054",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Complete with the correct verb form (1 word): 'Anna ___ (go) swimming every Saturday.'",
+      "answer": "goes",
+      "acceptedAnswers": [
+        "goes"
+      ],
+      "explanation": "With 'Anna' in present simple, 'go' becomes 'goes'."
+    },
+    {
+      "id": "l2_c4_a_dt_055",
+      "subject": "a",
+      "type": "dt",
+      "level": "VD",
+      "question": "Write the opposite of 'hard' (1 word): 'This pillow is very ___.'",
+      "answer": "soft",
+      "acceptedAnswers": [
+        "soft"
+      ],
+      "explanation": "The opposite of 'hard' is 'soft'."
+    },
+    {
+      "id": "l2_c4_a_dt_056",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Complete the question with 1 word: '___ is your favorite color? - Blue.'",
+      "answer": "What",
+      "acceptedAnswers": [
+        "What",
+        "what"
+      ],
+      "explanation": "'What' asks about things like favorite color."
+    },
+    {
+      "id": "l2_c4_a_dt_057",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Read and fill in 1 word: 'Ben likes running, jumping, and playing basketball. His favorite subject is ___.' (2 letters)",
+      "answer": "PE",
+      "acceptedAnswers": [
+        "PE",
+        "pe"
+      ],
+      "explanation": "Sports and exercise belong to PE (Physical Education)."
+    },
+    {
+      "id": "l2_c4_a_dt_058",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Correct the verb (write 1 word): 'The boys *is* eating lunch now.'",
+      "answer": "are",
+      "acceptedAnswers": [
+        "are"
+      ],
+      "explanation": "'The boys' is plural, so use 'are'."
+    },
+    {
+      "id": "l2_c4_a_dt_059",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in 1 word: 'Kangaroos have strong legs, so they can ___ very high.'",
+      "answer": "jump",
+      "acceptedAnswers": [
+        "jump",
+        "hop"
+      ],
+      "explanation": "Kangaroos jump/hop."
+    },
+    {
+      "id": "l2_c4_a_dt_060",
+      "subject": "a",
+      "type": "dt",
+      "level": "VDC",
+      "question": "Fill in 1 word: 'Leaves turn yellow and fall from trees in ___.'",
+      "answer": "autumn",
+      "acceptedAnswers": [
+        "autumn",
+        "fall",
+        "Autumn",
+        "Fall"
+      ],
+      "explanation": "Leaves fall in autumn (or fall)."
+    },
+    {
+      "id": "l2_c4_a_noi_033",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Connect each colour with a matching natural object:",
+      "pairs": [
+        {
+          "left": "Green",
+          "right": "Grass"
+        },
+        {
+          "left": "Blue",
+          "right": "Sky"
+        },
+        {
+          "left": "White",
+          "right": "Snow"
+        },
+        {
+          "left": "Red",
+          "right": "Strawberry"
+        }
+      ],
+      "explanation": "Green grass, blue sky, white snow, red strawberry."
+    },
+    {
+      "id": "l2_c4_a_noi_034",
+      "subject": "a",
+      "type": "noi",
+      "level": "NB-TH",
+      "question": "Match each greeting with when we say it:",
+      "pairs": [
+        {
+          "left": "Good morning",
+          "right": "At 7 a.m."
+        },
+        {
+          "left": "Good afternoon",
+          "right": "At 2 p.m."
+        },
+        {
+          "left": "Good evening",
+          "right": "At 7 p.m."
+        },
+        {
+          "left": "Good night",
+          "right": "Before sleeping"
+        }
+      ],
+      "explanation": "Standard time-of-day greetings."
+    },
+    {
+      "id": "l2_c4_a_noi_035",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Connect each animal with what it eats:",
+      "pairs": [
+        {
+          "left": "Rabbit",
+          "right": "Carrot"
+        },
+        {
+          "left": "Monkey",
+          "right": "Banana"
+        },
+        {
+          "left": "Cat",
+          "right": "Fish"
+        },
+        {
+          "left": "Panda",
+          "right": "Bamboo"
+        }
+      ],
+      "explanation": "Rabbit - Carrot, Monkey - Banana, Cat - Fish, Panda - Bamboo."
+    },
+    {
+      "id": "l2_c4_a_noi_036",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Pair each singular noun with its correct plural form:",
+      "pairs": [
+        {
+          "left": "Tooth",
+          "right": "Teeth"
+        },
+        {
+          "left": "Foot",
+          "right": "Feet"
+        },
+        {
+          "left": "Mouse",
+          "right": "Mice"
+        },
+        {
+          "left": "Man",
+          "right": "Men"
+        }
+      ],
+      "explanation": "Irregular plural nouns."
+    },
+    {
+      "id": "l2_c4_a_noi_037",
+      "subject": "a",
+      "type": "noi",
+      "level": "VD",
+      "question": "Match each hobby with the tool you need:",
+      "pairs": [
+        {
+          "left": "Painting",
+          "right": "Brush"
+        },
+        {
+          "left": "Cycling",
+          "right": "Bicycle"
+        },
+        {
+          "left": "Reading",
+          "right": "Book"
+        },
+        {
+          "left": "Taking photos",
+          "right": "Camera"
+        }
+      ],
+      "explanation": "Painting - Brush, Cycling - Bicycle, Reading - Book, Taking photos - Camera."
+    },
+    {
+      "id": "l2_c4_a_noi_038",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Connect each feeling with its reason:",
+      "pairs": [
+        {
+          "left": "Thirsty",
+          "right": "Need water"
+        },
+        {
+          "left": "Hungry",
+          "right": "Need food"
+        },
+        {
+          "left": "Sleepy",
+          "right": "Need rest"
+        },
+        {
+          "left": "Cold",
+          "right": "Need a coat"
+        }
+      ],
+      "explanation": "Thirsty - water, Hungry - food, Sleepy - rest, Cold - coat."
+    },
+    {
+      "id": "l2_c4_a_noi_039",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Pair each school subject with an activity:",
+      "pairs": [
+        {
+          "left": "Math",
+          "right": "Counting numbers"
+        },
+        {
+          "left": "Art",
+          "right": "Drawing pictures"
+        },
+        {
+          "left": "Music",
+          "right": "Singing songs"
+        },
+        {
+          "left": "English",
+          "right": "Learning ABCs"
+        }
+      ],
+      "explanation": "Math - numbers, Art - drawing, Music - singing, English - ABCs."
+    },
+    {
+      "id": "l2_c4_a_noi_040",
+      "subject": "a",
+      "type": "noi",
+      "level": "VDC",
+      "question": "Match each command with its meaning:",
+      "pairs": [
+        {
+          "left": "Stand up",
+          "right": "Get on your feet"
+        },
+        {
+          "left": "Sit down",
+          "right": "Take a seat"
+        },
+        {
+          "left": "Be quiet",
+          "right": "Do not talk"
+        },
+        {
+          "left": "Listen",
+          "right": "Pay attention with ears"
+        }
+      ],
+      "explanation": "Classroom commands."
+    },
+    {
+      "id": "l2_c4_a_sx_033",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Arrange these words to introduce a friend:",
+      "items": [
+        "friend.",
+        "is",
+        "my",
+        "She"
+      ],
+      "answer": "She is my friend.",
+      "explanation": "She + is + my friend."
+    },
+    {
+      "id": "l2_c4_a_sx_034",
+      "subject": "a",
+      "type": "sx",
+      "level": "NB-TH",
+      "question": "Order the words to state what you like:",
+      "items": [
+        "like",
+        "I",
+        "apples.",
+        "red"
+      ],
+      "answer": "I like red apples.",
+      "explanation": "I + like + red apples."
+    },
+    {
+      "id": "l2_c4_a_sx_035",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Put the words in order to tell where the bag is:",
+      "items": [
+        "behind",
+        "bag",
+        "is",
+        "The",
+        "the door."
+      ],
+      "answer": "The bag is behind the door.",
+      "explanation": "The bag + is + behind the door."
+    },
+    {
+      "id": "l2_c4_a_sx_036",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Build a 'Does' question about pets:",
+      "items": [
+        "have",
+        "she",
+        "Does",
+        "a cat?"
+      ],
+      "answer": "Does she have a cat?",
+      "explanation": "Does + she + have + a cat?"
+    },
+    {
+      "id": "l2_c4_a_sx_037",
+      "subject": "a",
+      "type": "sx",
+      "level": "VD",
+      "question": "Reorder the words to describe toys on the floor:",
+      "items": [
+        "on",
+        "There",
+        "three",
+        "are",
+        "dolls",
+        "the floor."
+      ],
+      "answer": "There are three dolls on the floor.",
+      "explanation": "There are + plural noun + place."
+    },
+    {
+      "id": "l2_c4_a_sx_038",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Make a sentence about after-school routines:",
+      "items": [
+        "watches",
+        "after",
+        "TV",
+        "school.",
+        "Mai"
+      ],
+      "answer": "Mai watches TV after school.",
+      "explanation": "Mai + watches TV + after school."
+    },
+    {
+      "id": "l2_c4_a_sx_039",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Form a question asking about the weather:",
+      "items": [
+        "weather",
+        "What",
+        "like?",
+        "is",
+        "the"
+      ],
+      "answer": "What is the weather like?",
+      "explanation": "What is the weather like?"
+    },
+    {
+      "id": "l2_c4_a_sx_040",
+      "subject": "a",
+      "type": "sx",
+      "level": "VDC",
+      "question": "Arrange the words into a sentence about what birds can do:",
+      "items": [
+        "sing",
+        "in",
+        "can",
+        "Birds",
+        "the trees."
+      ],
+      "answer": "Birds can sing in the trees.",
+      "explanation": "Birds + can + sing + in the trees."
     }
   ]
 }
